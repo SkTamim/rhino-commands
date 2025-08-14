@@ -1,0 +1,250 @@
+
+<!doctype HTML public "-//W3C//DTD HTML 4.0 Frameset//EN">
+<html>
+<head>
+<meta http-equiv="Content-Type" content="text/html; charset=windows-1252">
+<meta http-equiv="Content-Language" content="en-US">
+<meta name="MS-HAID" content="CurveTools">
+<meta name="MS-HAID" content="SurfaceTools">
+ <meta name="generator" content="Adobe RoboHelp 9">
+<title>InsertKnot</title>
+<link rel="StyleSheet" href="../RhinoHelp.css" type="text/css">
+<link rel="StyleSheet" href="../jquery-ui-1.8.19.custom.css" type="text/css">
+<style title="hcp" type="text/css">
+<!--
+img.hcp1 { border:none; }
+a.hcp2 { position:relative; }
+td.hcp3 { border-top:Solid 1px #c0c0c0;
+vertical-align:top; }
+td.hcp4 { border-top:Solid 1px #c0c0c0;
+vertical-align:top;
+padding-bottom:9px; }
+span.hcp5 { font-weight:bold; }
+div.hcp6 { margin-left:24px; }
+p.hcp7 { text-align:right;
+position:relative; }
+-->
+</style>
+</head>
+<body>
+<script src="../ehlpdhtm.js" type="text/javascript" language="JavaScript1.2">
+</script><script type="text/javascript" language="JavaScript1.2" src="../RmaMedia.js">
+</script><script type="text/javascript" src="../jquery-1.7.1.min.js" language="JavaScript1.2">
+</script><script type="text/javascript" src="../jquery-ui-1.8.19.custom.min.js" language="JavaScript1.2">
+</script><script type="text/javascript" language="JavaScript1.2">
+//<![CDATA[
+$(document).ready((function() { $("#accordion1" ).accordion({collapsible:true, active: false, icons: { "header": "ui-icon-circle-plus", "headerSelected": "ui-icon-circle-minus" }}); }));
+//]]>
+</script>
+<table class="CommandTopStyle" style="left: 0px; top: 16px;" cellspacing="0" width="100%">
+<col style="width: 95%;">
+<col style="width: 5%;">
+<tr>
+<td bgcolor="#E6E6E6">
+<p class="CommandTop"><img src="../image/Command_Icons/Insert%20knot.png" alt="" border="0" class="hcp1">InsertKnot</p>
+</td>
+<td bgcolor="#E6E6E6">
+<p style="text-align: right;">&#160;</p>
+</td>
+</tr>
+</table>
+<div id="accordion1">
+<h3><a href="#" id="a19" class="hcp2">Where can I find this command?</a></h3>
+<table class="TableNormal" style="margin-left: 0px; left: 0px; top: 0px; height: 130px; margin-right: 0pt; margin-top: 0pt;" cellspacing="0px" width="100%" bgcolor="#E6E6E6">
+<col style="width: 33.333%;">
+<col style="width: 33.333%;">
+<col style="width: 33.333%;">
+<tr>
+<td class="hcp3">
+<p class="InfoHead-5"><img src="../image/Command_Icons/Insert%20knot.png" alt="" border="0" class="hcp1">Toolbars</p>
+<p class="Menu-Descriptions"><a href="javascript:void(0);" style="position: relative;" id="a1" onmouseover="if (parseInt(navigator.appVersion) >= 4 &amp;&amp; typeof(BSPSPopupOnMouseOver) == 'function') BSPSPopupOnMouseOver(event);" class="BSSCPopup" onclick="BSSCPopup('../ToolbarMap/point_edit_toolbar.htm');return false;">Point Edit</a></p>
+<p class="Menu-Descriptions"><a href="javascript:void(0);" style="position: relative;" id="a5" onmouseover="if (parseInt(navigator.appVersion) >= 4 &amp;&amp; typeof(BSPSPopupOnMouseOver) == 'function') BSPSPopupOnMouseOver(event);" class="BSSCPopup" onclick="BSSCPopup('../ToolbarMap/Organic_Toolbar.htm');return false;">Organic</a></p>
+</td>
+<td class="hcp4">
+<p class="InfoHead-5"><img src="../image/icons/MenuIcon.png" alt="" border="0" class="hcp1">Menus</p>
+<p class="Menu-Descriptions"><a href="javascript:void(0);" style="position: relative;" id="a7" onmouseover="if (parseInt(navigator.appVersion) >= 4 &amp;&amp; typeof(BSPSPopupOnMouseOver) == 'function') BSPSPopupOnMouseOver(event);" class="BSSCPopup" onclick="BSSCPopup('../MenuMap/Edit_menu.htm');return false;">Edit</a></p>
+<p class="Menu-Descriptions-2">Control Points<img src="../menuarrow.gif" alt="" border="0" class="hcp1"></p>
+<p class="Menu-Descriptions-3">Insert Knot</p>
+</td>
+<td class="hcp4">
+<p class="InfoHead-5"><img src="../ctrlplus.png" alt="" border="0" class="hcp1">Shortcut</p>
+</td>
+</tr>
+</table>
+</div>
+<p class="Dialog-Box-Title">InsertKnot command</p>
+<p>Adds <a href="javascript:void(0);" style="position: relative;" id="a11" onmouseover="if (parseInt(navigator.appVersion) >= 4 &amp;&amp; typeof(BSPSPopupOnMouseOver) == 'function') BSPSPopupOnMouseOver(event);" class="BSSCPopup" onclick="BSSCPopup('../Popup_MoreInformation/Knot.htm');return false;">knots</a> in curves or surfaces.</p>
+<p class="Procedure-Head">Steps</p>
+<p class="List-Step"><img src="../number-1.png" alt="" border="0" class="hcp1"><a href="javascript:void(0);" style="position: relative;" id="a63" onmouseover="if (parseInt(navigator.appVersion) >= 4 &amp;&amp; typeof(BSPSPopupOnMouseOver) == 'function') BSPSPopupOnMouseOver(event);" class="BSSCPopup" onclick="BSSCPopup('../Popup_Actions/Select_objects.htm');return false;">Select</a> the object.</p>
+<p class="List-Step"><img src="../number-2.png" alt="" border="0" class="hcp1">Pick a location for the knot.</p>
+<p class="Option-Description-2"><span class="hcp5">Note:</span> Inserting a <a href="javascript:void(0);" style="position: relative;" id="a2" onmouseover="if (parseInt(navigator.appVersion) >= 4 &amp;&amp; typeof(BSPSPopupOnMouseOver) == 'function') BSPSPopupOnMouseOver(event);" class="BSSCPopup" onclick="BSSCPopup('../Popup_MoreInformation/Knot.htm');return false;">knot</a> in a surface also displays an isoparametric curve at the knot location if <a href="Properties.htm#Isoparametric_curve" id="a4" class="hcp2">isoparametric curves</a> are being displayed.</p>
+<p class="Option-Description-2">The status bar distance pane displays the parameter value when inserting a knot to a curve. You can also type a parameter value to add a new knot.</p>
+<p class="Option-Head">Options</p>
+<p class="Option-Title">Automatic</p>
+<p class="Option-Description">Adds a <a href="javascript:void(0);" style="position: relative;" id="a3" onmouseover="if (parseInt(navigator.appVersion) >= 4 &amp;&amp; typeof(BSPSPopupOnMouseOver) == 'function') BSPSPopupOnMouseOver(event);" class="BSSCPopup" onclick="BSSCPopup('../Popup_MoreInformation/Knot.htm');return false;">knot</a>/knot line halfway between existing knots to maintain as uniform a structure as possible.</p>
+<p class="Option-Description">Increases the knot density of a curve or surface to add more control points while maintaining an even knot distribution for better point pulling behavior.</p>
+<p class="Option-Title">Midpoints</p>
+<p class="Option-Description">Places markers half-way between the existing knots/knot lines that can act as guides for inserting knots midway between existing knots.</p>
+<p class="Option-Title">Symmetrical</p>
+<p class="Option-Description">Adds knots on both sides of the center of the curve or surface.</p>
+<div>
+<p class="Option-Title">Undo</p>
+<p class="Option-Description">Reverses the last action.</p>
+</div>
+<p class="Option-Title" style="font-style: italic;">Surfaces only</p>
+<div class="hcp6">
+<p class="Option-Title">Direction</p>
+<p class="Option-Description">Specify the u, v, or both directions.</p>
+</div><div class="hcp6">
+<p class="Option-Title">Toggle</p>
+<p class="Option-Description">Toggles the direction between u and v.</p>
+</div>
+<table class="CommandSubStyle" cellspacing="0" width="100%">
+<col style="width: 95%;">
+<col style="width: 5%;">
+<tr>
+<td><img src="../image/Command_Icons/Remove%20knot.png" alt="" border="0" class="hcp1">RemoveKnot<a name="RemoveKnot642b3b9347ca42c9b00b820c00c373fa=1"></a><a name="RemoveKnot" id="RemoveKnot"></a></td>
+<td>
+<p class="hcp7">&#160;</p>
+</td>
+</tr>
+</table>
+<script type="text/javascript" language="JavaScript1.2">
+//<![CDATA[
+$(document).ready((function() { $("#accordion2" ).accordion({collapsible:true, active: false, icons: { "header": "ui-icon-circle-plus", "headerSelected": "ui-icon-circle-minus" }}); }));
+//]]>
+</script>
+<div id="accordion2">
+<h3><a href="#" id="a8" class="hcp2">Where can I find this command?</a></h3>
+<table class="TableNormal" style="margin-left: 0px; left: 0px; top: 0px; height: 130px; margin-right: 0pt; margin-top: 0pt;" cellspacing="0px" width="100%" bgcolor="#E6E6E6">
+<col style="width: 33.333%;">
+<col style="width: 33.333%;">
+<col style="width: 33.333%;">
+<tr>
+<td class="hcp3">
+<p class="InfoHead-5"><img src="../image/Command_Icons/Remove%20knot.png" alt="" border="0" class="hcp1">Toolbars</p>
+<p class="Menu-Descriptions"><a href="javascript:void(0);" style="position: relative;" id="a13" onmouseover="if (parseInt(navigator.appVersion) >= 4 &amp;&amp; typeof(BSPSPopupOnMouseOver) == 'function') BSPSPopupOnMouseOver(event);" class="BSSCPopup" onclick="BSSCPopup('../ToolbarMap/Organic_Toolbar.htm');return false;">Organic</a></p>
+<p class="Menu-Descriptions"><a href="javascript:void(0);" style="position: relative;" id="a20" onmouseover="if (parseInt(navigator.appVersion) >= 4 &amp;&amp; typeof(BSPSPopupOnMouseOver) == 'function') BSPSPopupOnMouseOver(event);" class="BSSCPopup" onclick="BSSCPopup('../ToolbarMap/point_edit_toolbar.htm');return false;">Point Edit</a></p>
+</td>
+<td class="hcp4">
+<p class="InfoHead-5"><img src="../image/icons/MenuIcon.png" alt="" border="0" class="hcp1">Menus</p>
+<p class="Menu-Descriptions"><a href="javascript:void(0);" style="position: relative;" id="a6" onmouseover="if (parseInt(navigator.appVersion) >= 4 &amp;&amp; typeof(BSPSPopupOnMouseOver) == 'function') BSPSPopupOnMouseOver(event);" class="BSSCPopup" onclick="BSSCPopup('../MenuMap/Edit_menu.htm');return false;">Edit</a></p>
+<p class="Menu-Descriptions-2">Control Points<img src="../menuarrow.gif" alt="" border="0" class="hcp1"></p>
+<p class="Menu-Descriptions-3">Remove Knot</p>
+</td>
+<td class="hcp4">
+<p class="InfoHead-5"><img src="../ctrlplus.png" alt="" border="0" class="hcp1">Shortcut</p>
+</td>
+</tr>
+</table>
+</div>
+<p class="Dialog-Box-Title">RemoveKnot command</p>
+<p>Deletes <a href="javascript:void(0);" style="position: relative;" id="a10" onmouseover="if (parseInt(navigator.appVersion) >= 4 &amp;&amp; typeof(BSPSPopupOnMouseOver) == 'function') BSPSPopupOnMouseOver(event);" class="BSSCPopup" onclick="BSSCPopup('../Popup_MoreInformation/Knot.htm');return false;">knot</a> from a curve or surface.</p>
+<p class="Procedure-Head">Steps</p>
+<p class="List-Step"><img src="../number-1.png" alt="" border="0" class="hcp1"><a href="javascript:void(0);" style="position: relative;" id="a21" onmouseover="if (parseInt(navigator.appVersion) >= 4 &amp;&amp; typeof(BSPSPopupOnMouseOver) == 'function') BSPSPopupOnMouseOver(event);" class="BSSCPopup" onclick="BSSCPopup('../Popup_Actions/Select_objects.htm');return false;">Select</a> a curve or surface.</p>
+<p class="List-Step"><img src="../number-2.png" alt="" border="0" class="hcp1">Click the knot to remove and press <a href="javascript:void(0);" style="position: relative;" id="a1140" onmouseover="if (parseInt(navigator.appVersion) >= 4 &amp;&amp; typeof(BSPSPopupOnMouseOver) == 'function') BSPSPopupOnMouseOver(event);" class="BSSCPopup" onclick="BSSCPopup('../Popup_Actions/Enter_key.htm');return false;">Enter</a>.</p>
+<p class="Option-Description-2"><span class="hcp5">Note:</span> Remove <a href="javascript:void(0);" style="position: relative;" id="a12" onmouseover="if (parseInt(navigator.appVersion) >= 4 &amp;&amp; typeof(BSPSPopupOnMouseOver) == 'function') BSPSPopupOnMouseOver(event);" class="BSSCPopup" onclick="BSSCPopup('../Popup_MoreInformation/Knot.htm');return false;">knot</a> can be used to remove the connecting joint between two joined curves. The resulting curve will not <span class="hcp5"><a href="Explode.htm" id="a34" class="hcp2">Explode</a></span> into separate parts.</p>
+<p class="Option-Head">Option</p>
+<div>
+<p class="Option-Title">Direction</p>
+<p class="Option-Description">Specify the u, v, or both directions.</p>
+</div><div>
+<p class="Option-Title">Toggle</p>
+<p class="Option-Description">Toggles the direction between u and v.</p>
+</div><div>
+<p class="Option-Title">Undo</p>
+<p class="Option-Description">Reverses the last action.</p>
+</div>
+<table class="CommandSubStyle" cellspacing="0" width="100%">
+<col style="width: 95%;">
+<col style="width: 5%;">
+<tr>
+<td><img src="../image/Command_Icons/Remove%20multiple%20knots.png" alt="" border="0" class="hcp1">RemoveMultiKnot<a name="RemoveMultiKnot642b3b9347ca42c9b00b820c00c373fa=2"></a><a name="RemoveMultiKnot" id="RemoveMultiKnot"></a></td>
+<td>
+<p class="hcp7">&#160;</p>
+</td>
+</tr>
+</table>
+<script type="text/javascript" language="JavaScript1.2">
+//<![CDATA[
+$(document).ready((function() { $("#accordion3" ).accordion({collapsible:true, active: false, icons: { "header": "ui-icon-circle-plus", "headerSelected": "ui-icon-circle-minus" }}); }));
+//]]>
+</script>
+<div id="accordion3">
+<h3><a href="#" id="a9" class="hcp2">Where can I find this command?</a></h3>
+<table class="TableNormal" style="margin-left: 0px; left: 0px; top: 0px; height: 130px; margin-right: 0pt; margin-top: 0pt;" cellspacing="0px" width="100%" bgcolor="#E6E6E6">
+<col style="width: 33.333%;">
+<col style="width: 33.333%;">
+<col style="width: 33.333%;">
+<tr>
+<td class="hcp3">
+<p class="InfoHead-5"><img src="../image/Command_Icons/Remove%20multiple%20knots.png" alt="" border="0" class="hcp1">Toolbars</p>
+<p class="Menu-Descriptions"><a href="javascript:void(0);" style="position: relative;" id="a16" onmouseover="if (parseInt(navigator.appVersion) >= 4 &amp;&amp; typeof(BSPSPopupOnMouseOver) == 'function') BSPSPopupOnMouseOver(event);" class="BSSCPopup" onclick="BSSCPopup('../ToolbarMap/Surface_Tools_Toolbar.htm');return false;">Surface Tools</a></p>
+</td>
+<td class="hcp4">
+<p class="InfoHead-5"><img src="../image/icons/MenuIcon.png" alt="" border="0" class="hcp1">Menus</p>
+<div>
+
+<p class="Menu-Descriptions" style="position: relative;"><a href="javascript:void(0);" id="a1141" style="position: relative; " onmouseover="if (parseInt(navigator.appVersion) >= 4 &amp;&amp; typeof(BSPSPopupOnMouseOver) == 'function') BSPSPopupOnMouseOver(event);" class="BSSCPopup" onclick="BSSCPopup('../Popup_MoreInformation/MenuWhatToDo.htm');return false;">Not&#160;on&#160;menus.</a></p>
+
+
+</div></td>
+<td class="hcp4">
+<p class="InfoHead-5"><img src="../ctrlplus.png" alt="" border="0" class="hcp1">Shortcut</p>
+</td>
+</tr>
+</table>
+</div>
+<p class="Dialog-Box-Title">RemoveMultiKnot command</p>
+<p>Removes multiple but not fully-multiple knots from curves and surfaces.</p>
+<p class="Option-Head"><span class="hcp5">Notes</span></p>
+<p class="List-Step"><img src="../round_bullet.gif" alt="" border="0" class="hcp1">Multiple knots means more than one knot at a location. Fully-multiple knots means as many as possible at a location, which is equal to the degree.</p>
+<p class="List-Step"><img src="../round_bullet.gif" alt="" border="0" class="hcp1">There may be a <a href="javascript:void(0);" style="position: relative;" id="A44" onmouseover="if (parseInt(navigator.appVersion) >= 4 &amp;&amp; typeof(BSPSPopupOnMouseOver) == 'function') BSPSPopupOnMouseOver(event);" class="BSSCPopup" onclick="BSSCPopup('../Popup_MoreInformation/Kink.htm');return false;">kink</a> at that point that is desired. Surfaces created with the <span class="hcp5"><a href="Sweep2.htm" id="A14" class="hcp2">Sweep2</a></span>, <span class="hcp5"><a href="BlendSrf.htm" id="a24" class="hcp2">BlendSrf</a></span>, and <span class="hcp5"><a href="OffsetSrf.htm" id="a17" class="hcp2">OffSetSrf</a></span> commands can be built with multiple knots.</p>
+<p class="List-Step"><img src="../round_bullet.gif" alt="" border="0" class="hcp1">The <span class="hcp5">Simple Sweep</span> option in the <span class="hcp5"><a href="Sweep2.htm" id="a15" class="hcp2">Sweep2</a></span> dialog box makes surfaces that do not have multiple knots, but this option is only available in restricted cases where all the curves are perfectly matched and correctly placed. The usual behavior of the <span class="hcp5"><a href="Sweep2.htm" id="a18" class="hcp2">Sweep2</a></span> command allows accurate sweeps to be made from diverse input.</p>
+<p class="List-Step"><img src="../round_bullet.gif" alt="" border="0" class="hcp1">The <span class="hcp5">RemoveMultiKnot</span> command removes these stacked knots if they are not fully multiple. Removing the multiple knots can cause some loss in the surface precision, but in practice, this is usually not a problem.</p>
+<p class="List-Step"><img src="../round_bullet.gif" alt="" border="0" class="hcp1">The advantage to removing these knots is that the surface point count is reduced.</p>
+<h2>See Also</h2>
+<div>
+
+<p><a href="javascript:void(0);" id="a1142" onmouseover="if (parseInt(navigator.appVersion) >= 4 &amp;&amp; typeof(BSPSPopupOnMouseOver) == 'function') BSPSPopupOnMouseOver(event);" class="BSSCPopup" onclick="BSSCPopup('../SeeAlso/SAK_PointEditing.htm');return false;">Edit
+ objects using control points.</a></p>
+
+</div><div>
+
+<p><a href="javascript:void(0);" id="a1143" onmouseover="if (parseInt(navigator.appVersion) >= 4 &amp;&amp; typeof(BSPSPopupOnMouseOver) == 'function') BSPSPopupOnMouseOver(event);" class="BSSCPopup" onclick="BSSCPopup('../SeeAlso/SAK_SurfaceTools.htm');return false;">Edit
+ surfaces.</a></p>
+
+</div>
+
+<script type="text/javascript" language="JavaScript1.2">//<![CDATA[
+	if( typeof( InitEffects ) != 'function' ) InitEffects = new Function();
+	InitEffects('A14','');
+	InitEffects('a16','');
+	InitEffects('a17','');
+	InitEffects('a18','');
+	InitEffects('a1','');
+	InitEffects('a19','');
+	InitEffects('a2','');
+	InitEffects('a3','');
+	InitEffects('a4','');
+	InitEffects('a5','');
+	InitEffects('a1140','');
+	InitEffects('a6','');
+	InitEffects('a63','');
+	InitEffects('a7','');
+	InitEffects('a1141','');
+	InitEffects('a20','');
+	InitEffects('a8','');
+	InitEffects('a9','');
+	InitEffects('a21','');
+	InitEffects('a10','');
+	InitEffects('a11','');
+	InitEffects('a34','');
+	InitEffects('a12','');
+	InitEffects('a24','');
+	InitEffects('A44','');
+	InitEffects('a13','');
+	InitEffects('a15','');
+//]]></script>
+</body>
+</html>

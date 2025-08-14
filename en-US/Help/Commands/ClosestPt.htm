@@ -1,0 +1,107 @@
+
+<!doctype HTML public "-//W3C//DTD HTML 4.0 Frameset//EN">
+<html>
+<head>
+<meta http-equiv="Content-Type" content="text/html; charset=windows-1252">
+<meta http-equiv="Content-Language" content="en-US">
+<meta name="MS-HAID" content="Point">
+ <meta name="generator" content="Adobe RoboHelp 9">
+<title>ClosestPt</title>
+<link rel="StyleSheet" href="../RhinoHelp.css" type="text/css">
+<link rel="StyleSheet" href="../jquery-ui-1.8.19.custom.css" type="text/css">
+<style title="hcp" type="text/css">
+<!--
+img.hcp1 { border:none; }
+a.hcp2 { position:relative; }
+td.hcp3 { border-top:Solid 1px #c0c0c0;
+vertical-align:top;
+padding-bottom:9px; }
+span.hcp4 { font-weight:bold; }
+-->
+</style>
+</head>
+<body>
+<script src="../ehlpdhtm.js" type="text/javascript" language="JavaScript1.2">
+</script><script type="text/javascript" language="JavaScript1.2" src="../RmaMedia.js">
+</script><script type="text/javascript" src="../jquery-1.7.1.min.js" language="JavaScript1.2">
+</script><script type="text/javascript" src="../jquery-ui-1.8.19.custom.min.js" language="JavaScript1.2">
+</script><script type="text/javascript" language="JavaScript1.2">
+//<![CDATA[
+$(document).ready((function() { $("#accordion" ).accordion({collapsible:true, active: false, icons: { "header": "ui-icon-circle-plus", "headerSelected": "ui-icon-circle-minus" }}); }));
+//]]>
+</script>
+<table class="CommandTopStyle" style="left: 0px; top: 16px;" cellspacing="0" width="100%">
+<col style="width: 95%;">
+<col style="width: 5%;">
+<tr>
+<td bgcolor="#E6E6E6">
+<p class="CommandTop"><img src="../image/Command_Icons/Closest%20point.png" alt="" border="0" class="hcp1">ClosestPt</p>
+</td>
+<td bgcolor="#E6E6E6">
+<p style="text-align: right;">&#160;</p>
+</td>
+</tr>
+</table>
+<div id="accordion">
+<h3><a href="#" id="a19" class="hcp2">Where can I find this command?</a></h3>
+<table class="TableNormal" style="margin-left: 0px; left: 0px; top: 0px; height: 130px; margin-right: 0pt; margin-top: 0pt;" cellspacing="0px" width="100%" bgcolor="#E6E6E6">
+<col style="width: 33.333%;">
+<col style="width: 33.333%;">
+<col style="width: 33.333%;">
+<tr>
+<td style="border-top: Solid 1px #c0c0c0; vertical-align: top;">
+<p class="InfoHead-5"><img src="../image/Command_Icons/Closest%20point.png" alt="" border="0" class="hcp1">Toolbars</p>
+<p class="Menu-Descriptions" style="position: relative;"><a href="javascript:void(0);" style="position: relative;" id="a3" onmouseover="if (parseInt(navigator.appVersion) >= 4 &amp;&amp; typeof(BSPSPopupOnMouseOver) == 'function') BSPSPopupOnMouseOver(event);" class="BSSCPopup" onclick="BSSCPopup('../ToolbarMap/Point_Toolbar.htm');return false;">Point</a></p>
+</td>
+<td class="hcp3">
+<p class="InfoHead-5"><img src="../image/icons/MenuIcon.png" alt="" border="0" class="hcp1">Menus</p>
+<p class="Menu-Descriptions"><a href="javascript:void(0);" style="position: relative;" id="a1" onmouseover="if (parseInt(navigator.appVersion) >= 4 &amp;&amp; typeof(BSPSPopupOnMouseOver) == 'function') BSPSPopupOnMouseOver(event);" class="BSSCPopup" onclick="BSSCPopup('../MenuMap/Curve_menu.htm');return false;">Curve</a></p>
+<p class="Menu-Descriptions-2">Point Object<img src="../menuarrow.gif" alt="" border="0" class="hcp1"></p>
+<p class="Menu-Descriptions-3">Closest Point</p>
+</td>
+<td class="hcp3">
+<p class="InfoHead-5"><img src="../ctrlplus.png" alt="" border="0" class="hcp1">Shortcut</p>
+</td>
+</tr>
+</table>
+</div>
+<p class="Dialog-Box-Title">ClosestPt command</p>
+<p>Creates a point object at the closest point from a specified location to a selected object or on two objects where they are closest to each other.</p>
+<p><img src="../image/Topic_Illustrations/closestpt-001.png" alt="" border="0"></p>
+<p class="Procedure-Head">Steps</p>
+<p class="List-Step"><img src="../number-1.png" alt="" border="0" class="hcp1"><a href="javascript:void(0);" style="position: relative;" id="a28" onmouseover="if (parseInt(navigator.appVersion) >= 4 &amp;&amp; typeof(BSPSPopupOnMouseOver) == 'function') BSPSPopupOnMouseOver(event);" class="BSSCPopup" onclick="BSSCPopup('../Popup_Actions/Select_objects.htm');return false;">Select</a> the target object or objects.</p>
+<p class="List-Step"><img src="../number-2.png" alt="" border="0" class="hcp1"><a href="javascript:void(0);" style="position: relative;" id="a29" onmouseover="if (parseInt(navigator.appVersion) >= 4 &amp;&amp; typeof(BSPSPopupOnMouseOver) == 'function') BSPSPopupOnMouseOver(event);" class="BSSCPopup" onclick="BSSCPopup('../Popup_Actions/Pick_location.htm');return false;">Pick</a> the base point for the closest point calculation.</p>
+<p class="List-Step-2"><img src="../round_bullet.gif" alt="" border="0" class="hcp1">The closest point on all of the objects is calculated.</p>
+<p class="List-Step-2"><img src="../round_bullet.gif" alt="" border="0" class="hcp1">If more than one object is selected, the closest point will appear on only one object. To find the closest point on each object, use the <span class="hcp4">ClosestPt</span> command on each object individually.</p>
+<p class="List-Step-2"><img src="../round_bullet.gif" alt="" border="0" class="hcp1">The distance is printed on the command line.</p>
+<p class="Option-Head">Options</p>
+<p class="Option-Title">Object</p>
+<p class="Option-Description">Calculates the closest point between two objects.</p>
+<p class="List-Step"><img src="../number_onestep.gif" alt="" border="0" class="hcp1"><a href="javascript:void(0);" style="position: relative;" id="a2" onmouseover="if (parseInt(navigator.appVersion) >= 4 &amp;&amp; typeof(BSPSPopupOnMouseOver) == 'function') BSPSPopupOnMouseOver(event);" class="BSSCPopup" onclick="BSSCPopup('../Popup_Actions/Select_objects.htm');return false;">Select</a> a curve or point object.</p>
+<p class="Option-Description-2">The closest point from that object to the originally selected object is calculated. Point objects are created at the closest points. This is especially useful for testing two curve objects.</p>
+<p class="Option-Description-2"><img src="../image/Topic_Illustrations/closestpt-002.png" alt="" border="0"></p>
+<p class="Option-Description-2"><span class="hcp4">Note:</span> To select parts of objects, use <a href="Selection_Commands.htm#Sub_object_selection" id="a24" class="hcp2">sub-object selection</a>.</p>
+<p class="Option-Title">CreateLine</p>
+<p class="Option-Description">Draws a line between the base point and the closest point on the object.</p>
+<h2>See Also</h2>
+<div>
+
+<p><a href="javascript:void(0);" id="a30" onmouseover="if (parseInt(navigator.appVersion) >= 4 &amp;&amp; typeof(BSPSPopupOnMouseOver) == 'function') BSPSPopupOnMouseOver(event);" class="BSSCPopup" onclick="BSSCPopup('../SeeAlso/SAK_Point.htm');return false;">Draw
+ point objects.</a></p>
+
+</div>
+<p>&#160;</p>
+
+
+<script type="text/javascript" language="JavaScript1.2">//<![CDATA[
+	if( typeof( InitEffects ) != 'function' ) InitEffects = new Function();
+	InitEffects('a28','');
+	InitEffects('a29','');
+	InitEffects('a1','');
+	InitEffects('a19','');
+	InitEffects('a2','');
+	InitEffects('a3','');
+	InitEffects('a24','');
+//]]></script>
+</body>
+</html>

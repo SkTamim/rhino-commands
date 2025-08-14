@@ -1,0 +1,55 @@
+
+<!doctype HTML public "-//W3C//DTD HTML 4.0 Frameset//EN">
+<html>
+<head>
+<meta http-equiv="Content-Type" content="text/html; charset=windows-1252">
+ <meta name="generator" content="Adobe RoboHelp 9">
+<title>Knot</title>
+<link rel="StyleSheet" href="../RhinoHelp.css" type="text/css">
+<style type="text/css">
+<!--
+body { background-color:#eeeeee; }
+-->
+</style>
+<style title="hcp" type="text/css">
+<!--
+a.hcp1 { position:relative; }
+span.hcp2 { font-style:italic; }
+-->
+</style>
+</head>
+
+<body>
+<script src="../ehlpdhtm.js" type="text/javascript" language="JavaScript1.2"></script>
+<p class="Command-Title"><a href="Knot.htm" id="a3" target="_top" class="hcp1"><img onmouseover="this.src = '../openinnewwindow.png'" onmouseout="this.src = '../openinnewwindow_gray.png'" src="../OpenInNewWindow_Gray.png" alt="" title="Open topic in full window." border="0"></a>What&nbsp;are&nbsp;knots?</p>
+<p>Part of the information needed to define a NURBS curve is a list of 
+ numbers called a <span class="hcp2">knot vector</span> 
+ and the values of the numbers in this list are called <span class="hcp2">knots</span>.</p>
+<p>Imagine a rope. If you hold it at the ends, the rope will sag according 
+ to the laws of nature (gravity, the stiffness of the rope, etc.) with 
+ a polynomial definition. If you tie it off somewhere along its length 
+ (by putting knots in it), there will be a different polynomial definition 
+ (sag) for each segment between the knots.</p>
+<p><a name="FullyMultipleKnot"></a>The numbers in the knot vector list 
+ must be increasing, but the list can contain duplicates. However, a value 
+ can be duplicated at most <span class="hcp2"><a href="../Commands/ChangeDegree.htm" id="A2" class="hcp1">degree</a></span> many times. 
+ If a value in the knot vector list is duplicated exactly <a href="../Commands/ChangeDegree.htm" id="a1" class="hcp1">degree</a> 
+ many times, it is called a <span class="hcp2">fully multiple 
+ knot value</span>.</p>
+<p>Examples of valid <span class="hcp2">knot vectors</span> 
+ for a degree-3 NURBS curve include:</p>
+<p>1, 2, 3, 4, 5, 6 (no fully multiple knot values)</p>
+<p>1,1,1,2,3,3,3,4,4,5,6,7,7,7 (here the values 1, 3 and 7 are fully multiple 
+ knot values).</p>
+<p>-23.456, -3.0, 1.34, 1.34, 99.2, 99.2, 99.2, 100.234, 1.56e45, 1.56e45 
+ (here the value 99.2 is a fully multiple knot value)</p>
+
+
+<script type="text/javascript" language="JavaScript1.2">//<![CDATA[
+	if( typeof( InitEffects ) != 'function' ) InitEffects = new Function();
+	InitEffects('A2','');
+	InitEffects('a1','');
+	InitEffects('a3','');
+//]]></script>
+</body>
+</html>

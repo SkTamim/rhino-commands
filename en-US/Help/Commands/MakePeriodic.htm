@@ -1,0 +1,178 @@
+
+<!doctype HTML public "-//W3C//DTD HTML 4.0 Frameset//EN">
+<html>
+<head>
+<meta http-equiv="Content-Type" content="text/html; charset=windows-1252">
+<meta http-equiv="Content-Language" content="en-US">
+<meta name="MS-HAID" content="CurveTools">
+<meta name="MS-HAID" content="SurfaceTools">
+ <meta name="generator" content="Adobe RoboHelp 9">
+<title>MakePeriodic</title>
+<link rel="StyleSheet" href="../RhinoHelp.css" type="text/css">
+<link rel="StyleSheet" href="../jquery-ui-1.8.19.custom.css" type="text/css">
+<style title="hcp" type="text/css">
+<!--
+img.hcp1 { border:none; }
+a.hcp2 { position:relative; }
+td.hcp3 { border-top:Solid 1px #c0c0c0;
+vertical-align:top; }
+td.hcp4 { border-top:Solid 1px #c0c0c0;
+vertical-align:top;
+padding-bottom:9px; }
+span.hcp5 { font-weight:bold; }
+span.hcp6 { font-style:italic; }
+-->
+</style>
+</head>
+<body><a name="642b3b9347ca42c9b00b820c00c373fa=2"></a><a name="642b3b9347ca42c9b00b820c00c373fa=1"></a>
+<script src="../ehlpdhtm.js" type="text/javascript" language="JavaScript1.2">
+</script><script type="text/javascript" language="JavaScript1.2" src="../RmaMedia.js">
+</script><script type="text/javascript" src="../jquery-1.7.1.min.js" language="JavaScript1.2">
+</script><script type="text/javascript" src="../jquery-ui-1.8.19.custom.min.js" language="JavaScript1.2">
+</script><script type="text/javascript" language="JavaScript1.2">
+//<![CDATA[
+$(document).ready((function() { $("#accordion1" ).accordion({collapsible:true, active: false, icons: { "header": "ui-icon-circle-plus", "headerSelected": "ui-icon-circle-minus" }}); }));
+//]]>
+</script>
+<table class="CommandTopStyle" style="left: 0px; top: 16px;" cellspacing="0" width="100%">
+<col style="width: 95%;">
+<col style="width: 5%;">
+<tr>
+<td bgcolor="#E6E6E6">
+<p class="CommandTop"><img src="../image/Command_Icons/Make%20non-periodic.png" alt="" border="0" class="hcp1">MakePeriodic</p>
+</td>
+<td bgcolor="#E6E6E6">
+<p style="text-align: right;">&#160;</p>
+</td>
+</tr>
+</table>
+<div id="accordion1">
+<h3><a href="#" id="a19" class="hcp2">Where can I find this command?</a></h3>
+<table class="TableNormal" style="margin-left: 0px; left: 0px; top: 0px; height: 130px; margin-right: 0pt; margin-top: 0pt;" cellspacing="0px" width="100%" bgcolor="#E6E6E6">
+<col style="width: 33.333%;">
+<col style="width: 33.333%;">
+<col style="width: 33.333%;">
+<tr>
+<td class="hcp3">
+<p class="InfoHead-5"><img src="../image/icons/MultipleToolbars.png" alt="" border="0" class="hcp1">Toolbars</p>
+<p class="Menu-Descriptions"><img src="../image/Command_Icons/Make%20periodic.png" alt="" border="0" class="hcp1"><a href="javascript:void(0);" style="position: relative;" id="a3" onmouseover="if (parseInt(navigator.appVersion) >= 4 &amp;&amp; typeof(BSPSPopupOnMouseOver) == 'function') BSPSPopupOnMouseOver(event);" class="BSSCPopup" onclick="BSSCPopup('../ToolbarMap/Curve_Tools_Toolbar.htm');return false;">Curve Tools</a></p>
+<p class="Menu-Descriptions"><img src="../image/Command_Icons/Make%20surface%20periodic.png" alt="" border="0" class="hcp1"><a href="javascript:void(0);" style="position: relative;" id="a2" onmouseover="if (parseInt(navigator.appVersion) >= 4 &amp;&amp; typeof(BSPSPopupOnMouseOver) == 'function') BSPSPopupOnMouseOver(event);" class="BSSCPopup" onclick="BSSCPopup('../ToolbarMap/Surface_Tools_Toolbar.htm');return false;">Surface Tools</a></p>
+</td>
+<td class="hcp4">
+<p class="InfoHead-5"><img src="../image/icons/MenuIcon.png" alt="" border="0" class="hcp1">Menus</p>
+<p class="Menu-Descriptions"><a href="javascript:void(0);" style="position: relative;" id="a1" onmouseover="if (parseInt(navigator.appVersion) >= 4 &amp;&amp; typeof(BSPSPopupOnMouseOver) == 'function') BSPSPopupOnMouseOver(event);" class="BSSCPopup" onclick="BSSCPopup('../MenuMap/Edit_menu.htm');return false;">Edit</a></p>
+<p class="Menu-Descriptions-2">Make Periodic</p>
+</td>
+<td class="hcp4">
+<p class="InfoHead-5"><img src="../ctrlplus.png" alt="" border="0" class="hcp1">Shortcut</p>
+</td>
+</tr>
+</table>
+</div>
+<p class="Dialog-Box-Title">MakePeriodic command</p>
+<p>Removes kinks from a curve or surface.</p>
+<p class="Procedure-Head">Steps</p>
+<p class="List-Step"><img src="../number_onestep.gif" alt="" border="0" class="hcp1"><a href="javascript:void(0);" style="position: relative;" id="a4" onmouseover="if (parseInt(navigator.appVersion) >= 4 &amp;&amp; typeof(BSPSPopupOnMouseOver) == 'function') BSPSPopupOnMouseOver(event);" class="BSSCPopup" onclick="BSSCPopup('../Popup_Actions/Select_objects.htm');return false;">Select</a> the objects.</p>
+<p class="Option-Head">Notes</p>
+<p class="List-Step"><img src="../round_bullet.gif" alt="" border="0" class="hcp1">Periodic surfaces and curves deform smoothly without <a href="javascript:void(0);" style="position: relative;" id="a67" onmouseover="if (parseInt(navigator.appVersion) >= 4 &amp;&amp; typeof(BSPSPopupOnMouseOver) == 'function') BSPSPopupOnMouseOver(event);" class="BSSCPopup" onclick="BSSCPopup('../Popup_MoreInformation/Kink.htm');return false;">kinks</a>.</p>
+<p class="List-Step"><img src="../round_bullet.gif" alt="" border="0">If a joined curve is made periodic, it becomes a single-span curve and can no longer explode.</p>
+<p class="List-Step"><img src="../round_bullet.gif" alt="" border="0" class="hcp1">Use the <a href="Properties.htm" id="a6" class="hcp2">Object Properties</a>, <span class="hcp5">Details</span> to check whether or not a curve is closed and periodic.</p>
+<p class="Option-Title"><a name="PeriodicCurve" id="PeriodicCurve"></a>Periodic curve</p>
+<p class="Option-Description">A periodic curve is a smooth closed curve. Periodic curves stay smooth when you edit them.</p>
+<p class="Option-Description"><img src="../image/Topic_Illustrations/PeriodicCurve-001.png" alt="" border="0" class="hcp1"></p>
+<p class="Option-Title"><a name="PeriodicSurface" id="PeriodicSurface"></a>Periodic Surface</p>
+<p class="Option-Description">Periodic surfaces are closed surfaces (such as a cylindrical surface) that can be deformed without developing <a href="javascript:void(0);" style="position: relative;" id="a15" onmouseover="if (parseInt(navigator.appVersion) >= 4 &amp;&amp; typeof(BSPSPopupOnMouseOver) == 'function') BSPSPopupOnMouseOver(event);" class="BSSCPopup" onclick="BSSCPopup('../Popup_MoreInformation/Kink.htm');return false;">kinks</a>. Periodic surfaces are automatically created when the input curves are periodic.</p>
+<p class="Option-Description"><img src="../image/Topic_Illustrations/PeriodicSurface-001.png" alt="Periodic surface" title="Periodic surface" border="0" class="hcp1"></p>
+<p class="Option-Head">Options</p>
+<p class="Option-Title">Smooth</p>
+<p class="Option-Description">Controls kink removal. <span class="hcp5">Note</span>: this option is only available when objects have not been selected.</p>
+<p class="Option-Title-2">Yes</p>
+<p class="Option-Description-2">Smooths any kinks in the curve and moves control points to make a smooth curve.</p>
+<p class="Option-Description-2"><img src="../image/Topic_Illustrations/MakePeriodic-001.png" alt="" border="0" class="hcp1"><br>
+<span class="hcp6">Smooth = Yes.</span></p>
+<p class="Option-Title-2">No</p>
+<p class="Option-Description-2">Control point locations are not changed or changed minimally (only one point may move) and only the knot vector is altered.</p>
+<p class="Option-Description-2"><img src="../image/Topic_Illustrations/MakePeriodic-002.png" alt="" border="0" class="hcp1"><br>
+<span class="hcp6">Smooth = No.</span></p>
+<table class="CommandSubStyle" cellspacing="0" width="100%">
+<col style="width: 95%;">
+<col style="width: 5%;">
+<tr>
+<td><a name="MakeNonPeriodic" id="MakeNonPeriodic"></a> <img src="../image/Command_Icons/Make%20non-periodic.png" alt="" border="0" class="hcp1">MakeNonPeriodic</td>
+<td>
+<p style="text-align: right; position: relative;">&#160;</p>
+</td>
+</tr>
+</table>
+<script type="text/javascript" language="JavaScript1.2">
+//<![CDATA[
+$(document).ready((function() { $("#accordion2" ).accordion({collapsible:true, active: false, icons: { "header": "ui-icon-circle-plus", "headerSelected": "ui-icon-circle-minus" }}); }));
+//]]>
+</script>
+<div id="accordion2">
+<h3><a href="#" id="a8" class="hcp2">Where can I find this command?</a></h3>
+<table class="TableNormal" style="margin-left: 0px; left: 0px; top: 0px; height: 130px; margin-right: 0pt; margin-top: 0pt;" cellspacing="0px" width="100%" bgcolor="#E6E6E6">
+<col style="width: 33.333%;">
+<col style="width: 33.333%;">
+<col style="width: 33.333%;">
+<tr>
+<td class="hcp3">
+<p class="InfoHead-5"><img src="../image/icons/MultipleToolbars.png" alt="" border="0" class="hcp1">Toolbars</p>
+<p class="Menu-Descriptions"><img src="../image/Command_Icons/Make%20non-periodic.png" alt="" border="0" class="hcp1"><img src="../_rightbuttononly.png" alt="" border="0" class="hcp1"><a href="javascript:void(0);" style="position: relative;" id="a5" onmouseover="if (parseInt(navigator.appVersion) >= 4 &amp;&amp; typeof(BSPSPopupOnMouseOver) == 'function') BSPSPopupOnMouseOver(event);" class="BSSCPopup" onclick="BSSCPopup('../ToolbarMap/Curve_Tools_Toolbar.htm');return false;">Curve Tools</a></p>
+<p class="Menu-Descriptions"><img src="../image/Command_Icons/Make%20surface%20periodic.png" alt="" border="0" class="hcp1"><img src="../_rightbuttononly.png" alt="" border="0" class="hcp1"><a href="javascript:void(0);" style="position: relative;" id="a7" onmouseover="if (parseInt(navigator.appVersion) >= 4 &amp;&amp; typeof(BSPSPopupOnMouseOver) == 'function') BSPSPopupOnMouseOver(event);" class="BSSCPopup" onclick="BSSCPopup('../ToolbarMap/Surface_Tools_Toolbar.htm');return false;">Surface Tools</a></p>
+</td>
+<td class="hcp4">
+<p class="InfoHead-5"><img src="../image/icons/MenuIcon.png" alt="" border="0" class="hcp1">Menus</p>
+<div>
+
+<p class="Menu-Descriptions" style="position: relative;"><a href="javascript:void(0);" id="a68" style="position: relative; " onmouseover="if (parseInt(navigator.appVersion) >= 4 &amp;&amp; typeof(BSPSPopupOnMouseOver) == 'function') BSPSPopupOnMouseOver(event);" class="BSSCPopup" onclick="BSSCPopup('../Popup_MoreInformation/MenuWhatToDo.htm');return false;">Not&#160;on&#160;menus.</a></p>
+
+
+</div></td>
+<td class="hcp4">
+<p class="InfoHead-5"><img src="../ctrlplus.png" alt="" border="0" class="hcp1">Shortcut</p>
+</td>
+</tr>
+</table>
+</div>
+<p class="Dialog-Box-Title">MakeNonPeriodic command</p>
+<p>Inserts a kink at the start/end of a curve or surface.</p>
+<p class="Procedure-Head">Steps</p>
+<p class="List-Step"><img src="../number_onestep.gif" alt="" border="0" class="hcp1"><a href="javascript:void(0);" style="position: relative;" id="a10" onmouseover="if (parseInt(navigator.appVersion) >= 4 &amp;&amp; typeof(BSPSPopupOnMouseOver) == 'function') BSPSPopupOnMouseOver(event);" class="BSSCPopup" onclick="BSSCPopup('../Popup_Actions/Select_objects.htm');return false;">Select</a> the objects.</p>
+<p><span class="hcp5">Note</span>: Nonperiodic surfaces and curves deform with sharp corners at <a href="javascript:void(0);" style="position: relative;" id="a13" onmouseover="if (parseInt(navigator.appVersion) >= 4 &amp;&amp; typeof(BSPSPopupOnMouseOver) == 'function') BSPSPopupOnMouseOver(event);" class="BSSCPopup" onclick="BSSCPopup('../Popup_MoreInformation/Kink.htm');return false;">kinks</a>.</p>
+<p class="Option-Title"><a name="Non-periodic_curve" id="Non-periodic_curve"></a>Non-periodic curve</p>
+<p class="Option-Description">A non-periodic curve is a closed curve with a <a href="javascript:void(0);" style="position: relative;" id="a16" onmouseover="if (parseInt(navigator.appVersion) >= 4 &amp;&amp; typeof(BSPSPopupOnMouseOver) == 'function') BSPSPopupOnMouseOver(event);" class="BSSCPopup" onclick="BSSCPopup('../Popup_MoreInformation/Kink.htm');return false;">kink</a> at the start/end of the curve. Deforming non-periodic curves near the start of the curve may result in kinks.</p>
+<p class="Option-Description"><img src="../image/Topic_Illustrations/NonPeriodicCurve-001.png" alt="" border="0" class="hcp1"></p>
+<p class="Option-Title"><a name="Non-periodic_surface" id="Non-periodic_surface"></a>Non-periodic surface</p>
+<p class="Option-Description">A non-periodic surface is a closed surface with a <a href="javascript:void(0);" style="position: relative;" id="a20" onmouseover="if (parseInt(navigator.appVersion) >= 4 &amp;&amp; typeof(BSPSPopupOnMouseOver) == 'function') BSPSPopupOnMouseOver(event);" class="BSSCPopup" onclick="BSSCPopup('../Popup_MoreInformation/Kink.htm');return false;">kink</a> at the start/end of the surface. Deforming non-periodic surfaces near the start of the surface may result in kinks. Non-periodic surfaces are automatically created when the input curves are non-periodic.</p>
+<p class="Option-Description"><img src="../image/Topic_Illustrations/NonPeriodicSurface-001.png" alt="Non-periodic surface" title="Non-periodic surface" border="0" class="hcp1"></p>
+<h2>See Also</h2>
+<div>
+
+<p><a href="javascript:void(0);" id="a69" style="position: relative; " onmouseover="if (parseInt(navigator.appVersion) >= 4 &amp;&amp; typeof(BSPSPopupOnMouseOver) == 'function') BSPSPopupOnMouseOver(event);" class="BSSCPopup" onclick="BSSCPopup('../SeeAlso/SAK_CurveTools.htm');return false;">Edit curves.</a></p>
+
+
+</div>
+
+<script type="text/javascript" language="JavaScript1.2">//<![CDATA[
+	if( typeof( InitEffects ) != 'function' ) InitEffects = new Function();
+	InitEffects('a16','');
+	InitEffects('a1','');
+	InitEffects('a19','');
+	InitEffects('a2','');
+	InitEffects('a3','');
+	InitEffects('a4','');
+	InitEffects('a5','');
+	InitEffects('a6','');
+	InitEffects('a7','');
+	InitEffects('a20','');
+	InitEffects('a8','');
+	InitEffects('a10','');
+	InitEffects('a67','');
+	InitEffects('a13','');
+	InitEffects('a68','');
+	InitEffects('a69','');
+	InitEffects('a15','');
+//]]></script>
+</body>
+</html>

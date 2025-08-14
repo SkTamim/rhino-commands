@@ -1,0 +1,125 @@
+
+<!doctype HTML public "-//W3C//DTD HTML 4.0 Frameset//EN">
+<html>
+<head>
+<meta http-equiv="Content-Type" content="text/html; charset=windows-1252">
+ <meta name="generator" content="Adobe RoboHelp 9">
+<title>Troubleshoot Boolean Operations</title>
+<link rel="StyleSheet" href="../RhinoHelp.css" type="text/css">
+<style title="hcp" type="text/css">
+<!--
+span.hcp1 { font-weight:bold; }
+a.hcp2 { position:relative; }
+img.hcp3 { border:none; }
+span.hcp4 { font-weight:bold;
+font-style:italic; }
+span.hcp5 { font-style:italic; }
+-->
+</style>
+</head>
+
+<body>
+<script src="../ehlpdhtm.js" type="text/javascript" language="JavaScript1.2"></script>
+<p class="CommandTop">Troubleshoot Boolean Operations</p>
+<p><span class="hcp1">Boolean</span> commands can be used 
+ with surfaces and open <a href="javascript:void(0);" id="A55" style="position: relative;" onmouseover="if (parseInt(navigator.appVersion) >= 4 &amp;&amp; typeof(BSPSPopupOnMouseOver) == 'function') BSPSPopupOnMouseOver(event);" class="BSSCPopup" onclick="BSSCPopup('../Popup_MoreInformation/Polysurface.htm');return false;">polysurfaces</a>. 
+ The result depends on the <a href="../Commands/Dir.htm" id="A1" class="hcp2">direction</a> 
+ of the normals of the object. Use the <span class="hcp1"><a href="../Commands/Dir.htm" id="a4" class="hcp2">Dir</a></span> 
+ command to see the direction. If the results are the opposite of what 
+ you want, reverse the direction of the surface with the <span class="hcp1"><a href="../Commands/Dir.htm" id="A6" class="hcp2">Dir</a></span> 
+ or <span class="hcp1"><a href="../Commands/Flip.htm" id="A12" class="hcp2">Flip</a></span> 
+ commands and try again.</p>
+<p>Try the <span class="hcp1"><a href="../Commands/Join.htm" id="a39" class="hcp2">Join</a></span> 
+ command first on surfaces.</p>
+<p>For mesh objects the steps are the same as for the NURBS Boolean equivalent.</p>
+<p><span class="hcp1">Note:</span> The result of a command 
+ is always a mesh regardless of the input object type.</p>
+<p class="CommandSub">What makes Boolean operations fail?</p>
+<p>Boolean operations can fail for a number of reasons:</p>
+<p class="List-Step"><img src="../round_bullet.gif" alt="" border="0" class="hcp3">Normals may not point the way 
+ you expect.</p>
+<p class="List-Step"><img src="../round_bullet.gif" alt="" border="0" class="hcp3"><a href="../Commands/PointsOn.htm" id="a3" class="hcp2">Control 
+ points</a> tend to stack up at the intersection of the two objects.</p>
+<p class="List-Step"><img src="../round_bullet.gif" alt="" border="0" class="hcp3">Objects may have overlapping 
+ surface areas.</p>
+<h3>Surface Normals</h3>
+<p>The Boolean operations use the surface normal to determine which parts 
+ to keep and which to throw away. When you attempt a <span class="hcp1"><a href="../Commands/BooleanDifference.htm" id="a5" class="hcp2">BooleanDifference</a></span> 
+ and you get a <span class="hcp1"><a href="../Commands/BooleanUnion.htm" id="a7" class="hcp2">BooleanUnion</a></span> 
+ instead, or vice versa, this is because the objects have normals that 
+ are the opposite of what you expect. This tends to happen often if one 
+ or more objects are not fully closed. If an object is not closed, Rhino 
+ has no way to determine which side is outside and which is inside. Use 
+ the <span class="hcp1"><a href="../Commands/Dir.htm" id="a8" class="hcp2">Dir</a></span> 
+ command to see which way the normals point on these objects and use the 
+ <span class="hcp4">Flip</span> option 
+ as needed to make sure the normal direction is what you consider to be 
+ the outside of the object. Fully closed objects will always have normals 
+ pointing outward. </p>
+<h3>Coincident Control Points</h3>
+<p>Coincident control points occur when the control points at the edge 
+ of a surface are at an identical location. This occurs in Rhino naturally 
+ at the tip of a cone or the pole of a sphere or a three-sided plane. You 
+ can also move control points to the same location. This point is also 
+ called a singularity.</p>
+<p>When a singularity point occurs at the intersection of two objects you 
+ want to Boolean, the operation can fail.</p>
+<p><img src="../image/Topic_Illustrations/when_booleans_fail-002.png" alt="" border="0"></p>
+<h3>Overlapping Surface Area</h3>
+<p>Overlapping surface areas occur when two surfaces share the same area. 
+ In this example, the two boxes are just touching along one side. The objects 
+ will <a href="../Commands/BooleanUnion.htm" id="a66" class="hcp2">Union</a>, 
+ but <a href="../Commands/BooleanDifference.htm" id="a67" class="hcp2">Difference</a>, 
+ and <a href="../Commands/BooleanIntersection.htm" id="a68" class="hcp2">Intersection</a> 
+ will not work.</p>
+<p><img src="../image/Topic_Illustrations/when_booleans_fail-003.png" alt="" border="0"></p>
+<h3>Non-manifold edges</h3>
+<p>In addition to overlapping surfaces, non-manifold edges can also cause 
+ failures.</p>
+<p class="Option-Title">Non-manifold edges</p>
+<p>Edges of polysurfaces or meshes that have more than two faces joined 
+ to a single edge are non-manifold.</p>
+<p><img src="../image/Topic_Illustrations/non-manifoldedges-002.png" alt="" border="0" class="hcp3"><br>
+<span class="hcp5">The illustration shows polysurfaces with 
+ non-manifold edges highlighted with the </span><span class="hcp4"><a href="../Commands/ShowEdges.htm" id="a2" class="hcp2">ShowEdges</a></span><span class="hcp5"> command.</span></p>
+<p class="CommandSub">What to do</p>
+<p>If your objects won't Boolean, you can use other techniques to get the 
+ results you want.</p>
+<p>In this example, the apex of the cone is exactly at the corner of the 
+ box. This is one of the situations that can cause the Boolean operations 
+ to fail.</p>
+<p>Instead of using Boolean operations in this case, use the <span class="hcp1"><a href="../Commands/Explode.htm" id="a69" class="hcp2">Explode</a></span> 
+ command to separate polysurfaces into single surfaces if necessary. Use 
+ the <span class="hcp1"><a href="../Commands/Intersect.htm" id="a70" class="hcp2">Intersect</a></span> 
+ command to create curves that represent the intersection of the two surfaces. 
+ To create the parts, use these curves to <span class="hcp1"><a href="../Commands/Trim.htm" id="a71" class="hcp2">Trim</a></span> 
+ and/or <span class="hcp1"><a href="../Commands/Split.htm" id="a72" class="hcp2">Split</a></span> 
+ and then <span class="hcp1"><a href="../Commands/Join.htm" id="a73" class="hcp2">Join</a></span> 
+ them back together.</p>
+<p>&#160;</p>
+
+
+<script type="text/javascript" language="JavaScript1.2">//<![CDATA[
+	if( typeof( InitEffects ) != 'function' ) InitEffects = new Function();
+	InitEffects('a39','');
+	InitEffects('A1','');
+	InitEffects('a2','');
+	InitEffects('a70','');
+	InitEffects('a3','');
+	InitEffects('a71','');
+	InitEffects('A6','');
+	InitEffects('a4','');
+	InitEffects('a72','');
+	InitEffects('a5','');
+	InitEffects('a73','');
+	InitEffects('a7','');
+	InitEffects('a8','');
+	InitEffects('a66','');
+	InitEffects('a67','');
+	InitEffects('a68','');
+	InitEffects('A55','');
+	InitEffects('a69','');
+	InitEffects('A12','');
+//]]></script>
+</body>
+</html>

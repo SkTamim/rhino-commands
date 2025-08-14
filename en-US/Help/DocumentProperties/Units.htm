@@ -1,0 +1,237 @@
+
+<!doctype HTML public "-//W3C//DTD HTML 4.0 Frameset//EN">
+<html>
+<head>
+<meta http-equiv="Content-Type" content="text/html; charset=windows-1252">
+<meta name="MS-HAID" content="DocumentProperties">
+ <meta name="generator" content="Adobe RoboHelp 9">
+<title>Model Units Document Properties</title>
+<link rel="StyleSheet" href="../RhinoHelp.css" type="text/css">
+<link rel="StyleSheet" href="../jquery-ui-1.8.19.custom.css" type="text/css">
+<style title="hcp" type="text/css">
+<!--
+img.hcp1 { border:none; }
+td.hcp2 { border-top:Solid 1px #c0c0c0;
+vertical-align:top;
+padding-bottom:9px; }
+-->
+</style>
+</head>
+
+<body>
+<script src="../ehlpdhtm.js" type="text/javascript" language="JavaScript1.2"></script>
+<script type="text/javascript" language="JavaScript1.2" src="../RmaMedia.js"></script>
+<script type="text/javascript" src="../jquery-1.7.1.min.js" language="JavaScript1.2"></script>
+<script type="text/javascript" src="../jquery-ui-1.8.19.custom.min.js" language="JavaScript1.2"></script>
+<script type="text/javascript" language="JavaScript1.2">$(document).ready((function() { $("#accordion" ).accordion({collapsible:true, active: false, icons: { "header": "ui-icon-circle-plus", "headerSelected": "ui-icon-circle-minus" }}); }));</script>
+<table class="CommandTopStyle" style="left: 0px; top: 16px;" cellspacing="0" 
+		 width="100%">
+	<col style="width: 95.0%;">
+	<col style="width: 5.0%;">
+	<tr>
+		<td bgcolor="#E6E6E6"><p class="CommandTop"><img src="../image/Command_Icons/Document%20properties....png" alt="" border="0" class="hcp1">Model Units Document Properties</p></td>
+		<td bgcolor="#E6E6E6"><p style="text-align: right;">&#160;</p></td>
+	</tr>
+</table>
+<div id="accordion">
+	<h3><a 
+	 href="#" id="a12" style="position: relative;">Where 
+	 can I find this command?</a></h3>
+	<table class="TableNormal" style="margin-left: 0px; left: 0px; top: 0px; 
+			 height: 130px; margin-right: 0pt; margin-top: 0pt;" cellspacing="0px" width="100%" bgcolor="#E6E6E6">
+		<col style="width: 33.333%;">
+		<col style="width: 33.333%;">
+		<col style="width: 33.333%;">
+		<tr>
+			<td style="border-top: Solid 1px #c0c0c0; vertical-align: top;"><p 
+				 class="InfoHead-5"><img src="../image/Command_Icons/Document%20properties....png" alt="" border="0" class="hcp1">Toolbars</p>
+			<p class="Menu-Descriptions" style="position: relative;"><a href="javascript:void(0);" id="a13" style="position: relative;" onmouseover="if (parseInt(navigator.appVersion) >= 4 &amp;&amp; typeof(BSPSPopupOnMouseOver) == 'function') BSPSPopupOnMouseOver(event);" class="BSSCPopup" onclick="BSSCPopup('../ToolbarMap/File_Toolbar.htm');return false;">File</a></p>
+			<p class="Menu-Descriptions" style="position: relative;"><a href="javascript:void(0);" id="a14" style="position: relative;" onmouseover="if (parseInt(navigator.appVersion) >= 4 &amp;&amp; typeof(BSPSPopupOnMouseOver) == 'function') BSPSPopupOnMouseOver(event);" class="BSSCPopup" onclick="BSSCPopup('../ToolbarMap/Properties_Toolbar.htm');return false;">Properties</a></p>
+			<p class="Menu-Descriptions" style="position: relative;"><a href="javascript:void(0);" id="a15" style="position: relative;" onmouseover="if (parseInt(navigator.appVersion) >= 4 &amp;&amp; typeof(BSPSPopupOnMouseOver) == 'function') BSPSPopupOnMouseOver(event);" class="BSSCPopup" onclick="BSSCPopup('../ToolbarMap/Standard_Toolbar.htm');return false;">Standard</a></p></td>
+			<td class="hcp2"><p class="InfoHead-5"><img src="../image/icons/MenuIcon.png" alt="" border="0" class="hcp1">Menus</p>
+			<p class="Menu-Descriptions"><a href="javascript:void(0);" id="a16" style="position: relative;" onmouseover="if (parseInt(navigator.appVersion) >= 4 &amp;&amp; typeof(BSPSPopupOnMouseOver) == 'function') BSPSPopupOnMouseOver(event);" class="BSSCPopup" onclick="BSSCPopup('../MenuMap/File_menu.htm');return false;">File</a></p>
+			<p class="Menu-Descriptions-2">Properties</p></td>
+			<td class="hcp2"><p class="InfoHead-5"><img src="../ctrlplus.png" alt="" border="0" class="hcp1">Shortcut</p></td>
+		</tr>
+	</table>
+</div>
+<p class="Dialog-Box-Title">Units<img src="../image/icons/DialogListPlus.png" alt="" border="0" class="hcp1">Model</p>
+<p>Manages the units settings for the current model.</p>
+<p class="Option-Head">Units and tolerances <a name="ModelUnits"></a> <a 
+	 name="UnitsTolerances" id="UnitsTolerances"></a> <a name="RelativeTolerance" 
+														 id="RelativeTolerance"></a> 
+ <a name="Angletolerance" id="Angletolerance"></a> <a name="AbsoluteTolerance" 
+														 id="AbsoluteTolerance"></a></p>
+<p class="Option-Title">Model units</p>
+<p class="Option-Description">Controls the units used in the model. When 
+ you change from one units system to another, Rhino asks if you want to 
+ have the geometry automatically scaled to match the unit change.</p>
+<div>
+<p class="Option-Title">Absolute tolerance</p>
+<p class="Option-Description">Tolerance in units used when creating new 
+ geometry that cannot be absolutely accurate. For example, trimming surfaces, 
+ doing offsets and Boolean operations usually create approximate geometry.</p>
+<p class="Option-Title">Relative tolerance</p>
+<p class="Option-Description">Sets the relative tolerance used in some 
+ commands. If, in those commands, the relative tolerance is smaller than 
+ the absolute tolerance setting, the relative tolerance is used instead.</p>
+<p class="Option-Title">Angle tolerance</p>
+<p class="Option-Description">Sets the angle tolerance in some commands 
+ use to create, modify, or evaluate geometry. </p>
+<p class="Option-Description">When creating or modifying geometry the angle 
+ between two objects will be less than or equal to the tolerance value. 
+ </p>
+<p class="Option-Description">Two objects will meet an evaluation criterion, 
+ such as tangency, when the angle between them is less than the tolerance 
+ value.</p>
+<p class="Option-Head">Custom units</p>
+<p class="Option-Title">Name</p>
+<p class="Option-Description">The unit name.</p>
+<p class="Option-Title">Units per meter</p>
+<p class="Option-Description">Enters a scale in units per meter.</p>
+<p class="Option-Head">Distance display</p>
+<p class="Option-Description">Sets the distance display for the status 
+ bar and distance and length commands.</p>
+<p class="Option-Title"><img src="../radiobutton.png" alt="" border="0" class="hcp1">Decimal</p>
+<p class="Option-Description">Sets the display to decimal (1.25).</p>
+<p class="Option-Title"><img src="../radiobutton.png" alt="" border="0" class="hcp1">Fractional</p>
+<p class="Option-Description">Sets the display to fractional (1-1/4).</p>
+<p class="Option-Title"><img src="../radiobutton.png" alt="" border="0" class="hcp1">Feet &amp; Inches</p>
+<p class="Option-Description">Sets the display to feet and inches (1'-3&quot;).</p>
+<p class="Option-Title">Display precision</p>
+<p class="Option-Description">Sets the number of decimal places for the 
+ distance display.</p>
+</div>
+<p class="Option-Head">Notes</p>
+<p class="List-Step"><img src="../round_bullet.gif" alt="" border="0">It 
+ is best to select a tolerance when you start modeling and stick with it.</p>
+<p class="List-Step"><img src="../round_bullet.gif" alt="" border="0">Importing 
+ a model in a format that supports units and tolerances will not adjust 
+ Rhino's units or tolerances. A dialog box will warn you if the units do 
+ not match.</p>
+<p class="List-Step"><img src="../round_bullet.gif" alt="" border="0">The 
+ following three items are a good guide to choosing tolerances.</p>
+<p class="List-Step"><img src="../round_bullet.gif" alt="" border="0">Rhino 
+ can work in any unit system and with any tolerance. The default unit system 
+ is millimeters, and the default tolerance is 0.01 millimeters. You can 
+ change the default unit system or tolerance by setting up a template. 
+ If you frequently need to work in more than one unit system or with more 
+ than one tolerance, set multiple templates.</p>
+<p class="List-Step"><img src="../round_bullet.gif" alt="" border="0">In 
+ general, Rhino works best if you choose a unit system whose absolute tolerance 
+ is around 0.01 to 0.001, the &quot;size&quot; of a small feature (like 
+ a tiny fillet or small curve offset distance) is &gt;= 10 x tolerance, 
+ and the &quot;size&quot; of the model is &lt;= 100000.</p>
+<p class="List-Step"><img src="../round_bullet.gif" alt="" border="0">Using 
+ an absolute tolerance that is smaller than 0.0001 will noticeably slow 
+ some intersection and fitting processes.</p>
+<p class="CommandSub"><a name="DistanceUnits"></a>Distance Units</p>
+<p>Use any of the Rhino unit measurements including fractions. You can 
+ mix fractional and decimal input.</p>
+<p class="Option-Title">Microns</p>
+<p class="Option-Description">1.2mic</p>
+<p class="Option-Description">1.2micron(s)</p>
+<p class="Option-Title">Millimeters</p>
+<p class="Option-Description">1.2mm</p>
+<p class="Option-Description">1.2millimeter(s)</p>
+<p class="Option-Title">Centimeters</p>
+<p class="Option-Description">1.2c</p>
+<p class="Option-Description">1.2cm</p>
+<p class="Option-Description">1.2centimeter(s)</p>
+<p class="Option-Title">Meters</p>
+<p class="Option-Description">1.2m</p>
+<p class="Option-Description">1.2meter(s)</p>
+<p class="Option-Title">Kilometers</p>
+<p class="Option-Description">1.2km</p>
+<p class="Option-Description">1.2kilometer(s)</p>
+<p class="Option-Title">Microinches</p>
+<p class="Option-Description">1.2microinch(es)</p>
+<p class="Option-Title">Mils</p>
+<p class="Option-Description">1.2mil(s)</p>
+<p class="Option-Title">Feet and Inches</p>
+<p class="Option-Description">1&quot;</p>
+<p class="Option-Description">1in</p>
+<p class="Option-Description">1inch(es)</p>
+<p class="Option-Description">1'2-1/2(&quot;)</p>
+<p class="Option-Description">1'2.2(&quot;)</p>
+<p class="Option-Description">1-1/2&quot;</p>
+<p class="Option-Description">1.5&quot;</p>
+<p class="Option-Description">1'</p>
+<p class="Option-Description">1ft</p>
+<p class="Option-Description">1foot</p>
+<p class="Option-Description">1feet</p>
+<p class="Option-Title">Miles</p>
+<p class="Option-Description">1mi</p>
+<p class="Option-Description">1mile(s)</p>
+<p class="Option-Title">Other</p>
+<p class="Option-Description">Angstrom</p>
+<p class="Option-Description">Nanometer</p>
+<p class="Option-Description">Decimeter</p>
+<p class="Option-Description">Dekameter</p>
+<p class="Option-Description">Hectometer</p>
+<p class="Option-Description">Megameter</p>
+<p class="Option-Description">Gigameter</p>
+<p class="Option-Description">Yard</p>
+<p class="Option-Description">Printer point</p>
+<p class="Option-Description">Printer pica</p>
+<p class="Option-Description">Nautical mile</p>
+<p class="Option-Description">Astronomical unit</p>
+<p class="Option-Description">Lightyear</p>
+<p class="Option-Description">Parsec</p>
+<p class="CommandSub"><a name="AngleUnits"></a>Angle units</p>
+<p>Use any of the Rhino angle unit measurements including fractions. You 
+ can mix input types.</p>
+<p>The direction for 0 degrees is 3 o'clock. Positive angular measurement 
+ is counterclockwise.</p>
+<p class="Option-Title">Decimal Degrees</p>
+<p class="Option-Description">The &quot;°&quot; symbol can be used, but 
+ it is easier to just type <span style="font-weight: bold;">d</span>.</p>
+<p class="Option-Description">45 (If no units are specified, then degrees 
+ are assumed.)</p>
+<p class="Option-Description">45°</p>
+<p class="Option-Description">45d</p>
+<p class="Option-Description">39deg</p>
+<p class="Option-Description">22.875degs</p>
+<p class="Option-Description">12.345e2degree</p>
+<p class="Option-Description">180degrees</p>
+<p class="Option-Description">47.653395°</p>
+<p class="Option-Title">Degrees/minutes/seconds</p>
+<p class="Option-Description">128d37'22&quot;</p>
+<p class="Option-Description">128°37'22&quot;</p>
+<p class="Option-Description">99d37'45.234&quot;</p>
+<p class="Option-Description">32.543'</p>
+<p class="Option-Description">32'30.1234&quot;</p>
+<p class="Option-Title">Radians (1&#960;r=180°)</p>
+<p class="Option-Description">3.1415926535897932384626433832795r (pi radians)</p>
+<p class="Option-Description">1.234r</p>
+<p class="Option-Description">1.234rad</p>
+<p class="Option-Description">1.234rads</p>
+<p class="Option-Description">1.234radian</p>
+<p class="Option-Description">1.234radians</p>
+<p class="Option-Title">Gradians (100g=90°)</p>
+<p class="Option-Description">4.00g</p>
+<p class="Option-Description">4.00grad</p>
+<p class="Option-Description">4.00grads</p>
+<p class="Option-Title">Surveyor's units</p>
+<p class="Option-Description">S47°39'08.54&quot;E</p>
+<h2 class="Option-Description">See Also</h2>
+<div>
+
+<p><a href="javascript:void(0);" id="a1" style="position: relative; " onmouseover="if (parseInt(navigator.appVersion) >= 4 &amp;&amp; typeof(BSPSPopupOnMouseOver) == 'function') BSPSPopupOnMouseOver(event);" class="BSSCPopup" onclick="BSSCPopup('../SeeAlso/SAK_DocumentProperties.htm');return false;">Manage document properties.</a></p>
+
+
+</div>
+<p>&#160;</p>
+
+
+<script type="text/javascript" language="JavaScript1.2">//<![CDATA[
+	if( typeof( InitEffects ) != 'function' ) InitEffects = new Function();
+	InitEffects('a16','');
+	InitEffects('a1','');
+	InitEffects('a12','');
+	InitEffects('a13','');
+	InitEffects('a14','');
+	InitEffects('a15','');
+//]]></script>
+</body>
+</html>

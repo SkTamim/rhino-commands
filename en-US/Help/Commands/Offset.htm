@@ -1,0 +1,146 @@
+
+<!doctype HTML public "-//W3C//DTD HTML 4.0 Frameset//EN">
+<html>
+<head>
+<meta http-equiv="Content-Type" content="text/html; charset=windows-1252">
+<meta http-equiv="Content-Language" content="en-US">
+<meta name="MS-HAID" content="CurveFromObject">
+ <meta name="generator" content="Adobe RoboHelp 9">
+<title>Offset</title>
+<link rel="StyleSheet" href="../RhinoHelp.css" type="text/css">
+<link rel="StyleSheet" href="../jquery-ui-1.8.19.custom.css" type="text/css">
+<style title="hcp" type="text/css">
+<!--
+img.hcp1 { border:none; }
+a.hcp2 { position:relative; }
+td.hcp3 { border-top:Solid 1px #c0c0c0;
+vertical-align:top;
+padding-bottom:9px; }
+-->
+</style>
+</head>
+<body><a name="642b3b9347ca42c9b00b820c00c373fa=1"></a>
+<script src="../ehlpdhtm.js" type="text/javascript" language="JavaScript1.2">
+</script><script type="text/javascript" language="JavaScript1.2" src="../RmaMedia.js">
+</script><script type="text/javascript" src="../jquery-1.7.1.min.js" language="JavaScript1.2">
+</script><script type="text/javascript" src="../jquery-ui-1.8.19.custom.min.js" language="JavaScript1.2">
+</script><script type="text/javascript" language="JavaScript1.2">
+//<![CDATA[
+$(document).ready((function() { $("#accordion" ).accordion({collapsible:true, active: false, icons: { "header": "ui-icon-circle-plus", "headerSelected": "ui-icon-circle-minus" }}); }));
+//]]>
+</script>
+<table class="CommandTopStyle" style="left: 0px; top: 16px;" cellspacing="0" width="100%">
+<col style="width: 10.428%;">
+<col style="width: 4.935%;">
+<col style="width: 84.637%;">
+<tr>
+<td bgcolor="#E6E6E6">
+<p class="CommandTop"><img src="../image/Command_Icons/Offset%20curve.png" alt="" border="0" class="hcp1">Offset</p>
+</td>
+<td bgcolor="#E6E6E6">
+<p class="CommandTop" style="text-align: right;"><a href="javascript:void(0);" style="position: relative;" id="a11" onmouseover="if (parseInt(navigator.appVersion) >= 4 &amp;&amp; typeof(BSPSPopupOnMouseOver) == 'function') BSPSPopupOnMouseOver(event);" class="BSSCPopup" onclick="BSSCPopup('../Popup_MoreInformation/HistoryInfo-001.htm');return false;"><img onmouseover="this.src = '../historyinfo.png'" onmouseout="this.src = '../historyinfo_gray.png'" src="../image/icons/historyinfo_gray.png" alt="" title="This command can use History." border="0"></a></p>
+</td>
+<td bgcolor="#E6E6E6">
+<p style="text-align: right;">&#160;</p>
+</td>
+</tr>
+</table>
+<div id="accordion">
+<h3><a href="#" id="a19" class="hcp2">Where can I find this command?</a></h3>
+<table class="TableNormal" style="margin-left: 0px; left: 0px; top: 0px; height: 130px; margin-right: 0pt; margin-top: 0pt;" cellspacing="0px" width="100%" bgcolor="#E6E6E6">
+<col style="width: 33.333%;">
+<col style="width: 33.333%;">
+<col style="width: 33.333%;">
+<tr>
+<td style="border-top: Solid 1px #c0c0c0; vertical-align: top;">
+<p class="InfoHead-5"><img src="../image/Command_Icons/Offset%20curve.png" alt="" border="0" class="hcp1">Toolbars</p>
+<p class="Menu-Descriptions"><a href="javascript:void(0);" style="position: relative;" id="a3" onmouseover="if (parseInt(navigator.appVersion) >= 4 &amp;&amp; typeof(BSPSPopupOnMouseOver) == 'function') BSPSPopupOnMouseOver(event);" class="BSSCPopup" onclick="BSSCPopup('../ToolbarMap/Curve_Tools_Toolbar.htm');return false;">Curve Tools</a></p>
+</td>
+<td class="hcp3">
+<p class="InfoHead-5"><img src="../image/icons/MenuIcon.png" alt="" border="0" class="hcp1">Menus</p>
+<p class="Menu-Descriptions"><a href="javascript:void(0);" style="position: relative;" id="a2" onmouseover="if (parseInt(navigator.appVersion) >= 4 &amp;&amp; typeof(BSPSPopupOnMouseOver) == 'function') BSPSPopupOnMouseOver(event);" class="BSSCPopup" onclick="BSSCPopup('../MenuMap/Curve_menu.htm');return false;">Curve</a></p>
+<p class="Menu-Descriptions-2">Offset Curve</p>
+</td>
+<td class="hcp3">
+<p class="InfoHead-5"><img src="../ctrlplus.png" alt="" border="0" class="hcp1">Shortcut</p>
+</td>
+</tr>
+</table>
+</div>
+<p class="Dialog-Box-Title">Offset command</p>
+<p>Copies a curve so that all locations on the copied curve are a specified distance from the original curve.</p>
+<p><script type="text/javascript" language="javascript">
+//<![CDATA[
+RhEmbedFlash("Offset.swf",200,200);
+//]]>
+</script></p>
+<p class="Procedure-Head">Steps</p>
+<p class="List-Step"><img src="../number-1.png" alt="" border="0" class="hcp1"><a href="javascript:void(0);" style="position: relative;" id="a4" onmouseover="if (parseInt(navigator.appVersion) >= 4 &amp;&amp; typeof(BSPSPopupOnMouseOver) == 'function') BSPSPopupOnMouseOver(event);" class="BSSCPopup" onclick="BSSCPopup('../Popup_Actions/Select_objects.htm');return false;">Select</a> a curve or edge.</p>
+<p class="List-Step"><img src="../number-2.png" alt="" border="0" class="hcp1">Click on one side the curve.</p>
+<p class="Option-Description-2"><span style="font-weight: bold;">Note</span>: For best results, use proportionately small offset distances and smooth curves; otherwise, you may get kinks and doubled-back curves.</p>
+<p class="Option-Head">Command-line options</p>
+<div>
+
+<p class="Option-Title">Distance</p>
+<p class="Option-Description">Sets the offset distance.</p>
+<p class="Option-Title">Corner</p>
+<p class="Option-Description">Specifies how offset corner <a href="javascript:void(0);" id="a1" style="position: relative; " onmouseover="if (parseInt(navigator.appVersion) >= 4 &amp;&amp; typeof(BSPSPopupOnMouseOver) == 'function') BSPSPopupOnMouseOver(event);" class="BSSCPopup" onclick="BSSCPopup('../Popup_MoreInformation/Continuity_Descriptions.htm');return false;">continuity</a>
+ handled.</p>
+<p class="Option-Title-2">Sharp</p>
+<p class="Option-Description-2">The corners of the offset curves will be
+ extended to meet at sharp corners with position (G0) continuity.</p>
+<p class="Option-Title-2">Round</p>
+<p class="Option-Description-2">The corners of the offset curves will be
+ filled with arc segments with tangent (G1) continuity.</p>
+<p class="Option-Title-2">Smooth</p>
+<p class="Option-Description-2">The corners of the offset curves will be
+ filled with blend segments with curvature (G2) continuity.</p>
+<p class="Option-Title-2">Chamfer</p>
+<p class="Option-Description-2">The corners of the offset curves will be
+ filled with a straight line between their endpoints.</p>
+<p class="Option-Title">ThroughPoint</p>
+<p class="Option-Description">Offsets through a picked point instead of
+ at a distance.</p>
+<p class="Option-Title">Tolerance</p>
+<p class="Option-Description">Sets the tolerance for the offset curve.</p>
+<p class="Option-Description">Type 0 to use the <a href="../DocumentProperties/Units.htm#AbsoluteTolerance" id="A20" class="hcp2">default
+ tolerance</a>.</p>
+<p class="Option-Title">BothSides</p>
+<p class="Option-Description">Offsets the curve on both sides of the input
+ curve.</p>
+<p class="Option-Title">InCPlane</p>
+<p class="Option-Description">The curve is offset in the plane of the original
+ curve. This option offsets the curve in the plane of the current construction
+ plane instead.</p>
+
+</div>
+<p class="Option-Title">Cap</p>
+<p class="Option-Description">Closes the gap at the curve ends.</p>
+<p class="Option-Title-2">None</p>
+<p class="Option-Description-2">No closing segments are added. The offset curve goes on the current layer.</p>
+<p class="Option-Description-2"><img src="../image/Topic_Illustrations/OffsetCapNone.png" alt="" border="0" class="hcp1"></p>
+<p class="Option-Title-2">Flat</p>
+<p class="Option-Description-2">Straight-line segments are added between the curves and joined. The object goes &#160;the same layer as the original.</p>
+<p class="Option-Description-2"><img src="../image/Topic_Illustrations/OffsetCapFlat.png" alt="" border="0" class="hcp1"></p>
+<p class="Option-Title-2">Round</p>
+<p class="Option-Description-2">Tangent arcs are added between the curves and joined. The object goes &#160;the same layer as the original.</p>
+<p class="Option-Description-2"><img src="../image/Topic_Illustrations/OffsetCapRound.png" alt="" border="0" class="hcp1"></p>
+<h2>See Also</h2>
+<div>
+
+<p><a href="javascript:void(0);" id="a21" style="position: relative; " onmouseover="if (parseInt(navigator.appVersion) >= 4 &amp;&amp; typeof(BSPSPopupOnMouseOver) == 'function') BSPSPopupOnMouseOver(event);" class="BSSCPopup" onclick="BSSCPopup('../SeeAlso/SAK_CurveFromObject.htm');return false;">Create curves from other objects.</a></p>
+
+
+</div>
+
+<script type="text/javascript" language="JavaScript1.2">//<![CDATA[
+	if( typeof( InitEffects ) != 'function' ) InitEffects = new Function();
+	InitEffects('a19','');
+	InitEffects('a2','');
+	InitEffects('a3','');
+	InitEffects('a4','');
+	InitEffects('a21','');
+	InitEffects('a11','');
+//]]></script>
+</body>
+</html>

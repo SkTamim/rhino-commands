@@ -1,0 +1,247 @@
+
+<!doctype HTML public "-//W3C//DTD HTML 4.0 Frameset//EN">
+<html>
+<head>
+<meta http-equiv="Content-Type" content="text/html; charset=windows-1252">
+<meta http-equiv="Content-Language" content="en-US">
+<meta name="MS-HAID" content="ObjectDiagnosis">
+ <meta name="generator" content="Adobe RoboHelp 9">
+<title>ShowEdges</title>
+<link rel="StyleSheet" href="../RhinoHelp.css" type="text/css">
+<link rel="StyleSheet" href="../jquery-ui-1.8.19.custom.css" type="text/css">
+<style title="hcp" type="text/css">
+<!--
+img.hcp1 { border:none; }
+p.hcp2 { text-align:right; }
+a.hcp3 { position:relative; }
+td.hcp4 { border-top:Solid 1px #c0c0c0;
+vertical-align:top; }
+td.hcp5 { border-top:Solid 1px #c0c0c0;
+vertical-align:top;
+padding-bottom:9px; }
+table.hcp6 { vertical-align:top; }
+tr.hcp7 { vertical-align:top; }
+td.hcp8 { padding-right:5px;
+padding-left:0px; }
+-->
+</style>
+</head>
+<body><a name="642b3b9347ca42c9b00b820c00c373fa=1"></a>
+<script src="../ehlpdhtm.js" type="text/javascript" language="JavaScript1.2">
+</script><script type="text/javascript" language="JavaScript1.2" src="../RmaMedia.js">
+</script><script type="text/javascript" src="../jquery-1.7.1.min.js" language="JavaScript1.2">
+</script><script type="text/javascript" src="../jquery-ui-1.8.19.custom.min.js" language="JavaScript1.2">
+</script><script type="text/javascript" language="JavaScript1.2">
+//<![CDATA[
+$(document).ready((function() { $("#accordion1" ).accordion({collapsible:true, active: false, icons: { "header": "ui-icon-circle-plus", "headerSelected": "ui-icon-circle-minus" }}); }));
+//]]>
+</script>
+<table class="CommandTopStyle" style="left: 0px; top: 16px;" cellspacing="0" width="100%">
+<col style="width: 95%;">
+<col style="width: 5%;">
+<tr>
+<td bgcolor="#E6E6E6">
+<p class="CommandTop"><img src="../image/Command_Icons/Show%20edges.png" alt="" border="0" class="hcp1">ShowEdges</p>
+</td>
+<td bgcolor="#E6E6E6">
+<p class="hcp2">&#160;</p>
+</td>
+</tr>
+</table>
+<div id="accordion1">
+<h3><a href="#" id="a19" class="hcp3">Where can I find this command?</a></h3>
+<table class="TableNormal" style="margin-left: 0px; left: 0px; top: 0px; height: 130px; margin-right: 0pt; margin-top: 0pt;" cellspacing="0px" width="100%" bgcolor="#E6E6E6">
+<col style="width: 33.333%;">
+<col style="width: 33.333%;">
+<col style="width: 33.333%;">
+<tr>
+<td class="hcp4">
+<p class="InfoHead-5"><img src="../image/Command_Icons/Show%20edges.png" alt="" border="0" class="hcp1">Toolbars</p>
+<p class="Menu-Descriptions"><a href="javascript:void(0);" style="position: relative;" id="a4" onmouseover="if (parseInt(navigator.appVersion) >= 4 &amp;&amp; typeof(BSPSPopupOnMouseOver) == 'function') BSPSPopupOnMouseOver(event);" class="BSSCPopup" onclick="BSSCPopup('../ToolbarMap/Analyze_Toolbar.htm');return false;">Analyze</a></p>
+<p class="Menu-Descriptions"><a href="javascript:void(0);" style="position: relative;" id="a5" onmouseover="if (parseInt(navigator.appVersion) >= 4 &amp;&amp; typeof(BSPSPopupOnMouseOver) == 'function') BSPSPopupOnMouseOver(event);" class="BSSCPopup" onclick="BSSCPopup('../ToolbarMap/Edge_Tools_Toolbar.htm');return false;">Edge&#160;Tools</a></p>
+<p class="Menu-Descriptions"><a href="javascript:void(0);" style="position: relative;" id="a1" onmouseover="if (parseInt(navigator.appVersion) >= 4 &amp;&amp; typeof(BSPSPopupOnMouseOver) == 'function') BSPSPopupOnMouseOver(event);" class="BSSCPopup" onclick="BSSCPopup('../ToolbarMap/Geometry_Fix_Toolbar.htm');return false;">Geometry&#160;Fix</a></p>
+<p class="Menu-Descriptions"><a href="javascript:void(0);" style="position: relative;" id="a7" onmouseover="if (parseInt(navigator.appVersion) >= 4 &amp;&amp; typeof(BSPSPopupOnMouseOver) == 'function') BSPSPopupOnMouseOver(event);" class="BSSCPopup" onclick="BSSCPopup('../ToolbarMap/Surface_Tools_Toolbar.htm');return false;">Surface&#160;Tools</a></p>
+</td>
+<td class="hcp5">
+<p class="InfoHead-5"><img src="../image/icons/MenuIcon.png" alt="" border="0" class="hcp1">Menus</p>
+<p class="Menu-Descriptions"><a href="javascript:void(0);" style="position: relative;" id="a2" onmouseover="if (parseInt(navigator.appVersion) >= 4 &amp;&amp; typeof(BSPSPopupOnMouseOver) == 'function') BSPSPopupOnMouseOver(event);" class="BSSCPopup" onclick="BSSCPopup('../MenuMap/Analyze_menu.htm');return false;">Analyze</a></p>
+<p class="Menu-Descriptions"><a href="javascript:void(0);" style="position: relative;" id="a3" onmouseover="if (parseInt(navigator.appVersion) >= 4 &amp;&amp; typeof(BSPSPopupOnMouseOver) == 'function') BSPSPopupOnMouseOver(event);" class="BSSCPopup" onclick="BSSCPopup('../MenuMap/Surface_menu.htm');return false;">Surface</a></p>
+<p class="Menu-Descriptions-2">Edge&#160;Tools<img src="../menuarrow.gif" alt="" border="0"></p>
+<p class="Menu-Descriptions-3">Show&#160;Edges</p>
+</td>
+<td class="hcp5">
+<p class="InfoHead-5"><img src="../ctrlplus.png" alt="" border="0" class="hcp1">Shortcut</p>
+</td>
+</tr>
+</table>
+</div>
+<p class="Dialog-Box-Title">ShowEdges command</p>
+<p>Highlights edges of surfaces and polysurfaces.</p>
+<p>Surface edges can be either trimmed or untrimmed.</p>
+<table cellspacing="0" class="hcp6">
+<col>
+<col>
+<tr class="hcp7">
+<td class="hcp8">
+<p class="Option-Title">Trimmed edge</p>
+<p class="Option-Description">If trimmed, the underlying surface will generally extend past the edge.</p>
+</td>
+<td class="hcp8">
+<p class="hcp2">&#160;</p>
+<p class="hcp2"><img src="../image/Topic_Illustrations/Edges-002.png" alt="" border="0" class="hcp1"></p>
+</td>
+</tr>
+<tr class="hcp7">
+<td class="hcp8">
+<p class="Option-Title">Untrimmed edge</p>
+<p class="Option-Description">An edge that is not the result of a trim curve on the surface. The 'natural' edge or outer bounds of a surface. The underlying surface will not extend past an untrimmed edge.</p>
+</td>
+<td class="hcp8">
+<p class="hcp2">&#160;</p>
+<p class="hcp2"><img src="../image/Topic_Illustrations/Edges-001.png" alt="" border="0" class="hcp1"></p>
+</td>
+</tr>
+<tr class="hcp7">
+<td class="hcp8">
+<p class="Option-Title">Naked edge</p>
+<p class="Option-Description">A surface or polysurface edge that is not connected to another edge. Solid objects have no naked edges.</p>
+</td>
+<td class="hcp8">
+<p class="hcp2">&#160;</p>
+<p class="hcp2"><img src="../image/Topic_Illustrations/NakedEdges.png" alt="" border="0" class="hcp1"></p>
+</td>
+</tr>
+</table>
+<p class="Procedure-Head">Steps</p>
+<p class="List-Step"><img src="../number_onestep.gif" alt="" border="0" class="hcp1"><a href="javascript:void(0);" style="position: relative;" id="a8" onmouseover="if (parseInt(navigator.appVersion) >= 4 &amp;&amp; typeof(BSPSPopupOnMouseOver) == 'function') BSPSPopupOnMouseOver(event);" class="BSSCPopup" onclick="BSSCPopup('../Popup_Actions/Select_objects.htm');return false;">Select</a> objects.</p>
+<p class="Option-Description-2">The edges highlight and the ends of edges are marked with squares in the color you selected.</p>
+<p class="Option-Head">Options</p>
+<p class="Option-Title">Show</p>
+<table cellspacing="0" width="100%" class="hcp6">
+<col style="width: 68.842%;">
+<col style="width: 31.158%;">
+<tr class="hcp7">
+<td style="width:68.842%;" class="hcp8">
+<p class="Option-Title-2">All edges</p>
+<p class="Option-Description-2">Displays all surface and polysurface edges.</p>
+</td>
+<td style="width:31.158%;" class="hcp8">
+<p class="hcp2">&#160;</p>
+<p class="hcp2"><img src="../image/Topic_Illustrations/ShowEdges_All.png" alt="" border="0" class="hcp1"></p>
+</td>
+</tr>
+<tr class="hcp7">
+<td style="width:68.842%;" class="hcp8">
+<p class="Option-Title-2"><a name="Naked_Edges" id="Naked_Edges"></a>Naked Edges</p>
+<p class="Option-Description-2">Displays open edges in surfaces and polysurfaces.</p>
+<p class="Option-Title-2">Zoom</p>
+<p class="Option-Description-2">Zoom to the naked edges.</p>
+</td>
+<td style="width:31.158%;" class="hcp8">
+<p class="hcp2"><img src="../image/Topic_Illustrations/ShowEdges_Naked.png" alt="" border="0" class="hcp1"></p>
+</td>
+</tr>
+<tr class="hcp7">
+<td style="width:68.842%;" class="hcp8">
+<p class="Option-Title-2"><a name="Non-manifold" id="Non-manifold"></a>Non-manifold</p>
+<p class="Option-Description-2">Displays edges of polysurfaces, or meshes that have more than one face joined to a single edge.</p>
+<p class="Option-Title-2">Zoom</p>
+<p class="Option-Description-2">Zoom to the non-manifold edges.</p>
+</td>
+<td style="width:31.158%;" class="hcp8">
+<p class="hcp2"><img src="../image/Topic_Illustrations/NonmanifoldMerge-001.png" alt="" border="0" class="hcp1"></p>
+</td>
+</tr>
+</table>
+<p class="Option-Title">Edge color</p>
+<p class="Option-Description">Set the display color for the edges.</p>
+<p class="Option-Title">Add Objects</p>
+<p class="Option-Description">Add objects to the edge display.</p>
+<p class="Option-Title">Remove Objects</p>
+<p class="Option-Description">Remove objects from the edge display.</p>
+<table class="CommandSubStyle" cellspacing="0" width="100%">
+<col style="width: 95%;">
+<col style="width: 5%;">
+<tr>
+<td><a name="ShowEdgesOff" id="ShowEdgesOff"></a> <img src="../image/Command_Icons/Show%20edges.png" alt="" border="0" class="hcp1">ShowEdgesOff</td>
+<td>
+<p style="text-align: right; position: relative;">&#160;</p>
+</td>
+</tr>
+</table>
+<script type="text/javascript" language="JavaScript1.2">
+//<![CDATA[
+$(document).ready((function() { $("#accordion2" ).accordion({collapsible:true, active: false, icons: { "header": "ui-icon-circle-plus", "headerSelected": "ui-icon-circle-minus" }}); }));
+//]]>
+</script>
+<div id="accordion2">
+<h3><a href="#" id="a6" class="hcp3">Where can I find this command?</a></h3>
+<table class="TableNormal" style="margin-left: 0px; left: 0px; top: 0px; height: 130px; margin-right: 0pt; margin-top: 0pt;" cellspacing="0px" width="100%" bgcolor="#E6E6E6">
+<col style="width: 33.333%;">
+<col style="width: 33.333%;">
+<col style="width: 33.333%;">
+<tr>
+<td class="hcp4">
+<p class="InfoHead-5"><img src="../image/Command_Icons/Show%20edges.png" alt="" border="0" class="hcp1"><img src="../_rightbuttononly.png" alt="" border="0" class="hcp1">Toolbars</p>
+<p class="Menu-Descriptions"><a href="javascript:void(0);" style="position: relative;" id="a11" onmouseover="if (parseInt(navigator.appVersion) >= 4 &amp;&amp; typeof(BSPSPopupOnMouseOver) == 'function') BSPSPopupOnMouseOver(event);" class="BSSCPopup" onclick="BSSCPopup('../ToolbarMap/Analyze_Toolbar.htm');return false;">Analyze</a></p>
+<p class="Menu-Descriptions"><a href="javascript:void(0);" style="position: relative;" id="a12" onmouseover="if (parseInt(navigator.appVersion) >= 4 &amp;&amp; typeof(BSPSPopupOnMouseOver) == 'function') BSPSPopupOnMouseOver(event);" class="BSSCPopup" onclick="BSSCPopup('../ToolbarMap/Edge_Tools_Toolbar.htm');return false;">Edge&#160;Tools</a></p>
+<p class="Menu-Descriptions"><a href="javascript:void(0);" style="position: relative;" id="a13" onmouseover="if (parseInt(navigator.appVersion) >= 4 &amp;&amp; typeof(BSPSPopupOnMouseOver) == 'function') BSPSPopupOnMouseOver(event);" class="BSSCPopup" onclick="BSSCPopup('../ToolbarMap/Geometry_Fix_Toolbar.htm');return false;">Geometry&#160;Fix</a></p>
+<p class="Menu-Descriptions"><a href="javascript:void(0);" style="position: relative;" id="a14" onmouseover="if (parseInt(navigator.appVersion) >= 4 &amp;&amp; typeof(BSPSPopupOnMouseOver) == 'function') BSPSPopupOnMouseOver(event);" class="BSSCPopup" onclick="BSSCPopup('../ToolbarMap/Surface_Tools_Toolbar.htm');return false;">Surface&#160;Tools</a></p>
+</td>
+<td class="hcp5">
+<p class="InfoHead-5"><img src="../image/icons/MenuIcon.png" alt="" border="0" class="hcp1">Menus</p>
+<p class="Menu-Descriptions"><a href="javascript:void(0);" style="position: relative;" id="a10" onmouseover="if (parseInt(navigator.appVersion) >= 4 &amp;&amp; typeof(BSPSPopupOnMouseOver) == 'function') BSPSPopupOnMouseOver(event);" class="BSSCPopup" onclick="BSSCPopup('../MenuMap/Analyze_menu.htm');return false;">Analyze</a></p>
+<p class="Menu-Descriptions"><a href="javascript:void(0);" style="position: relative;" id="a9" onmouseover="if (parseInt(navigator.appVersion) >= 4 &amp;&amp; typeof(BSPSPopupOnMouseOver) == 'function') BSPSPopupOnMouseOver(event);" class="BSSCPopup" onclick="BSSCPopup('../MenuMap/Surface_menu.htm');return false;">Surface</a></p>
+<p class="Menu-Descriptions-2">Edge&#160;Tools<img src="../menuarrow.gif" alt="" border="0"></p>
+<p class="Menu-Descriptions-3">Show&#160;Edges</p>
+</td>
+<td class="hcp5">
+<p class="InfoHead-5"><img src="../ctrlplus.png" alt="" border="0" class="hcp1">Shortcut</p>
+</td>
+</tr>
+</table>
+</div>
+<p class="Dialog-Box-Title">ShowEdgesOff command</p>
+<p>Turns off edge display and closes the <span style="font-weight: bold;">Edge Analysis</span> dialog box.</p>
+<h2>See Also</h2>
+<div>
+
+<p class="Command-Title"><a href="Zoom.htm#ZoomNaked" target="_top" id="a20" class="hcp3">ZoomNaked</a></p>
+<p class="Command-Description">Find and mark naked edges.</p>
+
+
+</div><div>
+
+<p class="Command-Title"><img src="../star-gold16.png" alt="" border="0" class="hcp1"><a href="Zoom.htm#ZoomNonManifold" target="_top" id="a21" class="hcp3">ZoomNonManifold</a></p>
+<p class="Command-Description">Find and mark non-manifold edges on selected
+ objects.</p>
+
+</div><div>
+
+<p><a href="javascript:void(0);" id="a22" style="position: relative; " onmouseover="if (parseInt(navigator.appVersion) >= 4 &amp;&amp; typeof(BSPSPopupOnMouseOver) == 'function') BSPSPopupOnMouseOver(event);" class="BSSCPopup" onclick="BSSCPopup('../SeeAlso/SAK_Visibility.htm');return false;">Manage object visibility.</a></p>
+
+
+</div>
+
+<script type="text/javascript" language="JavaScript1.2">//<![CDATA[
+	if( typeof( InitEffects ) != 'function' ) InitEffects = new Function();
+	InitEffects('a1','');
+	InitEffects('a19','');
+	InitEffects('a2','');
+	InitEffects('a3','');
+	InitEffects('a4','');
+	InitEffects('a5','');
+	InitEffects('a6','');
+	InitEffects('a7','');
+	InitEffects('a8','');
+	InitEffects('a20','');
+	InitEffects('a9','');
+	InitEffects('a10','');
+	InitEffects('a11','');
+	InitEffects('a22','');
+	InitEffects('a12','');
+	InitEffects('a13','');
+	InitEffects('a14','');
+//]]></script>
+</body>
+</html>

@@ -1,0 +1,149 @@
+
+<!doctype HTML public "-//W3C//DTD HTML 4.0 Frameset//EN">
+<html>
+<head>
+<meta http-equiv="Content-Type" content="text/html; charset=windows-1252">
+<meta http-equiv="Content-Language" content="en-US">
+ <meta name="generator" content="Adobe RoboHelp 9">
+<title>ApplyCurvePiping</title>
+<link rel="StyleSheet" href="../RhinoHelp.css" type="text/css">
+<link rel="StyleSheet" href="../jquery-ui-1.8.19.custom.css" type="text/css">
+<style title="hcp" type="text/css">
+<!--
+img.hcp1 { border:none; }
+p.hcp2 { text-align:right; }
+a.hcp3 { position:relative; }
+td.hcp4 { border-top:Solid 1px #c0c0c0;
+vertical-align:top;
+padding-bottom:9px; }
+-->
+</style>
+</head>
+<body>
+<script src="../ehlpdhtm.js" type="text/javascript" language="JavaScript1.2">
+</script><script type="text/javascript" language="JavaScript1.2" src="../RmaMedia.js">
+</script><script type="text/javascript" src="../jquery-1.7.1.min.js" language="JavaScript1.2">
+</script><script type="text/javascript" src="../jquery-ui-1.8.19.custom.min.js" language="JavaScript1.2">
+</script><script type="text/javascript" language="JavaScript1.2">
+//<![CDATA[
+$(document).ready((function() { $("#accordion" ).accordion({collapsible:true, active: false, icons: { "header": "ui-icon-circle-plus", "headerSelected": "ui-icon-circle-minus" }}); }));
+//]]>
+</script>
+<table class="CommandTopStyle" style="left: 0px; top: 16px;" cellspacing="0" width="100%">
+<col style="width: 95%;">
+<col style="width: 5%;">
+<tr>
+<td bgcolor="#E6E6E6">
+<p class="CommandTop"><img src="../image/Command_Icons/Apply%20Curve%20Piping.png" alt="" border="0" class="hcp1">ApplyCurvePiping</p>
+</td>
+<td bgcolor="#E6E6E6">
+<p class="hcp2">&#160;</p>
+</td>
+</tr>
+</table>
+<div id="accordion">
+<h3><a href="#" id="a19" class="hcp3">Where can I find this command?</a></h3>
+<table class="TableNormal" style="margin-left: 0px; left: 0px; top: 0px; height: 130px; margin-right: 0pt; margin-top: 0pt;" cellspacing="0px" width="100%" bgcolor="#E6E6E6">
+<col style="width: 33.333%;">
+<col style="width: 33.333%;">
+<col style="width: 33.333%;">
+<tr>
+<td style="border-top: Solid 1px #c0c0c0; vertical-align: top;">
+<p class="InfoHead-5"><img src="../image/Command_Icons/Apply%20Curve%20Piping.png" alt="" border="0" class="hcp1">Toolbars</p>
+<p class="Menu-Descriptions" style="position: relative;"><a href="javascript:void(0);" style="position: relative;" id="a13" onmouseover="if (parseInt(navigator.appVersion) >= 4 &amp;&amp; typeof(BSPSPopupOnMouseOver) == 'function') BSPSPopupOnMouseOver(event);" class="BSSCPopup" onclick="BSSCPopup('../ToolbarMap/Render_Tools_Toolbar.htm');return false;">Render&#160;Tools</a></p>
+</td>
+<td class="hcp4">
+<p class="InfoHead-5"><img src="../image/icons/MenuIcon.png" alt="" border="0" class="hcp1">Menus</p>
+<p class="Menu-Descriptions"><a href="javascript:void(0);" style="position: relative;" id="a9" onmouseover="if (parseInt(navigator.appVersion) >= 4 &amp;&amp; typeof(BSPSPopupOnMouseOver) == 'function') BSPSPopupOnMouseOver(event);" class="BSSCPopup" onclick="BSSCPopup('../MenuMap/Render_menu.htm');return false;">Render</a></p>
+<p class="Menu-Descriptions-2">Effects<img src="../menuarrow.gif" alt="" border="0" class="hcp1"></p>
+<p class="Menu-Descriptions-3">Curve Piping</p>
+</td>
+<td class="hcp4">
+<p class="InfoHead-5"><img src="../ctrlplus.png" alt="" border="0" class="hcp1">Shortcut</p>
+</td>
+</tr>
+</table>
+</div>
+<p class="Dialog-Box-Title">ApplyCurvePiping command</p>
+<p>Constructs a mesh pipe display around a curve.</p>
+<p><img src="../image/Topic_Illustrations/CurvePiping-002.png" alt="" border="0" class="hcp1"></p>
+<p class="Option-Head">Notes</p>
+<p class="List-Step"><img src="../round_bullet.gif" alt="" border="0" class="hcp1">After running this command, <a href="ApplyCurvePiping.htm#CurvePiping_Properties" id="a3" class="hcp3">Curve Piping</a> appears as a property for the curve.</p>
+<p class="List-Step"><img src="../round_bullet.gif" alt="" border="0" class="hcp1">Pipes ends can be open or be capped.</p>
+<p class="List-Step"><img src="../round_bullet.gif" alt="" border="0" class="hcp1">Curves inside <a href="Block.htm" id="A4" class="hcp3">blocks</a> cannot be selected.</p>
+<p class="Procedure-Head">Steps</p>
+<p class="List-Step"><img src="../number-1.png" alt="" border="0" class="hcp1"><a href="javascript:void(0);" style="position: relative;" id="a1" onmouseover="if (parseInt(navigator.appVersion) >= 4 &amp;&amp; typeof(BSPSPopupOnMouseOver) == 'function') BSPSPopupOnMouseOver(event);" class="BSSCPopup" onclick="BSSCPopup('Selection_Commands.htm#Select_object_basics');return false;">Select objects</a> to apply curve piping to.</p>
+<p class="List-Step"><img src="../number-2.png" alt="" border="0" class="hcp1"><a href="../Popup_Actions/SpecifyCommandLineOption.htm" id="a2" class="hcp3">Specify a command line option.</a></p>
+<p class="Option-Description-2"><img src="../image/Topic_Illustrations/CurvePiping-001.png" alt="" border="0" class="hcp1"><br>
+<span style="font-style: italic;">Curves with curve piping in wireframe view (left) and shaded view (right).</span></p>
+<p class="Option-Head">Command-line options</p>
+<p class="Option-Title"><a href="ApplyCurvePiping.htm#On" id="a5" class="hcp3">On</a></p>
+<p class="Option-Title"><a href="ApplyCurvePiping.htm#Radius" id="a7" class="hcp3">Radius</a></p>
+<p class="Option-Title"><a href="ApplyCurvePiping.htm#Segments" id="a8" class="hcp3">Segments</a></p>
+<p class="Option-Title"><a href="ApplyCurvePiping.htm#Faceted" id="a10" class="hcp3">Faceted</a></p>
+<p class="Option-Title"><a href="ApplyCurvePiping.htm#CapType" id="a11" class="hcp3">CapType</a></p>
+<p class="Option-Title"><a href="ApplyCurvePiping.htm#Accuracy" id="a12" class="hcp3">Accuracy</a></p>
+<table class="CommandSubStyle" style="left: 0px; top: 16px;" cellspacing="0" width="100%">
+<col style="width: 95%;">
+<col style="width: 5%;">
+<tr>
+<td bgcolor="#E6E6E6">
+<p class="CommandTop"><img src="../image/icons/CurvePipingProperties.png" alt="" border="0" class="hcp1">Curve&#160;Piping&#160;Properties<a name="CurvePiping_Properties642b3b9347ca42c9b00b820c00c373fa=1"></a><a name="CurvePiping_Properties" id="CurvePiping_Properties"></a></p>
+</td>
+<td bgcolor="#E6E6E6">
+<p class="hcp2">&#160;</p>
+</td>
+</tr>
+</table>
+Manages curve piping <a href="Properties.htm" id="a6" class="hcp3">properties</a> for the selected objects.
+<p class="Option-Title"><img src="../checkbox.png" alt="" border="0" class="hcp1">On<a name="On" id="On"></a></p>
+<p class="Option-Description">Switches the curve piping display on and off.</p>
+<p class="Option-Head">Settings</p>
+<p class="Option-Title">Radius<a name="Radius" id="Radius"></a></p>
+<p class="Option-Description">The measure from the curve to the surface of the mesh pipe.</p>
+<p class="Option-Title">Segments<a name="Segments" id="Segments"></a></p>
+<p class="Option-Description">The number of mesh faces that surround the curve. For example with three segments, the cross-section of the pipe looks like an equilateral triangle. The more segments there are, the rounder the pipe is.</p>
+<p class="Option-Title"><img src="../checkbox.png" alt="" border="0" class="hcp1">Faceted<a name="Faceted" id="Faceted"></a></p>
+<p class="Option-Description">Toggles between a smoothly shaded pipe and a flat-shaded pipe. This setting only affects the normals of the pipe mesh.</p>
+<p class="Option-Title">CapType<a name="CapType" id="CapType"></a></p>
+<p class="Option-Description">Assigns one of the following cap types to both ends of the pipe.</p>
+<p class="Option-Title-2">None</p>
+<p class="Option-Description-2">Leaves pipe ends open.</p>
+<p class="Option-Title-2">Flat</p>
+<p class="Option-Description-2">Plugs the pipe ends with flat caps perpendicular to the curve at each end.</p>
+<p class="Option-Title-2">Flat, Extended</p>
+<p class="Option-Description-2">Extends the pipe by length of the <span style="font-weight: bold;">Radius</span> value and plugs it with flat caps.</p>
+<p class="Option-Title-2">Dome</p>
+<p class="Option-Description-2">Plugs the pipe ends with spherical caps centered at the curve end points.</p>
+<p class="Option-Title"><a name="Accuracy" id="Accuracy"></a>Accuracy &#160;Low / High</p>
+<p class="Option-Description">Changes the visual fidelity of the pipe along the curve. Higher value means that the center of the pipe is closer to the curve. By increasing the accuracy, the mesh will get more faces along the curve.</p>
+<h2>See Also</h2>
+<div>
+
+<p><a href="javascript:void(0);" id="a20" style="position: relative; " onmouseover="if (parseInt(navigator.appVersion) >= 4 &amp;&amp; typeof(BSPSPopupOnMouseOver) == 'function') BSPSPopupOnMouseOver(event);" class="BSSCPopup" onclick="BSSCPopup('../SeeAlso/SAK_MaterialsAndTextures.htm');return false;">Use materials and textures.</a></p>
+
+
+</div>
+<p>&#160;</p>
+
+
+<script type="text/javascript" language="JavaScript1.2">//<![CDATA[
+	if( typeof( InitEffects ) != 'function' ) InitEffects = new Function();
+	InitEffects('a1','');
+	InitEffects('a19','');
+	InitEffects('a2','');
+	InitEffects('A4','');
+	InitEffects('a3','');
+	InitEffects('a5','');
+	InitEffects('a6','');
+	InitEffects('a7','');
+	InitEffects('a8','');
+	InitEffects('a20','');
+	InitEffects('a10','');
+	InitEffects('a9','');
+	InitEffects('a11','');
+	InitEffects('a12','');
+	InitEffects('a13','');
+//]]></script>
+</body>
+</html>

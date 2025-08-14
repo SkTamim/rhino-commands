@@ -1,0 +1,127 @@
+
+<!doctype HTML public "-//W3C//DTD HTML 4.0 Frameset//EN">
+<html>
+<head>
+<meta http-equiv="Content-Type" content="text/html; charset=windows-1252">
+ <meta name="generator" content="Adobe RoboHelp 9">
+<title>Lightweight extrusion objects</title>
+<link rel="StyleSheet" href="../RhinoHelp.css" type="text/css">
+<style type="text/css">
+<!--
+body { background-color:#eeeeee; }
+-->
+</style>
+<style title="hcp" type="text/css">
+<!--
+a.hcp1 { position:relative; }
+span.hcp2 { font-weight:bold; }
+-->
+</style>
+</head>
+
+<body>
+<script src="../ehlpdhtm.js" type="text/javascript" language="JavaScript1.2"></script>
+<p class="CommandTop" style="position: relative;"><a href="Lightweight_extrusion_objects.htm" id="a24" target="_top" class="hcp1"><img onmouseover="this.src = '../openinnewwindow.png'" onmouseout="this.src = '../openinnewwindow_gray.png'" src="../OpenInNewWindow_Gray.png" alt="" title="Open topic in full window." border="0"></a>Lightweight extrusion objects</p>
+<p>Lightweight extrusion objects use less memory, mesh faster, and save 
+ smaller than the traditional polysurfaces.</p>
+<p><img src="../image/Topic_Illustrations/ExtrusionObjects-001.png" alt="" style="border: none;" border="0"><br>
+<span style="font-style: italic;">Lightweight extrusion objects.</span></p>
+<p>In models containing large numbers of extrusions represented by traditional 
+ polysurfaces, performance can be sluggish due to the relatively high demand 
+ on resources. If the same objects are made in Rhino as lightweight extrusion 
+ objects, these models are more responsive and plenty of memory is available.</p>
+<p>The <span class="hcp2"><a href="../Commands/UseExtrusions.htm" id="A1" class="hcp1">UseExtrusions</a></span> 
+ command controls the use of lightweight extrusion objects. To make commands 
+ like <span class="hcp2"><a href="../Commands/Box.htm" id="a23" class="hcp1">Box</a></span>, 
+ <span class="hcp2"><a href="../Commands/Cylinder.htm" id="a25" class="hcp1">Cylinder</a></span>, 
+ <span class="hcp2"><a href="../Commands/Pipe.htm" id="a26" class="hcp1">Pipe</a></span>, 
+ and <span class="hcp2"><a href="../Commands/ExtrudeCrv.htm" id="a27" class="hcp1">ExtrudeCrv</a></span> 
+ create lightweight extrusion objects, run <span class="hcp2"><a href="../Commands/UseExtrusions.htm" id="A2" class="hcp1">UseExtrusions</a></span> 
+ and choose the <span class="hcp2">Extrusions</span> option. 
+ To make commands to create traditional polysurfaces, select the <span class="hcp2">Polysurface</span> option.</p>
+<p><span class="hcp2">Note</span>: If you mesh an <a href="Lightweight_extrusion_objects.htm" id="a22" class="hcp1">extrusion object</a>, the walls 
+ are always meshed with quads running the length of the extrusion. The 
+ caps are generally meshed with triangles.</p>
+<p class="Option-Head">Commands affected</p>
+<p class="Option-Title"><a href="../Commands/UseExtrusions.htm" id="A3" class="hcp1">UseExtrusions</a></p>
+<p class="Option-Description">This command lets you control the use of 
+ extrusion objects. When extrusion use is turned on, Rhino commands that 
+ create simple solids and surfaces will use extrusion objects when possible. 
+ When extrusion use is turned off, Rhino will use traditional surface and 
+ polysurface objects. Turning off extrusion use does not change existing 
+ extrusion objects.</p>
+<p class="Option-Title" style="position: relative;"><a href="../Commands/Selection_Commands.htm#SelExtrusion" id="A4" class="hcp1">SelExtrusion</a></p>
+<p class="Option-Description">Selects extrusion objects. It will not select 
+ polysurface or surface objects. You can use this command if you really 
+ want to see which objects are extrusion objects.</p>
+<p class="Option-Title"><a href="../Commands/ConvertExtrusion.htm" id="A5" class="hcp1">ConvertExtrusion</a></p>
+<p>Converts extrusions to traditional polysurface or surface objects. You 
+ can choose to either replace the existing extrusions or add the converted 
+ objects.</p>
+<p class="Option-Title"><span class="hcp2"><a href="../Commands/Selection_Commands.htm#SelPolysrf" id="A6" class="hcp1">SelPolySrf</a></span>, 
+ <span class="hcp2"><a href="../Commands/Selection_Commands.htm#SelOpenPolysrf" id="A7" class="hcp1">SelOpenPolySrf</a></span>, 
+ <span class="hcp2"><a href="../Commands/Selection_Commands.htm#SelClosedPolysrf" id="A8" class="hcp1">SelClosedPolySrf</a></span></p>
+<p class="Option-Description">Select extrusion objects that look and act 
+ like traditional polysurface objects.</p>
+<p class="Option-Title"><span class="hcp2"><a href="../Commands/Selection_Commands.htm#SelSrf" id="A9" class="hcp1">SelSrf</a></span>, 
+ <span class="hcp2"><a href="../Commands/Selection_Commands.htm#SelClosedSrf" id="A10" class="hcp1">SelClosedSrf</a></span>, 
+ <span class="hcp2"><a href="../Commands/Selection_Commands.htm#SelOpenSrf" id="A11" class="hcp1">SelOpenSrf</a></span></p>
+<p>Select extrusion objects that look and act like traditional surfaces.</p>
+<p class="Option-Title"><a href="../Commands/ExtrudeCrv.htm" id="A12" class="hcp1">ExtrudeCrv</a></p>
+<p class="Option-Description">Create lightweight extrusion objects when 
+ possible.</p>
+<p class="Option-Title"><a href="../Commands/Box.htm" id="A13" class="hcp1">Box</a>, 
+ <a href="../Commands/Cylinder.htm" id="A14" class="hcp1">Cylinder</a>, 
+ <a href="../Commands/Tube.htm" id="A21" class="hcp1">Tube</a></p>
+<p class="Option-Description">Create lightweight extrusion objects.</p>
+<p class="Option-Title"><span class="hcp2"><a href="../Commands/Pipe.htm" id="A15" class="hcp1">Pipe</a></span>, 
+ <span class="hcp2"><a href="../Commands/Slab.htm" id="A16" class="hcp1">Slab</a></span></p>
+<p class="Option-Description">Create lightweight extrusion objects when 
+ possible.</p>
+<p class="Option-Title"><a href="../Commands/Explode.htm" id="A17" class="hcp1">Explode</a></p>
+<p class="Option-Description">Exploding an extrusion object results in 
+ an exploded a polysurface.</p>
+<p class="Option-Title"><a href="../Commands/Mesh.htm" id="A18" class="hcp1">Mesh</a></p>
+<p class="Option-Description">The walls are always meshed with quads running 
+ the length of the extrusion. The caps are generally meshed with triangles.</p>
+<p class="Option-Title"><a href="../Commands/SaveAs.htm" id="A19" class="hcp1">SaveAs 
+ V4</a></p>
+<p class="Option-Description">Extrusion objects are converted to polysurfaces 
+ when saving as V4 files.</p>
+<p class="Option-Title"><a href="../Commands/Dir.htm" id="A20" class="hcp1">Dir</a></p>
+<p class="Option-Description">Extrusion objects work like polysurfaces 
+ and surfaces.</p>
+
+
+<script type="text/javascript" language="JavaScript1.2">//<![CDATA[
+	if( typeof( InitEffects ) != 'function' ) InitEffects = new Function();
+	InitEffects('A14','');
+	InitEffects('a27','');
+	InitEffects('A15','');
+	InitEffects('A1','');
+	InitEffects('A16','');
+	InitEffects('A2','');
+	InitEffects('A17','');
+	InitEffects('A3','');
+	InitEffects('A18','');
+	InitEffects('A4','');
+	InitEffects('A19','');
+	InitEffects('A5','');
+	InitEffects('A6','');
+	InitEffects('A7','');
+	InitEffects('A8','');
+	InitEffects('A9','');
+	InitEffects('A20','');
+	InitEffects('a22','');
+	InitEffects('A21','');
+	InitEffects('A10','');
+	InitEffects('a23','');
+	InitEffects('A11','');
+	InitEffects('a24','');
+	InitEffects('A12','');
+	InitEffects('a25','');
+	InitEffects('A13','');
+	InitEffects('a26','');
+//]]></script>
+</body>
+</html>

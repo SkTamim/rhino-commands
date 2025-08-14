@@ -1,0 +1,115 @@
+
+<!doctype HTML public "-//W3C//DTD HTML 4.0 Frameset//EN">
+<html>
+<head>
+<meta http-equiv="Content-Type" content="text/html; charset=windows-1252">
+<meta http-equiv="Content-Language" content="en-US">
+<meta name="MS-HAID" content="Digitize">
+ <meta name="generator" content="Adobe RoboHelp 9">
+<title>DigSection</title>
+<link rel="StyleSheet" href="../RhinoHelp.css" type="text/css">
+<link rel="StyleSheet" href="../jquery-ui-1.8.19.custom.css" type="text/css">
+<style title="hcp" type="text/css">
+<!--
+img.hcp1 { border:none; }
+a.hcp2 { position:relative; }
+td.hcp3 { border-top:Solid 1px #c0c0c0;
+vertical-align:top;
+padding-bottom:9px; }
+span.hcp4 { font-style:italic; }
+-->
+</style>
+</head>
+<body><a name="642b3b9347ca42c9b00b820c00c373fa=1"></a>
+<script src="../ehlpdhtm.js" type="text/javascript" language="JavaScript1.2">
+</script><script type="text/javascript" language="JavaScript1.2" src="../RmaMedia.js">
+</script><script type="text/javascript" src="../jquery-1.7.1.min.js" language="JavaScript1.2">
+</script><script type="text/javascript" src="../jquery-ui-1.8.19.custom.min.js" language="JavaScript1.2">
+</script><script type="text/javascript" language="JavaScript1.2">
+//<![CDATA[
+$(document).ready((function() { $("#accordion" ).accordion({collapsible:true, active: false, icons: { "header": "ui-icon-circle-plus", "headerSelected": "ui-icon-circle-minus" }}); }));
+//]]>
+</script>
+<table class="CommandTopStyle" style="left: 0px; top: 16px;" cellspacing="0" width="100%">
+<col style="width: 95%;">
+<col style="width: 5%;">
+<tr>
+<td bgcolor="#E6E6E6">
+<p class="CommandTop"><img src="../image/Command_Icons/Digitize%20planar%20section%20curve.png" alt="" border="0" class="hcp1">DigSection</p>
+</td>
+<td bgcolor="#E6E6E6">
+<p style="text-align: right;">&#160;</p>
+</td>
+</tr>
+</table>
+<div id="accordion">
+<h3><a href="#" id="a19" class="hcp2">Where can I find this command?</a></h3>
+<table class="TableNormal" style="margin-left: 0px; left: 0px; top: 0px; height: 130px; margin-right: 0pt; margin-top: 0pt;" cellspacing="0px" width="100%" bgcolor="#E6E6E6">
+<col style="width: 33.333%;">
+<col style="width: 33.333%;">
+<col style="width: 33.333%;">
+<tr>
+<td style="border-top: Solid 1px #c0c0c0; vertical-align: top;">
+<p class="InfoHead-5"><img src="../image/Command_Icons/Digitize%20planar%20section%20curve.png" alt="" border="0" class="hcp1">Toolbars</p>
+<p class="Menu-Descriptions"><a href="javascript:void(0);" style="position: relative;" id="a3" onmouseover="if (parseInt(navigator.appVersion) >= 4 &amp;&amp; typeof(BSPSPopupOnMouseOver) == 'function') BSPSPopupOnMouseOver(event);" class="BSSCPopup" onclick="BSSCPopup('../ToolbarMap/3-D_Digitizing_Toolbar.htm');return false;">3-D_Digitizing</a></p>
+</td>
+<td class="hcp3">
+<p class="InfoHead-5"><img src="../image/icons/MenuIcon.png" alt="" border="0" class="hcp1">Menus</p>
+<p class="Menu-Descriptions"><a href="javascript:void(0);" style="position: relative;" id="a1" onmouseover="if (parseInt(navigator.appVersion) >= 4 &amp;&amp; typeof(BSPSPopupOnMouseOver) == 'function') BSPSPopupOnMouseOver(event);" class="BSSCPopup" onclick="BSSCPopup('../MenuMap/Tools_menu.htm');return false;">Tools</a></p>
+<p class="Menu-Descriptions-2">3-D Digitizer<img src="../menuarrow.gif" alt="" border="0"></p>
+<p class="Menu-Descriptions-3">Planar&#160;Section&#160;Curve</p>
+</td>
+<td class="hcp3">
+<p class="InfoHead-5"><img src="../ctrlplus.png" alt="" border="0" class="hcp1">Shortcut</p>
+</td>
+</tr>
+</table>
+</div>
+<p class="Dialog-Box-Title">DigSection command</p>
+<p>Creates planar cross sections using the 3-D digitizer.</p>
+<p class="Procedure-Head">Steps</p>
+<p class="List-Step"><img src="../number-1.png" alt="" border="0" class="hcp1">Draw the base plane.</p>
+<p class="Option-Description-2">See the <span style="font-weight: bold;"><a href="Rectangle.htm" id="a2" class="hcp2">Rectangle</a></span> command for option descriptions.</p>
+<p class="Option-Description-2">The base plane defines the plane to which all sections will be parallel. Multiple digitizing planes defined for quick sectioning of your object. Every time the arm passes through one of the digitizing planes, Rhino samples a point object.</p>
+<p class="Option-Description-2">The planes are defined with a base point, direction, and spacing. The planes are perpendicular to the line between the base point and the direction point.</p>
+<p class="List-Step"><img src="../number-2.png" alt="" border="0" class="hcp1">Pick the start of the section plane axis.</p>
+<p class="Option-Description-2">The first section plane will pass through the start of the axis.</p>
+<p class="List-Step"><img src="../number-3.png" alt="" border="0" class="hcp1">Specify the end of axis and spacing.</p>
+<p class="Option-Description-2">You can either space the planes at intervals or space the planes evenly between the axes' start and end.</p>
+<p class="List-Step"><img src="../number-4.png" alt="" border="0" class="hcp1">Touch your object with the arm and push and hold the pedal.</p>
+<p class="Option-Description-2">As long as you depress the pedal, Rhino will sample points while the arm crosses over one of the section planes. Releasing the pedal prevents Rhino from sampling points, so you move the digitizer without keeping it on the object. Depress the pedal again to continue sampling points.</p>
+<p class="List-Step"><img src="../number-5.png" alt="" border="0" class="hcp1">Press <a href="javascript:void(0);" style="position: relative;" id="a2272" onmouseover="if (parseInt(navigator.appVersion) >= 4 &amp;&amp; typeof(BSPSPopupOnMouseOver) == 'function') BSPSPopupOnMouseOver(event);" class="BSSCPopup" onclick="BSSCPopup('../Popup_Actions/Enter_key.htm');return false;">Enter</a> when you are finished.</p>
+<p class="Option-Description-2">When you finish digitizing points on the object, a planar curve is created in each digitizing plane. The points are still selected, so you can move them to another layer or delete them.</p>
+<p class="Option-Head">Options</p>
+<p class="Option-Title">ConstuctionPlaneArrangement</p>
+<p class="Option-Title-2">EvenlySpaced</p>
+<p class="Option-Description-2">NumberOfPlanes=<span class="hcp4">&lt;value&gt;</span></p>
+<p class="Option-Title-2">SeparationDistance</p>
+<p class="Option-Description-2">DistanceBetweenPlanes=<span class="hcp4">&lt;value&gt;</span></p>
+<p class="Option-Title">PointSpacing</p>
+<p class="Option-Description">Sets the minimum spacing between points.</p>
+<p class="option-title">Points</p>
+<p class="Option-Description">Creates points as you sketch.</p>
+<p class="Option-Title">Curve</p>
+<p class="Option-Description">Creates a curve as you sketch.</p>
+<p class="Option-Title">Polyline</p>
+<p class="Option-Description">Creates a polyline as you sketch.</p>
+<h2>See Also</h2>
+<div>
+
+<p><a href="javascript:void(0);" id="a2273" style="position: relative; " onmouseover="if (parseInt(navigator.appVersion) >= 4 &amp;&amp; typeof(BSPSPopupOnMouseOver) == 'function') BSPSPopupOnMouseOver(event);" class="BSSCPopup" onclick="BSSCPopup('../SeeAlso/SAK_3DDigitizing.htm');return false;">Use a digitizing arm.</a></p>
+
+
+</div>
+
+<script type="text/javascript" language="JavaScript1.2">//<![CDATA[
+	if( typeof( InitEffects ) != 'function' ) InitEffects = new Function();
+	InitEffects('a1','');
+	InitEffects('a19','');
+	InitEffects('a2','');
+	InitEffects('a3','');
+	InitEffects('a2272','');
+	InitEffects('a2273','');
+//]]></script>
+</body>
+</html>

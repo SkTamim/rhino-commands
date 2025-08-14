@@ -1,0 +1,221 @@
+
+<!doctype HTML public "-//W3C//DTD HTML 4.0 Frameset//EN">
+<html>
+<head>
+<meta http-equiv="Content-Type" content="text/html; charset=windows-1252">
+<meta http-equiv="Content-Language" content="en-US">
+<meta name="MS-HAID" content="CPlanes">
+<meta name="MS-HAID" content="ModelingAids">
+ <meta name="generator" content="Adobe RoboHelp 9">
+<title>CPlane</title>
+<link rel="StyleSheet" href="../RhinoHelp.css" type="text/css">
+<link rel="StyleSheet" href="../jquery-ui-1.8.19.custom.css" type="text/css">
+<style title="hcp" type="text/css">
+<!--
+img.hcp1 { border:none; }
+a.hcp2 { position:relative; }
+td.hcp3 { border-top:Solid 1px #c0c0c0;
+vertical-align:top;
+padding-bottom:9px; }
+span.hcp4 { font-weight:bold; }
+-->
+</style>
+</head>
+<body><a name="642b3b9347ca42c9b00b820c00c373fa=2"></a><a name="642b3b9347ca42c9b00b820c00c373fa=1"></a>
+<script src="../ehlpdhtm.js" type="text/javascript" language="JavaScript1.2">
+</script><script type="text/javascript" language="JavaScript1.2" src="../RmaMedia.js">
+</script><script type="text/javascript" src="../jquery-1.7.1.min.js" language="JavaScript1.2">
+</script><script type="text/javascript" src="../jquery-ui-1.8.19.custom.min.js" language="JavaScript1.2">
+</script><script type="text/javascript" language="JavaScript1.2">
+//<![CDATA[
+$(document).ready((function() { $("#accordion" ).accordion({collapsible:true, active: false, icons: { "header": "ui-icon-circle-plus", "headerSelected": "ui-icon-circle-minus" }}); }));
+//]]>
+</script>
+<table class="CommandTopStyle" style="left: 0px; top: 16px;" cellspacing="0" width="100%">
+<col style="width: 95%;">
+<col style="width: 5%;">
+<tr>
+<td bgcolor="#E6E6E6">
+<p class="CommandTop"><img src="../image/Command_Icons/Set%20CPlane%20origin.png" alt="" border="0" class="hcp1">CPlane</p>
+</td>
+<td bgcolor="#E6E6E6">
+<p style="text-align: right;">&#160;</p>
+</td>
+</tr>
+</table>
+<div id="accordion">
+<h3><a href="#" id="a19" class="hcp2">Where can I find this command?</a></h3>
+<table class="TableNormal" style="margin-left: 0px; left: 0px; top: 0px; height: 130px; margin-right: 0pt; margin-top: 0pt;" cellspacing="0px" width="100%" bgcolor="#E6E6E6">
+<col style="width: 33.333%;">
+<col style="width: 33.333%;">
+<col style="width: 33.333%;">
+<tr>
+<td style="border-top: Solid 1px #c0c0c0; vertical-align: top;">
+<p class="InfoHead-5"><img src="../image/Command_Icons/Set%20CPlane%20origin.png" alt="" border="0" class="hcp1">Toolbars</p>
+<p class="Menu-Descriptions"><a href="javascript:void(0);" style="position: relative;" id="a10" onmouseover="if (parseInt(navigator.appVersion) >= 4 &amp;&amp; typeof(BSPSPopupOnMouseOver) == 'function') BSPSPopupOnMouseOver(event);" class="BSSCPopup" onclick="BSSCPopup('../ToolbarMap/Standard_Toolbar.htm');return false;">Standard</a></p>
+<p class="Menu-Descriptions"><a href="javascript:void(0);" style="position: relative;" id="a16" onmouseover="if (parseInt(navigator.appVersion) >= 4 &amp;&amp; typeof(BSPSPopupOnMouseOver) == 'function') BSPSPopupOnMouseOver(event);" class="BSSCPopup" onclick="BSSCPopup('../ToolbarMap/CPlanes_Toolbar.htm');return false;">CPlanes</a></p>
+</td>
+<td class="hcp3">
+<p class="InfoHead-5"><img src="../image/icons/MenuIcon.png" alt="" border="0" class="hcp1">Menus</p>
+<p class="Menu-Descriptions"><a href="javascript:void(0);" style="position: relative;" id="a9" onmouseover="if (parseInt(navigator.appVersion) >= 4 &amp;&amp; typeof(BSPSPopupOnMouseOver) == 'function') BSPSPopupOnMouseOver(event);" class="BSSCPopup" onclick="BSSCPopup('../MenuMap/View_menu.htm');return false;">View</a></p>
+<p class="Menu-Descriptions"><a href="../User_Interface/Rhino_window.htm#Viewport_title_menu" id="a21" class="hcp2">Viewport&#160;title</a></p>
+<p class="Menu-Descriptions-2">Set&#160;CPlane</p>
+</td>
+<td class="hcp3">
+<p class="InfoHead-5"><img src="../ctrlplus.png" alt="" border="0" class="hcp1">Shortcut</p>
+</td>
+</tr>
+</table>
+</div>
+<p class="Dialog-Box-Title">CPlane command</p>
+<p>Sets the origin and orientation of the construction plane in the active viewport.</p>
+<p>A construction plane is like a tabletop that the cursor normally moves on. The construction plane has an origin, x- and y-axes, and a grid. The construction plane can be set to any orientation, and each viewport’s construction plane is independent of those in other viewports.</p>
+<p><img src="../image/Topic_Illustrations/CPlane-Gloss-001.png" alt="" border="0" class="hcp1"></p>
+<p>The construction plane represents the local coordinate system for the viewport and can be different from the <a href="../User_Interface/Unit_systems.htm#World_coordinates" id="a7" class="hcp2">world coordinate system</a>.</p>
+<p>Rhino’s standard <a href="../User_Interface/Rhino_window.htm#AppWindow_Viewports" id="a24" class="hcp2">viewports</a> come with construction planes that correspond to the viewport. The default Perspective viewport, however, uses the world Top construction plane, which is the same construction plane that is used in the Top viewport.</p>
+<p>The construction plane <a href="../DocumentProperties/Grid.htm" id="a8" class="hcp2">grid</a> lies on the construction plane. The dark red line represents the construction plane x-axis. The dark green line represents the construction plane y-axis. The red and green lines meet at the construction plane origin. The color of these lines can be changed.</p>
+<p>To change the direction and origin of a construction plane, from the menu, use the <span class="hcp4"><a href="CPlane.htm" id="a13" class="hcp2">CPlane</a></span> command. Preset construction planes: World Top, Right, and Front give you quick access to common construction planes. In addition, you can save and restore <a href="NamedCPlane.htm" id="a14" class="hcp2">named construction planes</a> and import named construction planes from another Rhino file.</p>
+<p><a href="../User_Interface/Unit_systems.htm#Coordinate_entry" id="A38" class="hcp2">Coordinate input</a>, <a href="../User_Interface/Cursor_constraints.htm#Elevator_mode" id="A39" class="hcp2">elevator mode</a>, <a href="../User_Interface/Object_Snaps.htm" id="A40" class="hcp2">object snaps</a> , and other <a href="../User_Interface/Cursor_constraints.htm" id="A41" class="hcp2">cursor constraints</a> allow the cursor to move away from the construction plane.</p>
+<p class="Option-Head"><span class="hcp4">Notes</span></p>
+<p class="List-Step"><img src="../round_bullet.gif" alt="" border="0">Construction plane behavior in the viewports is controlled by the <a href="../Options/Modeling_Aids/Modeling_Aids.htm#Standard_CPlane" id="a25" class="hcp2">Standard</a> and <a href="../Options/Modeling_Aids/Modeling_Aids.htm#Universal_CPlane" id="a28" class="hcp2">Universal</a> options. With the <a href="../Options/Modeling_Aids/Modeling_Aids.htm#Standard_CPlane" id="A31" class="hcp2">Standard</a> option, the construction plane of each viewport is independent from all of the other constructions planes. With the <a href="../Options/Modeling_Aids/Modeling_Aids.htm#Universal_CPlane" id="A32" class="hcp2">Universal</a> option, the behavior of the construction planes in the viewports is linked. Set these in <a href="../Options/Modeling_Aids/Modeling_Aids.htm" id="A2" class="hcp2">Modeling Aids Options</a>.</p>
+<p class="List-Step"><img src="../round_bullet.gif" alt="" border="0">The construction plane is infinite. The array of lines lying on a specified portion of the construction plane in the viewport is the <a href="../DocumentProperties/Grid.htm" id="A44" class="hcp2">grid</a>. The grid is a visual reference only. The <a href="../DocumentProperties/Grid.htm" id="A45" class="hcp2">size, spacing</a>, and <a href="../Options/Appearance/Appearance.htm" id="a48" class="hcp2">color</a> of the grid lines can be changed.</p>
+<p class="Option-Description-2"><img src="../image/Topic_Illustrations/Grid-001.png" alt="" border="0" class="hcp1"></p>
+<p class="List-Step"><img src="../round_bullet.gif" alt="" border="0">The x- and y-axes of the construction plane are shown on the <a href="../DocumentProperties/Grid.htm" id="a49" class="hcp2">grid</a> in color by default. The <a href="../DocumentProperties/Grid.htm#Grid_axes_visibility" id="A46" class="hcp2">visibility</a> and <a href="../Options/Appearance/Appearance.htm" id="A47" class="hcp2">color</a> of the grid axes can be changed.</p>
+<p class="List-Step"><img src="../round_bullet.gif" alt="" border="0">Custom construction planes can be named and saved in the 3dm document, They can be restored in any viewport using the <span class="hcp4"><a href="NamedCPlane.htm" id="A17" class="hcp2">NamedCPlane</a></span> command.</p>
+<p class="Procedure-Head"><a name="Origin" id="Origin"></a>Steps</p>
+<p class="List-Step"><img src="../number_onestep.gif" alt="" border="0" class="hcp1"><a href="javascript:void(0);" style="position: relative;" id="a1" onmouseover="if (parseInt(navigator.appVersion) >= 4 &amp;&amp; typeof(BSPSPopupOnMouseOver) == 'function') BSPSPopupOnMouseOver(event);" class="BSSCPopup" onclick="BSSCPopup('../Popup_Actions/Pick_location.htm');return false;">Pick</a> a new origin point or choose an option.</p>
+<p class="Option-Head">Options</p>
+<p class="Option-Title"><a name="All" id="All"></a>All</p>
+<p class="Option-Description">The construction planes in all viewports change so their origin is at the picked location.</p>
+<p class="Option-Title"><a name="Curve" id="Curve"></a>Curve</p>
+<p class="Option-Description">Sets the construction plane perpendicular to a curve.</p>
+<p class="Procedure-Head-2">Steps</p>
+<p class="List-Step-2"><img src="../number-1.png" alt="" border="0" class="hcp1"><a href="javascript:void(0);" style="position: relative;" id="a3" onmouseover="if (parseInt(navigator.appVersion) >= 4 &amp;&amp; typeof(BSPSPopupOnMouseOver) == 'function') BSPSPopupOnMouseOver(event);" class="BSSCPopup" onclick="BSSCPopup('../Popup_Actions/Select_objects.htm');return false;">Select</a> a curve to orient construction plane.</p>
+<p class="List-Step-2"><img src="../number-2.png" alt="" border="0" class="hcp1">Drag the construction plane's new x and y axes to a new location.</p>
+<p class="Option-Head-2">Notes</p>
+<p class="List-Step-2"><img src="../round_bullet.gif" alt="" border="0" class="hcp1">Use the <span class="hcp4">Curve</span> option to quickly position your construction plane at various stations along a central rail curve as preparation for doing a one rail sweep, for example. Once your construction plane is positioned, you can use drawing tools to draw a cross-section curve in the 3 D location where it needs to be. This direct drawing method can be quicker and more convenient than drawing the curve on a world plane and then trying to move and rotate it into place in 3-D.</p>
+<p class="List-Step-2"><img src="../round_bullet.gif" alt="" border="0" class="hcp1">The direction of the curve affects the direction of the axes. If the construction plane does not go the direction you want, flip the direction of the curve with the <span class="hcp4"><a href="Flip.htm" id="a4" class="hcp2">Flip</a></span> or <span class="hcp4"><a href="Dir.htm" id="a15" class="hcp2">Dir</a></span> commands.</p>
+<p class="Option-Title"><a name="Elevation" id="Elevation"></a>Elevation</p>
+<p class="Option-Description">Changes the elevation (z-direction) of the construction plane.</p>
+<p class="Procedure-Head-2">Steps</p>
+<p class="List-Step-2"><img src="../number_onestep.gif" alt="" border="0" class="hcp1"><a href="javascript:void(0);" style="position: relative;" id="a5" onmouseover="if (parseInt(navigator.appVersion) >= 4 &amp;&amp; typeof(BSPSPopupOnMouseOver) == 'function') BSPSPopupOnMouseOver(event);" class="BSSCPopup" onclick="BSSCPopup('../Popup_Actions/Pick_location.htm');return false;">Pick</a> a new elevation.</p>
+<p class="Option-Description-3">Or, type a distance to move the origin from its previous location.</p>
+<p class="Option-Head-2">Notes</p>
+<p class="List-Step-2"><img src="../round_bullet.gif" alt="" border="0" class="hcp1">Positive numbers move the construction plane up along the positive z-axis.</p>
+<p class="List-Step-2"><img src="../round_bullet.gif" alt="" border="0" class="hcp1">Negative numbers move the construction plane down.</p>
+<p class="Option-Title"><a name="Next" id="Next"></a>Next</p>
+<p class="Option-Description">Restores the next used construction plane.</p>
+<p class="Procedure-Head-2">Steps</p>
+<p class="List-Step-2"><img src="../number_onestep.gif" alt="" border="0" class="hcp1">Click <span class="hcp4">Next</span> or type <span class="hcp4">N</span>.</p>
+<p class="Option-Title"><a name="Object" id="Object"></a>Object</p>
+<p class="Option-Description">Sets the construction plane in the active viewport to an object.</p>
+<p class="Procedure-Head-2">Steps</p>
+<p class="List-Step-2"><img src="../number_onestep.gif" alt="" border="0" class="hcp1"><a href="javascript:void(0);" style="position: relative;" id="a79" onmouseover="if (parseInt(navigator.appVersion) >= 4 &amp;&amp; typeof(BSPSPopupOnMouseOver) == 'function') BSPSPopupOnMouseOver(event);" class="BSSCPopup" onclick="BSSCPopup('../Popup_Actions/Select_objects.htm');return false;">Select</a> a curve or surface.</p>
+<p class="Option-Description-3">The origin and tangency of the new construction plane is based on the "midpoint" of the untrimmed version of the surface.</p>
+<p class="Option-Title"><a name="Previous" id="Previous"></a>Previous</p>
+<p class="Option-Description">Restores the previously used construction plane.</p>
+<p class="Procedure-Head-2">Steps</p>
+<p class="List-Step-2"><img src="../number_onestep.gif" alt="" border="0" class="hcp1">Click <span class="hcp4">Previous</span> or type <span class="hcp4">P</span>.</p>
+<p class="Option-Title"><a name="Rotate" id="Rotate"></a>Rotate</p>
+<p class="Option-Description">Rotates the construction plane.</p>
+<p class="Procedure-Head-2">Steps</p>
+<p class="List-Step-2"><img src="../number-1.png" alt="" border="0" class="hcp1"><a href="javascript:void(0);" style="position: relative;" id="a6" onmouseover="if (parseInt(navigator.appVersion) >= 4 &amp;&amp; typeof(BSPSPopupOnMouseOver) == 'function') BSPSPopupOnMouseOver(event);" class="BSSCPopup" onclick="BSSCPopup('../Popup_Actions/Pick_location.htm');return false;">Pick</a> the <span class="hcp4">start</span> of the rotation axis.</p>
+<p class="List-Step-2"><img src="../number-2.png" alt="" border="0" class="hcp1">Pick the <span class="hcp4">end</span> of the rotation axis.</p>
+<p class="List-Step-2"><img src="../number-3.png" alt="" border="0" class="hcp1">Type the <span class="hcp4">angle</span> to rotate the construction plane.</p>
+<p class="Option-Description-3">Or, pick two <span class="hcp4">points</span> to specify the angle.</p>
+<p class="Option-Title"><a name="Surface" id="Surface"></a>Surface</p>
+<p class="Option-Description">Sets the construction plane to match a surface. The placement is constrained so that the construction plane is tangent to the surface.</p>
+<p class="Procedure-Head-2">Steps</p>
+<p class="List-Step-2"><img src="../number-1.png" alt="" border="0" class="hcp1"><a href="javascript:void(0);" style="position: relative;" id="a20" onmouseover="if (parseInt(navigator.appVersion) >= 4 &amp;&amp; typeof(BSPSPopupOnMouseOver) == 'function') BSPSPopupOnMouseOver(event);" class="BSSCPopup" onclick="BSSCPopup('../Popup_Actions/Select_objects.htm');return false;">Select</a> a surface.</p>
+<p class="List-Step-2"><img src="../number-2.png" alt="" border="0" class="hcp1">Pick an <span class="hcp4">origin</span> or press <a href="javascript:void(0);" style="position: relative;" id="a18" onmouseover="if (parseInt(navigator.appVersion) >= 4 &amp;&amp; typeof(BSPSPopupOnMouseOver) == 'function') BSPSPopupOnMouseOver(event);" class="BSSCPopup" onclick="BSSCPopup('../Popup_Actions/Enter_key.htm');return false;">Enter</a>.</p>
+<p class="List-Step-2"><img src="../number-3.png" alt="" border="0" class="hcp1">Pick an x-axis direction or press <a href="javascript:void(0);" style="position: relative;" id="a36" onmouseover="if (parseInt(navigator.appVersion) >= 4 &amp;&amp; typeof(BSPSPopupOnMouseOver) == 'function') BSPSPopupOnMouseOver(event);" class="BSSCPopup" onclick="BSSCPopup('../Popup_Actions/Enter_key.htm');return false;">Enter</a>.</p>
+<p class="Option-Head-3">Surface Options</p>
+<div style="margin-left: 32px;">
+
+<p class="Option-Title">Flip</p>
+<p class="Option-Description">Reverses the <a href="Dir.htm#NormalDirection" target="_top" id="A80" class="hcp2">direction</a>.</p>
+
+
+</div>
+<p class="Option-Title-3">IgnoreTrims</p>
+<p class="Option-Description-3">Uses entire underlying surface.</p>
+<p class="Option-Title"><a name="Through" id="Through"></a>Through</p>
+<p class="Option-Description">Moves the construction plane origin to a selected point.</p>
+<p class="Procedure-Head-2">Steps</p>
+<p class="List-Step-2"><img src="../number_onestep.gif" alt="" border="0" class="hcp1"><a href="javascript:void(0);" style="position: relative;" id="a11" onmouseover="if (parseInt(navigator.appVersion) >= 4 &amp;&amp; typeof(BSPSPopupOnMouseOver) == 'function') BSPSPopupOnMouseOver(event);" class="BSSCPopup" onclick="BSSCPopup('../Popup_Actions/Pick_location.htm');return false;">Pick</a> a location to move the origin to.</p>
+<p class="Option-Description-3">Option: <span class="hcp4">All</span>.</p>
+<p class="Option-Title"><a name="View" id="View"></a>View</p>
+<p class="Option-Description">Sets the construction plane in the active viewport parallel to the view.</p>
+<p class="Procedure-Head-2" id="p5">Steps</p>
+<p class="List-Step-2"><img src="../number_onestep.gif" alt="" border="0" class="hcp1">Click <span class="hcp4">View</span> or type <span class="hcp4">V</span>.</p>
+<p class="Option-Title"><a name="World" id="World"></a>World</p>
+<p class="Option-Description">Restores the specified default construction plane.</p>
+<p class="Procedure-Head-2">Steps</p>
+<p class="List-Step-2"><img src="../number_onestep.gif" alt="" border="0" class="hcp1"><a href="javascript:void(0);" style="position: relative;" id="a22" onmouseover="if (parseInt(navigator.appVersion) >= 4 &amp;&amp; typeof(BSPSPopupOnMouseOver) == 'function') BSPSPopupOnMouseOver(event);" class="BSSCPopup" onclick="BSSCPopup('../Popup_Actions/SpecifyCommandLineOption.htm');return false;">Specify</a> an <span class="hcp4">option</span>: Back, Bottom, Front, Left, Right, Top.</p>
+<p class="Option-Title"><a name="ThreePoint" id="ThreePoint"></a>3Point</p>
+<p class="Option-Description">Sets the construction plane in the active viewport by specifying points to establish the x-, y-, and z-directions.</p>
+<p class="Procedure-Head-2">Steps</p>
+<p class="List-Step-2"><img src="../number-1.png" alt="" border="0" class="hcp1"><a href="javascript:void(0);" style="position: relative;" id="a12" onmouseover="if (parseInt(navigator.appVersion) >= 4 &amp;&amp; typeof(BSPSPopupOnMouseOver) == 'function') BSPSPopupOnMouseOver(event);" class="BSSCPopup" onclick="BSSCPopup('../Popup_Actions/Pick_location.htm');return false;">Pick</a> a new <span class="hcp4">origin</span>, or press <a href="javascript:void(0);" style="position: relative;" id="a74" onmouseover="if (parseInt(navigator.appVersion) >= 4 &amp;&amp; typeof(BSPSPopupOnMouseOver) == 'function') BSPSPopupOnMouseOver(event);" class="BSSCPopup" onclick="BSSCPopup('../Popup_Actions/Enter_key.htm');return false;">Enter</a>.</p>
+<p class="List-Step-2"><img src="../number-2.png" alt="" border="0" class="hcp1">Pick the <span class="hcp4">x-axis</span>.</p>
+<p class="List-Step-2"><img src="../number-3.png" alt="" border="0" class="hcp1">Pick the <span class="hcp4">y-axis</span>.</p>
+<p class="Option-Head-2">3Point Options</p>
+<p class="Option-Title-2"><a name="Vertical" id="Vertical"></a>Vertical</p>
+<p class="Option-Description-2">Sets the construction plane vertical to the current construction plane.</p>
+<p class="Option-Title-2"><a name="ZAxis" id="ZAxis"></a>ZAxis</p>
+<p class="Option-Description-2">Sets the construction plane z-axis direction.</p>
+<h2>See Also</h2>
+<div>
+
+<p><a href="javascript:void(0);" id="a81" style="position: relative;" onmouseover="if (parseInt(navigator.appVersion) >= 4 &amp;&amp; typeof(BSPSPopupOnMouseOver) == 'function') BSPSPopupOnMouseOver(event);" class="BSSCPopup" onclick="BSSCPopup('../SeeAlso/SAK_CPlanes.htm');return false;">Use 
+ construction planes.</a></p>
+
+
+</div>
+
+<script type="text/javascript" language="JavaScript1.2">//<![CDATA[
+	if( typeof( InitEffects ) != 'function' ) InitEffects = new Function();
+	InitEffects('A47','');
+	InitEffects('a49','');
+	InitEffects('a16','');
+	InitEffects('a28','');
+	InitEffects('a18','');
+	InitEffects('A2','');
+	InitEffects('A38','');
+	InitEffects('a1','');
+	InitEffects('A17','');
+	InitEffects('A39','');
+	InitEffects('a19','');
+	InitEffects('a3','');
+	InitEffects('a81','');
+	InitEffects('a4','');
+	InitEffects('A80','');
+	InitEffects('a5','');
+	InitEffects('a6','');
+	InitEffects('a74','');
+	InitEffects('a7','');
+	InitEffects('a20','');
+	InitEffects('A40','');
+	InitEffects('a8','');
+	InitEffects('A41','');
+	InitEffects('a21','');
+	InitEffects('a9','');
+	InitEffects('a10','');
+	InitEffects('a22','');
+	InitEffects('a11','');
+	InitEffects('A31','');
+	InitEffects('a12','');
+	InitEffects('A32','');
+	InitEffects('a79','');
+	InitEffects('A44','');
+	InitEffects('a13','');
+	InitEffects('a24','');
+	InitEffects('a36','');
+	InitEffects('A45','');
+	InitEffects('a25','');
+	InitEffects('a14','');
+	InitEffects('a15','');
+	InitEffects('A46','');
+	InitEffects('a48','');
+//]]></script>
+</body>
+</html>

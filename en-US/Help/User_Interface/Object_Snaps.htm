@@ -1,0 +1,940 @@
+
+<!doctype HTML public "-//W3C//DTD HTML 4.0 Frameset//EN">
+<html>
+<head>
+<meta http-equiv="Content-Type" content="text/html; charset=windows-1252">
+<meta http-equiv="Content-Language" content="en-US">
+<meta name="MS-HAID" content="ModelingAids">
+ <meta name="generator" content="Adobe RoboHelp 9">
+<title>Object snaps</title>
+<link rel="StyleSheet" href="../RhinoHelp.css" type="text/css">
+<link rel="StyleSheet" href="../jquery-ui-1.8.19.custom.css" type="text/css">
+<style title="hcp" type="text/css">
+<!--
+p.hcp1 { text-align:right;
+position:relative; }
+a.hcp2 { position:relative; }
+td.hcp3 { border-top:Solid 1px #c0c0c0;
+vertical-align:top; }
+img.hcp4 { border:none; }
+td.hcp5 { border-top:Solid 1px #c0c0c0;
+vertical-align:top;
+padding-bottom:9px; }
+span.hcp6 { font-weight:bold; }
+p.hcp7 { text-align:right; }
+-->
+</style>
+</head>
+
+<body><a name="642b3b9347ca42c9b00b820c00c373fa=6"></a><a name="642b3b9347ca42c9b00b820c00c373fa=5"></a>
+<script src="../ehlpdhtm.js" type="text/javascript" language="JavaScript1.2"></script>
+<script type="text/javascript" language="JavaScript1.2" src="../RmaMedia.js"></script>
+<script type="text/javascript" src="../jquery-1.7.1.min.js" language="JavaScript1.2"></script>
+<script type="text/javascript" src="../jquery-ui-1.8.19.custom.min.js" language="JavaScript1.2"></script>
+<script type="text/javascript" language="JavaScript1.2">$(document).ready((function() { $("#accordion1" ).accordion({collapsible:true, active: false, icons: { "header": "ui-icon-circle-plus", "headerSelected": "ui-icon-circle-minus" }}); }));</script>
+<table class="CommandTopStyle" cellspacing="0" width="100%">
+	<col style="width: 95%;">
+	<col style="width: 5%;">
+	<tr>
+		<td><p class="CommandTop">Object snaps</p></td>
+		<td><p class="hcp1">&#160;</p></td>
+	</tr>
+</table>
+<div target="_top"  id="accordion1">
+	<h3><a href="#" target="_top" id="a19" class="hcp2">Where can I find 
+	 this command?</a></h3>
+	<table class="TableNormal" style="margin-left: 0px; left: 0px; top: 0px; 
+			 height: 130px; margin-right: 0pt; margin-top: 0pt;" cellspacing="0px" width="100%" bgcolor="#E6E6E6">
+		<col style="width: 33.333%;">
+		<col style="width: 33.333%;">
+		<col style="width: 33.333%;">
+		<tr>
+			<td class="hcp3"><p 
+				 class="InfoHead-5"><img src="../image/Command_Icons/Center.png" alt="" border="0" class="hcp4">Toolbars</p>
+			<p class="Menu-Descriptions"><a href="javascript:void(0);" target="_top" id="a97" style="position: relative;" onmouseover="if (parseInt(navigator.appVersion) >= 4 &amp;&amp; typeof(BSPSPopupOnMouseOver) == 'function') BSPSPopupOnMouseOver(event);" class="BSSCPopup" onclick="BSSCPopup('../ToolbarMap/Object_Snap_Toolbar.htm');return false;">Object 
+			 Snap</a></p></td>
+			<td class="hcp5"><p class="InfoHead-5"><img src="../image/icons/MenuIcon.png" alt="" border="0" class="hcp4">Menus</p>
+			<p class="Menu-Descriptions"><span class="hcp6">Note</span>: 
+			 The menu versions turn the object snaps on for one pick only. 
+			 For persistent object snaps, use the <span class="hcp6"><a href="Object_Snaps.htm#ShowOsnap" target="_top" id="a77" class="hcp2">Osnap</a></span> 
+			 control.</p>
+			<p class="Menu-Descriptions"><a href="javascript:void(0);" target="_top" id="a96" style="position: relative;" onmouseover="if (parseInt(navigator.appVersion) >= 4 &amp;&amp; typeof(BSPSPopupOnMouseOver) == 'function') BSPSPopupOnMouseOver(event);" class="BSSCPopup" onclick="BSSCPopup('../MenuMap/Tools_menu.htm');return false;">Tools</a></p>
+			<p class="Menu-Descriptions-2">Object Snap<img src="../menuarrow.gif" alt="" border="0"></p></td>
+			<td class="hcp5"><p class="InfoHead-5"><img src="../ctrlplus.png" alt="" border="0" class="hcp4">Shortcut</p></td>
+		</tr>
+	</table>
+</div>
+<p>Object snaps constrain the <a href="javascript:void(0);" target="_top" id="a5" style="position: relative;" onmouseover="if (parseInt(navigator.appVersion) >= 4 &amp;&amp; typeof(BSPSPopupOnMouseOver) == 'function') BSPSPopupOnMouseOver(event);" class="BSSCPopup" onclick="BSSCPopup('../Popup_MoreInformation/Cursor_tracking_line.htm');return false;">marker</a> 
+ to an exact location on an object such as the end of a line or the center 
+ of a circle.</p>
+<p><script type="text/javascript" language="javascript">//<![CDATA[
+RhEmbedFlash("OsnapMultiple.swf",200,200);
+//]]></script></p>
+<p>When Rhino asks you to choose a point, you can constrain the <a href="javascript:void(0);" target="_top" id="a2020" style="position: relative;" onmouseover="if (parseInt(navigator.appVersion) >= 4 &amp;&amp; typeof(BSPSPopupOnMouseOver) == 'function') BSPSPopupOnMouseOver(event);" class="BSSCPopup" onclick="BSSCPopup('../Popup_MoreInformation/Cursor_tracking_line.htm');return false;">marker</a> to specific parts 
+ of existing objects by turning on object snap modes. When an object snap 
+ is active, moving the cursor near a specified point on an object causes 
+ the <a href="javascript:void(0);" target="_top" id="a2021" style="position: relative;" onmouseover="if (parseInt(navigator.appVersion) >= 4 &amp;&amp; typeof(BSPSPopupOnMouseOver) == 'function') BSPSPopupOnMouseOver(event);" class="BSSCPopup" onclick="BSSCPopup('../Popup_MoreInformation/Cursor_tracking_line.htm');return false;">marker</a> to jump to that 
+ point.</p>
+<p>Object snaps can persist from pick to pick, or can be activated for 
+ one pick only. Multiple persistent object snaps can be set in the <a href="Object_Snaps.htm#Osnap_dialog" target="_top" id="a66" class="hcp2">Osnap</a> control. All object 
+ snaps behave similarly, but snap to different parts of existing geometry.</p>
+<p>For example, the <span class="hcp6">End</span> object 
+ snap finds the endpoint of a curve. When activated, the end object snap 
+ constrains the <a href="javascript:void(0);" target="_top" id="a2024" style="position: relative;" onmouseover="if (parseInt(navigator.appVersion) >= 4 &amp;&amp; typeof(BSPSPopupOnMouseOver) == 'function') BSPSPopupOnMouseOver(event);" class="BSSCPopup" onclick="BSSCPopup('../Popup_MoreInformation/Cursor_tracking_line.htm');return false;">marker</a> 
+ to the endpoint of the curve closest the cursor.</p>
+<p class="InfoHead">Multiple object snaps</p>
+<p>More than one object snap can be active at the same time. As the cursor 
+ passes over an object, the appropriate object snap displays.</p>
+<p class="InfoHead-3">Persistent object snaps<a name="Persistent_object_snaps"></a></p>
+<p>Use persistent objects snaps to maintain an object snap through choosing 
+ several points without having to reactivate the object snap. Only <a href="Object_Snaps.htm#Osnap_Center" target="_top" id="a27" class="hcp2">Cen</a>, <a href="Object_Snaps.htm#Osnap_End" target="_top" id="a29" class="hcp2">End</a>, 
+ <a href="Object_Snaps.htm#Osnap_Intersection" target="_top" id="a30" class="hcp2">Int</a>, 
+ <a href="Object_Snaps.htm#Osnap_Knot" target="_top" id="a31" class="hcp2">Knot</a>, 
+ <a href="Object_Snaps.htm#Osnap_MidPoint" target="_top" id="a32" class="hcp2">Mid</a>, 
+ <a href="Object_Snaps.htm#Osnap_Near" target="_top" id="a33" class="hcp2">Near</a>, 
+ <a href="Object_Snaps.htm#Osnap_Perp" target="_top" id="a34" class="hcp2">Perp</a>, 
+ <a href="Object_Snaps.htm#Osnap_Point" target="_top" id="a35" class="hcp2">Point</a>, 
+ <a href="Object_Snaps.htm#Osnap_Quad" target="_top" id="a36" class="hcp2">Quad</a>, 
+ <a href="Object_Snaps.htm#Osnap_Tan" target="_top" id="A40" class="hcp2">Tan</a>, 
+ and <a href="Object_Snaps.htm#Osnap_Vertex" target="_top" id="a80" class="hcp2">Vertex</a> 
+ object snaps can persist.</p>
+<p>You can set the <a href="../Options/Modeling_Aids/Modeling_Aids.htm#SnapRadius" target="_top" id="A11" class="hcp2">Snap radius</a> 
+ for object snaps. This means how close you have to move the cursor to 
+ the point before the <a href="javascript:void(0);" target="_top" id="a2022" style="position: relative;" onmouseover="if (parseInt(navigator.appVersion) >= 4 &amp;&amp; typeof(BSPSPopupOnMouseOver) == 'function') BSPSPopupOnMouseOver(event);" class="BSSCPopup" onclick="BSSCPopup('../Popup_MoreInformation/Cursor_tracking_line.htm');return false;">marker</a> 
+ jumps to the point.</p>
+<p class="Procedure-Head-2">To display the Osnap control<a name="Osnap_dialog"></a></p>
+<p class="List-Step-2"><img src="../number-1.png" alt="" border="0" class="hcp4">On the <a href="Rhino_window.htm#AppWindow_StatusBar" target="_top" id="A133" class="hcp2">status 
+ bar</a>, click <span class="hcp6">Osnap</span>.</p>
+<p class="List-Step-2"><img src="../number-2.png" alt="" border="0" class="hcp4">Select or clear the desired object 
+ snap check boxes.</p>
+<p class="Option-Head-2">To turn off all persistent object snaps</p>
+<p class="List-Step-2"><img src="../number_onestep.gif" alt="" border="0" class="hcp4">Click Disable.</p>
+<p class="Menu-Descriptions-3"><span class="hcp6">Note:</span> 
+ Disabling the object snaps suspends their use temporarily. When the <span class="hcp6">Disable</span> check box is cleared, all 
+ previously set object snaps turn back on.</p>
+<p class="Option-Head-2">To clear checkboxes</p>
+<p class="List-Step-2"><img src="../number_onestep.gif" alt="" border="0" class="hcp4"><a href="javascript:void(0);" target="_top" id="a69" style="position: relative;" onmouseover="if (parseInt(navigator.appVersion) >= 4 &amp;&amp; typeof(BSPSPopupOnMouseOver) == 'function') BSPSPopupOnMouseOver(event);" class="BSSCPopup" onclick="BSSCPopup('../Popup_Actions/Mouse_buttons.htm');return false;">Right-click</a> 
+ to toggle the checked/cleared state of all but the selected checkbox.</p>
+<p class="Procedure-Head-2"><a name="AltKey"></a>To clear all persistent 
+ object snaps</p>
+<p class="List-Step-2"><img src="../number-1.png" alt="" border="0" class="hcp4"><a href="javascript:void(0);" target="_top" id="a8" style="position: relative;" onmouseover="if (parseInt(navigator.appVersion) >= 4 &amp;&amp; typeof(BSPSPopupOnMouseOver) == 'function') BSPSPopupOnMouseOver(event);" class="BSSCPopup" onclick="BSSCPopup('../Popup_Actions/Mouse_buttons.htm');return false;">Right-click</a> 
+ <span class="hcp6">Disable</span>.</p>
+<p class="List-Step-2"><img src="../number-2.png" alt="" border="0" class="hcp4">Press the <a href="javascript:void(0);" target="_top" id="A16" style="position: relative;" onmouseover="if (parseInt(navigator.appVersion) >= 4 &amp;&amp; typeof(BSPSPopupOnMouseOver) == 'function') BSPSPopupOnMouseOver(event);" class="BSSCPopup" onclick="BSSCPopup('../Popup_Actions/Alt_Key.htm');return false;">Alt 
+ key</a> to temporarily suspend object snaps.</p>
+<p class="List-Step-2"><img src="../number_onestep.gif" alt="" border="0" class="hcp4">If object snaps are disabled, 
+ press the <a href="javascript:void(0);" target="_top" id="a73" style="position: relative;" onmouseover="if (parseInt(navigator.appVersion) >= 4 &amp;&amp; typeof(BSPSPopupOnMouseOver) == 'function') BSPSPopupOnMouseOver(event);" class="BSSCPopup" onclick="BSSCPopup('../Popup_Actions/Alt_Key.htm');return false;">Alt key</a> to toggle 
+ them on temporarily.</p>
+<p class="InfoHead-3">One-shot object snaps<span style="text-align: right;"><a 
+	 name="One-shot_object_snaps"></a></span></p>
+<p>One-shot object snaps only work when Rhino is requesting a point, are 
+ turned on for one <a href="javascript:void(0);" target="_top" id="a13" style="position: relative;" onmouseover="if (parseInt(navigator.appVersion) >= 4 &amp;&amp; typeof(BSPSPopupOnMouseOver) == 'function') BSPSPopupOnMouseOver(event);" class="BSSCPopup" onclick="BSSCPopup('../Popup_Actions/Pick_location.htm');return false;">pick</a> 
+ only, and override all persistent object snaps for that pick. </p>
+<p class="Procedure-Head-2">To set a one-shot object snap</p>
+<p class="List-Step-2"><img src="../number_onestep.gif" alt="" border="0" class="hcp4">Press the <a href="../Popup_Actions/Shift_key.htm" target="_top" id="a62" class="hcp2">Shift 
+ key</a> and click an object snap checkbox.</p>
+<p class="Option-Description-3">For example, if <a href="Object_Snaps.htm#Osnap_End" target="_top" id="A41" class="hcp2">End</a>, 
+ <a href="Object_Snaps.htm#Osnap_Near" target="_top" id="A42" class="hcp2">Near</a>, 
+ and <a href="Object_Snaps.htm#Osnap_Point" target="_top" id="A43" class="hcp2">Point</a> 
+ persistent object snaps are set in the Osnap control, and you set the 
+ <a href="Object_Snaps.htm#Osnap_MidPoint" target="_top" id="A44" class="hcp2">Mid</a> 
+ object snap for one pick, <a href="Object_Snaps.htm#Osnap_End" target="_top" id="A45" class="hcp2">End</a>, <a href="Object_Snaps.htm#Osnap_Near" target="_top" id="A46" class="hcp2">Near</a>, 
+ and <a href="Object_Snaps.htm#Osnap_Point" target="_top" id="A47" class="hcp2">Point</a> 
+ will not work for that pick. After the pick, the persistent object snaps 
+ will reactivate.</p>
+<p class="Procedure-Head"><a name="Object_snaps_when_dragging"></a>Object 
+ snaps when dragging</p>
+<p>When object snaps are on, click and hold near object snap locations 
+ to use them for the start or end locations of the drag.</p>
+<p>To suspend object snaps for the drag, press and hold the <a href="javascript:void(0);" target="_top" id="A197" style="position: relative;" onmouseover="if (parseInt(navigator.appVersion) >= 4 &amp;&amp; typeof(BSPSPopupOnMouseOver) == 'function') BSPSPopupOnMouseOver(event);" class="BSSCPopup" onclick="BSSCPopup('../Popup_Actions/Alt_Key.htm');return false;">Alt key</a>.</p>
+<p><script type="text/javascript" language="javascript">//<![CDATA[
+RhEmbedFlash("DragWithOsnaps.swf",200,200);
+//]]></script></p>
+<p style="font-style: italic;">Drag line from midpoint to circle center.</p>
+<p class="Procedure-Head"><a name="Project_object_snaps"></a>Project object 
+ snaps</p>
+<p>The <span class="hcp6">Project</span> button on the <span class="hcp6">Osnap</span> control projects any object 
+ snap to the current construction plane. For example, in the illustration, 
+ the curve projects to the construction plane from snapped locations on 
+ an object.</p>
+<p>See also: <a href="Object_Snaps.htm#ProjectOsnap" target="_top" id="a79" class="hcp2"><b>ProjectOsnap</b></a></p>
+<p><script type="text/javascript" language="javascript">//<![CDATA[
+RhEmbedFlash("ProjectOsnaps.swf",200,200);
+//]]></script></p>
+<table class="CommandSubStyle" cellspacing="0" width="100%">
+	<col style="width: 95%;">
+	<col style="width: 5%;">
+	<tr>
+		<td>Simple object snaps</td>
+		<td><p class="hcp1">&#160;</p></td>
+	</tr>
+</table>
+<p class="Option-Description-1">Simple object snaps snap to one location 
+ on an object.</p>
+<p class="Procedure-Head">Steps</p>
+<p class="List-Step"><img src="../number_onestep.gif" alt="" border="0" class="hcp4">Move the cursor near the target 
+ object.</p>
+<p class="Option-Description-2">When the <a href="javascript:void(0);" target="_top" id="a2040" style="position: relative;" onmouseover="if (parseInt(navigator.appVersion) >= 4 &amp;&amp; typeof(BSPSPopupOnMouseOver) == 'function') BSPSPopupOnMouseOver(event);" class="BSSCPopup" onclick="BSSCPopup('../Popup_MoreInformation/Cursor_tracking_line.htm');return false;">marker</a> 
+ jumps to the snap location, click the <a href="javascript:void(0);" target="_top" id="a9" style="position: relative;" onmouseover="if (parseInt(navigator.appVersion) >= 4 &amp;&amp; typeof(BSPSPopupOnMouseOver) == 'function') BSPSPopupOnMouseOver(event);" class="BSSCPopup" onclick="BSSCPopup('../Popup_Actions/Mouse_buttons.htm');return false;">left 
+ mouse button</a>.</p>
+<p class="Dialog-Box-Title"><img src="../image/Command_Icons/Center.png" alt="" border="0" class="hcp4">Center<a name="Osnap_Center642b3b9347ca42c9b00b820c00c373fa=10"></a><a 
+	 name="Osnap_Center"></a></p>
+<p class="Option-Description">Snap to the center of a circle, arc, closed 
+ polyline, centers of single surfaces with a polyline outer boundary and 
+ no holes, and annotation text bounding box.</p>
+<p class="Option-Description"><script type="text/javascript" language="javascript">//<![CDATA[
+RhEmbedFlash("Osnap_Center.swf",200,200);
+//]]></script></p>
+<p class="Dialog-Box-Title"><img src="../image/Command_Icons/OSnap%20End.png" alt="" border="0" class="hcp4">End<a name="Osnap_End642b3b9347ca42c9b00b820c00c373fa=11"></a><a 
+	 name="Osnap_End"></a></p>
+<p class="Option-Description">Snap to the end of a curve, text corners, 
+ interior vertices of <a href="../Commands/Polyline.htm" target="_top" id="A51" class="hcp2">polylines</a> 
+ and joined curves, the <a href="../Commands/CrvSeam.htm" target="_top" id="A101" class="hcp2">seam</a> 
+ point on closed curves, and the &quot;corners&quot; of surfaces, and polysurfaces.</p>
+<p class="Option-Description"><script type="text/javascript" language="javascript">//<![CDATA[
+RhEmbedFlash("Osnap_End.swf",200,199);
+//]]></script></p>
+<p class="Dialog-Box-Title"><img src="../image/Command_Icons/Intersection.png" alt="" border="0" class="hcp4">Intersection<a name="Osnap_Intersection642b3b9347ca42c9b00b820c00c373fa=13"></a><a 
+	 name="Osnap_Intersection"></a></p>
+<p class="Option-Description">Snap to the intersections of curves, edges, 
+ and <a href="../Commands/Properties.htm#Isoparametric_curve" target="_top" id="a67" class="hcp2">isoparametric curves</a> on a surface.</p>
+<p class="Option-Description"><script type="text/javascript" language="javascript">//<![CDATA[
+RhEmbedFlash("Osnap_Int.swf",200,199);
+//]]></script></p>
+<p class="Dialog-Box-Title"><img src="../image/Command_Icons/OSnap%20Knot.png" alt="" border="0" class="hcp4">Knot<a name="Osnap_Knot642b3b9347ca42c9b00b820c00c373fa=14"></a><a 
+	 name="Osnap_Knot"></a></p>
+<p class="Option-Description">Snap to a <a href="javascript:void(0);" target="_top" id="a98" style="position: relative;" onmouseover="if (parseInt(navigator.appVersion) >= 4 &amp;&amp; typeof(BSPSPopupOnMouseOver) == 'function') BSPSPopupOnMouseOver(event);" class="BSSCPopup" onclick="BSSCPopup('../Popup_MoreInformation/Knot.htm');return false;">knot</a> 
+ on a curve or surface.</p>
+<p class="Option-Description"><script type="text/javascript" language="javascript">//<![CDATA[
+RhEmbedFlash("Osnap_Knot.swf",200,199);
+//]]></script></p>
+<p class="Dialog-Box-Title"><img src="../image/Command_Icons/Osnap%20Midpoint.png" alt="" border="0" class="hcp4">Midpoint<a name="Osnap_MidPoint642b3b9347ca42c9b00b820c00c373fa=15"></a><a 
+	 name="Osnap_MidPoint"></a></p>
+<p class="Option-Description">Snap to the midpoint of a curve.</p>
+<p class="Option-Description"><script type="text/javascript" language="javascript">//<![CDATA[
+RhEmbedFlash("Osnap_Mid.swf",200,199);
+//]]></script></p>
+<p class="Dialog-Box-Title"><img src="../image/Command_Icons/OSnap%20Near.png" alt="" border="0" class="hcp4">Near<a name="Osnap_Near642b3b9347ca42c9b00b820c00c373fa=16"></a><a 
+	 name="Osnap_Near"></a></p>
+<p class="Option-Description">Snap onto a curve at the cursor location.</p>
+<p class="Option-Description"><script type="text/javascript" language="javascript">//<![CDATA[
+RhEmbedFlash("Osnap_Near.swf",200,200);
+//]]></script></p>
+<p class="Dialog-Box-Title"><img src="../image/Command_Icons/OSnap%20Clear%20persistent%20object%20snaps.png" alt="" border="0" class="hcp4">NoSnap<a name="Osnap_NoSnap642b3b9347ca42c9b00b820c00c373fa=17"></a><a 
+	 name="Osnap_NoSnap"></a></p>
+<p class="Option-Description">If a command is active, NoSnap turns off 
+ persistent object snaps for one pick.</p>
+<p class="Dialog-Box-Title"><img src="../image/Command_Icons/Perpendicular%20to.png" alt="" border="0" class="hcp4">Perpendicular<a name="Osnap_Perp642b3b9347ca42c9b00b820c00c373fa=23"></a><a 
+	 name="Osnap_Perp"></a></p>
+<p class="Option-Description">Snap perpendicular to a curve.</p>
+<p class="Option-Description"><script type="text/javascript" language="javascript">//<![CDATA[
+RhEmbedFlash("Osnap_Perp.swf",200,200);
+//]]></script></p>
+<p class="Option-Description"><span class="hcp6">Note:</span> 
+ The <span class="hcp6">Perpendicular</span> object snap 
+ is not effective for the first point for a command.</p>
+<p class="Dialog-Box-Title"><img src="../image/Command_Icons/Osnap%20point.png" alt="" border="0" class="hcp4">Point<a name="Osnap_Point642b3b9347ca42c9b00b820c00c373fa=29"></a><a 
+	 name="Osnap_Point"></a></p>
+<p class="Option-Description">Snap to a point object, <a href="../Commands/PointsOn.htm" target="_top" id="a22" class="hcp2">control 
+ point</a>, <a href="../Commands/PointsOn.htm#EditPtOn" target="_top" id="A99" class="hcp2">edit 
+ point</a>, <a href="../Commands/Block.htm" target="_top" id="A1" class="hcp2">block</a>, 
+ <a href="../Commands/Text.htm" target="_top" id="A25" class="hcp2">text</a> 
+ insertion point.</p>
+<p class="Option-Description">Also snaps to centers and corners of rectangular 
+ lights and block insertion points even if control points are not displayed.</p>
+<p class="Option-Description"><script type="text/javascript" language="javascript">//<![CDATA[
+RhEmbedFlash("Osnap_Point.swf",200,196);
+//]]></script></p>
+<p class="Dialog-Box-Title"><img src="../image/Command_Icons/Quadrant.png" alt="" border="0" class="hcp4">Quadrant<a name="Osnap_Quad642b3b9347ca42c9b00b820c00c373fa=30"></a><a 
+	 name="Osnap_Quad"></a></p>
+<p class="Option-Description">Snap to the point on a curve that is at the 
+ maximum x or y point relative to the current construction plane.</p>
+<p class="Option-Description"><script type="text/javascript" language="javascript">//<![CDATA[
+RhEmbedFlash("Osnap_Quad.swf",200,200);
+//]]></script></p>
+<p class="Option-Head-2">Notes</p>
+<p class="List-Step-2"><img src="../round_bullet.gif" alt="" border="0" class="hcp4">The quadrant points of <a href="../Commands/Circle.htm" target="_top" id="A53" class="hcp2">circles</a> and <a href="../Commands/Arc.htm" target="_top" id="A55" class="hcp2">arcs</a> 
+ are at the extremes in each construction plane axis direction.</p>
+<p class="List-Step-2"><img src="../round_bullet.gif" alt="" border="0" class="hcp4"><a href="../Commands/Ellipse.htm" target="_top" id="A56" class="hcp2">Ellipses</a> 
+ have quadrant points at the ends of the ellipse axes if the ellipse is 
+ oblique in addition to those at the construction plane extremes.</p>
+<p class="Dialog-Box-Title"><img src="../image/Command_Icons/Tangent%20to.png" alt="" border="0" class="hcp4">Tangent<a name="Osnap_Tan642b3b9347ca42c9b00b820c00c373fa=31"></a><a 
+	 name="Osnap_Tan"></a></p>
+<p class="Option-Description">Snap tangent to a curve.</p>
+<p class="Option-Description"><script type="text/javascript" language="javascript">//<![CDATA[
+RhEmbedFlash("Osnap_Tan.swf",200,200);
+//]]></script></p>
+<p class="Option-Description"><span class="hcp6">Note:</span> 
+ The <span class="hcp6">Tan</span> object snap is not effective 
+ for the first point for a command.</p>
+<p class="Dialog-Box-Title"><img src="../image/Command_Icons/OSnap%20Vertex.png" alt="" border="0" class="hcp4">Vertex<a name="Osnap_Vertex642b3b9347ca42c9b00b820c00c373fa=33"></a><a 
+	 name="Osnap_Vertex"></a></p>
+<p class="Option-Description">Snap to a mesh vertex.</p>
+<p class="Option-Head">Notes</p>
+<p class="List-Step"><img src="../round_bullet.gif" alt="" border="0" class="hcp4">Use the <span class="hcp6"><a href="../Commands/CullControlPolygon.htm" target="_top" id="a6" class="hcp2">CullControlPolygon</a></span> 
+ to disable snapping to vertices on the back side of mesh objects.</p>
+<p class="List-Step"><img src="../round_bullet.gif" alt="" border="0" class="hcp4">Mesh control points do <span class="hcp6">not</span> have to be turned on when using 
+ the Vertex snap.</p>
+<div>
+<p class="Option-Title">Mesh vertex</p>
+<p class="Option-Description">The location where the edges of the mesh 
+ faces meet. The mesh vertex (plural <span style="font-style: italic;">vertices</span>) 
+ contains x-, y-, and z-coordinates and may contain a vector normal, a 
+ color value, and texture coordinates.</p>
+<p class="Option-Description"><img src="../image/Topic_Illustrations/MeshVertices.png" alt="" border="0" class="hcp4"></p>
+</div>
+<p class="CommandSub"><a name="Object_snaps_using_references"></a>Object 
+ snaps using references</p>
+<p><span class="hcp6">Note</span>: When picking points during 
+ these steps, use simple snaps (<b>End</b>, <b>Near</b>, <b>Point</b>, 
+ <b>Midpoint</b>, <b>Center</b>, <b>Intersection</b>, and <b>Quadrant</b>) 
+ for greater precision.</p>
+<p class="Procedure-Head">To access reference object snaps from the Osnap 
+ control</p>
+<p class="List-Step"><img src="../number_onestep.gif" alt="" border="0" class="hcp4">Press the <a href="javascript:void(0);" target="_top" id="A18" style="position: relative;" onmouseover="if (parseInt(navigator.appVersion) >= 4 &amp;&amp; typeof(BSPSPopupOnMouseOver) == 'function') BSPSPopupOnMouseOver(event);" class="BSSCPopup" onclick="BSSCPopup('../Popup_Actions/Ctrl_Key.htm');return false;">Ctrl 
+ key</a> and hover over the <span class="hcp6">Osnap</span> 
+ control.</p>
+<p class="Option-Description-2">The alternate reference object snaps appear.</p>
+<p class="Dialog-Box-Title"><img src="../image/Command_Icons/Osnap%20Along%20line.png" alt="" border="0" class="hcp4">AlongLine<a name="Osnap_AlongLine642b3b9347ca42c9b00b820c00c373fa=7"></a><a 
+	 name="Osnap_AlongLine"></a></p>
+<p class="Option-Description">Track along a line.</p>
+<p class="Option-Head-2">Example</p>
+<p class="Option-Description-2">Start a circle located on the line between 
+ the center of the circle and the end of a line.</p>
+<p class="Option-Description-2"><script type="text/javascript" language="javascript">//<![CDATA[
+RhEmbedFlash("Osnap_Along.swf",200,200);
+//]]></script></p>
+<p class="Procedure-Head-2">Steps</p>
+<p class="List-Step-2"><img src="../number-1.png" alt="" border="0" class="hcp4"><a href="javascript:void(0);" target="_top" id="a89" style="position: relative;" onmouseover="if (parseInt(navigator.appVersion) >= 4 &amp;&amp; typeof(BSPSPopupOnMouseOver) == 'function') BSPSPopupOnMouseOver(event);" class="BSSCPopup" onclick="BSSCPopup('../Popup_Actions/Pick_location.htm');return false;">Pick</a> 
+ the start of the tracking line (the center of the circle).</p>
+<p class="List-Step-2"><img src="../number-2.png" alt="" border="0" class="hcp4">Pick the end of the tracking 
+ line (the end of the line).</p>
+<p class="List-Step-2"><img src="../number-3.png" alt="" border="0" class="hcp4">The <a href="javascript:void(0);" target="_top" id="a128" style="position: relative;" onmouseover="if (parseInt(navigator.appVersion) >= 4 &amp;&amp; typeof(BSPSPopupOnMouseOver) == 'function') BSPSPopupOnMouseOver(event);" class="BSSCPopup" onclick="BSSCPopup('../Popup_MoreInformation/Cursor_tracking_line.htm');return false;">marker</a> 
+ moves only along the tracking line.</p>
+<p class="List-Step-2"><img src="../number-4.png" alt="" border="0" class="hcp4">Click the <a href="javascript:void(0);" target="_top" id="a10" style="position: relative;" onmouseover="if (parseInt(navigator.appVersion) >= 4 &amp;&amp; typeof(BSPSPopupOnMouseOver) == 'function') BSPSPopupOnMouseOver(event);" class="BSSCPopup" onclick="BSSCPopup('../Popup_Actions/Mouse_buttons.htm');return false;">left 
+ mouse button</a> to specify the location.</p>
+<p class="Dialog-Box-Title"><img src="../image/Command_Icons/OSnap%20Along%20parallel.png" alt="" border="0" class="hcp4">AlongParallel<a name="Osnap_AlongParallel642b3b9347ca42c9b00b820c00c373fa=8"></a><a 
+	 name="Osnap_AlongParallel"></a></p>
+<p class="Option-Description">Track along a line parallel to a reference 
+ line between two points.</p>
+<p class="Option-Head-2">Example</p>
+<p class="Option-Description-2">Start a line along a line parallel to the 
+ rectangle that passes through the circle's Center.</p>
+<p class="Option-Description-2"><script type="text/javascript" language="javascript">//<![CDATA[
+RhEmbedFlash("Osnap_AlongParallel.swf",200,200);
+//]]></script></p>
+<p class="Procedure-Head-2">Steps</p>
+<p class="List-Step-2"><img src="../number-1.png" alt="" border="0" class="hcp4"><a href="javascript:void(0);" target="_top" id="a87" style="position: relative;" onmouseover="if (parseInt(navigator.appVersion) >= 4 &amp;&amp; typeof(BSPSPopupOnMouseOver) == 'function') BSPSPopupOnMouseOver(event);" class="BSSCPopup" onclick="BSSCPopup('../Popup_Actions/Pick_location.htm');return false;">Pick</a> 
+ the start of the base line (the corner of the box).</p>
+<p class="List-Step-2"><img src="../number-2.png" alt="" border="0" class="hcp4">Pick the end of the base line 
+ (the other corner of the box).</p>
+<p class="List-Step-2"><img src="../number-3.png" alt="" border="0" class="hcp4">Pick the start point for parallel 
+ tracking (the Center of the circle).</p>
+<p class="Option-Description-3">The <a href="javascript:void(0);" target="_top" id="a138" style="position: relative;" onmouseover="if (parseInt(navigator.appVersion) >= 4 &amp;&amp; typeof(BSPSPopupOnMouseOver) == 'function') BSPSPopupOnMouseOver(event);" class="BSSCPopup" onclick="BSSCPopup('../Popup_MoreInformation/Cursor_tracking_line.htm');return false;">marker</a> 
+ moves only along the tracking line.</p>
+<p class="List-Step-2"><img src="../number-4.png" alt="" border="0" class="hcp4">Click the <a href="javascript:void(0);" target="_top" id="a12" style="position: relative;" onmouseover="if (parseInt(navigator.appVersion) >= 4 &amp;&amp; typeof(BSPSPopupOnMouseOver) == 'function') BSPSPopupOnMouseOver(event);" class="BSSCPopup" onclick="BSSCPopup('../Popup_Actions/Mouse_buttons.htm');return false;">left 
+ mouse button</a> to specify the location for the start of the line.</p>
+<p class="Dialog-Box-Title"><img src="../image/Command_Icons/Osnap%20Between.png" alt="" border="0" class="hcp4">Between<a name="Osnap_Between642b3b9347ca42c9b00b820c00c373fa=9"></a><a 
+	 name="Osnap_Between"></a></p>
+<p class="Option-Description">Snap midway between two specified locations.</p>
+<p class="Option-Head-2">Example</p>
+<p class="Option-Description-2">Center a circle between two rectangles</p>
+<p class="Option-Description-2"><script type="text/javascript" language="javascript">//<![CDATA[
+RhEmbedFlash("Osnap_Between.swf",200,200);
+//]]></script></p>
+<p class="Procedure-Head-2">Steps</p>
+<p class="List-Step-2"><img src="../number-1.png" alt="" border="0" class="hcp4"><a href="javascript:void(0);" target="_top" id="a88" style="position: relative;" onmouseover="if (parseInt(navigator.appVersion) >= 4 &amp;&amp; typeof(BSPSPopupOnMouseOver) == 'function') BSPSPopupOnMouseOver(event);" class="BSSCPopup" onclick="BSSCPopup('../Popup_Actions/Pick_location.htm');return false;">Pick</a> 
+ the first reference point.</p>
+<p class="List-Step-2"><img src="../number-2.png" alt="" border="0" class="hcp4">Pick the second reference point.</p>
+<p class="Dialog-Box-Title"><img src="../image/Command_Icons/OSnap%20From.png" alt="" border="0" class="hcp4">From<a name="Osnap_From642b3b9347ca42c9b00b820c00c373fa=12"></a><a 
+	 name="Osnap_From"></a></p>
+<p class="Option-Description">Snap from a specified base point.</p>
+<p class="Option-Head-2">Notes</p>
+<p class="List-Step-2"><img src="../round_bullet.gif" alt="" border="0" class="hcp4">The <span class="hcp6">From</span> 
+ object snap differs from the rest of the object snap because it is used 
+ to set the base point for <a href="Cursor_constraints.htm" target="_top" id="a153" class="hcp2">ortho</a>, 
+ <a href="Cursor_constraints.htm#Distance_constraint" target="_top" id="a154" class="hcp2">distance 
+ constraint</a>, <a href="Cursor_constraints.htm#Angle" target="_top" id="a155" class="hcp2">angle 
+ constraint</a>, and <a href="Unit_systems.htm#Relative_construction_plane_and_world_coordinates" target="_top" id="a156" class="hcp2">relative 
+ coordinate entry</a>.</p>
+<p class="List-Step-2"><img src="../round_bullet.gif" alt="" border="0" class="hcp4"><a href="Cursor_constraints.htm" target="_top" id="a157" class="hcp2">Ortho</a> 
+ constrains the <a href="javascript:void(0);" target="_top" id="a158" style="position: relative;" onmouseover="if (parseInt(navigator.appVersion) >= 4 &amp;&amp; typeof(BSPSPopupOnMouseOver) == 'function') BSPSPopupOnMouseOver(event);" class="BSSCPopup" onclick="BSSCPopup('../Popup_MoreInformation/Cursor_tracking_line.htm');return false;">marker</a> to 
+ lines radiating from the last pick point. Similarly, distance constraint 
+ constrains the <a href="javascript:void(0);" target="_top" id="a159" style="position: relative;" onmouseover="if (parseInt(navigator.appVersion) >= 4 &amp;&amp; typeof(BSPSPopupOnMouseOver) == 'function') BSPSPopupOnMouseOver(event);" class="BSSCPopup" onclick="BSSCPopup('../Popup_MoreInformation/Cursor_tracking_line.htm');return false;">marker</a> to 
+ a circle of a specified radius from the last pick point. You can set this 
+ point, without picking it, with the <span class="hcp6">From</span> 
+ object snap.</p>
+<p class="Option-Head-2">Example</p>
+<p class="Option-Description-2">Center a circle four units from the endpoint 
+ of a line</p>
+<p class="Option-Description-2"><script type="text/javascript" language="javascript">//<![CDATA[
+RhEmbedFlash("Osnap_From.swf",200,199);
+//]]></script></p>
+<p class="Procedure-Head-2">Steps</p>
+<p class="List-Step-2"><img src="../number-1.png" alt="" border="0" class="hcp4">Snap the <span class="hcp6">base 
+ point</span> to the end of the line.</p>
+<p class="List-Step-2"><img src="../number-2.png" alt="" border="0" class="hcp4">Type <span class="hcp6">4</span> 
+ and press <a href="javascript:void(0);" target="_top" id="a4" style="position: relative;" onmouseover="if (parseInt(navigator.appVersion) >= 4 &amp;&amp; typeof(BSPSPopupOnMouseOver) == 'function') BSPSPopupOnMouseOver(event);" class="BSSCPopup" onclick="BSSCPopup('../Popup_Actions/Enter_key.htm');return false;">Enter</a>.</p>
+<p class="Option-Description-3">The <a href="javascript:void(0);" target="_top" id="a161" style="position: relative;" onmouseover="if (parseInt(navigator.appVersion) >= 4 &amp;&amp; typeof(BSPSPopupOnMouseOver) == 'function') BSPSPopupOnMouseOver(event);" class="BSSCPopup" onclick="BSSCPopup('../Popup_MoreInformation/Cursor_tracking_line.htm');return false;">marker</a> 
+ is constrained to four units from the endpoint of the line.</p>
+<p class="List-Step-2"><img src="../number-3.png" alt="" border="0" class="hcp4">Click to place the circle's Center 
+ point and pick the radius.</p>
+<p class="Dialog-Box-Title"><img src="../image/Command_Icons/Perpendicular%20from.png" alt="" border="0" class="hcp4">PerpendicularFrom<a name="Osnap_PerpendicularFrom642b3b9347ca42c9b00b820c00c373fa=24"></a><a 
+	 name="Osnap_PerpendicularFrom"></a></p>
+<p class="Option-Description">Track along a line perpendicular to a curve.</p>
+<p class="Option-Head-2">Example</p>
+<p class="Option-Description-2">Draw a line perpendicular from a line at 
+ the intersection with the circle</p>
+<p class="Option-Description-2"><script type="text/javascript" language="javascript">//<![CDATA[
+RhEmbedFlash("Osnap_PerpFrom.swf",200,200);
+//]]></script></p>
+<p class="Procedure-Head-2">Steps</p>
+<p class="List-Step-2"><img src="../number-1.png" alt="" border="0" class="hcp4"><a href="javascript:void(0);" target="_top" id="a86" style="position: relative;" onmouseover="if (parseInt(navigator.appVersion) >= 4 &amp;&amp; typeof(BSPSPopupOnMouseOver) == 'function') BSPSPopupOnMouseOver(event);" class="BSSCPopup" onclick="BSSCPopup('../Popup_Actions/Select_objects.htm');return false;">Select</a> 
+ the curve.</p>
+<p class="Option-Description-3">The cursor moves only along the curve. 
+ Crosshairs appear to indicate the perpendicular and tangent lines that 
+ extend from any point on the curve.</p>
+<p class="List-Step-2"><img src="../number-2.png" alt="" border="0" class="hcp4"><a href="javascript:void(0);" target="_top" id="a94" style="position: relative;" onmouseover="if (parseInt(navigator.appVersion) >= 4 &amp;&amp; typeof(BSPSPopupOnMouseOver) == 'function') BSPSPopupOnMouseOver(event);" class="BSSCPopup" onclick="BSSCPopup('../Popup_Actions/Pick_location.htm');return false;">Pick</a> 
+ the point on the curve to extend the perpendicular line from.</p>
+<p class="Option-Description-3">The <a href="javascript:void(0);" target="_top" id="a192" style="position: relative;" onmouseover="if (parseInt(navigator.appVersion) >= 4 &amp;&amp; typeof(BSPSPopupOnMouseOver) == 'function') BSPSPopupOnMouseOver(event);" class="BSSCPopup" onclick="BSSCPopup('../Popup_MoreInformation/Cursor_tracking_line.htm');return false;">marker</a> 
+ tracks along the perpendicular line.</p>
+<p class="List-Step-2"><img src="../number-3.png" alt="" border="0" class="hcp4">Click the <a href="javascript:void(0);" target="_top" id="a14" style="position: relative;" onmouseover="if (parseInt(navigator.appVersion) >= 4 &amp;&amp; typeof(BSPSPopupOnMouseOver) == 'function') BSPSPopupOnMouseOver(event);" class="BSSCPopup" onclick="BSSCPopup('../Popup_Actions/Mouse_buttons.htm');return false;">left 
+ mouse button</a> to start the line.</p>
+<p class="Dialog-Box-Title"><img src="../image/Command_Icons/Tangent%20from.png" alt="" border="0" class="hcp4">TangentFrom<a name="Osnap_TangentFrom642b3b9347ca42c9b00b820c00c373fa=32"></a><a 
+	 name="Osnap_TangentFrom"></a></p>
+<p class="Option-Description">Track along a line tangent to a curve.</p>
+<p class="Option-Head-2">Example</p>
+<p class="Option-Description-2">Draw a line tangent from the circle at 
+ the intersection with the line.</p>
+<p class="Option-Description-2"><script type="text/javascript" language="javascript">//<![CDATA[
+RhEmbedFlash("Osnap_TanFrom.swf",200,200);
+//]]></script></p>
+<p class="Procedure-Head-2">Steps</p>
+<p class="List-Step-2"><img src="../number-1.png" alt="" border="0" class="hcp4"><a href="javascript:void(0);" target="_top" id="a92" style="position: relative;" onmouseover="if (parseInt(navigator.appVersion) >= 4 &amp;&amp; typeof(BSPSPopupOnMouseOver) == 'function') BSPSPopupOnMouseOver(event);" class="BSSCPopup" onclick="BSSCPopup('../Popup_Actions/Select_objects.htm');return false;">Select</a> 
+ the circle.</p>
+<p class="Option-Description-3">The <a href="javascript:void(0);" target="_top" id="a231" style="position: relative;" onmouseover="if (parseInt(navigator.appVersion) >= 4 &amp;&amp; typeof(BSPSPopupOnMouseOver) == 'function') BSPSPopupOnMouseOver(event);" class="BSSCPopup" onclick="BSSCPopup('../Popup_MoreInformation/Cursor_tracking_line.htm');return false;">marker</a> 
+ moves only along the circle. Crosshairs indicate the perpendicular and 
+ tangent lines that extend from any point on the circle.</p>
+<p class="List-Step-2"><img src="../number-2.png" alt="" border="0" class="hcp4"><a href="javascript:void(0);" target="_top" id="a93" style="position: relative;" onmouseover="if (parseInt(navigator.appVersion) >= 4 &amp;&amp; typeof(BSPSPopupOnMouseOver) == 'function') BSPSPopupOnMouseOver(event);" class="BSSCPopup" onclick="BSSCPopup('../Popup_Actions/Pick_location.htm');return false;">Pick</a> 
+ the point on the circle to extend the tangent line from.</p>
+<p class="Option-Description-3">The <a href="javascript:void(0);" target="_top" id="a232" style="position: relative;" onmouseover="if (parseInt(navigator.appVersion) >= 4 &amp;&amp; typeof(BSPSPopupOnMouseOver) == 'function') BSPSPopupOnMouseOver(event);" class="BSSCPopup" onclick="BSSCPopup('../Popup_MoreInformation/Cursor_tracking_line.htm');return false;">marker</a> 
+ tracks along on the tangent line.</p>
+<p class="List-Step-2"><img src="../number-3.png" alt="" border="0" class="hcp4">Click the <a href="javascript:void(0);" target="_top" id="a109" style="position: relative;" onmouseover="if (parseInt(navigator.appVersion) >= 4 &amp;&amp; typeof(BSPSPopupOnMouseOver) == 'function') BSPSPopupOnMouseOver(event);" class="BSSCPopup" onclick="BSSCPopup('../Popup_Actions/Mouse_buttons.htm');return false;">left 
+ mouse button</a> to start the line.</p>
+<p class="CommandSub"><a name="On_Object"></a>Object snaps on an object</p>
+<script type="text/javascript" language="JavaScript1.2">$(document).ready((function() { $("#accordion2" ).accordion({collapsible:true, active: false, icons: { "header": "ui-icon-circle-plus", "headerSelected": "ui-icon-circle-minus" }}); }));</script>
+<div target="_top"  id="accordion2">
+	<h3><a href="#" target="_top" id="a2" class="hcp2">Where can I find 
+	 this command?</a></h3>
+	<table class="TableNormal" style="margin-left: 0px; left: 0px; top: 0px; 
+			 height: 130px; margin-right: 0pt; margin-top: 0pt;" cellspacing="0px" width="100%" bgcolor="#E6E6E6">
+		<col style="width: 33.33%;">
+		<col style="width: 33.33%;">
+		<col style="width: 33.33%;">
+		<tr>
+			<td class="hcp3"><p 
+				 class="InfoHead-5"><img src="../_nobutton.png" alt="" border="0" class="hcp4">Toolbars</p>
+			<p class="Menu-Descriptions"><a href="javascript:void(0);" target="_top" id="a24" style="position: relative;" onmouseover="if (parseInt(navigator.appVersion) >= 4 &amp;&amp; typeof(BSPSPopupOnMouseOver) == 'function') BSPSPopupOnMouseOver(event);" class="BSSCPopup" onclick="BSSCPopup('../ToolbarMap/Object_Snap_Toolbar.htm');return false;">Object 
+			 Snap</a></p></td>
+			<td class="hcp5"><p class="InfoHead-5"><img src="../image/icons/MenuIcon.png" alt="" border="0" class="hcp4">Menus</p>
+			<p class="Menu-Descriptions"><a href="javascript:void(0);" target="_top" id="a21" style="position: relative;" onmouseover="if (parseInt(navigator.appVersion) >= 4 &amp;&amp; typeof(BSPSPopupOnMouseOver) == 'function') BSPSPopupOnMouseOver(event);" class="BSSCPopup" onclick="BSSCPopup('../MenuMap/Tools_menu.htm');return false;">Tools</a></p>
+			<p class="Menu-Descriptions-2">Object Snap<img src="../menuarrow.gif" alt="" border="0"></p>
+			<p class="Menu-Descriptions-3">On&#160;Object</p></td>
+			<td class="hcp5"><p class="InfoHead-5"><img src="../ctrlplus.png" alt="" border="0" class="hcp4">Shortcut</p></td>
+		</tr>
+	</table>
+</div>
+<p class="Dialog-Box-Title"><img src="../image/Command_Icons/OSnap%20On%20curve.png" alt="" border="0" class="hcp4">OnCurve<a name="Osnap_OnCrv642b3b9347ca42c9b00b820c00c373fa=18"></a><a 
+	 name="Osnap_OnCrv"></a></p>
+<p class="Option-Description">Snap to and track along a selected curve 
+ for one pick.</p>
+<p class="Option-Head"><span class="hcp6">Notes</span></p>
+<p class="List-Step"><img src="../round_bullet.gif" alt="" border="0" class="hcp4">The <span class="hcp6">OnCrv</span> 
+ object snap is useful if the model is complex and <span class="hcp6">Near</span> 
+ object snap alone does not lock to the object you would like it to.</p>
+<p class="List-Step"><img src="../round_bullet.gif" alt="" border="0" class="hcp4">The curve parameter displays 
+ in the status bar when moving the mouse along the curve.</p>
+<p class="Option-Title-2">Example</p>
+<p class="Option-Description-2">Select the curve to move a control point 
+ along</p>
+<p class="Option-Description-2"><script type="text/javascript" language="javascript">//<![CDATA[
+RhEmbedFlash("Osnap_OnCrv.swf",200,200);
+//]]></script></p>
+<p class="Procedure-Head-2">Steps</p>
+<p class="List-Step-2"><img src="../number-1.png" alt="" border="0" class="hcp4"><a href="javascript:void(0);" target="_top" id="a20" style="position: relative;" onmouseover="if (parseInt(navigator.appVersion) >= 4 &amp;&amp; typeof(BSPSPopupOnMouseOver) == 'function') BSPSPopupOnMouseOver(event);" class="BSSCPopup" onclick="BSSCPopup('../Popup_Actions/Select_objects.htm');return false;">Select</a> 
+ the curve.</p>
+<p class="Option-Description-3">The <a href="javascript:void(0);" target="_top" id="a172" style="position: relative;" onmouseover="if (parseInt(navigator.appVersion) >= 4 &amp;&amp; typeof(BSPSPopupOnMouseOver) == 'function') BSPSPopupOnMouseOver(event);" class="BSSCPopup" onclick="BSSCPopup('../Popup_MoreInformation/Cursor_tracking_line.htm');return false;">marker</a> 
+ moves only along the selected curve.</p>
+<p class="List-Step-2"><img src="../number-2.png" alt="" border="0" class="hcp4">Click the <a href="javascript:void(0);" target="_top" id="a105" style="position: relative;" onmouseover="if (parseInt(navigator.appVersion) >= 4 &amp;&amp; typeof(BSPSPopupOnMouseOver) == 'function') BSPSPopupOnMouseOver(event);" class="BSSCPopup" onclick="BSSCPopup('../Popup_Actions/Mouse_buttons.htm');return false;">left 
+ mouse button</a> to place the point.</p>
+<p class="Dialog-Box-Title"><img src="../image/Command_Icons/OSnap%20On%20curve.png" alt="" border="0" class="hcp4"><img src="../_rightbuttononly.png" alt="" border="0" class="hcp4">PersistentOnCurve<a name="Osnap_PersistentOnCrv642b3b9347ca42c9b00b820c00c373fa=25"></a><a 
+	 name="Osnap_PersistentOnCrv"></a></p>
+<p class="Option-Description">Snap to and track along a selected curve 
+ until the command completes.</p>
+<p class="Dialog-Box-Title"><img src="../image/Command_Icons/OSnap%20On%20polysurface.png" alt="" border="0" class="hcp4">OnPolysurface<a name="Osnap_OnPolysrf642b3b9347ca42c9b00b820c00c373fa=20"></a><a 
+	 name="Osnap_OnPolysrf"></a></p>
+<p class="Option-Description">Snap to and track over a polysurface for 
+ one pick.</p>
+<p class="Option-Head-2">Example</p>
+<p class="Option-Description-2">Place a point object on a polysurface.</p>
+<p class="Option-Description-2"><script type="text/javascript" language="javascript">//<![CDATA[
+RhEmbedFlash("Osnap_OnPolysrf.swf",200,200);
+//]]></script></p>
+<p class="Procedure-Head-2">Steps</p>
+<p class="List-Step-2"><img src="../number-1.png" alt="" border="0" class="hcp4"><a href="javascript:void(0);" target="_top" id="a91" style="position: relative;" onmouseover="if (parseInt(navigator.appVersion) >= 4 &amp;&amp; typeof(BSPSPopupOnMouseOver) == 'function') BSPSPopupOnMouseOver(event);" class="BSSCPopup" onclick="BSSCPopup('../Popup_Actions/Select_objects.htm');return false;">Select</a> 
+ the polysurface.</p>
+<p class="Option-Description-3">The <a href="javascript:void(0);" target="_top" id="a28" style="position: relative;" onmouseover="if (parseInt(navigator.appVersion) >= 4 &amp;&amp; typeof(BSPSPopupOnMouseOver) == 'function') BSPSPopupOnMouseOver(event);" class="BSSCPopup" onclick="BSSCPopup('../Popup_MoreInformation/Cursor_tracking_line.htm');return false;">marker</a> 
+ moves only over the polysurface.</p>
+<p class="List-Step-2"><img src="../number-2.png" alt="" border="0" class="hcp4">Click the <a href="javascript:void(0);" target="_top" id="a107" style="position: relative;" onmouseover="if (parseInt(navigator.appVersion) >= 4 &amp;&amp; typeof(BSPSPopupOnMouseOver) == 'function') BSPSPopupOnMouseOver(event);" class="BSSCPopup" onclick="BSSCPopup('../Popup_Actions/Mouse_buttons.htm');return false;">left 
+ mouse button</a> to place the points.</p>
+<p class="Dialog-Box-Title"><img src="../image/Command_Icons/OSnap%20On%20polysurface.png" alt="" border="0" class="hcp4"><img src="../_rightbuttononly.png" alt="" border="0" class="hcp4">PersistentOnPolysurface<a name="Osnap_PersistentOnPolySrf642b3b9347ca42c9b00b820c00c373fa=27"></a><a 
+	 name="Osnap_PersistentOnPolySrf"></a></p>
+<p class="Option-Description">Snap to and track over a polysurface until 
+ the command completes.</p>
+<p class="Dialog-Box-Title">OnMesh<a name="Osnap_OnMesh642b3b9347ca42c9b00b820c00c373fa=19"></a><a name="Osnap_OnMesh"></a></p>
+<p class="Option-Description">Snap to and track along a selected mesh object 
+ for one pick.</p>
+<p class="Procedure-Head-2">Steps</p>
+<p class="List-Step-2"><img src="../number-1.png" alt="" border="0" class="hcp4"><a href="javascript:void(0);" target="_top" id="a115" style="position: relative;" onmouseover="if (parseInt(navigator.appVersion) >= 4 &amp;&amp; typeof(BSPSPopupOnMouseOver) == 'function') BSPSPopupOnMouseOver(event);" class="BSSCPopup" onclick="BSSCPopup('../Popup_Actions/Select_objects.htm');return false;">Select</a> 
+ the mesh.</p>
+<p class="Option-Description-3">The <a href="javascript:void(0);" target="_top" id="a116" style="position: relative;" onmouseover="if (parseInt(navigator.appVersion) >= 4 &amp;&amp; typeof(BSPSPopupOnMouseOver) == 'function') BSPSPopupOnMouseOver(event);" class="BSSCPopup" onclick="BSSCPopup('../Popup_MoreInformation/Cursor_tracking_line.htm');return false;">marker</a> 
+ moves only along the selected mesh.</p>
+<p class="List-Step-2"><img src="../number-2.png" alt="" border="0" class="hcp4">Click the <a href="javascript:void(0);" target="_top" id="a117" style="position: relative;" onmouseover="if (parseInt(navigator.appVersion) >= 4 &amp;&amp; typeof(BSPSPopupOnMouseOver) == 'function') BSPSPopupOnMouseOver(event);" class="BSSCPopup" onclick="BSSCPopup('../Popup_Actions/Mouse_buttons.htm');return false;">left 
+ mouse button</a> to place the point.</p>
+<p class="Dialog-Box-Title">PersistentOnMesh<a name="Osnap_PersistentOnMesh642b3b9347ca42c9b00b820c00c373fa=26"></a><a name="Osnap_PersistentOnMesh"></a></p>
+<p class="Option-Description">Snap to and track along a selected mesh until 
+ the command completes.</p>
+<p class="Dialog-Box-Title"><img src="../image/Command_Icons/OSnap%20On%20surface.png" alt="" border="0" class="hcp4">OnSurface<a name="Osnap_OnSrf642b3b9347ca42c9b00b820c00c373fa=21"></a><a 
+	 name="Osnap_OnSrf"></a></p>
+<p class="Option-Description">Snap to and track over a surface for one 
+ pick.</p>
+<p class="Option-Head-2">Example</p>
+<p class="Option-Description-2">Place a point object on a surface.</p>
+<p class="Option-Description-2"><script type="text/javascript" language="javascript">//<![CDATA[
+RhEmbedFlash("Osnap_OnSrf.swf",200,200);
+//]]></script></p>
+<p class="Procedure-Head-2">Steps</p>
+<p class="List-Step-2"><img src="../number-1.png" alt="" border="0" class="hcp4"><a href="javascript:void(0);" target="_top" id="a90" style="position: relative;" onmouseover="if (parseInt(navigator.appVersion) >= 4 &amp;&amp; typeof(BSPSPopupOnMouseOver) == 'function') BSPSPopupOnMouseOver(event);" class="BSSCPopup" onclick="BSSCPopup('../Popup_Actions/Select_objects.htm');return false;">Select</a> 
+ the surface.</p>
+<p class="Option-Description-3">The <a href="javascript:void(0);" target="_top" id="a181" style="position: relative;" onmouseover="if (parseInt(navigator.appVersion) >= 4 &amp;&amp; typeof(BSPSPopupOnMouseOver) == 'function') BSPSPopupOnMouseOver(event);" class="BSSCPopup" onclick="BSSCPopup('../Popup_MoreInformation/Cursor_tracking_line.htm');return false;">marker</a> 
+ moves only over the surface.</p>
+<p class="List-Step-2"><img src="../number-2.png" alt="" border="0" class="hcp4">Click the <a href="javascript:void(0);" target="_top" id="a106" style="position: relative;" onmouseover="if (parseInt(navigator.appVersion) >= 4 &amp;&amp; typeof(BSPSPopupOnMouseOver) == 'function') BSPSPopupOnMouseOver(event);" class="BSSCPopup" onclick="BSSCPopup('../Popup_Actions/Mouse_buttons.htm');return false;">left 
+ mouse button</a> to place the point.</p>
+<p class="Option-Description-3"><span class="hcp6">Note:</span> 
+ If you are tracking over a polysurface, the marker is restricted to the 
+ single selected face. The cursor changes shape to indicate that you cannot 
+ pick. To track over the whole polysurface, see the <span class="hcp6"><a href="#Osnap_OnPolysrf" target="_top" id="A26" class="hcp2">OnPolysrf</a></span> 
+ object snap.</p>
+<p class="Dialog-Box-Title"><img src="../image/Command_Icons/OSnap%20On%20surface.png" alt="" border="0" class="hcp4"><img src="../_rightbuttononly.png" alt="" border="0" class="hcp4">PersistentOnSurface<a name="Osnap_PersistentOnSrf642b3b9347ca42c9b00b820c00c373fa=28"></a><a 
+	 name="Osnap_PersistentOnSrf"></a></p>
+<p class="Option-Description">Snap to and track over a surface until the 
+ command completes.</p>
+<p class="Dialog-Box-Title">Percentage<a name="Osnap_Percentage642b3b9347ca42c9b00b820c00c373fa=22"></a><a name="Osnap_Percentage"></a></p>
+<p class="Option-Description">Snap to a curve a percentage from the end.</p>
+<p class="Option-Description">The curve is marked with temporary black 
+ points that are automatically snapped to.</p>
+<p class="Option-Description">If the percentage is less than 50, the curve 
+ is marked with multiple snap points. For example, when using 30, you get 
+ snap points at 30%, 60% and 90%.</p>
+<p class="CommandSub">Isoparametric curve snapping</p>
+<p>You can snap to surface <a href="../Commands/Properties.htm#Isoparametric_curve" target="_top" id="a15" class="hcp2">isoparametric 
+ curves</a> using the <a href="Object_Snaps.htm#Osnap_Intersection" target="_top" id="A48" class="hcp2">Int</a> object snap 
+ whenever the input is constrained to a surface, for example in <a href="../Commands/ExtractIsocurve.htm" target="_top" id="A37" class="hcp2">ExtractIsocurve</a>, <a href="../Commands/InsertKnot.htm" target="_top" id="A38" class="hcp2">InsertKnot</a>, <a href="../Commands/OrientOnSrf.htm" target="_top" id="a39" class="hcp2">OrientOnSrf</a>, 
+ and with <a href="Object_Snaps.htm#Osnap_OnSrf" target="_top" id="A49" class="hcp2">OnSrf</a>, 
+ and <a href="Object_Snaps.htm#Osnap_OnPolysrf" target="_top" id="A52" class="hcp2">OnPolysrf</a> 
+ one-shot object snaps.</p>
+<p>Isoparametric curve object snapping is &quot;weaker&quot; than normal 
+ object snaps. The normal object snaps are evaluated first, and only if 
+ they fail will Rhino try to snap to the isoparametric curve intersections.</p>
+<p class="InfoHead">Scripting one-shot object snaps</p>
+<p>One-shot object snaps are automatically transparent. In other words, 
+ when scripting these, you do not need to use the apostrophe character 
+ to make the object snap work while a command is running.</p>
+<table class="CommandSubStyle" cellspacing="0" width="100%">
+	<col style="width: 95%;">
+	<col style="width: 5%;">
+	<tr>
+		<td><a name="Osnap642b3b9347ca42c9b00b820c00c373fa=1"></a><a name="Osnap"></a>
+		Osnap</td>
+		<td><p class="hcp7">&#160;</p></td>
+	</tr>
+</table>
+<script type="text/javascript" language="JavaScript1.2">$(document).ready((function() { $("#accordion3" ).accordion({collapsible:true, active: false, icons: { "header": "ui-icon-circle-plus", "headerSelected": "ui-icon-circle-minus" }}); }));</script>
+<div target="_top"  id="accordion3">
+	<h3><a href="#" target="_top" id="a54" class="hcp2">Where can I find 
+	 this command?</a></h3>
+	<table class="TableNormal" style="margin-left: 0px; left: 0px; top: 0px; 
+			 height: 130px; margin-right: 0pt; margin-top: 0pt;" cellspacing="0px" width="100%" bgcolor="#E6E6E6">
+		<col style="width: 33.333%;">
+		<col style="width: 33.333%;">
+		<col style="width: 33.333%;">
+		<tr>
+			<td class="hcp3"><p 
+				 class="InfoHead-5"><img src="../_a_blank.png" alt="" border="0" class="hcp4">Toolbars</p>
+			<div>
+
+<p class="Menu-Descriptions" style="position: relative;"><a href="javascript:void(0);" id="a2083" style="position: relative; " onmouseover="if (parseInt(navigator.appVersion) >= 4 &amp;&amp; typeof(BSPSPopupOnMouseOver) == 'function') BSPSPopupOnMouseOver(event);" class="BSSCPopup" onclick="BSSCPopup('../Popup_MoreInformation/ToolbarWhatToDo.htm');return false;">Not&#160;on&#160;toolbars.</a></p>
+
+
+</div></td>
+			<td class="hcp5"><p class="InfoHead-5"><img src="../image/icons/MenuIcon.png" alt="" border="0" class="hcp4">Menus</p>
+			<p class="Menu-Descriptions"><a href="javascript:void(0);" target="_top" id="a68" style="position: relative;" onmouseover="if (parseInt(navigator.appVersion) >= 4 &amp;&amp; typeof(BSPSPopupOnMouseOver) == 'function') BSPSPopupOnMouseOver(event);" class="BSSCPopup" onclick="BSSCPopup('../MenuMap/Tools_menu.htm');return false;">Tools</a></p>
+			<p class="Menu-Descriptions-2">Object Snap<img src="../menuarrow.gif" alt="" border="0"></p>
+			<p class="Menu-Descriptions"><a href="Rhino_window.htm#AppWindow_StatusBar" target="_top" id="a70" class="hcp2">Status 
+			 bar</a></p>
+			<p class="Menu-Descriptions-2">Osnap</p></td>
+			<td class="hcp5"><p class="InfoHead-5"><img src="../ctrlplus.png" alt="" border="0" class="hcp4">Shortcut</p></td>
+		</tr>
+	</table>
+</div>
+<p class="Dialog-Box-Title">Osnap command</p>
+<p>Sets the status of object snaps from the command line.</p>
+<p class="Procedure-Head">Steps</p>
+<p class="List-Step"><img src="../number_onestep.gif" alt="" border="0" class="hcp4"><a href="javascript:void(0);" target="_top" id="a3" style="position: relative;" onmouseover="if (parseInt(navigator.appVersion) >= 4 &amp;&amp; typeof(BSPSPopupOnMouseOver) == 'function') BSPSPopupOnMouseOver(event);" class="BSSCPopup" onclick="BSSCPopup('../Popup_Actions/SpecifyCommandLineOption.htm');return false;">Specify 
+ a command line option.</a></p>
+<p class="Option-Head">Notes</p>
+<p class="List-Step"><img src="../round_bullet.gif" alt="" border="0">This 
+ command is useful for scripting, because it can set any object snap combination 
+ from command line.</p>
+<p class="List-Step"><img src="../round_bullet.gif" alt="" border="0">You 
+ can temporarily suspend the effect of the object snaps with the <span class="hcp6"><a href="#DisableOsnap" target="_top" id="a17" class="hcp2">DisableOsnap</a></span> 
+ command.</p>
+<table class="CommandSubStyle" cellspacing="0" width="100%">
+	<col style="width: 95%;">
+	<col style="width: 5%;">
+	<tr>
+		<td><a name="ShowOsnap642b3b9347ca42c9b00b820c00c373fa=3"></a><a name="ShowOsnap"></a>
+		ShowOsnap</td>
+		<td><p class="hcp1">&#160;</p></td>
+	</tr>
+</table>
+<script type="text/javascript" language="JavaScript1.2">$(document).ready((function() { $("#accordion4" ).accordion({collapsible:true, active: false, icons: { "header": "ui-icon-circle-plus", "headerSelected": "ui-icon-circle-minus" }}); }));</script>
+<div target="_top"  id="accordion4">
+	<h3><a href="#" target="_top" id="a57" class="hcp2">Where can I find 
+	 this command?</a></h3>
+	<table class="TableNormal" style="margin-left: 0px; left: 0px; top: 0px; 
+			 height: 130px; margin-right: 0pt; margin-top: 0pt;" cellspacing="0px" width="100%" bgcolor="#E6E6E6">
+		<col style="width: 33.333%;">
+		<col style="width: 33.333%;">
+		<col style="width: 33.333%;">
+		<tr>
+			<td class="hcp3"><p 
+				 class="InfoHead-5"><img src="../image/Command_Icons/Show%20Object%20Snap%20toolbar.png" alt="" border="0" class="hcp4">Toolbars</p>
+			<p class="Menu-Descriptions"><a href="javascript:void(0);" target="_top" id="a64" style="position: relative;" onmouseover="if (parseInt(navigator.appVersion) >= 4 &amp;&amp; typeof(BSPSPopupOnMouseOver) == 'function') BSPSPopupOnMouseOver(event);" class="BSSCPopup" onclick="BSSCPopup('../ToolbarMap/Object_Snap_Toolbar.htm');return false;">Object 
+			 Snap</a></p>
+			<p class="Menu-Descriptions"><a href="javascript:void(0);" target="_top" id="a65" style="position: relative;" onmouseover="if (parseInt(navigator.appVersion) >= 4 &amp;&amp; typeof(BSPSPopupOnMouseOver) == 'function') BSPSPopupOnMouseOver(event);" class="BSSCPopup" onclick="BSSCPopup('../ToolbarMap/Standard_Toolbar.htm');return false;">Standard</a></p></td>
+			<td class="hcp5"><p class="InfoHead-5"><img src="../image/icons/MenuIcon.png" alt="" border="0" class="hcp4">Menus</p>
+			<div>
+
+<p class="Menu-Descriptions" style="position: relative;"><a href="javascript:void(0);" id="a2084" style="position: relative; " onmouseover="if (parseInt(navigator.appVersion) >= 4 &amp;&amp; typeof(BSPSPopupOnMouseOver) == 'function') BSPSPopupOnMouseOver(event);" class="BSSCPopup" onclick="BSSCPopup('../Popup_MoreInformation/MenuWhatToDo.htm');return false;">Not&#160;on&#160;menus.</a></p>
+
+
+</div></td>
+			<td class="hcp5"><p class="InfoHead-5"><img src="../ctrlplus.png" alt="" border="0" class="hcp4">Shortcut</p></td>
+		</tr>
+	</table>
+</div>
+<p class="Dialog-Box-Title">ShowOsnap command</p>
+<p>Turns the <span class="hcp6">Osnap</span> control on, 
+ off, or toggles the current state.</p>
+<p class="Procedure-Head">Steps</p>
+<p class="List-Step"><img src="../number_onestep.gif" alt="" border="0" class="hcp4"><a href="../Popup_Actions/SpecifyCommandLineOption.htm" target="_top" id="a75" class="hcp2">Specify 
+ a command line option.</a></p>
+<p class="Option-Head">Options</p>
+<p class="Option-Title">Show</p>
+<p class="Option-Title">Hide</p>
+<p class="Option-Title">Toggle</p>
+<table class="CommandSubStyle" cellspacing="0" width="100%">
+	<col style="width: 95%;">
+	<col style="width: 5%;">
+	<tr>
+		<td><img src="../image/Command_Icons/Disable_enable%20object%20snap.png" alt="" border="0" class="hcp4">DisableOsnap<a 
+		 name="DisableOsnap"></a></td>
+		<td><p class="hcp1">&#160;</p></td>
+	</tr>
+</table>
+<script type="text/javascript" language="JavaScript1.2">$(document).ready((function() { $("#accordion5" ).accordion({collapsible:true, active: false, icons: { "header": "ui-icon-circle-plus", "headerSelected": "ui-icon-circle-minus" }}); }));</script>
+<div target="_top"  id="accordion5">
+	<h3><a href="#" target="_top" id="a58" class="hcp2">Where can I find 
+	 this command?</a></h3>
+	<table class="TableNormal" style="margin-left: 0px; left: 0px; top: 0px; 
+			 height: 130px; margin-right: 0pt; margin-top: 0pt;" cellspacing="0px" width="100%" bgcolor="#E6E6E6">
+		<col style="width: 33.333%;">
+		<col style="width: 33.333%;">
+		<col style="width: 33.333%;">
+		<tr>
+			<td class="hcp3"><p 
+				 class="InfoHead-5"><img src="../image/Command_Icons/Disable_enable%20object%20snap.png" alt="" border="0" class="hcp4">Toolbars</p>
+			<p class="Menu-Descriptions"><a href="javascript:void(0);" target="_top" id="a63" style="position: relative;" onmouseover="if (parseInt(navigator.appVersion) >= 4 &amp;&amp; typeof(BSPSPopupOnMouseOver) == 'function') BSPSPopupOnMouseOver(event);" class="BSSCPopup" onclick="BSSCPopup('../ToolbarMap/Object_Snap_Toolbar.htm');return false;">Object 
+			 Snap</a></p></td>
+			<td class="hcp5"><p class="InfoHead-5"><img src="../image/icons/MenuIcon.png" alt="" border="0" class="hcp4">Menus</p>
+			<p class="Menu-Descriptions"><a href="javascript:void(0);" target="_top" id="a61" style="position: relative;" onmouseover="if (parseInt(navigator.appVersion) >= 4 &amp;&amp; typeof(BSPSPopupOnMouseOver) == 'function') BSPSPopupOnMouseOver(event);" class="BSSCPopup" onclick="BSSCPopup('../MenuMap/Tools_menu.htm');return false;">Tools</a></p>
+			<p class="Menu-Descriptions-2">Object Snap<img src="../menuarrow.gif" alt="" border="0"></p>
+			<p class="Menu-Descriptions-3">Disable Object Snaps</p></td>
+			<td class="hcp5"><p class="InfoHead-5"><img src="../ctrlplus.png" alt="" border="0" class="hcp4">Shortcut</p></td>
+		</tr>
+	</table>
+</div>
+<p class="Dialog-Box-Title">DisableOsnap command</p>
+<p>Manages the state of persistent object snaps.</p>
+<p class="Procedure-Head">To temporarily turn off persistent object snaps 
+ from the control</p>
+<p class="List-Step"><img src="../number_onestep.gif" alt="" border="0" class="hcp4">In the <span class="hcp6">Osnap</span> 
+ control, click the <span class="hcp6">Disable</span> button.</p>
+<p class="Option-Description-2">When Object snaps are disabled, persistent 
+ object snaps are temporarily suspended.</p>
+<p class="Procedure-Head">To reactivate persistent object snaps from the 
+ control</p>
+<p class="List-Step"><img src="../number_onestep.gif" alt="" border="0" class="hcp4">In the <span class="hcp6">Osnap</span> 
+ control, deactivate the <span class="hcp6">Disable</span> 
+ button.</p>
+<p class="Option-Description-2">All persistent object snaps will be reactivated.</p>
+<p class="Procedure-Head">To clear all persistent object snaps from the 
+ control</p>
+<p class="List-Step"><img src="../number_onestep.gif" alt="" border="0" class="hcp4">In the <span class="hcp6">Osnap</span> 
+ control, <a href="javascript:void(0);" target="_top" id="a110" style="position: relative;" onmouseover="if (parseInt(navigator.appVersion) >= 4 &amp;&amp; typeof(BSPSPopupOnMouseOver) == 'function') BSPSPopupOnMouseOver(event);" class="BSSCPopup" onclick="BSSCPopup('../Popup_Actions/Mouse_buttons.htm');return false;">right-click</a> the 
+ <span class="hcp6">Disable</span> button.</p>
+<p class="Procedure-Head">To temporarily turn off persistent object snaps 
+ from the command line</p>
+<p class="List-Step"><img src="../number_onestep.gif" alt="" border="0" class="hcp4">Click an <span class="hcp6">option</span>.</p>
+<p class="Option-Head">Options</p>
+<p class="Option-Title">Enable</p>
+<p class="Option-Title">Disable</p>
+<p class="Option-Title">Toggle</p>
+<p class="Procedure-Head"><a name="Access_disabled_object_snaps"></a>To 
+ access disabled object snaps</p>
+<p class="List-Step"><img src="../number_onestep.gif" alt="" border="0" class="hcp4">When object snaps are disabled, 
+ press the <a href="javascript:void(0);" target="_top" id="A195" style="position: relative;" onmouseover="if (parseInt(navigator.appVersion) >= 4 &amp;&amp; typeof(BSPSPopupOnMouseOver) == 'function') BSPSPopupOnMouseOver(event);" class="BSSCPopup" onclick="BSSCPopup('../Popup_Actions/Shift_key.htm');return false;">Shift key</a> to 
+ activate them for one pick.</p>
+<p class="List-Step"><img src="../number_onestep.gif" alt="" border="0" class="hcp4">Press the <a href="javascript:void(0);" target="_top" id="A196" style="position: relative;" onmouseover="if (parseInt(navigator.appVersion) >= 4 &amp;&amp; typeof(BSPSPopupOnMouseOver) == 'function') BSPSPopupOnMouseOver(event);" class="BSSCPopup" onclick="BSSCPopup('../Popup_Actions/Ctrl_Key.htm');return false;">Ctrl 
+ key</a> to activate one-shot object snaps when object snaps are disabled.</p>
+<table class="CommandSubStyle" style="left: 0px; top: 16px;" cellspacing="0" 
+		 width="100%">
+	<col style="width: 95%;">
+	<col style="width: 5%;">
+	<tr>
+		<td bgcolor="#E6E6E6"><p class="CommandTop"><img src="../image/Command_Icons/Toggle%20Project-to-CPlane.png" alt="" border="0" class="hcp4">ProjectOsnap<a name="ProjectOsnap642b3b9347ca42c9b00b820c00c373fa=2"></a><a 
+		 name="ProjectOsnap"></a></p></td>
+		<td bgcolor="#E6E6E6"><p class="hcp7">&#160;</p></td>
+	</tr>
+</table>
+<script type="text/javascript" language="JavaScript1.2">$(document).ready((function() { $("#accordion7" ).accordion({collapsible:true, active: false, icons: { "header": "ui-icon-circle-plus", "headerSelected": "ui-icon-circle-minus" }}); }));</script>
+<div target="_top"  id="accordion7">
+	<h3><a href="#" target="_top" id="a71" class="hcp2">Where can I find 
+	 this command?</a></h3>
+	<table class="TableNormal" style="margin-left: 0px; left: 0px; top: 0px; 
+			 height: 130px; margin-right: 0pt; margin-top: 0pt;" cellspacing="0px" width="100%" bgcolor="#E6E6E6">
+		<col style="width: 33.333%;">
+		<col style="width: 33.333%;">
+		<col style="width: 33.333%;">
+		<tr>
+			<td class="hcp3"><p 
+				 class="InfoHead-5"><img src="../image/Command_Icons/Toggle%20Project-to-CPlane.png" alt="" border="0" class="hcp4">Toolbars</p>
+			<p class="Menu-Descriptions"><a href="javascript:void(0);" target="_top" id="a72" style="position: relative;" onmouseover="if (parseInt(navigator.appVersion) >= 4 &amp;&amp; typeof(BSPSPopupOnMouseOver) == 'function') BSPSPopupOnMouseOver(event);" class="BSSCPopup" onclick="BSSCPopup('../ToolbarMap/Object_Snap_Toolbar.htm');return false;">Object 
+			 Snap</a></p></td>
+			<td class="hcp5"><p class="InfoHead-5"><img src="../image/icons/MenuIcon.png" alt="" border="0" class="hcp4">Menus</p>
+			<p class="Menu-Descriptions"><a href="javascript:void(0);" target="_top" id="a74" style="position: relative;" onmouseover="if (parseInt(navigator.appVersion) >= 4 &amp;&amp; typeof(BSPSPopupOnMouseOver) == 'function') BSPSPopupOnMouseOver(event);" class="BSSCPopup" onclick="BSSCPopup('../MenuMap/Tools_menu.htm');return false;">Tools</a></p>
+			<p class="Menu-Descriptions-2">Object Snap<img src="../menuarrow.gif" alt="" border="0"></p>
+			<p class="Menu-Descriptions-3">Project to Plane</p></td>
+			<td class="hcp5"><p class="InfoHead-5"><img src="../ctrlplus.png" alt="" border="0" class="hcp4">Shortcut</p></td>
+		</tr>
+	</table>
+</div>
+<p class="Dialog-Box-Title">Object snaps 
+ command</p>
+<p>Projects object snaps from the actual snap point to the construction 
+ plane.</p>
+<p class="Procedure-Head">Steps</p>
+<p class="List-Step"><img src="../number_onestep.gif" alt="" border="0" class="hcp4"><a href="javascript:void(0);" target="_top" id="a76" style="position: relative;" onmouseover="if (parseInt(navigator.appVersion) >= 4 &amp;&amp; typeof(BSPSPopupOnMouseOver) == 'function') BSPSPopupOnMouseOver(event);" class="BSSCPopup" onclick="BSSCPopup('../Popup_Actions/SpecifyCommandLineOption.htm');return false;">Specify 
+ a command line option.</a></p>
+<p class="Option-Description-2">When Osnap projection is on, and the cursor 
+ is over an object snap point, the <a href="javascript:void(0);" target="_top" id="a2082" style="position: relative;" onmouseover="if (parseInt(navigator.appVersion) >= 4 &amp;&amp; typeof(BSPSPopupOnMouseOver) == 'function') BSPSPopupOnMouseOver(event);" class="BSSCPopup" onclick="BSSCPopup('../Popup_MoreInformation/Cursor_tracking_line.htm');return false;">marker</a> 
+ projects to the current construction plane with a white tracking line 
+ between it and the cursor.</p>
+<p class="Option-Description-2">If <span class="hcp6"><a href="../Commands/Planar.htm" target="_top" id="a78" class="hcp2">Planar</a></span> 
+ mode is on, the <span class="hcp6">ProjectOsnap</span> command 
+ will project the object snap to the &quot;virtual plane&quot; that is 
+ set by the planar mode.</p>
+<p class="Option-Head">Options</p>
+<p class="Option-Title">Enable</p>
+<p class="Option-Title">Disable</p>
+<p class="Option-Title">Toggle</p>
+<p class="List-Step">&#160;</p>
+<table class="CommandSubStyle" cellspacing="0" width="100%">
+	<col style="width: 95%;">
+	<col style="width: 5%;">
+	<tr>
+		<td><img src="../image/Command_Icons/Snap%20To%20Locked%20toggle.png" alt="" border="0" class="hcp4">SnapToLocked<a name="SnapToLocked642b3b9347ca42c9b00b820c00c373fa=4"></a><a 
+		 name="SnapToLocked"></a></td>
+		<td><p class="hcp1">&#160;</p></td>
+	</tr>
+</table>
+<script type="text/javascript" language="JavaScript1.2">$(document).ready((function() { $("#accordion7" ).accordion({collapsible:true, active: false, icons: { "header": "ui-icon-circle-plus", "headerSelected": "ui-icon-circle-minus" }}); }));</script>
+<div target="_top"  id="accordion7">
+	<h3><a href="#" target="_top" id="a59" class="hcp2">Where can I find 
+	 this command?</a></h3>
+	<table class="TableNormal" style="margin-left: 0px; left: 0px; top: 0px; 
+			 height: 130px; margin-right: 0pt; margin-top: 0pt;" cellspacing="0px" width="100%" bgcolor="#E6E6E6">
+		<col style="width: 33.333%;">
+		<col style="width: 33.333%;">
+		<col style="width: 33.333%;">
+		<tr>
+			<td class="hcp3"><p 
+				 class="InfoHead-5"><img src="../image/Command_Icons/Snap%20To%20Locked%20toggle.png" alt="" border="0" class="hcp4">Toolbars</p>
+			<p class="Menu-Descriptions"><a href="javascript:void(0);" target="_top" id="a50" style="position: relative;" onmouseover="if (parseInt(navigator.appVersion) >= 4 &amp;&amp; typeof(BSPSPopupOnMouseOver) == 'function') BSPSPopupOnMouseOver(event);" class="BSSCPopup" onclick="BSSCPopup('../ToolbarMap/Object_Snap_Toolbar.htm');return false;">Object 
+			 Snap</a></p>
+			<p class="Menu-Descriptions">&#160;</p></td>
+			<td class="hcp5"><p class="InfoHead-5"><img src="../image/icons/MenuIcon.png" alt="" border="0" class="hcp4">Menus</p>
+			<p class="Menu-Descriptions"><a href="javascript:void(0);" target="_top" id="a7" style="position: relative;" onmouseover="if (parseInt(navigator.appVersion) >= 4 &amp;&amp; typeof(BSPSPopupOnMouseOver) == 'function') BSPSPopupOnMouseOver(event);" class="BSSCPopup" onclick="BSSCPopup('../MenuMap/Tools_menu.htm');return false;">Tools</a></p>
+			<p class="Menu-Descriptions-2">Object Snap<img src="../menuarrow.gif" alt="" border="0"></p>
+			<p class="Menu-Descriptions-3">Snap To Locked Objects</p></td>
+			<td class="hcp5"><p class="InfoHead-5"><img src="../ctrlplus.png" alt="" border="0" class="hcp4">Shortcut</p></td>
+		</tr>
+	</table>
+</div>
+<p class="Dialog-Box-Title">SnapToLocked command</p>
+<p>Snaps work on <a href="../Commands/Lock.htm" target="_top" id="A23" class="hcp2">locked 
+ objects</a> and on objects on <a href="../Commands/Layer.htm#Lock" target="_top" id="A60" class="hcp2">locked 
+ layers</a>.</p>
+<h2>See Also</h2>
+<div>
+
+<p><a href="javascript:void(0);" id="a2085" onmouseover="if (parseInt(navigator.appVersion) >= 4 &amp;&amp; typeof(BSPSPopupOnMouseOver) == 'function') BSPSPopupOnMouseOver(event);" class="BSSCPopup" onclick="BSSCPopup('../SeeAlso/SAK_PrecisionModeling.htm');return false;">Model with precision.</a></p>
+
+</div>
+<p>&#160;</p>
+
+
+<script type="text/javascript" language="JavaScript1.2">//<![CDATA[
+	if( typeof( InitEffects ) != 'function' ) InitEffects = new Function();
+	InitEffects('A25','');
+	InitEffects('A47','');
+	InitEffects('a27','');
+	InitEffects('a17','');
+	InitEffects('a39','');
+	InitEffects('A37','');
+	InitEffects('A48','');
+	InitEffects('A26','');
+	InitEffects('a28','');
+	InitEffects('a153','');
+	InitEffects('A1','');
+	InitEffects('A133','');
+	InitEffects('a110','');
+	InitEffects('A49','');
+	InitEffects('A38','');
+	InitEffects('a231','');
+	InitEffects('a154','');
+	InitEffects('A101','');
+	InitEffects('A16','');
+	InitEffects('a29','');
+	InitEffects('a90','');
+	InitEffects('a232','');
+	InitEffects('a155','');
+	InitEffects('a19','');
+	InitEffects('a2082','');
+	InitEffects('a91','');
+	InitEffects('a2','');
+	InitEffects('a156','');
+	InitEffects('A18','');
+	InitEffects('a80','');
+	InitEffects('a3','');
+	InitEffects('a70','');
+	InitEffects('a92','');
+	InitEffects('a157','');
+	InitEffects('a2083','');
+	InitEffects('a71','');
+	InitEffects('a93','');
+	InitEffects('a4','');
+	InitEffects('a158','');
+	InitEffects('a2040','');
+	InitEffects('a2084','');
+	InitEffects('a50','');
+	InitEffects('a72','');
+	InitEffects('a61','');
+	InitEffects('a115','');
+	InitEffects('a94','');
+	InitEffects('a159','');
+	InitEffects('a5','');
+	InitEffects('A60','');
+	InitEffects('a116','');
+	InitEffects('a105','');
+	InitEffects('a138','');
+	InitEffects('a6','');
+	InitEffects('a62','');
+	InitEffects('a73','');
+	InitEffects('a2020','');
+	InitEffects('a7','');
+	InitEffects('a74','');
+	InitEffects('a63','');
+	InitEffects('a106','');
+	InitEffects('a117','');
+	InitEffects('a128','');
+	InitEffects('a30','');
+	InitEffects('a2021','');
+	InitEffects('a96','');
+	InitEffects('a75','');
+	InitEffects('a64','');
+	InitEffects('a107','');
+	InitEffects('a20','');
+	InitEffects('a86','');
+	InitEffects('A51','');
+	InitEffects('a8','');
+	InitEffects('a2022','');
+	InitEffects('A40','');
+	InitEffects('a31','');
+	InitEffects('a97','');
+	InitEffects('a76','');
+	InitEffects('a65','');
+	InitEffects('a54','');
+	InitEffects('A52','');
+	InitEffects('a21','');
+	InitEffects('a87','');
+	InitEffects('a10','');
+	InitEffects('a98','');
+	InitEffects('a9','');
+	InitEffects('A41','');
+	InitEffects('a32','');
+	InitEffects('a109','');
+	InitEffects('a88','');
+	InitEffects('A53','');
+	InitEffects('a22','');
+	InitEffects('A42','');
+	InitEffects('a33','');
+	InitEffects('a2024','');
+	InitEffects('a66','');
+	InitEffects('a77','');
+	InitEffects('a78','');
+	InitEffects('a181','');
+	InitEffects('a192','');
+	InitEffects('a12','');
+	InitEffects('a89','');
+	InitEffects('a67','');
+	InitEffects('A43','');
+	InitEffects('a34','');
+	InitEffects('A195','');
+	InitEffects('a57','');
+	InitEffects('a68','');
+	InitEffects('a24','');
+	InitEffects('A55','');
+	InitEffects('A99','');
+	InitEffects('a79','');
+	InitEffects('A44','');
+	InitEffects('a13','');
+	InitEffects('A11','');
+	InitEffects('a35','');
+	InitEffects('A23','');
+	InitEffects('A196','');
+	InitEffects('a58','');
+	InitEffects('a172','');
+	InitEffects('a14','');
+	InitEffects('a161','');
+	InitEffects('A56','');
+	InitEffects('A45','');
+	InitEffects('a69','');
+	InitEffects('a36','');
+	InitEffects('a59','');
+	InitEffects('a15','');
+	InitEffects('A197','');
+	InitEffects('A46','');
+//]]></script>
+</body>
+</html>

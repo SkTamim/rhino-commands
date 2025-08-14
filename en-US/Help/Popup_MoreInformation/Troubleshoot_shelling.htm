@@ -1,0 +1,64 @@
+
+<!doctype HTML public "-//W3C//DTD HTML 4.0 Frameset//EN">
+<html>
+<head>
+<meta http-equiv="Content-Type" content="text/html; charset=windows-1252">
+ <meta name="generator" content="Adobe RoboHelp 9">
+<title>Troubleshoot shelling</title>
+<link rel="StyleSheet" href="../RhinoHelp.css" type="text/css">
+<style type="text/css">
+<!--
+body { background-color:#eeeeee; }
+-->
+</style>
+<style title="hcp" type="text/css">
+<!--
+a.hcp1 { position:relative; }
+span.hcp2 { font-weight:bold; }
+img.hcp3 { border:none; }
+span.hcp4 { font-style:italic; }
+-->
+</style>
+</head>
+
+<body>
+<script src="../ehlpdhtm.js" type="text/javascript" language="JavaScript1.2"></script>
+<p class="InfoHead-5"><a href="Troubleshoot_shelling.htm" id="a1" target="_top" class="hcp1"><img onmouseover="this.src = '../openinnewwindow.png'" onmouseout="this.src = '../openinnewwindow_gray.png'" src="../OpenInNewWindow_Gray.png" alt="" title="Open topic in full window." border="0"></a>Troubleshoot&nbsp;shelling</p>
+<p><span class="hcp2"><a href="../Commands/Shell.htm" id="a5" class="hcp1">Shell</a></span> 
+ and <span class="hcp2"><a href="../Commands/OffsetSrf.htm" id="a2" class="hcp1">OffsetSrf</a></span> 
+ for polysurfaces is a work in progress. There are several known problem 
+ areas:</p>
+<p class="List-Step"><img src="../round_bullet.gif" alt="" border="0" class="hcp3">Singular surfaces can cause problems, 
+ especially when the offset of the surface must be extended at the singularity. 
+ The extensions are done in <span class="hcp2"><a href="../Commands/OffsetSrf.htm" id="a3" class="hcp1">OffsetSrf</a></span> (Corner=<span class="hcp4">Sharp</span>) and shelling, which always 
+ uses sharp corners. These extensions happen when the offsets of adjacent 
+ surfaces come apart. Also, cone-like singularities cause problems in all 
+ cases.</p>
+<p class="List-Step"><img src="../round_bullet.gif" alt="" border="0" class="hcp3">Complex vertices (ones with more 
+ than three edges) can be problematic, especially in shelling and sharp 
+ corner offsets and where some, but not all, of the surfaces at the vertex 
+ offset apart.</p>
+<p class="Option-Description-2"><img src="../image/Topic_Illustrations/ShellThreeCorner.png" alt="" border="0" class="hcp3"></p>
+<p class="List-Step"><img src="../round_bullet.gif" alt="" border="0" class="hcp3"><span class="hcp2"><a href="../Commands/OffsetSrf.htm" id="a4" class="hcp1">OffsetSrf</a></span> 
+ on polysurfaces with naked edges, where the naked edges make concave boundaries 
+ will not work correctly. </p>
+<p class="Option-Description-2"><img src="../image/Topic_Illustrations/ShellNakedConcave.png" alt="" border="0" class="hcp3"></p>
+<p class="List-Step"><img src="../round_bullet.gif" alt="" border="0" class="hcp3">If faces adjacent to the removed 
+ faces offset in such a way that the removed face must be extended to fill 
+ in the gap, it will fail. </p>
+<p class="Option-Description-2"><img src="../image/Topic_Illustrations/ShellOffsetAway.png" alt="" border="0" class="hcp3"><br>
+<span class="hcp4">Remove surface (x).</span></p>
+<p class="List-Step"><img src="../round_bullet.gif" alt="" border="0" class="hcp3">Any surface whose offset self-intersects 
+ will cause a problem.</p>
+
+
+<script type="text/javascript" language="JavaScript1.2">//<![CDATA[
+	if( typeof( InitEffects ) != 'function' ) InitEffects = new Function();
+	InitEffects('a1','');
+	InitEffects('a2','');
+	InitEffects('a3','');
+	InitEffects('a4','');
+	InitEffects('a5','');
+//]]></script>
+</body>
+</html>

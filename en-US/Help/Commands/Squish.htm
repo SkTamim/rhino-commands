@@ -1,0 +1,282 @@
+
+<!doctype HTML public "-//W3C//DTD HTML 4.0 Frameset//EN">
+<html>
+<head>
+<meta http-equiv="Content-Type" content="text/html; charset=windows-1252">
+<meta http-equiv="Content-Language" content="en-US">
+<meta name="MS-HAID" content="Flatten">
+ <meta name="generator" content="Adobe RoboHelp 9">
+<title>Squish</title>
+<link rel="StyleSheet" href="../RhinoHelp.css" type="text/css">
+<link rel="StyleSheet" href="../jquery-ui-1.8.19.custom.css" type="text/css">
+<style title="hcp" type="text/css">
+<!--
+a.hcp1 { position:relative; }
+td.hcp2 { border-top:Solid 1px #c0c0c0;
+vertical-align:top; }
+img.hcp3 { border:none; }
+td.hcp4 { border-top:Solid 1px #c0c0c0;
+vertical-align:top;
+padding-bottom:9px; }
+span.hcp5 { font-weight:bold; }
+p.hcp6 { text-align:right;
+position:relative; }
+-->
+</style>
+</head>
+<body>
+<script src="../ehlpdhtm.js" type="text/javascript" language="JavaScript1.2">
+</script><script type="text/javascript" language="JavaScript1.2" src="../RmaMedia.js">
+</script><script type="text/javascript" src="../jquery-1.7.1.min.js" language="JavaScript1.2">
+</script><script type="text/javascript" src="../jquery-ui-1.8.19.custom.min.js" language="JavaScript1.2">
+</script><script type="text/javascript" language="JavaScript1.2">
+//<![CDATA[
+$(document).ready((function() { $("#accordion1" ).accordion({collapsible:true, active: false, icons: { "header": "ui-icon-circle-plus", "headerSelected": "ui-icon-circle-minus" }}); }));
+//]]>
+</script>
+<table class="CommandTopStyle" style="left: 0px; top: 16px;" cellspacing="0" width="100%">
+<col style="width: 95%;">
+<col style="width: 5%;">
+<tr>
+<td bgcolor="#E6E6E6">
+<p class="CommandTop">Squish</p>
+</td>
+<td bgcolor="#E6E6E6">
+<p style="text-align: right;">&#160;</p>
+</td>
+</tr>
+</table>
+<div id="accordion1">
+<h3><a href="#" id="a19" class="hcp1">Where can I find this command?</a></h3>
+<table class="TableNormal" style="margin-left: 0px; left: 0px; top: 0px; height: 130px; margin-right: 0pt; margin-top: 0pt;" cellspacing="0px" width="100%" bgcolor="#E6E6E6">
+<col style="width: 33.333%;">
+<col style="width: 33.333%;">
+<col style="width: 33.333%;">
+<tr>
+<td class="hcp2">
+<p class="InfoHead-5"><img src="../_a_blank.png" alt="" border="0" class="hcp3">Toolbars</p>
+<div>
+
+<p class="Menu-Descriptions" style="position: relative;"><a href="javascript:void(0);" id="a20" style="position: relative; " onmouseover="if (parseInt(navigator.appVersion) >= 4 &amp;&amp; typeof(BSPSPopupOnMouseOver) == 'function') BSPSPopupOnMouseOver(event);" class="BSSCPopup" onclick="BSSCPopup('../Popup_MoreInformation/ToolbarWhatToDo.htm');return false;">Not&#160;on&#160;toolbars.</a></p>
+
+
+</div></td>
+<td class="hcp4">
+<p class="InfoHead-5"><img src="../image/icons/MenuIcon.png" alt="" border="0" class="hcp3">Menus</p>
+<div>
+
+<p class="Menu-Descriptions" style="position: relative;"><a href="javascript:void(0);" id="a21" style="position: relative; " onmouseover="if (parseInt(navigator.appVersion) >= 4 &amp;&amp; typeof(BSPSPopupOnMouseOver) == 'function') BSPSPopupOnMouseOver(event);" class="BSSCPopup" onclick="BSSCPopup('../Popup_MoreInformation/MenuWhatToDo.htm');return false;">Not&#160;on&#160;menus.</a></p>
+
+
+</div></td>
+<td class="hcp4">
+<p class="InfoHead-5"><img src="../ctrlplus.png" alt="" border="0" class="hcp3">Shortcut</p>
+</td>
+</tr>
+</table>
+</div>
+<p class="Dialog-Box-Title">Squish command</p>
+<p>Flattens a non-developable (curved in two directions) 3-D mesh or NURBS surface into a flat 2-D pattern.</p>
+<p>The <span class="hcp5">Squish</span> command marks areas of compression with a red point cloud and areas of stretching with a green point cloud and displays statistics about the amount of compression or stretch. Up to ten text dots mark the locations with the most dramatic deformation. The number in the text dot is the percentage of change in length.</p>
+<p><img src="../image/Topic_Illustrations/squish1.png" alt="" border="0" class="hcp3"></p>
+<p><img src="../image/Topic_Illustrations/squish2.png" alt="" border="0" class="hcp3"></p>
+<p><img src="../image/Topic_Illustrations/squish3.png" alt="" border="0" class="hcp3"></p>
+<p class="Option-Head">Report</p>
+<p class="Option-Title">Area</p>
+<p class="Option-Description">Change in area from original.</p>
+<p class="Option-Title">Compression</p>
+<p class="Option-Description">The material will be compressed when the 2-D pattern is deformed into the 3-D shape. The percentages are an estimate of how much of the pattern will be compressed.</p>
+<p class="Option-Title">Expansion</p>
+<p class="Option-Description">The material will be stretched when the 2-D pattern is deformed into the 3-D shape. The percentages are an estimate of how much of the pattern will be stretched.</p>
+<p class="Option-Head">Command-line options</p>
+<p class="Option-Title">SplitSeams</p>
+<p class="Option-Description">Allows a mesh to be split at a seam so it can be flattened. This is good for closed surfaces like cylindrical shapes.</p>
+<p class="Option-Title">PreserveBoundary</p>
+<p class="Option-Description">Avoids distorting boundary lengths.</p>
+<p class="Option-Title">Deformation</p>
+<p class="Option-Description">Choose an option depending on your bias for stretching or compressing, and the ability to specify custom deformation settings.</p>
+<p class="Option-Title-2">Free</p>
+<p class="Option-Description-2">No preference for compression or stretching.</p>
+<p class="Option-Title-2">StretchMostly</p>
+<p class="Option-Description-2">Strong bias for expansion when the pattern is deformed into the 3-D shape.</p>
+<p class="Option-Title-2">StretchOnly</p>
+<p class="Option-Description-2">Absolutely no compression when the pattern is deformed into the 3-D shape.</p>
+<p class="Option-Title-2">CompressMostly</p>
+<p class="Option-Description-2">Strong bias for compression when the pattern is deformed into the 3-D shape.</p>
+<p class="Option-Title-2">CompressOnly</p>
+<p class="Option-Description-2">Absolutely no expansion when the pattern is deformed into the 3-D shape.</p>
+<p class="Option-Title-2">CustomA/CustomB/CustomC</p>
+<p class="Option-Description-2">Custom deformations.</p>
+<p class="Option-Description-2">The <span class="hcp5">Custom</span> option lets you set the parameters used by the custom deformations. There are four parameters you can set.</p>
+<p class="Option-Title-4">BndStretch</p>
+<p class="Option-Title-4">BndCompress</p>
+<p class="Option-Title-4">InteriorStretch</p>
+<p class="Option-Title-4">InteriorCompress</p>
+<p class="Option-Description-4">The default value for these parameters is 1 and they can be set to any positive number. A larger value reduces the amount of the specified deformation compared to what happens when all four parameters are equal. For example, if you want to severely limit interior expansion, you could do something like:</p>
+<p class="List-Step-4"><img src="../round_bullet.gif" alt="" border="0" class="hcp3">BndStretch=1</p>
+<p class="List-Step-4"><img src="../round_bullet.gif" alt="" border="0" class="hcp3">BndCompress=1</p>
+<p class="List-Step-4"><img src="../round_bullet.gif" alt="" border="0" class="hcp3">InteriorStretch=1</p>
+<p class="List-Step-4"><img src="../round_bullet.gif" alt="" border="0" class="hcp3">InteriorCompress=100</p>
+<p class="Option-Description-4">If you want to preserve boundary lengths you could use the settings:</p>
+<p class="List-Step-4"><img src="../round_bullet.gif" alt="" border="0" class="hcp3">BndStretch=10</p>
+<p class="List-Step-4"><img src="../round_bullet.gif" alt="" border="0" class="hcp3">BndCompress=10</p>
+<p class="List-Step-4"><img src="../round_bullet.gif" alt="" border="0" class="hcp3">InteriorStretch=1</p>
+<p class="List-Step-4"><img src="../round_bullet.gif" alt="" border="0" class="hcp3">InteriorCompress=1</p>
+<p class="Option-Title-2">CustomSetup</p>
+<p class="Option-Description-2">Specifies settings used by the CustomA/CustomB/CustomC options.</p>
+<p class="Option-Title">Material</p>
+<p>Describes the type of material that will be used for manufacture.</p>
+<p class="Option-Title-2">Rigid</p>
+<p class="Option-Description-2">Minimizes stresses when forming the 3-D surface from the 2-D pattern when a rigid material will be used for manufacture.</p>
+<p class="Option-Title-2">Floppy</p>
+<p class="Option-Description-2">Limits geometric distortion as much as possible when a pliable material will be used for manufacture.</p>
+<p class="Option-Title">Outside</p>
+<p class="Option-Title-2">Up</p>
+<p class="Option-Description-2">The outside of the 3-D surface is up in the 2-D pattern.</p>
+<p class="Option-Title-2">Down</p>
+<p class="Option-Description-2">The outside of the 3-D surface is down in the 2-D pattern.</p>
+<p class="Option-Title">Decorate</p>
+<p class="Option-Description">Adds the red and green point clouds and text dots to the model.</p>
+<p class="Option-Head">Limitations</p>
+<p class="List-Step"><img src="../round_bullet.gif" alt="" border="0" class="hcp3">Does NOT unroll, unfold, or peel.</p>
+<p class="List-Step"><img src="../round_bullet.gif" alt="" border="0" class="hcp3">Does not work great on developable surfaces. Use the <span class="hcp5"><a href="UnrollSrf.htm" id="A1" class="hcp1">UnRollSrf</a></span> command.</p>
+<table class="CommandSubStyle" cellspacing="0" width="100%">
+<col style="width: 95%;">
+<col style="width: 5%;">
+<tr>
+<td><a name="SquishBack642b3b9347ca42c9b00b820c00c373fa=1"></a><a name="SquishBack" id="SquishBack"></a> SquishBack</td>
+<td>
+<p class="hcp6">&#160;</p>
+</td>
+</tr>
+</table>
+<script type="text/javascript" language="JavaScript1.2">
+//<![CDATA[
+$(document).ready((function() { $("#accordion2" ).accordion({collapsible:true, active: false, icons: { "header": "ui-icon-circle-plus", "headerSelected": "ui-icon-circle-minus" }}); }));
+//]]>
+</script>
+<div id="accordion2">
+<h3><a href="#" id="a2" class="hcp1">Where can I find this command?</a></h3>
+<table class="TableNormal" style="margin-left: 0px; left: 0px; top: 0px; height: 130px; margin-right: 0pt; margin-top: 0pt;" cellspacing="0px" width="100%" bgcolor="#E6E6E6">
+<col style="width: 33.333%;">
+<col style="width: 33.333%;">
+<col style="width: 33.333%;">
+<tr>
+<td class="hcp2">
+<p class="InfoHead-5"><img src="../_a_blank.png" alt="" border="0" class="hcp3">Toolbars</p>
+<div>
+
+<p class="Menu-Descriptions" style="position: relative;"><a href="javascript:void(0);" id="a22" style="position: relative; " onmouseover="if (parseInt(navigator.appVersion) >= 4 &amp;&amp; typeof(BSPSPopupOnMouseOver) == 'function') BSPSPopupOnMouseOver(event);" class="BSSCPopup" onclick="BSSCPopup('../Popup_MoreInformation/ToolbarWhatToDo.htm');return false;">Not&#160;on&#160;toolbars.</a></p>
+
+
+</div></td>
+<td class="hcp4">
+<p class="InfoHead-5"><img src="../image/icons/MenuIcon.png" alt="" border="0" class="hcp3">Menus</p>
+<div>
+
+<p class="Menu-Descriptions" style="position: relative;"><a href="javascript:void(0);" id="a23" style="position: relative; " onmouseover="if (parseInt(navigator.appVersion) >= 4 &amp;&amp; typeof(BSPSPopupOnMouseOver) == 'function') BSPSPopupOnMouseOver(event);" class="BSSCPopup" onclick="BSSCPopup('../Popup_MoreInformation/MenuWhatToDo.htm');return false;">Not&#160;on&#160;menus.</a></p>
+
+
+</div></td>
+<td class="hcp4">
+<p class="InfoHead-5"><img src="../ctrlplus.png" alt="" border="0" class="hcp3">Shortcut</p>
+</td>
+</tr>
+</table>
+</div>
+<p class="Dialog-Box-Title">SquishBack command</p>
+<p>Returns curves and points on the 2-D pattern to the original squished 3-D shape.</p>
+<p class="Procedure-Head">Steps</p>
+<p class="List-Step"><img src="../number-1.png" alt="" border="0" class="hcp3">Select 2-D object.</p>
+<p class="List-Step"><img src="../number-2.png" alt="" border="0" class="hcp3">Select curves and points on the pattern.</p>
+<p class="Option-Head">Example</p>
+<p class="Option-Description">For example, suppose we wanted to put a “Rhino” brand name in the black circle on this 3-D NURBs model of a shoe last.</p>
+<p class="Option-Description"><img src="../image/Topic_Illustrations/SquishBack_3dShapeBefore.png" alt="" border="0" class="hcp3"></p>
+<p class="Option-Description">First use the <span class="hcp5">Squish</span> command to generate a 2-D pattern of the last.</p>
+<p class="Option-Description"><img src="../image/Topic_Illustrations/SquishBack_2dShapeBefore.png" alt="" border="0" class="hcp3"></p>
+<p class="Option-Description">Then use the <span class="hcp5">TextObject</span> command to create the white “Rhino” text as curves on the 2-D pattern.</p>
+<p class="Option-Description"><img src="../image/Topic_Illustrations/SquishBack_2dShapeAfter.png" alt="" border="0" class="hcp3"></p>
+<p class="Option-Description">Finally, use the <span class="hcp5">SquishBack</span> command to “unsquish” the white Rhino text onto the 3-D last.</p>
+<p class="Option-Description"><img src="../image/Topic_Illustrations/SquishBack_3dShapeAfter.png" alt="" border="0" class="hcp3"></p>
+<table class="CommandSubStyle" cellspacing="0" width="100%">
+<col style="width: 95%;">
+<col style="width: 5%;">
+<tr>
+<td><a name="SquishInfo" id="SquishInfo"></a> SquishInfo</td>
+<td>
+<p class="hcp6">&#160;</p>
+</td>
+</tr>
+</table>
+<script type="text/javascript" language="JavaScript1.2">
+//<![CDATA[
+$(document).ready((function() { $("#accordion3" ).accordion({collapsible:true, active: false, icons: { "header": "ui-icon-circle-plus", "headerSelected": "ui-icon-circle-minus" }}); }));
+//]]>
+</script>
+<div id="accordion3">
+<h3><a href="#" id="a3" class="hcp1">Where can I find this command?</a></h3>
+<table class="TableNormal" style="margin-left: 0px; left: 0px; top: 0px; height: 130px; margin-right: 0pt; margin-top: 0pt;" cellspacing="0px" width="100%" bgcolor="#E6E6E6">
+<col style="width: 33.333%;">
+<col style="width: 33.333%;">
+<col style="width: 33.333%;">
+<tr>
+<td class="hcp2">
+<p class="InfoHead-5"><img src="../_a_blank.png" alt="" border="0" class="hcp3">Toolbars</p>
+<div>
+
+<p class="Menu-Descriptions" style="position: relative;"><a href="javascript:void(0);" id="a24" style="position: relative; " onmouseover="if (parseInt(navigator.appVersion) >= 4 &amp;&amp; typeof(BSPSPopupOnMouseOver) == 'function') BSPSPopupOnMouseOver(event);" class="BSSCPopup" onclick="BSSCPopup('../Popup_MoreInformation/ToolbarWhatToDo.htm');return false;">Not&#160;on&#160;toolbars.</a></p>
+
+
+</div></td>
+<td class="hcp4">
+<p class="InfoHead-5"><img src="../image/icons/MenuIcon.png" alt="" border="0" class="hcp3">Menus</p>
+<div>
+
+<p class="Menu-Descriptions" style="position: relative;"><a href="javascript:void(0);" id="a25" style="position: relative; " onmouseover="if (parseInt(navigator.appVersion) >= 4 &amp;&amp; typeof(BSPSPopupOnMouseOver) == 'function') BSPSPopupOnMouseOver(event);" class="BSSCPopup" onclick="BSSCPopup('../Popup_MoreInformation/MenuWhatToDo.htm');return false;">Not&#160;on&#160;menus.</a></p>
+
+
+</div></td>
+<td class="hcp4">
+<p class="InfoHead-5"><img src="../ctrlplus.png" alt="" border="0" class="hcp3">Shortcut</p>
+</td>
+</tr>
+</table>
+</div>
+<p class="Dialog-Box-Title">SquishInfo command</p>
+<p>Provides information about the settings used to squish the object.</p>
+<h2>See Also</h2>
+<div>
+
+<p><a href="javascript:void(0);" id="a26" style="position: relative; " onmouseover="if (parseInt(navigator.appVersion) >= 4 &amp;&amp; typeof(BSPSPopupOnMouseOver) == 'function') BSPSPopupOnMouseOver(event);" class="BSSCPopup" onclick="BSSCPopup('../SeeAlso/SAK_Flatten.htm');return false;">Flatten 
+ curves and surfaces.</a></p>
+
+
+</div><div>
+
+<p class="Command-Title"><a href="Smash.htm" target="_top" id="A27" class="hcp1">Smash</a></p>
+<p class="Command-Description">Flatten a surface without restriction to
+ single-directional curvature.</p>
+
+
+</div><div><p class="Command-Title"><a href="UnrollSrf.htm" target="_top" id="A28" class="hcp1">UnrollSrf</a></p>
+<p class="Command-Description">Flatten (develop) a surface or polysurface with curvature in one direction to a planar surface.</p></div>
+<p>&#160;</p>
+
+
+<script type="text/javascript" language="JavaScript1.2">//<![CDATA[
+	if( typeof( InitEffects ) != 'function' ) InitEffects = new Function();
+	InitEffects('A1','');
+	InitEffects('A27','');
+	InitEffects('a19','');
+	InitEffects('a2','');
+	InitEffects('a3','');
+	InitEffects('a20','');
+	InitEffects('a21','');
+	InitEffects('a22','');
+	InitEffects('a23','');
+	InitEffects('a24','');
+	InitEffects('a25','');
+	InitEffects('a26','');
+//]]></script>
+</body>
+</html>

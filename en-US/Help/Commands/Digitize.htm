@@ -1,0 +1,130 @@
+
+<!doctype HTML public "-//W3C//DTD HTML 4.0 Frameset//EN">
+<html>
+<head>
+<meta http-equiv="Content-Type" content="text/html; charset=windows-1252">
+<meta http-equiv="Content-Language" content="en-US">
+<meta name="MS-HAID" content="Digitize">
+ <meta name="generator" content="Adobe RoboHelp 9">
+<title>Digitize</title>
+<link rel="StyleSheet" href="../RhinoHelp.css" type="text/css">
+<link rel="StyleSheet" href="../jquery-ui-1.8.19.custom.css" type="text/css">
+<style title="hcp" type="text/css">
+<!--
+img.hcp1 { border:none; }
+a.hcp2 { position:relative; }
+td.hcp3 { border-top:Solid 1px #c0c0c0;
+vertical-align:top;
+padding-bottom:9px; }
+span.hcp4 { font-weight:bold; }
+-->
+</style>
+</head>
+<body><a name="642b3b9347ca42c9b00b820c00c373fa=2"></a><a name="642b3b9347ca42c9b00b820c00c373fa=1"></a>
+<script src="../ehlpdhtm.js" type="text/javascript" language="JavaScript1.2">
+</script><script type="text/javascript" language="JavaScript1.2" src="../RmaMedia.js">
+</script><script type="text/javascript" src="../jquery-1.7.1.min.js" language="JavaScript1.2">
+</script><script type="text/javascript" src="../jquery-ui-1.8.19.custom.min.js" language="JavaScript1.2">
+</script><script type="text/javascript" language="JavaScript1.2">
+//<![CDATA[
+$(document).ready((function() { $("#accordion" ).accordion({collapsible:true, active: false, icons: { "header": "ui-icon-circle-plus", "headerSelected": "ui-icon-circle-minus" }}); }));
+//]]>
+</script>
+<table class="CommandTopStyle" style="left: 0px; top: 16px;" cellspacing="0" width="100%">
+<col style="width: 95%;">
+<col style="width: 5%;">
+<tr>
+<td bgcolor="#E6E6E6">
+<p class="CommandTop"><img src="../image/Command_Icons/Connect%20digitizer.png" alt="" border="0" class="hcp1">Digitize</p>
+</td>
+<td bgcolor="#E6E6E6">
+<p style="text-align: right;">&#160;</p>
+</td>
+</tr>
+</table>
+<div id="accordion">
+<h3><a href="#" id="a19" class="hcp2">Where can I find this command?</a></h3>
+<table class="TableNormal" style="margin-left: 0px; left: 0px; top: 0px; height: 130px; margin-right: 0pt; margin-top: 0pt;" cellspacing="0px" width="100%" bgcolor="#E6E6E6">
+<col style="width: 33.333%;">
+<col style="width: 33.333%;">
+<col style="width: 33.333%;">
+<tr>
+<td style="border-top: Solid 1px #c0c0c0; vertical-align: top;">
+<p class="InfoHead-5"><img src="../image/Command_Icons/Connect%20digitizer.png" alt="" border="0" class="hcp1">Toolbars</p>
+<p class="Menu-Descriptions"><a href="javascript:void(0);" style="position: relative;" id="a3" onmouseover="if (parseInt(navigator.appVersion) >= 4 &amp;&amp; typeof(BSPSPopupOnMouseOver) == 'function') BSPSPopupOnMouseOver(event);" class="BSSCPopup" onclick="BSSCPopup('../ToolbarMap/3-D_Digitizing_Toolbar.htm');return false;">3-D_Digitizing</a></p>
+<p class="Menu-Descriptions"><a href="javascript:void(0);" style="position: relative;" id="a4" onmouseover="if (parseInt(navigator.appVersion) >= 4 &amp;&amp; typeof(BSPSPopupOnMouseOver) == 'function') BSPSPopupOnMouseOver(event);" class="BSSCPopup" onclick="BSSCPopup('../ToolbarMap/Tools_Toolbar.htm');return false;">Tools</a></p>
+</td>
+<td class="hcp3">
+<p class="InfoHead-5"><img src="../image/icons/MenuIcon.png" alt="" border="0" class="hcp1">Menus</p>
+<p class="Menu-Descriptions"><a href="javascript:void(0);" style="position: relative;" id="a5" onmouseover="if (parseInt(navigator.appVersion) >= 4 &amp;&amp; typeof(BSPSPopupOnMouseOver) == 'function') BSPSPopupOnMouseOver(event);" class="BSSCPopup" onclick="BSSCPopup('../MenuMap/Tools_menu.htm');return false;">Tools</a></p>
+<p class="Menu-Descriptions-2">3-D Digitizer<img src="../menuarrow.gif" alt="" border="0" class="hcp1"></p>
+<p class="Menu-Descriptions-3">Connect</p>
+</td>
+<td class="hcp3">
+<p class="InfoHead-5"><img src="../ctrlplus.png" alt="" border="0" class="hcp1">Shortcut</p>
+</td>
+</tr>
+</table>
+</div>
+<p class="Dialog-Box-Title">Digitize command</p>
+<p>Connects and initializes a 3-D digitizing arm.</p>
+<p>Before you start you must initialize and calibrate the digitizer.</p>
+<p>You can calibrate digitizers so that a coordinate system in the real world corresponds to a coordinate system in Rhino. The calibration can change in the middle of the digitizing process to allow digitizing of the underside of an object, or an object that is larger than the reach of the digitizer.</p>
+<p>You can set the scale factor for digitized points. By default, one inch in the real world is one Rhino unit.</p>
+<p>Digitizers use a foot pedal to pick points. The <span class="hcp4"><a href="DigClick.htm" id="A1" class="hcp2">DigClick</a></span> command allows you to pick points from within Rhino. You can set up a function key (such as F12) so that when you press the function key, it is as if you pressed the foot pedal.</p>
+<p class="Procedure-Head">To start a 3-D digitizer</p>
+<p class="List-Step"><img src="../number-1.png" alt="" border="0" class="hcp1">Select the name of your digitizing arm.</p>
+<p class="List-Step"><img src="../number-2.png" alt="" border="0" class="hcp1">Use the arm to pick an origin with digitizer in the real world.</p>
+<p class="List-Step"><img src="../number-3.png" alt="" border="0" class="hcp1">Use the arm to pick an x-axis in the real world.</p>
+<p class="List-Step"><img src="../number-4.png" alt="" border="0" class="hcp1">Use the arm to pick a y-axis with digitizer in the real world.</p>
+<p class="Option-Description-2">You do not need to ensure that the y axis is perpendicular to the x axis, Rhino will do it for you.</p>
+<p class="List-Step"><img src="../number-5.png" alt="" border="0" class="hcp1">Pick the origin in Rhino.</p>
+<p class="List-Step"><img src="../number-6.png" alt="" border="0" class="hcp1">Press <a href="javascript:void(0);" style="position: relative;" id="a2242" onmouseover="if (parseInt(navigator.appVersion) >= 4 &amp;&amp; typeof(BSPSPopupOnMouseOver) == 'function') BSPSPopupOnMouseOver(event);" class="BSSCPopup" onclick="BSSCPopup('../Popup_Actions/Enter_key.htm');return false;">Enter</a> to use the world coordinate system.</p>
+<p class="List-Step"><img src="../number-7.png" alt="" border="0" class="hcp1">Pick the x-axis in Rhino.</p>
+<p class="List-Step"><img src="../number-8.png" alt="" border="0" class="hcp1">Pick the y-axis in Rhino.</p>
+<p class="Option-Title">Using other commands with the digitizer</p>
+<p class="Option-Description">Whenever Rhino prompts you to choose a point, you can use the digitizer. Thus, all the commands on the curve menu work with the digitizer as input. You can draw lines, arcs, circles, and curves with the digitizer, just as if you were choosing the points with the mouse.</p>
+<p class="Option-Title">Bypassing the foot pedal</p>
+<p class="Option-Description">The <span class="hcp4"><a href="DigClick.htm" id="A2" class="hcp2">DigClick</a></span> command simulates pushing the foot pedal, and is assigned to the F12 key. If it is more convenient, you can use the F12 key to pick points with the digitizer instead of using the foot pedal.</p>
+<p class="Option-Title">Digitizing large objects</p>
+<p class="Option-Description">The method for successfully digitizing large objects is similar leapfrogging from one portion of the object to the next, recording reference points as you go. The digitizer should always be able to reach at least two sets of reference points.</p>
+<p class="Procedure-Head">To set up reference points</p>
+<p class="List-Step"><img src="../number-1.png" alt="" border="0" class="hcp1">Mark reference points on the object.</p>
+<p class="List-Step"><img src="../number-2.png" alt="" border="0" class="hcp1">Calibrate the digitizer with the table.</p>
+<p class="List-Step"><img src="../number-3.png" alt="" border="0" class="hcp1">Digitize the first two sets of reference points.</p>
+<p class="List-Step"><img src="../number-4.png" alt="" border="0" class="hcp1">Move the arm so you can reach the second and third sets.</p>
+<p class="List-Step"><img src="../number-5.png" alt="" border="0" class="hcp1">Calibrate the digitizer with the second set of reference points.</p>
+<p class="List-Step"><img src="../number-6.png" alt="" border="0" class="hcp1">Digitize the third set of reference points.</p>
+<p class="Option-Description-2">Until all the reference points are digitized, continue moving from one set of reference points to the next.</p>
+<p class="Option-Title">Using a non-standard tip with the MicroScribe</p>
+<p class="Option-Description">If you use the MicroScribe and Rhino with tips other than the standard tip that comes with the MicroScribe, you must edit the mstip.dat file and follow these instructions, which are also contained in the mstip.dat.</p>
+<p class="Option-Title-2">Set the MicroScribe to use a non-standard tip</p>
+<p class="List-Step-2"><img src="../round_bullet.gif" alt="" border="0" class="hcp1">A Standard Ball Tip is 0.242 inches shorter than standard point tip.</p>
+<p class="List-Step-2"><img src="../round_bullet.gif" alt="" border="0" class="hcp1">Set D5Delta = 0.0 if using standard point tip.</p>
+<p class="List-Step-2"><img src="../round_bullet.gif" alt="" border="0" class="hcp1">Set D5Delta = 0.242 if using standard ball tip.</p>
+<p class="List-Step-2"><img src="../round_bullet.gif" alt="" border="0" class="hcp1">If you have a non-standard tip, measure the exact difference between the standard point tip and your tip (in inches) and type that number for D5Delta. If the tip is longer, make D5Delta negative; if the tip is shorter, make D5Delta positive.</p>
+<p class="Option-Description-2-2"><span class="hcp4">Note:</span> Be sure to power up the MicroScribe with the standard point tip in the home position (inserted in the stylus holder) before changing tips. Powering up the MicroScribe with anything other that the standard point tip will cause inaccuracies in the data Rhino reports.</p>
+<p class="CommandSub"><a name="Troubleshoot_Faro" id="Troubleshoot_Faro"></a>Troubleshooting the Faro Digitizer</p>
+<p><span style="font-weight: bold; color: #ff0000;">Warning:</span> In the <span class="hcp4">Faro Hardware Setup</span> dialog box, changing the <span class="hcp4">Trigger Mode</span> from <span class="hcp4">Internal (normal)</span> to <span class="hcp4">External</span> causes Rhino to crash.</p>
+<p>There is currently no fix for this problem.</p>
+<h2>See Also</h2>
+<div>
+
+<p><a href="javascript:void(0);" id="a2243" style="position: relative; " onmouseover="if (parseInt(navigator.appVersion) >= 4 &amp;&amp; typeof(BSPSPopupOnMouseOver) == 'function') BSPSPopupOnMouseOver(event);" class="BSSCPopup" onclick="BSSCPopup('../SeeAlso/SAK_3DDigitizing.htm');return false;">Use a digitizing arm.</a></p>
+
+
+</div>
+
+<script type="text/javascript" language="JavaScript1.2">//<![CDATA[
+	if( typeof( InitEffects ) != 'function' ) InitEffects = new Function();
+	InitEffects('A1','');
+	InitEffects('A2','');
+	InitEffects('a19','');
+	InitEffects('a3','');
+	InitEffects('a4','');
+	InitEffects('a5','');
+	InitEffects('a2242','');
+	InitEffects('a2243','');
+//]]></script>
+</body>
+</html>

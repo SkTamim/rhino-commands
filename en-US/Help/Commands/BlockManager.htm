@@ -1,0 +1,227 @@
+
+<!doctype HTML public "-//W3C//DTD HTML 4.0 Frameset//EN">
+<html>
+<head>
+<meta http-equiv="Content-Type" content="text/html; charset=windows-1252">
+<meta http-equiv="Content-Language" content="en-US">
+<meta name="MS-HAID" content="BlocksGroups">
+ <meta name="generator" content="Adobe RoboHelp 9">
+<title>BlockManager</title>
+<link rel="StyleSheet" href="../RhinoHelp.css" type="text/css">
+<link rel="StyleSheet" href="../jquery-ui-1.8.19.custom.css" type="text/css">
+<style title="hcp" type="text/css">
+<!--
+img.hcp1 { border:none; }
+a.hcp2 { position:relative; }
+td.hcp3 { border-top:Solid 1px #c0c0c0;
+vertical-align:top;
+padding-bottom:9px; }
+span.hcp4 { font-weight:bold; }
+span.hcp5 { font-style:italic; }
+-->
+</style>
+</head>
+<body><a name="642b3b9347ca42c9b00b820c00c373fa=1"></a>
+<script src="../ehlpdhtm.js" type="text/javascript" language="JavaScript1.2">
+</script><script type="text/javascript" language="JavaScript1.2" src="../RmaMedia.js">
+</script><script type="text/javascript" src="../jquery-1.7.1.min.js" language="JavaScript1.2">
+</script><script type="text/javascript" src="../jquery-ui-1.8.19.custom.min.js" language="JavaScript1.2">
+</script><script type="text/javascript" language="JavaScript1.2">
+//<![CDATA[
+$(document).ready((function() { $("#accordion" ).accordion({collapsible:true, active: false, icons: { "header": "ui-icon-circle-plus", "headerSelected": "ui-icon-circle-minus" }}); }));
+//]]>
+</script>
+<table class="CommandTopStyle" style="left: 0px; top: 16px;" cellspacing="0" width="100%">
+<col style="width: 95%;">
+<col style="width: 5%;">
+<tr>
+<td bgcolor="#E6E6E6">
+<p class="CommandTop"><img src="../image/Command_Icons/Block%20manager.png" alt="" border="0" class="hcp1">BlockManager</p>
+</td>
+<td bgcolor="#E6E6E6">
+<p style="text-align: right;">&#160;</p>
+</td>
+</tr>
+</table>
+<div id="accordion">
+<h3><a href="#" id="a19" class="hcp2">Where can I find this command?</a></h3>
+<table class="TableNormal" style="margin-left: 0px; left: 0px; top: 0px; height: 130px; margin-right: 0pt; margin-top: 0pt;" cellspacing="0px" width="100%" bgcolor="#E6E6E6">
+<col style="width: 33.333%;">
+<col style="width: 33.333%;">
+<col style="width: 33.333%;">
+<tr>
+<td style="border-top: Solid 1px #c0c0c0; vertical-align: top;">
+<p class="InfoHead-5"><img src="../image/Command_Icons/Block%20manager.png" alt="" border="0" class="hcp1">Toolbars</p>
+<p class="Menu-Descriptions"><a href="javascript:void(0);" style="position: relative;" id="a9" onmouseover="if (parseInt(navigator.appVersion) >= 4 &amp;&amp; typeof(BSPSPopupOnMouseOver) == 'function') BSPSPopupOnMouseOver(event);" class="BSSCPopup" onclick="BSSCPopup('../ToolbarMap/Block_Toolbar.htm');return false;">Block</a></p>
+</td>
+<td class="hcp3">
+<p class="InfoHead-5"><img src="../image/icons/MenuIcon.png" alt="" border="0" class="hcp1">Menus</p>
+<p class="Menu-Descriptions"><a href="javascript:void(0);" style="position: relative;" id="a3" onmouseover="if (parseInt(navigator.appVersion) >= 4 &amp;&amp; typeof(BSPSPopupOnMouseOver) == 'function') BSPSPopupOnMouseOver(event);" class="BSSCPopup" onclick="BSSCPopup('../MenuMap/Edit_menu.htm');return false;">Edit</a></p>
+<p class="Menu-Descriptions-2">Blocks<img src="../menuarrow.gif" alt="" border="0" class="hcp1"></p>
+<p class="Menu-Descriptions-3">Block Manager</p>
+</td>
+<td class="hcp3">
+<p class="InfoHead-5"><img src="../ctrlplus.png" alt="" border="0" class="hcp1">Shortcut</p>
+</td>
+</tr>
+</table>
+</div>
+<p class="Dialog-Box-Title">BlockManager command</p>
+<p>Manages the block definitions in the model.</p>
+<p><span class="hcp4">Note</span>: For a description of the process Rhino 5.0 uses to locate files used by worksessions and linked instance definitions, see <a href="http://wiki.mcneel.com/rhino/rhinov5status_filefinding#searching_for_files" target="_blank" style="font-style: italic; position: relative;" id="a1">Wiki.Mcneel Wiki File finding</a>.</p>
+<p class="Procedure-Head">Steps</p>
+<p class="List-Step"><img src="../number_onestep.gif" alt="" border="0" class="hcp1">In the <span class="hcp4">Block Manager</span> dialog box, set block properties.</p>
+<p class="Dialog-Box-Title">Block Manager</p>
+<p class="Option-Head">Block Definitions</p>
+<p class="Option-Title"><a name="Name" id="Name"></a>Name</p>
+<p class="Option-Description">Displays a list of block definitions in the model.</p>
+<p class="Option-Title"><a name="Link_Status" id="Link_Status"></a>Link Status</p>
+<p class="Option-Description">Displays the status of block instances linked to external files.</p>
+<p class="Option-Title-2">Up to date</p>
+<p class="Option-Description-2">The block definition and link file match.</p>
+<p class="Option-Title-2">Linked file is older</p>
+<p class="Option-Description-2">The linked file is older than the block definition.</p>
+<p class="Option-Title-2">Linked file is newer</p>
+<p class="Option-Description-2">The linked file is newer than the block definition.</p>
+<p class="Option-Title-2">Linked file is different</p>
+<p class="Option-Description-2">The linked file and the block definition do not match.</p>
+<p class="Option-Title-2">Not linked</p>
+<p class="Option-Description-2">The block definition was not created by importing a file.</p>
+<p class="Option-Title-2">File not found</p>
+<p class="Option-Description-2">The file that was used to create the block definition cannot be found.</p>
+<p class="Option-Description-2">The missing block location is marked with a text dot object listing the missing block name.</p>
+<p class="Procedure-Head-2">To resolve the issue</p>
+<p class="List-Step-2"><img src="../number_onestep.gif" alt="" border="0" class="hcp1">Click the <span class="hcp4">Properties</span> button to locate the missing block file, and then click the <span class="hcp4">Update</span> button to restore the missing block.</p>
+<p class="List-Step-2"><img src="../number_onestep.gif" alt="" border="0" class="hcp1">Or, click the <span class="hcp4">Delete</span> button to remove the link.</p>
+<p class="Option-Title"><a name="Link_File_Name" id="Link_File_Name"></a>Link File Name</p>
+<p class="Option-Description">The name of the file that was imported to create the block definition.</p>
+<p class="Option-Head">No hidden / &lt;<span class="hcp5">n</span>&gt; Hidden blocks in current model</p>
+<p class="Option-Title">Show hidden block definitions</p>
+<p class="Option-Description">Allows display of block names beginning with * (asterisk character).</p>
+<p class="Option-Title">Show nested reference block definitions</p>
+<p class="Option-Description">You can look at and modify the properties of nested linked blocks. However, any changes made to nested linked block settings are temporary and are never saved. To permanently change linked block settings, edit the model containing the linked block.</p>
+<p class="Option-Head">Description</p>
+<p class="Option-Description">Displays the description field of the block definition.</p>
+<p class="Option-Head">Embedded and linked blocks should</p>
+<p class="Option-Title">Always update</p>
+<p class="Option-Description">Updates externally linked blocks automatically each time the model is opened.</p>
+<p class="Option-Title">Prompt when update required</p>
+<p class="Option-Description">Prompts to update externally linked blocks.</p>
+<p class="Option-Description">When a file opens, the <a href="BlockManager.htm#Block_Definitions_to_Update" id="a7" class="hcp2">Block Definitions to Update</a> dialog box prompts for action.</p>
+<p class="Option-Title">Never update</p>
+<p class="Option-Description">Never updates externally linked blocks and does not prompt.</p>
+<p class="Option-Title"><img src="../checkbox.png" alt="" border="0" class="hcp1">Block preview</p>
+<p class="Option-Description">Turns on a graphical preview of the block.</p>
+<p class="Option-Head-2">Right-click menu</p>
+<p class="Option-Description">Sets the <a href="../Options/View/Display_Mode_Options.htm" id="a10" class="hcp2">display mode</a> and the <a href="SetView.htm" id="a11" class="hcp2">view</a>.</p>
+<p class="Option-Title-2">Wireframe</p>
+<p class="Option-Title-2">Shaded</p>
+<p class="Option-Title-2">Rendered</p>
+<p class="Option-Title-2">Top</p>
+<p class="Option-Title-2">Bottom</p>
+<p class="Option-Title-2">Left</p>
+<p class="Option-Title-2">Right</p>
+<p class="Option-Title-2">Back</p>
+<p class="Option-Title-2">Perspective</p>
+<p class="Option-Title"><span class="buttontext">Properties</span></p>
+<p class="Option-Description">Opens the <a href="BlockManager.htm#Block_Definition_Properties" id="a2" class="hcp2">Block Definition Properties</a> dialog box.</p>
+<p class="Option-Title"><span class="buttontext">Export</span></p>
+<p class="Option-Description">Exports the blocks' component objects to a file.</p>
+<p class="Option-Title"><span class="buttontext">Delete</span></p>
+<p class="Option-Description">Delete the selected block definitions and all instances of the block in the model.</p>
+<p class="Option-Description"><span class="hcp4">Note</span>: Block definitions nested in another block cannot be deleted.</p>
+<p class="Option-Title"><a name="Update" id="Update"></a>Update</p>
+<p class="Option-Description">Redefines the block definition to match the original imported file. Use the information in the <span class="hcp4">Link Status</span> column to determine if the file needs to be updated.</p>
+<p class="Option-Title"><span class="buttontext">Used by</span></p>
+<p class="Option-Description">Lists block definitions that contain the selected block as a nested block.</p>
+<p class="Option-Title"><span class="buttontext">Count</span></p>
+<p class="Option-Description">Counts the number of instances of the block in the model. Nested instances are included in the count.</p>
+<p class="Option-Title"><span class="buttontext">Select</span></p>
+<p class="Option-Description">Selects and highlights block instances of the selected block definition name in the model.</p>
+<p class="Option-Description"><span class="hcp4">Note</span>: If block instances are selected before the Block Manager is opened, those block names will be selected in the Block Definition list.</p>
+<p class="Option-Title"><span class="buttontext">Refresh</span></p>
+<p class="Option-Description"><img src="../infonotavailableatthistime.png" alt="" border="0" class="hcp1"></p>
+<p class="Dialog-Box-Title"><a name="Block_Definition_Properties" id="Block_Definition_Properties"></a>Block Definition Properties</p>
+<p class="Option-Head">Block Definition Name</p>
+<p>The block name.</p>
+<p class="Option-Head">File name</p>
+<p>The external file name linked to the block definition.</p>
+<p class="Option-Title"><span class="buttontext">Browse</span></p>
+<p class="Option-Description">Change the name or location of the external file.</p>
+<p class="Option-Head"><a name="Linked_block_search_paths" id="Linked_block_search_paths"></a>External File</p>
+<p>For a file inserted as block instance.</p>
+<p class="Option-Title"><img src="../checkbox.png" alt="" border="0" class="hcp1">Read linked blocks from this file</p>
+<p class="Option-Description">Blocks linked to the file being inserted are also inserted.</p>
+<p class="Option-Head">Block definition type</p>
+<p><span class="hcp4">Note</span>: Blocks linked to the file being inserted are always read as linked blocks, no matter what the Block definition type is.</p>
+<p class="Option-Title"><img src="../radiobutton.png" alt="" border="0" class="hcp1">Embed</p>
+<p class="Option-Description">Insert geometry into the current file. This will not update if the external file changes.</p>
+<p class="Option-Title"><img src="../radiobutton.png" alt="" border="0" class="hcp1">Embed and link<a name="Allow_update" id="Allow_update"></a></p>
+<p class="Option-Description">Insert geometry into the current file and maintain a link to the external file. Linked geometry can be updated when the external file changes. If the external file cannot be located, the geometry is still defined in the current file.</p>
+<p class="Option-Title"><img src="../radiobutton.png" alt="" border="0" class="hcp1">Link</p>
+<p class="Option-Description">Maintain only a link to the external file. Linked geometry is updated when the external file changes. If the external file cannot be located, the geometry will <span class="hcp5">not</span> appear in the current file.</p>
+<p class="Option-Description"><span class="hcp4">Note</span>: Blocks are saved with both absolute and relative paths.</p>
+<p class="Option-Head"><a name="Layer_Style_ActiveReference" id="Layer_Style_ActiveReference"></a>Layer Style</p>
+<p class="Option-Title"><img src="../radiobutton.png" alt="" border="0" class="hcp1">Active</p>
+<p class="Option-Description">Merges layers with the same names.</p>
+<p class="Option-Title"><img src="../radiobutton.png" alt="" border="0" class="hcp1">Reference</p>
+<p class="Option-Description">Creates a parent layer using the name of the linked file. Layers in the linked file appear as sub-layers under the parent layer.</p>
+<p class="Option-Head">Description</p>
+<p class="Option-Description">Type an optional description.</p>
+<div>
+
+<p class="Option-Head">Hyperlink</p>
+<p class="Option-Description">Adds hyperlink information to a block definition.
+ This information can be retrieved with the <span class="hcp4"><a href="Hyperlink.htm" target="_top" id="a20" class="hcp2">Hyperlink</a></span>
+ command.</p>
+<p class="Option-Title-2">Description</p>
+<p class="Option-Description-2">A description of the URL.</p>
+<p class="Option-Title-2">URL</p>
+<p class="Option-Description-2">A web address. Click the address to open
+ the page in the default browser.</p>
+
+
+</div>
+<p class="Dialog-Box-Title"><a name="Block_Definitions_to_Update" id="Block_Definitions_to_Update"></a>Block Definitions to Update</p>
+<p>This model contains blocks linked to external files that have changed.</p>
+<p class="Option-Head">Select the block definitions to update.</p>
+<p class="Option-Title"><a href="BlockManager.htm#Name" id="a4" class="hcp2">Name</a></p>
+<p class="Option-Title"><a href="BlockManager.htm#Link_Status" id="a5" class="hcp2">Link Status</a></p>
+<p class="Option-Title"><a href="BlockManager.htm#Link_File_Name" id="a6" class="hcp2">Link File Name</a></p>
+<p class="Option-Title"><span class="buttontext">Select All</span></p>
+<p class="Option-Description">Selects all block definition names in the list.</p>
+<p class="Option-Title"><span class="buttontext">Clear All</span></p>
+<p class="Option-Description">Clears all block definition names in the list from the selection.</p>
+<p class="Option-Title"><span class="buttontext">Update Later</span></p>
+<p class="Option-Description">Updating the block definitions is postponed until you <a href="BlockManager.htm#Update" id="a8" class="hcp2">update manually</a> or reopen the file.</p>
+<p class="Option-Title"><span class="buttontext">Update Now</span></p>
+<p class="Option-Description">Updates all of the selected block definitions.</p>
+<h2>See Also</h2>
+<div>
+
+<p><a href="javascript:void(0);" id="a21" style="position: relative; " onmouseover="if (parseInt(navigator.appVersion) >= 4 &amp;&amp; typeof(BSPSPopupOnMouseOver) == 'function') BSPSPopupOnMouseOver(event);" class="BSSCPopup" onclick="BSSCPopup('../SeeAlso/SAK_BlocksGroups.htm');return false;">Work with blocks, groups, and worksessions.</a></p>
+
+
+</div>
+<p style="position: relative;">&#160;</p>
+
+
+<script type="text/javascript" language="JavaScript1.2">//<![CDATA[
+	if( typeof( InitEffects ) != 'function' ) InitEffects = new Function();
+	InitEffects('a1','');
+	InitEffects('a19','');
+	InitEffects('a2','');
+	InitEffects('a3','');
+	InitEffects('a4','');
+	InitEffects('a5','');
+	InitEffects('a6','');
+	InitEffects('a7','');
+	InitEffects('a8','');
+	InitEffects('a20','');
+	InitEffects('a10','');
+	InitEffects('a9','');
+	InitEffects('a21','');
+	InitEffects('a11','');
+//]]></script>
+</body>
+</html>

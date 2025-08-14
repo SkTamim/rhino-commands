@@ -1,0 +1,119 @@
+
+<!doctype HTML public "-//W3C//DTD HTML 4.0 Frameset//EN">
+<html>
+<head>
+<meta http-equiv="Content-Type" content="text/html; charset=windows-1252">
+<meta http-equiv="Content-Language" content="en-US">
+<meta name="MS-HAID" content="Utilities">
+ <meta name="generator" content="Adobe RoboHelp 9">
+<title>EarthAnchorPoint</title>
+<link rel="StyleSheet" href="../RhinoHelp.css" type="text/css">
+<link rel="StyleSheet" href="../jquery-ui-1.8.19.custom.css" type="text/css">
+<style title="hcp" type="text/css">
+<!--
+img.hcp1 { border:none; }
+a.hcp2 { position:relative; }
+td.hcp3 { border-top:Solid 1px #c0c0c0;
+vertical-align:top;
+padding-bottom:9px; }
+-->
+</style>
+</head>
+<body><a name="642b3b9347ca42c9b00b820c00c373fa=1"></a>
+<script src="../ehlpdhtm.js" type="text/javascript" language="JavaScript1.2">
+</script><script type="text/javascript" language="JavaScript1.2" src="../RmaMedia.js">
+</script><script type="text/javascript" src="../jquery-1.7.1.min.js" language="JavaScript1.2">
+</script><script type="text/javascript" src="../jquery-ui-1.8.19.custom.min.js" language="JavaScript1.2">
+</script><script type="text/javascript" language="JavaScript1.2">
+//<![CDATA[
+$(document).ready((function() { $("#accordion" ).accordion({collapsible:true, active: false, icons: { "header": "ui-icon-circle-plus", "headerSelected": "ui-icon-circle-minus" }}); }));
+//]]>
+</script>
+<table class="CommandTopStyle" style="left: 0px; top: 16px;" cellspacing="0" width="100%">
+<col style="width: 95%;">
+<col style="width: 5%;">
+<tr>
+<td bgcolor="#E6E6E6">
+<p class="CommandTop"><img src="../image/Command_Icons/Place%20GIS%20earth%20anchor%20point.png" alt="" border="0" class="hcp1">EarthAnchorPoint</p>
+</td>
+<td bgcolor="#E6E6E6">
+<p style="text-align: right;">&#160;</p>
+</td>
+</tr>
+</table>
+<div id="accordion">
+<h3><a href="#" id="a19" class="hcp2">Where can I find this command?</a></h3>
+<table class="TableNormal" style="margin-left: 0px; left: 0px; top: 0px; height: 130px; margin-right: 0pt; margin-top: 0pt;" cellspacing="0px" width="100%" bgcolor="#E6E6E6">
+<col style="width: 33.333%;">
+<col style="width: 33.333%;">
+<col style="width: 33.333%;">
+<tr>
+<td style="border-top: Solid 1px #c0c0c0; vertical-align: top;">
+<p class="InfoHead-5"><img src="../image/Command_Icons/Place%20GIS%20earth%20anchor%20point.png" alt="" border="0" class="hcp1">Toolbars</p>
+<p class="Menu-Descriptions"><a href="javascript:void(0);" style="position: relative;" id="a3" onmouseover="if (parseInt(navigator.appVersion) >= 4 &amp;&amp; typeof(BSPSPopupOnMouseOver) == 'function') BSPSPopupOnMouseOver(event);" class="BSSCPopup" onclick="BSSCPopup('../ToolbarMap/Tools_Toolbar.htm');return false;">Tools</a></p>
+</td>
+<td class="hcp3">
+<p class="InfoHead-5"><img src="../image/icons/MenuIcon.png" alt="" border="0" class="hcp1">Menus</p>
+<div>
+
+<p class="Menu-Descriptions" style="position: relative;"><a href="javascript:void(0);" id="a20" style="position: relative; " onmouseover="if (parseInt(navigator.appVersion) >= 4 &amp;&amp; typeof(BSPSPopupOnMouseOver) == 'function') BSPSPopupOnMouseOver(event);" class="BSSCPopup" onclick="BSSCPopup('../Popup_MoreInformation/MenuWhatToDo.htm');return false;">Not&#160;on&#160;menus.</a></p>
+
+
+</div></td>
+<td class="hcp3">
+<p class="InfoHead-5"><img src="../ctrlplus.png" alt="" border="0" class="hcp1">Shortcut</p>
+</td>
+</tr>
+</table>
+</div>
+<p class="Dialog-Box-Title">EarthAnchorPoint command</p>
+<p>Adds information to the model about the model's position in latitude, longitude, and elevation for GIS mapping applications.</p>
+<p class="Procedure-Head">Steps</p>
+<p class="List-Step"><img src="../number-1.png" alt="" border="0" class="hcp1">Enter the earth location.</p>
+<p class="List-Step"><img src="../number-2.png" alt="" border="0" class="hcp1">Select a model point that corresponds to the earth location.</p>
+<p class="List-Step"><img src="../number-3.png" alt="" border="0" class="hcp1">Select North.</p>
+<p class="List-Step"><img src="../number-4.png" alt="" border="0" class="hcp1">Select East.</p>
+<p class="List-Step"><img src="../number-5.png" alt="" border="0" class="hcp1">Type identification information.</p>
+<p class="Option-Head">Options</p>
+<p class="Option-Title">Latitude</p>
+<p class="Option-Title">Longitude</p>
+<p class="Option-Title">Elevation</p>
+<p class="Option-Title">Identification (optional)</p>
+<p class="Option-Description">Name</p>
+<p class="Option-Description">URL</p>
+<p class="Option-Description">URL_tag</p>
+<p class="Option-Description">Description</p>
+<p class="Option-Head">Example</p>
+<p>The <span style="font-weight: bold;">EarthAnchorPoint</span> command gives the ability to write Google Earth models. You can model an object, save it as a <a href="../FileIO/Google_Earth_kml_kmz_Export.htm" id="a1" class="hcp2">Google Earth file (.kml file)</a>, and then use Google Earth to view the model.</p>
+<p>To do this, Rhino needs know how to position the model on the earth. Every model has an "Earth Anchor Point" that contains all the information that is needed to position the model on the earth. The earth anchor point for the Seattle Rhino headquarters might contain this information:</p>
+<p class="Option-Title">Earth anchor point location</p>
+<p class="Option-Description">Latitude: 47° 39' 08.54"N (47.653395°)</p>
+<p class="Option-Description">Longitude: 122° 20' 37.30"W (-122.34384°)</p>
+<p class="Option-Description">Elevation: 0 (the building is on the ground)</p>
+<p>Given that a minute of longitude is roughly 6,000 feet at sea level, then a second would be about 100', and a hundredth of second, about a foot.</p>
+<p class="Option-Title">Model orientation</p>
+<p class="Option-Description">Basepoint = (0,0,0) model origin is the southwest corner of the building.</p>
+<p class="Option-Description">North = (0,1,0) y-axis points north.</p>
+<p class="Option-Description">East = (1,0,0) x-axis points east.</p>
+<p class="Option-Title">Identification (optional)</p>
+<p class="Option-Description">Name: McNeel HQ</p>
+<p class="Option-Description">Description:</p>
+<p class="Option-Description">URL: http://www.rhino3d.com</p>
+<p class="Option-Description">URL tag: Rhino</p>
+<h2>See Also</h2>
+<div>
+
+<p><a href="javascript:void(0);" id="a21" onmouseover="if (parseInt(navigator.appVersion) >= 4 &amp;&amp; typeof(BSPSPopupOnMouseOver) == 'function') BSPSPopupOnMouseOver(event);" class="BSSCPopup" onclick="BSSCPopup('../SeeAlso/SAK_Utilities.htm');return false;">Utility
+ functions.</a></p>
+
+</div>
+
+<script type="text/javascript" language="JavaScript1.2">//<![CDATA[
+	if( typeof( InitEffects ) != 'function' ) InitEffects = new Function();
+	InitEffects('a1','');
+	InitEffects('a19','');
+	InitEffects('a3','');
+	InitEffects('a20','');
+//]]></script>
+</body>
+</html>

@@ -1,0 +1,108 @@
+
+<!doctype HTML public "-//W3C//DTD HTML 4.0 Frameset//EN">
+<html>
+<head>
+<meta http-equiv="Content-Type" content="text/html; charset=windows-1252">
+<meta http-equiv="Content-Language" content="en-US">
+<meta name="MS-HAID" content="Mesh">
+ <meta name="generator" content="Adobe RoboHelp 9">
+<title>ApplyMesh</title>
+<link rel="StyleSheet" href="../RhinoHelp.css" type="text/css">
+<link rel="StyleSheet" href="../jquery-ui-1.8.19.custom.css" type="text/css">
+<style title="hcp" type="text/css">
+<!--
+img.hcp1 { border:none; }
+a.hcp2 { position:relative; }
+td.hcp3 { border-top:Solid 1px #c0c0c0;
+vertical-align:top;
+padding-bottom:9px; }
+span.hcp4 { font-weight:bold; }
+-->
+</style>
+</head>
+<body><a name="642b3b9347ca42c9b00b820c00c373fa=1"></a>
+<script src="../ehlpdhtm.js" type="text/javascript" language="JavaScript1.2">
+</script><script type="text/javascript" language="JavaScript1.2" src="../RmaMedia.js">
+</script><script type="text/javascript" src="../jquery-1.7.1.min.js" language="JavaScript1.2">
+</script><script type="text/javascript" src="../jquery-ui-1.8.19.custom.min.js" language="JavaScript1.2">
+</script><script type="text/javascript" language="JavaScript1.2">
+//<![CDATA[
+$(document).ready((function() { $("#accordion" ).accordion({collapsible:true, active: false, icons: { "header": "ui-icon-circle-plus", "headerSelected": "ui-icon-circle-minus" }}); }));
+//]]>
+</script>
+<table class="CommandTopStyle" style="left: 0px; top: 16px;" cellspacing="0" width="100%">
+<col style="width: 95%;">
+<col style="width: 5%;">
+<tr>
+<td bgcolor="#E6E6E6">
+<p class="CommandTop"><img src="../image/Command_Icons/Apply%20mesh%20to%20NURBS%20surface.png" alt="" border="0" class="hcp1">ApplyMesh</p>
+</td>
+<td bgcolor="#E6E6E6">
+<p style="text-align: right;">&#160;</p>
+</td>
+</tr>
+</table>
+<div id="accordion">
+<h3><a href="#" id="a19" class="hcp2">Where can I find this command?</a></h3>
+<table class="TableNormal" style="margin-left: 0px; left: 0px; top: 0px; height: 130px; margin-right: 0pt; margin-top: 0pt;" cellspacing="0px" width="100%" bgcolor="#E6E6E6">
+<col style="width: 33.333%;">
+<col style="width: 33.333%;">
+<col style="width: 33.333%;">
+<tr>
+<td style="border-top: Solid 1px #c0c0c0; vertical-align: top;">
+<p class="InfoHead-5"><img src="../image/Command_Icons/Apply%20mesh%20to%20NURBS%20surface.png" alt="" border="0" class="hcp1">Toolbars</p>
+<p class="Menu-Descriptions"><a href="javascript:void(0);" style="position: relative;" id="a4" onmouseover="if (parseInt(navigator.appVersion) >= 4 &amp;&amp; typeof(BSPSPopupOnMouseOver) == 'function') BSPSPopupOnMouseOver(event);" class="BSSCPopup" onclick="BSSCPopup('../ToolbarMap/Mesh_Tools_Toolbar.htm');return false;">Mesh Tools</a></p>
+</td>
+<td class="hcp3">
+<p class="InfoHead-5"><img src="../image/icons/MenuIcon.png" alt="" border="0" class="hcp1">Menus</p>
+<p class="Menu-Descriptions"><a href="javascript:void(0);" style="position: relative;" id="a2" onmouseover="if (parseInt(navigator.appVersion) >= 4 &amp;&amp; typeof(BSPSPopupOnMouseOver) == 'function') BSPSPopupOnMouseOver(event);" class="BSSCPopup" onclick="BSSCPopup('../MenuMap/Mesh_menu.htm');return false;">Mesh</a></p>
+<p class="Menu-Descriptions-2">Apply to Surface</p>
+</td>
+<td class="hcp3">
+<p class="InfoHead-5"><img src="../ctrlplus.png" alt="" border="0" class="hcp1">Shortcut</p>
+</td>
+</tr>
+</table>
+</div>
+<p class="Dialog-Box-Title">ApplyMesh command</p>
+<p>Fits a mesh that has the same number of mesh vertices as a source mesh onto a surface.</p>
+<div>
+<p class="Option-Title">Mesh vertex</p>
+<p class="Option-Description">The location where the edges of the mesh 
+ faces meet. The mesh vertex (plural <span style="font-style: italic;">vertices</span>) 
+ contains x-, y-, and z-coordinates and may contain a vector normal, a 
+ color value, and texture coordinates.</p>
+<p class="Option-Description"><img src="../image/Topic_Illustrations/MeshVertices.png" alt="" border="0" class="hcp1"></p>
+</div>
+<p class="Procedure-Head">Steps</p>
+<p class="List-Step"><img src="../number-1.png" alt="" border="0" class="hcp1"><a href="javascript:void(0);" style="position: relative;" id="a1" onmouseover="if (parseInt(navigator.appVersion) >= 4 &amp;&amp; typeof(BSPSPopupOnMouseOver) == 'function') BSPSPopupOnMouseOver(event);" class="BSSCPopup" onclick="BSSCPopup('../Popup_Actions/Select_objects.htm');return false;">Select</a> a mesh.</p>
+<p class="List-Step"><img src="../number-2.png" alt="" border="0" class="hcp1">Select the target surface.</p>
+<p class="Option-Head">Notes</p>
+<p class="List-Step"><img src="../round_bullet.gif" alt="" border="0" class="hcp1">If the surface is trimmed, the mesh matches the untrimmed surface.</p>
+<p class="List-Step"><img src="../round_bullet.gif" alt="" border="0"><span class="hcp4">ApplyMesh</span> succeeds only on meshes that are generated from <a href="http://www.rhino3d.com/nurbs" target="_blank" id="a7" class="hcp2">NURBS</a> objects that have embedded the <a href="Dir.htm#UVDirections" id="A16" class="hcp2">u- and v-direction</a> information.</p>
+<p class="List-Step"><img src="../round_bullet.gif" alt="" border="0">If you are making morph targets, mesh the most complex surface first, and then apply that mesh to the simpler surface.</p>
+<p class="List-Step"><img src="../round_bullet.gif" alt="" border="0"><span class="hcp4">ApplyMesh</span> is sensitive to the u- and v-directions of a surface. Use the <span class="hcp4"><a href="Dir.htm" id="A6" class="hcp2">Dir</a></span> command to swap the u-direction and v-directions.</p>
+<h2>See Also</h2>
+<div>
+
+<p style="position: relative;"><a href="javascript:void(0);" id="a20" style="position: relative;" onmouseover="if (parseInt(navigator.appVersion) >= 4 &amp;&amp; typeof(BSPSPopupOnMouseOver) == 'function') BSPSPopupOnMouseOver(event);" class="BSSCPopup" onclick="BSSCPopup('../SeeAlso/SAK_Mesh.htm');return false;">Draw
+ mesh objects.</a></p>
+
+
+</div>
+<p>&#160;</p>
+
+
+<script type="text/javascript" language="JavaScript1.2">//<![CDATA[
+	if( typeof( InitEffects ) != 'function' ) InitEffects = new Function();
+	InitEffects('A16','');
+	InitEffects('a1','');
+	InitEffects('a19','');
+	InitEffects('a2','');
+	InitEffects('A6','');
+	InitEffects('a4','');
+	InitEffects('a7','');
+	InitEffects('a20','');
+//]]></script>
+</body>
+</html>

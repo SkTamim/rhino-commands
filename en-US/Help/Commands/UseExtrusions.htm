@@ -1,0 +1,109 @@
+
+<!doctype HTML public "-//W3C//DTD HTML 4.0 Frameset//EN">
+<html>
+<head>
+<meta http-equiv="Content-Type" content="text/html; charset=windows-1252">
+<meta http-equiv="Content-Language" content="en-US">
+<meta name="MS-HAID" content="Solid">
+ <meta name="generator" content="Adobe RoboHelp 9">
+<title>UseExtrusions</title>
+<link rel="StyleSheet" href="../RhinoHelp.css" type="text/css">
+<link rel="StyleSheet" href="../jquery-ui-1.8.19.custom.css" type="text/css">
+<style title="hcp" type="text/css">
+<!--
+a.hcp1 { position:relative; }
+img.hcp2 { border:none; }
+td.hcp3 { border-top:Solid 1px #c0c0c0;
+vertical-align:top;
+padding-bottom:9px; }
+-->
+</style>
+</head>
+<body>
+<script src="../ehlpdhtm.js" type="text/javascript" language="JavaScript1.2">
+</script><script type="text/javascript" language="JavaScript1.2" src="../RmaMedia.js">
+</script><script type="text/javascript" src="../jquery-1.7.1.min.js" language="JavaScript1.2">
+</script><script type="text/javascript" src="../jquery-ui-1.8.19.custom.min.js" language="JavaScript1.2">
+</script><script type="text/javascript" language="JavaScript1.2">
+//<![CDATA[
+$(document).ready((function() { $("#accordion" ).accordion({collapsible:true, active: false, icons: { "header": "ui-icon-circle-plus", "headerSelected": "ui-icon-circle-minus" }}); }));
+//]]>
+</script>
+<table class="CommandTopStyle" style="left: 0px; top: 16px;" cellspacing="0" width="100%">
+<col style="width: 95%;">
+<col style="width: 5%;">
+<tr>
+<td bgcolor="#E6E6E6">
+<p class="CommandTop">UseExtrusions</p>
+</td>
+<td bgcolor="#E6E6E6">
+<p style="text-align: right;">&#160;</p>
+</td>
+</tr>
+</table>
+<div id="accordion">
+<h3><a href="#" id="a19" class="hcp1">Where can I find this command?</a></h3>
+<table class="TableNormal" style="margin-left: 0px; left: 0px; top: 0px; height: 130px; margin-right: 0pt; margin-top: 0pt;" cellspacing="0px" width="100%" bgcolor="#E6E6E6">
+<col style="width: 33.333%;">
+<col style="width: 33.333%;">
+<col style="width: 33.333%;">
+<tr>
+<td style="border-top: Solid 1px #c0c0c0; vertical-align: top;">
+<p class="InfoHead-5"><img src="../_a_blank.png" alt="" border="0" class="hcp2">Toolbars</p>
+<div>
+
+<p class="Menu-Descriptions" style="position: relative;"><a href="javascript:void(0);" id="a1" style="position: relative; " onmouseover="if (parseInt(navigator.appVersion) >= 4 &amp;&amp; typeof(BSPSPopupOnMouseOver) == 'function') BSPSPopupOnMouseOver(event);" class="BSSCPopup" onclick="BSSCPopup('../Popup_MoreInformation/ToolbarWhatToDo.htm');return false;">Not&#160;on&#160;toolbars.</a></p>
+
+
+</div></td>
+<td class="hcp3">
+<p class="InfoHead-5"><img src="../image/icons/MenuIcon.png" alt="" border="0" class="hcp2">Menus</p>
+<div>
+
+<p class="Menu-Descriptions" style="position: relative;"><a href="javascript:void(0);" id="a20" style="position: relative; " onmouseover="if (parseInt(navigator.appVersion) >= 4 &amp;&amp; typeof(BSPSPopupOnMouseOver) == 'function') BSPSPopupOnMouseOver(event);" class="BSSCPopup" onclick="BSSCPopup('../Popup_MoreInformation/MenuWhatToDo.htm');return false;">Not&#160;on&#160;menus.</a></p>
+
+
+</div></td>
+<td class="hcp3">
+<p class="InfoHead-5"><img src="../ctrlplus.png" alt="" border="0" class="hcp2">Shortcut</p>
+</td>
+</tr>
+</table>
+</div>
+<p class="Dialog-Box-Title">UseExtrusions command</p>
+<p>Controls whether extrusion objects or polysurfaces are created by commands like <a href="Box.htm" id="A2" class="hcp1"><b>Box</b></a>, <a href="Cylinder.htm" id="A3" class="hcp1"><b>Cylinder</b></a>, <a href="ExtrudeCrv.htm" id="A4" class="hcp1"><b>ExtrudeCrv</b></a>, <a href="Pipe.htm" id="A5" class="hcp1"><b>Pipe</b></a>, and <a href="Slab.htm" id="A6" class="hcp1"><b>Slab</b></a> that create straight-sided objects.</p>
+<p><img src="../image/Topic_Illustrations/UseExtrusions.png" alt="" border="0" class="hcp2"></p>
+<p style="font-style: italic;">Polysurface (left) vs. extrusion object (right).</p>
+<p><span style="font-style: italic;"><a name="Extrusion_objects_definition" id="Extrusion_objects_definition"></a>Extrusion objects</span> are defined by a profile curve and a straight line. They use less memory and mesh faster. They are a good option when making models containing lots of simple shapes.</p>
+<p class="Procedure-Head">Steps</p>
+<p class="List-Step"><img src="../number_onestep.gif" alt="" border="0" class="hcp2"><a href="javascript:void(0);" style="position: relative;" id="A8" onmouseover="if (parseInt(navigator.appVersion) >= 4 &amp;&amp; typeof(BSPSPopupOnMouseOver) == 'function') BSPSPopupOnMouseOver(event);" class="BSSCPopup" onclick="BSSCPopup('../Popup_Actions/SpecifyCommandLineOption.htm');return false;">Specify</a> the planar extrusion output object type you want to use.</p>
+<p class="Option-Description-2">A report on the internal data structure of the object displays.</p>
+<p class="Option-Head">Options</p>
+<p class="Option-Title">Extrusion</p>
+<p class="Option-Description">Commands uses light-weight extrusion object when possible.</p>
+<p class="Option-Title">Polysurface</p>
+<p class="Option-Description">Commands always create polysurfaces.</p>
+<h2>See Also</h2>
+<div>
+
+<p><a href="javascript:void(0);" id="a21" style="position: relative; " onmouseover="if (parseInt(navigator.appVersion) >= 4 &amp;&amp; typeof(BSPSPopupOnMouseOver) == 'function') BSPSPopupOnMouseOver(event);" class="BSSCPopup" onclick="BSSCPopup('../SeeAlso/SAK_Extrude.htm');return false;">Extrude 
+ curves and surfaces.</a></p>
+
+
+</div>
+
+<script type="text/javascript" language="JavaScript1.2">//<![CDATA[
+	if( typeof( InitEffects ) != 'function' ) InitEffects = new Function();
+	InitEffects('A2','');
+	InitEffects('A3','');
+	InitEffects('a19','');
+	InitEffects('a1','');
+	InitEffects('A4','');
+	InitEffects('A5','');
+	InitEffects('A6','');
+	InitEffects('A8','');
+	InitEffects('a20','');
+	InitEffects('a21','');
+//]]></script>
+</body>
+</html>

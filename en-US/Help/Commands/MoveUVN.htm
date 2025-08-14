@@ -1,0 +1,127 @@
+
+<!doctype HTML public "-//W3C//DTD HTML 4.0 Frameset//EN">
+<html>
+<head>
+<meta http-equiv="Content-Type" content="text/html; charset=windows-1252">
+<meta http-equiv="Content-Language" content="en-US">
+ <meta name="generator" content="Adobe RoboHelp 9">
+<title>MoveUVN</title>
+<link rel="StyleSheet" href="../RhinoHelp.css" type="text/css">
+<link rel="StyleSheet" href="../jquery-ui-1.8.19.custom.css" type="text/css">
+<style title="hcp" type="text/css">
+<!--
+img.hcp1 { border:none; }
+a.hcp2 { position:relative; }
+td.hcp3 { border-top:Solid 1px #c0c0c0;
+vertical-align:top;
+padding-bottom:9px; }
+-->
+</style>
+</head>
+<body>
+<script src="../ehlpdhtm.js" type="text/javascript" language="JavaScript1.2">
+</script><script type="text/javascript" language="JavaScript1.2" src="../RmaMedia.js">
+</script><script type="text/javascript" src="../jquery-1.7.1.min.js" language="JavaScript1.2">
+</script><script type="text/javascript" src="../jquery-ui-1.8.19.custom.min.js" language="JavaScript1.2">
+</script><script type="text/javascript" language="JavaScript1.2">
+//<![CDATA[
+$(document).ready((function() { $("#accordion" ).accordion({collapsible:true, active: false, icons: { "header": "ui-icon-circle-plus", "headerSelected": "ui-icon-circle-minus" }}); }));
+//]]>
+</script>
+<table class="CommandTopStyle" style="left: 0px; top: 16px;" cellspacing="0" width="100%">
+<col style="width: 95%;">
+<col style="width: 5%;">
+<tr>
+<td bgcolor="#E6E6E6">
+<p class="CommandTop"><img src="../image/Command_Icons/Move%20UVN.png" alt="" border="0" class="hcp1">MoveUVN</p>
+</td>
+<td bgcolor="#E6E6E6">
+<p style="text-align: right;">&#160;</p>
+</td>
+</tr>
+</table>
+<div id="accordion">
+<h3><a href="#" id="a19" class="hcp2">Where can I find this command?</a></h3>
+<table class="TableNormal" style="margin-left: 0px; left: 0px; top: 0px; height: 130px; margin-right: 0pt; margin-top: 0pt;" cellspacing="0px" width="100%" bgcolor="#E6E6E6">
+<col style="width: 33.333%;">
+<col style="width: 33.333%;">
+<col style="width: 33.333%;">
+<tr>
+<td style="border-top: Solid 1px #c0c0c0; vertical-align: top;">
+<p class="InfoHead-5"><img src="../image/Command_Icons/Move%20UVN.png" alt="" border="0" class="hcp1">Toolbars</p>
+<p class="Menu-Descriptions"><a href="javascript:void(0);" style="position: relative;" id="a3" onmouseover="if (parseInt(navigator.appVersion) >= 4 &amp;&amp; typeof(BSPSPopupOnMouseOver) == 'function') BSPSPopupOnMouseOver(event);" class="BSSCPopup" onclick="BSSCPopup('../ToolbarMap/point_edit_toolbar.htm');return false;">Point Edit</a></p>
+</td>
+<td class="hcp3">
+<p class="InfoHead-5"><img src="../image/icons/MenuIcon.png" alt="" border="0" class="hcp1">Menus</p>
+<p class="Menu-Descriptions"><a href="javascript:void(0);" style="position: relative;" id="a2" onmouseover="if (parseInt(navigator.appVersion) >= 4 &amp;&amp; typeof(BSPSPopupOnMouseOver) == 'function') BSPSPopupOnMouseOver(event);" class="BSSCPopup" onclick="BSSCPopup('../MenuMap/Transform_menu.htm');return false;">Transform</a></p>
+<p class="Menu-Descriptions-2">Move UVN</p>
+</td>
+<td class="hcp3">
+<p class="InfoHead-5"><img src="../ctrlplus.png" alt="" border="0" class="hcp1">Shortcut</p>
+</td>
+</tr>
+</table>
+</div>
+<p class="Dialog-Box-Title">MoveUVN command</p>
+<p>Moves selected surface control points along the surface u-, v-, and normal directions.</p>
+<p><script type="text/javascript" language="javascript">
+//<![CDATA[
+RhEmbedFlash("MoveUVN.swf",200,200);
+//]]>
+</script></p>
+<p class="Option-Head">Options</p>
+<p class="Option-Title">U/V/N</p>
+<p class="Option-Description">Moves a control point in the <a href="Dir.htm#UVDirections" id="A32" class="hcp2">u-, v-,</a> or <a href="Dir.htm" id="A35" class="hcp2">normal</a> direction.</p>
+<p class="Option-Title">Scale</p>
+<p class="Option-Description">Sets the scale of the sliders in Rhino units.</p>
+<p class="Option-Title">UV Move mode</p>
+<p class="Option-Title-2">Along tangent</p>
+<p class="Option-Description-2">The u- and v-sliders move the points in a plane that is roughly tangent to the surface.</p>
+<p class="Option-Description-2"><script type="text/javascript" language="javascript">
+//<![CDATA[
+RhEmbedFlash("MoveUVN_AlongTangent.swf",200,200);
+//]]>
+</script></p>
+<p class="Option-Title-2">Along control polygon</p>
+<p class="Option-Description-2"><script type="text/javascript" language="javascript">
+//<![CDATA[
+RhEmbedFlash("MoveUVN_AlongControlPolygon.swf",200,200);
+//]]>
+</script></p>
+<p class="Option-Description-2">The u- and v-sliders move the points along control polygon chords.</p>
+<p class="Option-Title-2">Along extensions</p>
+<p class="Option-Description-2">The control point will move along the imaginary extensions of the control polygon.</p>
+<p class="Option-Title-2">U Symmetry/V Symmetry</p>
+<p class="Option-Description-2">Makes it possible to edit two sides of a symmetrical surface at the same time. You must select all points to edit.</p>
+<p class="Option-Description-2"><script type="text/javascript" language="javascript">
+//<![CDATA[
+RhEmbedFlash("MoveUVN_Symmetry.swf",200,200);
+//]]>
+</script></p>
+<p class="Option-Title">Smoothing</p>
+<p class="Option-Description">Use smoothing before <span style="font-weight: bold;">MoveUVN</span> to make it possible to combine the actions. Smoothing tends to even out the control point grid, and the other controls can be used for making small changes to the shape.</p>
+<p class="Option-Description"><script type="text/javascript" language="javascript">
+//<![CDATA[
+RhEmbedFlash("MoveUVN_SmoothUV.swf",200,200);
+//]]>
+</script></p>
+<h2>See Also</h2>
+<div>
+
+<p><a href="javascript:void(0);" id="a1" style="position: relative; " onmouseover="if (parseInt(navigator.appVersion) >= 4 &amp;&amp; typeof(BSPSPopupOnMouseOver) == 'function') BSPSPopupOnMouseOver(event);" class="BSSCPopup" onclick="BSSCPopup('../SeeAlso/SAK_Move.htm');return false;">Move 
+ objects.</a></p>
+
+
+</div>
+
+<script type="text/javascript" language="JavaScript1.2">//<![CDATA[
+	if( typeof( InitEffects ) != 'function' ) InitEffects = new Function();
+	InitEffects('a19','');
+	InitEffects('a1','');
+	InitEffects('a2','');
+	InitEffects('a3','');
+	InitEffects('A32','');
+	InitEffects('A35','');
+//]]></script>
+</body>
+</html>

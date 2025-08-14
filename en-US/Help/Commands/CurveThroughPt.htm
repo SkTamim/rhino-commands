@@ -1,0 +1,149 @@
+
+<!doctype HTML public "-//W3C//DTD HTML 4.0 Frameset//EN">
+<html>
+<head>
+<meta http-equiv="Content-Type" content="text/html; charset=windows-1252">
+<meta http-equiv="Content-Language" content="en-US">
+<meta name="MS-HAID" content="CurveFromObject">
+ <meta name="generator" content="Adobe RoboHelp 9">
+<title>CurveThroughPt</title>
+<link rel="StyleSheet" href="../RhinoHelp.css" type="text/css">
+<link rel="StyleSheet" href="../jquery-ui-1.8.19.custom.css" type="text/css">
+<style title="hcp" type="text/css">
+<!--
+img.hcp1 { border:none; }
+a.hcp2 { position:relative; }
+td.hcp3 { border-top:Solid 1px #c0c0c0;
+vertical-align:top;
+padding-bottom:9px; }
+-->
+</style>
+</head>
+<body><a name="642b3b9347ca42c9b00b820c00c373fa=2"></a><a name="642b3b9347ca42c9b00b820c00c373fa=1"></a>
+<script src="../ehlpdhtm.js" type="text/javascript" language="JavaScript1.2">
+</script><script type="text/javascript" language="JavaScript1.2" src="../RmaMedia.js">
+</script><script type="text/javascript" src="../jquery-1.7.1.min.js" language="JavaScript1.2">
+</script><script type="text/javascript" src="../jquery-ui-1.8.19.custom.min.js" language="JavaScript1.2">
+</script><script type="text/javascript" language="JavaScript1.2">
+//<![CDATA[
+$(document).ready((function() { $("#accordion" ).accordion({collapsible:true, active: false, icons: { "header": "ui-icon-circle-plus", "headerSelected": "ui-icon-circle-minus" }}); }));
+//]]>
+</script>
+<table class="CommandTopStyle" style="left: 0px; top: 16px;" cellspacing="0" width="100%">
+<col style="width: 33.333%;">
+<col style="width: 33.333%;">
+<col style="width: 33.333%;">
+<tr>
+<td bgcolor="#E6E6E6">
+<p class="CommandTop"><img src="../image/Command_Icons/Control%20point%20curve.png" alt="" border="0" class="hcp1">CurveThroughPt</p>
+</td>
+<td bgcolor="#E6E6E6">
+<p class="CommandTop"><a href="javascript:void(0);" style="position: relative;" id="a11" onmouseover="if (parseInt(navigator.appVersion) >= 4 &amp;&amp; typeof(BSPSPopupOnMouseOver) == 'function') BSPSPopupOnMouseOver(event);" class="BSSCPopup" onclick="BSSCPopup('../Popup_MoreInformation/HistoryInfo-001.htm');return false;"><img onmouseover="this.src = '../historyinfo.png'" onmouseout="this.src = '../historyinfo_gray.png'" src="../image/icons/historyinfo_gray.png" alt="" title="This command can use History." border="0"></a></p>
+</td>
+<td bgcolor="#E6E6E6">
+<p>&#160;</p>
+</td>
+</tr>
+</table>
+<div id="accordion">
+<h3><a href="#" id="a19" class="hcp2">Where can I find this command?</a></h3>
+<table class="TableNormal" style="margin-left: 0px; left: 0px; top: 0px; height: 130px; margin-right: 0pt; margin-top: 0pt;" cellspacing="0px" width="100%" bgcolor="#E6E6E6">
+<col style="width: 33.333%;">
+<col style="width: 33.333%;">
+<col style="width: 33.333%;">
+<tr>
+<td style="border-top: Solid 1px #c0c0c0; vertical-align: top;">
+<p class="InfoHead-5"><img src="../image/Command_Icons/Control%20point%20curve.png" alt="" border="0" class="hcp1"><img src="../_rightbuttononly.png" alt="" border="0" class="hcp1">Toolbars</p>
+<p class="Menu-Descriptions"><a href="javascript:void(0);" style="position: relative;" id="a3" onmouseover="if (parseInt(navigator.appVersion) >= 4 &amp;&amp; typeof(BSPSPopupOnMouseOver) == 'function') BSPSPopupOnMouseOver(event);" class="BSSCPopup" onclick="BSSCPopup('../ToolbarMap/Curve_Toolbar.htm');return false;">Curve</a></p>
+<p class="Menu-Descriptions"><a href="javascript:void(0);" style="position: relative;" id="a4" onmouseover="if (parseInt(navigator.appVersion) >= 4 &amp;&amp; typeof(BSPSPopupOnMouseOver) == 'function') BSPSPopupOnMouseOver(event);" class="BSSCPopup" onclick="BSSCPopup('../ToolbarMap/Curve_Drawing_Toolbar.htm');return false;">Curve Drawing</a></p>
+<p class="Menu-Descriptions"><a href="javascript:void(0);" style="position: relative;" id="a5" onmouseover="if (parseInt(navigator.appVersion) >= 4 &amp;&amp; typeof(BSPSPopupOnMouseOver) == 'function') BSPSPopupOnMouseOver(event);" class="BSSCPopup" onclick="BSSCPopup('../ToolbarMap/Main2_Toolbar.htm');return false;">Main2</a></p>
+</td>
+<td class="hcp3">
+<p class="InfoHead-5"><img src="../image/icons/MenuIcon.png" alt="" border="0" class="hcp1">Menus</p>
+<p class="Menu-Descriptions"><a href="javascript:void(0);" style="position: relative;" id="a2" onmouseover="if (parseInt(navigator.appVersion) >= 4 &amp;&amp; typeof(BSPSPopupOnMouseOver) == 'function') BSPSPopupOnMouseOver(event);" class="BSSCPopup" onclick="BSSCPopup('../MenuMap/Curve_menu.htm');return false;">Curve</a></p>
+<p class="Menu-Descriptions-2">Free-Form<img src="../menuarrow.gif" alt="" border="0" class="hcp1"></p>
+<p class="Menu-Descriptions-3">Fit&#160;To&#160;Points</p>
+</td>
+<td class="hcp3">
+<p class="InfoHead-5"><img src="../ctrlplus.png" alt="" border="0" class="hcp1">Shortcut</p>
+</td>
+</tr>
+</table>
+</div>
+<p class="Dialog-Box-Title">CurveThroughPt command</p>
+<p>Fits a curve through a selected point objects.</p>
+<p class="Procedure-Head">Steps</p>
+<p class="List-Step"><img src="../number_onestep.gif" alt="" border="0" class="hcp1"><a href="javascript:void(0);" style="position: relative;" id="a18" onmouseover="if (parseInt(navigator.appVersion) >= 4 &amp;&amp; typeof(BSPSPopupOnMouseOver) == 'function') BSPSPopupOnMouseOver(event);" class="BSSCPopup" onclick="BSSCPopup('../Popup_Actions/Select_objects.htm');return false;">Select</a> points.</p>
+<p class="Option-Head">Options</p>
+<div>
+
+<p class="Option-Title">Degree</p>
+<p class="Option-Description">Specifies the <a href="ChangeDegree.htm#Degree" id="A1" class="hcp2">degree</a>
+ of the curve (or surface).</p>
+<p class="Option-Description">When drawing a high-degree curve, the output
+ curve will not be the degree you request unless there is at least one
+ more <a href="javascript:void(0);" id="a22" style="position: relative;" onmouseover="if (parseInt(navigator.appVersion) >= 4 &amp;&amp; typeof(BSPSPopupOnMouseOver) == 'function') BSPSPopupOnMouseOver(event);" class="BSSCPopup" onclick="BSSCPopup('PointsOn.htm');return false;">control point</a> than the degree.</p>
+
+</div><div>
+
+<p class="Option-Title">CurveType</p>
+<p class="Option-Title-2">ControlPoint</p>
+<p class="Option-Description-2">The curve's <a href="PointsOn.htm" target="_top" id="a23" style="font-style: normal;
+												 font-weight: normal; position: relative;">control
+ points</a> pass through the vertices, points, or control points.</p>
+<p class="Option-Description-2"><img src="../image/Topic_Illustrations/curvethroughpolyline-001.png" alt="" border="0" class="hcp1"><img src="../image/Topic_Illustrations/curvethroughpt-001.png" alt="" border="0" class="hcp1"><br>
+<img src="../image/Topic_Illustrations/CurveThroughSrfControlPt-002.png" alt="" border="0" class="hcp1"></p>
+<p class="Option-Title-2">Interpolated</p>
+<p class="Option-Description-2">The <a href="Curve.htm" target="_top" id="A24" class="hcp2">curve</a>
+ passes through the vertices, points, or control points.</p>
+<p class="Option-Description-2"><img src="../image/Topic_Illustrations/curvethroughpolyline-002.png" alt="" border="0" class="hcp1"><img src="../image/Topic_Illustrations/curvethroughpt-002.png" alt="" border="0" class="hcp1"><br>
+<img src="../image/Topic_Illustrations/CurveThroughSrfControlPt-001.png" alt="" border="0" class="hcp1"></p>
+
+</div><div>
+<p class="Option-Title">Knots</p>
+<p class="Option-Description">Determines how an interpolated curve is parameterized. 
+ When the spacing between the picked points is equal for the whole curve, 
+ all three parameterizations generate the same curve.</p>
+<p class="Option-Description">When you draw an interpolated curve, the 
+ points you pick are converted into knot values on the curve. The parameterization 
+ means how the intervals between knots are chosen.</p>
+<p class="Option-Title-2">Uniform</p>
+<p class="Option-Description-2">The knot spacing is always 1 and is not 
+ based on the physical spacing of the points. Uniform parameterization 
+ can be used if the point spacing is roughly equal and it is desirable 
+ to draw several curves that have the same parameterization. This is possible 
+ only with uniform curves (unless you rebuild the curves). Uniform guarantees 
+ that every control point affects the surface exactly the same way, no 
+ matter how much the surface is edited.</p>
+<p class="Option-Title-2">Chord</p>
+<p class="Option-Description-2">The spacing between the picked points is 
+ used for the knot spacing. This makes curves that have widely varying 
+ point spacing behave better than uniform curves.</p>
+<p class="Option-Title-2">SqrtChrd</p>
+<p class="Option-Description-2">The square root of the spacing between 
+ picked points is used for the knot spacing.</p>
+</div>
+<p>&#160;</p>
+<h2>See Also</h2>
+<div>
+
+<p><a href="javascript:void(0);" id="a25" style="position: relative; " onmouseover="if (parseInt(navigator.appVersion) >= 4 &amp;&amp; typeof(BSPSPopupOnMouseOver) == 'function') BSPSPopupOnMouseOver(event);" class="BSSCPopup" onclick="BSSCPopup('../SeeAlso/SAK_CurveFromObject.htm');return false;">Create curves from other objects.</a></p>
+
+
+</div>
+<p>&#160;</p>
+
+
+<script type="text/javascript" language="JavaScript1.2">//<![CDATA[
+	if( typeof( InitEffects ) != 'function' ) InitEffects = new Function();
+	InitEffects('a18','');
+	InitEffects('a19','');
+	InitEffects('a2','');
+	InitEffects('a3','');
+	InitEffects('a4','');
+	InitEffects('a5','');
+	InitEffects('a11','');
+	InitEffects('a25','');
+//]]></script>
+</body>
+</html>

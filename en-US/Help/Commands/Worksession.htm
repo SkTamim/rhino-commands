@@ -1,0 +1,279 @@
+
+<!doctype HTML public "-//W3C//DTD HTML 4.0 Frameset//EN">
+<html>
+<head>
+<meta http-equiv="Content-Type" content="text/html; charset=windows-1252">
+<meta http-equiv="Content-Language" content="en-US">
+<meta name="MS-HAID" content="File">
+ <meta name="generator" content="Adobe RoboHelp 9">
+<title>Worksession</title>
+<link rel="StyleSheet" href="../RhinoHelp.css" type="text/css">
+<link rel="StyleSheet" href="../jquery-ui-1.8.19.custom.css" type="text/css">
+<style title="hcp" type="text/css">
+<!--
+img.hcp1 { border:none; }
+p.hcp2 { text-align:right; }
+a.hcp3 { position:relative; }
+td.hcp4 { border-top:Solid 1px #c0c0c0;
+vertical-align:top; }
+td.hcp5 { border-top:Solid 1px #c0c0c0;
+vertical-align:top;
+padding-bottom:9px; }
+span.hcp6 { font-weight:bold; }
+-->
+</style>
+</head>
+<body><a name="642b3b9347ca42c9b00b820c00c373fa=2"></a>
+<script src="../ehlpdhtm.js" type="text/javascript" language="JavaScript1.2">
+</script><script type="text/javascript" language="JavaScript1.2" src="../RmaMedia.js">
+</script><script type="text/javascript" src="../jquery-1.7.1.min.js" language="JavaScript1.2">
+</script><script type="text/javascript" src="../jquery-ui-1.8.19.custom.min.js" language="JavaScript1.2">
+</script><script type="text/javascript" language="JavaScript1.2">
+//<![CDATA[
+$(document).ready((function() { $("#accordion1" ).accordion({collapsible:true, active: false, icons: { "header": "ui-icon-circle-plus", "headerSelected": "ui-icon-circle-minus" }}); }));
+//]]>
+</script>
+<table class="CommandTopStyle" style="left: 0px; top: 16px;" cellspacing="0" width="100%">
+<col style="width: 95%;">
+<col style="width: 5%;">
+<tr>
+<td bgcolor="#E6E6E6">
+<p class="CommandTop"><img src="../image/Command_Icons/Attach....png" alt="" border="0" class="hcp1">Worksession</p>
+</td>
+<td bgcolor="#E6E6E6">
+<p class="hcp2">&#160;</p>
+</td>
+</tr>
+</table>
+<div id="accordion1">
+<h3><a href="#" id="a19" class="hcp3">Where can I find this command?</a></h3>
+<table class="TableNormal" style="margin-left: 0px; left: 0px; top: 0px; height: 130px; margin-right: 0pt; margin-top: 0pt;" cellspacing="0px" width="100%" bgcolor="#E6E6E6">
+<col style="width: 33.333%;">
+<col style="width: 33.333%;">
+<col style="width: 33.333%;">
+<tr>
+<td class="hcp4">
+<p class="InfoHead-5"><img src="../image/Command_Icons/Attach....png" alt="" border="0" class="hcp1">Toolbars</p>
+<p class="Menu-Descriptions" style="position: relative;"><a href="javascript:void(0);" style="position: relative;" id="a22" onmouseover="if (parseInt(navigator.appVersion) >= 4 &amp;&amp; typeof(BSPSPopupOnMouseOver) == 'function') BSPSPopupOnMouseOver(event);" class="BSSCPopup" onclick="BSSCPopup('../ToolbarMap/File_Toolbar.htm');return false;">File</a></p>
+<p class="Menu-Descriptions"><a href="../ToolbarMap/Worksession_toolbar.htm" id="a23" class="hcp3">Worksession</a></p>
+</td>
+<td class="hcp5">
+<p class="InfoHead-5"><img src="../image/icons/MenuIcon.png" alt="" border="0" class="hcp1">Menus</p>
+<p class="Menu-Descriptions" style="position: relative;"><a href="javascript:void(0);" style="position: relative;" id="a21" onmouseover="if (parseInt(navigator.appVersion) >= 4 &amp;&amp; typeof(BSPSPopupOnMouseOver) == 'function') BSPSPopupOnMouseOver(event);" class="BSSCPopup" onclick="BSSCPopup('../MenuMap/File_menu.htm');return false;">File</a></p>
+<p class="Menu-Descriptions-2">Worksession<img src="../menuarrow.gif" alt="" border="0" class="hcp1"></p>
+<p class="Menu-Descriptions-3">Open</p>
+<p class="Menu-Descriptions-3">Save</p>
+<p class="Menu-Descriptions-3">Save As</p>
+<p class="Menu-Descriptions-3">Attach</p>
+<p class="Menu-Descriptions-3">Limit</p>
+<p class="Menu-Descriptions-3">Manage</p>
+</td>
+<td class="hcp5">
+<p class="InfoHead-5"><img src="../ctrlplus.png" alt="" border="0" class="hcp1">Shortcut</p>
+</td>
+</tr>
+</table>
+</div>
+<p class="Dialog-Box-Title">Worksession command</p>
+<p>Manages a list of models that are being used as reference geometry.</p>
+<p>The <span class="hcp6">Worksession</span> command lets more than one user work on a large project. By breaking the project down into many files, one user can edit a part of the project while another user edits a different file. Only one user can have a file open for editing, but many users can see it.</p>
+<p>The attached file can be in <span class="hcp6">any format</span> that Rhino can <a href="../FileIO/Index_of_Import_Export_File_Types.htm" id="a5" class="hcp3">import</a>, not just Rhino models. Attached geometry cannot be edited (for example, <span class="hcp6"><a href="Move.htm" id="a1" class="hcp3">Move</a></span>, <span class="hcp6"><a href="Scale.htm" id="a2" class="hcp3">Scale</a></span>), but it can be used for input to creation commands (for example, <span class="hcp6"><a href="Copy.htm" id="a4" class="hcp3">Copy</a></span>, <span class="hcp6"><a href="ExtrudeCrv.htm" id="a8" class="hcp3">ExtrudeCrv</a></span>).</p>
+<p class="Option-Head">Note</p>
+<p class="List-Step"><span class="hcp6"><img src="../round_bullet.gif" alt="" border="0"></span>When a worksession object is dragged, it snaps back into place.</p>
+<p class="List-Step"><img src="../round_bullet.gif" alt="" border="0">Each user maintains his own worksession (.rws) file. These are not meant to be shared. The Rhino files used as reference geometry are shared, but the .rws files are not.</p>
+<p class="List-Step"><img src="../round_bullet.gif" alt="" border="0">Worksessions cannot be used as <a href="Layout.htm" id="a10" class="hcp3">layout</a> elements.</p>
+<p class="List-Step"><img src="../round_bullet.gif" alt="" border="0">Objects can be copied from a worksession file and pasted into the active file.</p>
+<p class="List-Step"><img src="../round_bullet.gif" alt="" border="0">For a description of the process Rhino 5.0 uses to locate files used by worksessions and linked instance definitions, see <a href="http://wiki.mcneel.com/rhino/rhinov5status_filefinding#searching_for_files" target="_blank" style="font-style: italic; position: relative;" id="a17">McNeel Wiki: File finding</a>.</p>
+<p class="Procedure-Head">Layer settings</p>
+<p>The attached file geometry appears on a unique set of layers under a parent layer with the name of the attached file, and the attached file layers as sub-layers of the parent.</p>
+<p>You can change the layer state of reference layers (<a href="Layer.htm#DisplayColor" id="a11" class="hcp3">Color</a>, <a href="Layer.htm#On" id="a12" class="hcp3">On/Off</a>, <a href="Layer.htm#Lock" id="a13" class="hcp3">Locked</a>, <a href="Layer.htm#PrintColor" id="a14" class="hcp3">Print Color</a>, <a href="Layer.htm#PrintWidth" id="a15" class="hcp3">Print Width</a>, <a href="Layer.htm#Linetype" id="a16" class="hcp3">Linetype</a>), but you cannot add new layers to or delete layers from the attached file. The list of attached files are not saved in the current model file, but are saved in the worksession file (.rws).</p>
+<p class="Procedure-Head">Steps</p>
+<p class="List-Step"><img src="../number-1.png" alt="" border="0" class="hcp1">In the <span class="hcp6">Worksession Manager</span> dialog box, click <span class="hcp6">Attach</span>.</p>
+<p class="List-Step"><img src="../number-2.png" alt="" border="0" class="hcp1">Select files to attach.</p>
+<p class="List-Step"><img src="../number-3.png" alt="" border="0" class="hcp1">To save the worksession for future use, click <span class="hcp6">Save</span> or <span class="hcp6">Save As</span>.</p>
+<p class="Option-Description-2">The current worksession name appears in the dialog box title.</p>
+<p class="Option-Head-3">When you open a worksession file:</p>
+<p class="List-Step-3"><img src="../round_bullet.gif" alt="" border="0">Your current model closes. You are prompted to save changes.</p>
+<p class="List-Step-3"><img src="../round_bullet.gif" alt="" border="0">Your current worksession is cleared.</p>
+<p class="List-Step-3"><img src="../round_bullet.gif" alt="" border="0">The files listed in the worksession file are opened. The active file is open for editing and the others are attached for reference.</p>
+<p class="List-Step-3"><img src="../round_bullet.gif" alt="" border="0">The layer states for the files are set.</p>
+<p class="List-Step-3"><img src="../round_bullet.gif" alt="" border="0">The <span class="hcp6"><a href="Undo.htm" id="A3" class="hcp3">Undo</a></span> command has no affect on worksession actions.</p>
+<p class="Dialog-Box-Title">Worksession Manager</p>
+<p class="Option-Title"><img src="../image/icons/WorksessionCheck.png" alt="" border="0" class="hcp1">Status</p>
+<p class="Option-Description">Marks the file that is currently open for editing.</p>
+<p class="Option-Title"><img src="../image/icons/WorksessionLock.png" alt="" border="0" class="hcp1">Locked</p>
+<p class="Option-Description">Displays the locked/unlocked status of the attached files. A tooltip on the lock icon shows information about who has the file open.</p>
+<p class="Option-Title">Alias</p>
+<p class="Option-Description">The attached model name.</p>
+<p class="Option-Title">Path</p>
+<p class="Option-Description">The path to the attached file.</p>
+<p class="Option-Head">Attachments</p>
+<p class="Option-Title"><span class="buttontext"><a name="Attach" id="Attach"></a>Attach</span></p>
+<p class="Option-Description">Attaches an external file to the worksession list.</p>
+<p class="Option-Title"><span class="buttontext"><a name="Detach" id="Detach"></a>Detach</span></p>
+<p class="Option-Description">Removes the external file from the worksession list.</p>
+<p class="Option-Title"><span class="buttontext"><a name="Active" id="Active"></a>Active</span></p>
+<p class="Option-Description">The selected model is open for editing.</p>
+<p class="Option-Description">The current model closes and becomes an attached model. You are prompted to save changes in the currently active model.</p>
+<p class="Option-Title"><span class="buttontext"><a name="Update" id="Update"></a>Update</span></p>
+<p class="Option-Description">Refreshes the selected attached files.</p>
+<p class="Option-Title"><span class="buttontext">Lock Info</span></p>
+<p class="Option-Description">Displays the locked/unlocked status of the attached files and information about who has the file open.</p>
+<p class="Option-Head">Session</p>
+<p class="Option-Title"><span class="buttontext">Open</span></p>
+<p class="Option-Description">Opens a worksession file.</p>
+<p class="Option-Title"><span class="buttontext">Save</span></p>
+<p class="Option-Description">Saves a worksession file.</p>
+<p class="Option-Title"><span class="buttontext">Save As</span></p>
+<p class="Option-Description">Saves a worksession file as another name.</p>
+<p class="Option-Title"><span class="buttontext">Close</span></p>
+<p class="Option-Description">Closes the Worksession Manager.</p>
+<table class="CommandSubStyle" style="left: 0px; top: 16px;" cellspacing="0" width="100%">
+<col style="width: 95%;">
+<col style="width: 5%;">
+<tr>
+<td bgcolor="#E6E6E6">
+<p class="CommandTop"><a name="LimitReferenceModel" id="LimitReferenceModel"></a>LimitReferenceModel</p>
+</td>
+<td bgcolor="#E6E6E6">
+<p class="hcp2">&#160;</p>
+</td>
+</tr>
+</table>
+<script type="text/javascript" language="JavaScript1.2">
+//<![CDATA[
+$(document).ready((function() { $("#accordion2" ).accordion({collapsible:true, active: false, icons: { "header": "ui-icon-circle-plus", "headerSelected": "ui-icon-circle-minus" }}); }));
+//]]>
+</script>
+<div id="accordion2">
+<h3><a href="#" id="a6" class="hcp3">Where can I find this command?</a></h3>
+<table class="TableNormal" style="margin-left: 0px; left: 0px; top: 0px; height: 130px; margin-right: 0pt; margin-top: 0pt;" cellspacing="0px" width="100%" bgcolor="#E6E6E6">
+<col style="width: 33.333%;">
+<col style="width: 33.333%;">
+<col style="width: 33.333%;">
+<tr>
+<td class="hcp4">
+<p class="InfoHead-5"><img src="../_a_blank.png" alt="" border="0" class="hcp1">Toolbars</p>
+<div>
+
+<p class="Menu-Descriptions" style="position: relative;"><a href="javascript:void(0);" id="a25" style="position: relative; " onmouseover="if (parseInt(navigator.appVersion) >= 4 &amp;&amp; typeof(BSPSPopupOnMouseOver) == 'function') BSPSPopupOnMouseOver(event);" class="BSSCPopup" onclick="BSSCPopup('../Popup_MoreInformation/ToolbarWhatToDo.htm');return false;">Not&#160;on&#160;toolbars.</a></p>
+
+
+</div></td>
+<td class="hcp5">
+<p class="InfoHead-5"><img src="../image/icons/MenuIcon.png" alt="" border="0" class="hcp1">Menus</p>
+<p class="Menu-Descriptions"><a href="javascript:void(0);" style="position: relative;" id="a24" onmouseover="if (parseInt(navigator.appVersion) >= 4 &amp;&amp; typeof(BSPSPopupOnMouseOver) == 'function') BSPSPopupOnMouseOver(event);" class="BSSCPopup" onclick="BSSCPopup('../MenuMap/File_menu.htm');return false;">File</a></p>
+<p class="Menu-Descriptions-2">Worksession<img src="../menuarrow.gif" alt="" border="0" class="hcp1"></p>
+<p class="Menu-Descriptions-3">Limit</p>
+</td>
+<td class="hcp5">
+<p class="InfoHead-5"><img src="../ctrlplus.png" alt="" border="0" class="hcp1">Shortcut</p>
+</td>
+</tr>
+</table>
+</div>
+<p class="Dialog-Box-Title">LimitReferenceModel command</p>
+<p>Limits the amount of reference geometry that is available to work on by purging the reference geometry that is not needed in the area of interest.</p>
+<p>This can make Rhino's display more responsive or simply cull unwanted visual clutter.</p>
+<p class="Procedure-Head">Steps</p>
+<p class="List-Step"><img src="../number_onestep.gif" alt="" border="0" class="hcp1">Draw a crossing <a href="Sphere.htm" id="a7" class="hcp3">sphere</a> that defines the area of interest.</p>
+<p class="Option-Description-2">Objects not enclosed or touched by the sphere will be purged from memory.</p>
+<p class="Option-Head">Command-line options</p>
+<p class="Option-Title">ApplyLimit</p>
+<p class="Option-Description">Sets the limits of the model.</p>
+<p class="Option-Title">RemoveLimits</p>
+<p class="Option-Description">For models with previously applied limits, reloads the current worksession file, restoring the purged objects.</p>
+<table class="CommandSubStyle" style="left: 0px; top: 16px;" cellspacing="0" width="100%">
+<col style="width: 95%;">
+<col style="width: 5%;">
+<tr>
+<td bgcolor="#E6E6E6">
+<p class="CommandTop"><a name="PurgeRefObjects642b3b9347ca42c9b00b820c00c373fa=1"></a><a name="PurgeRefObjects" id="PurgeRefObjects"></a>PurgeRefObjects</p>
+</td>
+<td bgcolor="#E6E6E6">
+<p class="hcp2">&#160;</p>
+</td>
+</tr>
+</table>
+<script type="text/javascript" language="JavaScript1.2">
+//<![CDATA[
+$(document).ready((function() { $("#accordion3" ).accordion({collapsible:true, active: false, icons: { "header": "ui-icon-circle-plus", "headerSelected": "ui-icon-circle-minus" }}); }));
+//]]>
+</script>
+<div id="accordion3">
+<h3><a href="#" id="a9" class="hcp3">Where can I find this command?</a></h3>
+<table class="TableNormal" style="margin-left: 0px; left: 0px; top: 0px; height: 130px; margin-right: 0pt; margin-top: 0pt;" cellspacing="0px" width="100%" bgcolor="#E6E6E6">
+<col style="width: 33.333%;">
+<col style="width: 33.333%;">
+<col style="width: 33.333%;">
+<tr>
+<td class="hcp4">
+<p class="InfoHead-5"><img src="../_a_blank.png" alt="" border="0" class="hcp1">Toolbars</p>
+<div>
+
+<p class="Menu-Descriptions" style="position: relative;"><a href="javascript:void(0);" id="a26" style="position: relative; " onmouseover="if (parseInt(navigator.appVersion) >= 4 &amp;&amp; typeof(BSPSPopupOnMouseOver) == 'function') BSPSPopupOnMouseOver(event);" class="BSSCPopup" onclick="BSSCPopup('../Popup_MoreInformation/ToolbarWhatToDo.htm');return false;">Not&#160;on&#160;toolbars.</a></p>
+
+
+</div></td>
+<td class="hcp5">
+<p class="InfoHead-5"><img src="../image/icons/MenuIcon.png" alt="" border="0" class="hcp1">Menus</p>
+<div>
+
+<p class="Menu-Descriptions" style="position: relative;"><a href="javascript:void(0);" id="a27" style="position: relative; " onmouseover="if (parseInt(navigator.appVersion) >= 4 &amp;&amp; typeof(BSPSPopupOnMouseOver) == 'function') BSPSPopupOnMouseOver(event);" class="BSSCPopup" onclick="BSSCPopup('../Popup_MoreInformation/MenuWhatToDo.htm');return false;">Not&#160;on&#160;menus.</a></p>
+
+
+</div></td>
+<td class="hcp5">
+<p class="InfoHead-5"><img src="../ctrlplus.png" alt="" border="0" class="hcp1">Shortcut</p>
+</td>
+</tr>
+</table>
+</div>
+<p class="Dialog-Box-Title">PurgeRefObjects command</p>
+<p>Deletes selected worksession reference objects from Rhino.</p>
+<p>This command is useful for hiding unwanted worksession geometry during the work session.</p>
+<p class="Procedure-Head">Steps</p>
+<p class="List-Step"><img src="../number_onestep.gif" alt="" border="0" class="hcp1"><a href="javascript:void(0);" style="position: relative;" id="a20" onmouseover="if (parseInt(navigator.appVersion) >= 4 &amp;&amp; typeof(BSPSPopupOnMouseOver) == 'function') BSPSPopupOnMouseOver(event);" class="BSSCPopup" onclick="BSSCPopup('../Popup_Actions/Select_objects.htm');return false;">Select</a> the worksession reference objects.</p>
+<p class="Option-Description-2"><span class="hcp6">Note:</span> The <span class="hcp6"><a href="Undo.htm" id="a18" class="hcp3">Undo</a></span> command does not work for the <span class="hcp6">PurgeRefObjects</span> command. To recover the purged objects, activate another attached file or click the <span class="hcp6">Refresh All</span> button in the Worksession Manager dialog to reload the worksession model.</p>
+<h2>See Also</h2>
+<div>
+
+<p><a href="javascript:void(0);" id="a28" style="position: relative; " onmouseover="if (parseInt(navigator.appVersion) >= 4 &amp;&amp; typeof(BSPSPopupOnMouseOver) == 'function') BSPSPopupOnMouseOver(event);" class="BSSCPopup" onclick="BSSCPopup('../SeeAlso/SAK_File.htm');return false;">Work 
+ with files.</a></p>
+
+
+</div>
+
+<script type="text/javascript" language="JavaScript1.2">//<![CDATA[
+	if( typeof( InitEffects ) != 'function' ) InitEffects = new Function();
+	InitEffects('a16','');
+	InitEffects('a27','');
+	InitEffects('a17','');
+	InitEffects('a28','');
+	InitEffects('a18','');
+	InitEffects('A3','');
+	InitEffects('a1','');
+	InitEffects('a19','');
+	InitEffects('a2','');
+	InitEffects('a4','');
+	InitEffects('a5','');
+	InitEffects('a6','');
+	InitEffects('a7','');
+	InitEffects('a20','');
+	InitEffects('a8','');
+	InitEffects('a9','');
+	InitEffects('a10','');
+	InitEffects('a21','');
+	InitEffects('a11','');
+	InitEffects('a22','');
+	InitEffects('a12','');
+	InitEffects('a23','');
+	InitEffects('a24','');
+	InitEffects('a13','');
+	InitEffects('a14','');
+	InitEffects('a25','');
+	InitEffects('a15','');
+	InitEffects('a26','');
+//]]></script>
+</body>
+</html>

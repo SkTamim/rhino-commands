@@ -1,0 +1,237 @@
+
+<!doctype HTML public "-//W3C//DTD HTML 4.0 Frameset//EN">
+<html>
+<head>
+<meta http-equiv="Content-Type" content="text/html; charset=windows-1252">
+<meta http-equiv="Content-Language" content="en-US">
+<meta name="MS-HAID" content="Navigate">
+ <meta name="generator" content="Adobe RoboHelp 9">
+<title>SetView</title>
+<link rel="StyleSheet" href="../RhinoHelp.css" type="text/css">
+<link rel="StyleSheet" href="../jquery-ui-1.8.19.custom.css" type="text/css">
+<style title="hcp" type="text/css">
+<!--
+p.hcp1 { text-align:right; }
+a.hcp2 { position:relative; }
+td.hcp3 { border-top:Solid 1px #c0c0c0;
+vertical-align:top; }
+img.hcp4 { border:none; }
+td.hcp5 { border-top:Solid 1px #c0c0c0;
+vertical-align:top;
+padding-bottom:9px; }
+td.hcp6 { vertical-align:top; }
+-->
+</style>
+</head>
+<body><a name="642b3b9347ca42c9b00b820c00c373fa=2"></a><a name="642b3b9347ca42c9b00b820c00c373fa=1"></a>
+<script src="../ehlpdhtm.js" type="text/javascript" language="JavaScript1.2">
+</script><script type="text/javascript" language="JavaScript1.2" src="../RmaMedia.js">
+</script><script type="text/javascript" src="../jquery-1.7.1.min.js" language="JavaScript1.2">
+</script><script type="text/javascript" src="../jquery-ui-1.8.19.custom.min.js" language="JavaScript1.2">
+</script><script type="text/javascript" language="JavaScript1.2">
+//<![CDATA[
+$(document).ready((function() { $("#accordion1" ).accordion({collapsible:true, active: false, icons: { "header": "ui-icon-circle-plus", "headerSelected": "ui-icon-circle-minus" }}); }));
+//]]>
+</script>
+<table class="CommandTopStyle" style="left: 0px; top: 16px;" cellspacing="0" width="100%">
+<col style="width: 95%;">
+<col style="width: 5%;">
+<tr>
+<td bgcolor="#E6E6E6">
+<p class="CommandTop">SetView</p>
+</td>
+<td bgcolor="#E6E6E6">
+<p class="hcp1">&#160;</p>
+</td>
+</tr>
+</table>
+<div id="accordion1">
+<h3><a href="#" id="a19" class="hcp2">Where can I find this command?</a></h3>
+<table class="TableNormal" style="margin-left: 0px; left: 0px; top: 0px; height: 130px; margin-right: 0pt; margin-top: 0pt;" cellspacing="0px" width="100%" bgcolor="#E6E6E6">
+<col style="width: 33.333%;">
+<col style="width: 33.333%;">
+<col style="width: 33.333%;">
+<tr>
+<td class="hcp3">
+<p class="InfoHead-5"><img src="../image/Command_Icons/Top%20view.png" alt="" border="0" class="hcp4">Toolbars</p>
+<p class="Menu-Descriptions" style="position: relative;"><a href="javascript:void(0);" style="position: relative;" id="a2" onmouseover="if (parseInt(navigator.appVersion) >= 4 &amp;&amp; typeof(BSPSPopupOnMouseOver) == 'function') BSPSPopupOnMouseOver(event);" class="BSSCPopup" onclick="BSSCPopup('../ToolbarMap/Set_View_Toolbar.htm');return false;">Set View</a></p>
+</td>
+<td class="hcp5">
+<p class="InfoHead-5"><img src="../image/icons/MenuIcon.png" alt="" border="0" class="hcp4">Menus</p>
+<p class="Menu-Descriptions"><a href="javascript:void(0);" style="position: relative;" id="a6" onmouseover="if (parseInt(navigator.appVersion) >= 4 &amp;&amp; typeof(BSPSPopupOnMouseOver) == 'function') BSPSPopupOnMouseOver(event);" class="BSSCPopup" onclick="BSSCPopup('../MenuMap/View_menu.htm');return false;">View</a></p>
+<p class="Menu-Descriptions"><a href="javascript:void(0);" style="position: relative;" id="a7" onmouseover="if (parseInt(navigator.appVersion) >= 4 &amp;&amp; typeof(BSPSPopupOnMouseOver) == 'function') BSPSPopupOnMouseOver(event);" class="BSSCPopup" onclick="BSSCPopup('../MenuMap/Viewport_Title_menu.htm');return false;">Viewport Title</a></p>
+<p class="Menu-Descriptions-2">Set View</p>
+</td>
+<td class="hcp5">
+<p class="InfoHead-5"><img src="../ctrlplus.png" alt="" border="0" class="hcp4">Shortcut</p>
+</td>
+</tr>
+</table>
+</div>
+<p class="Dialog-Box-Title">SetView command</p>
+<p>Changes the view to a standard view (top, bottom, left, right, front, back, perspective, or two-point perspective) of the current construction plane or the world coordinate system.</p>
+<p class="Procedure-Head">Steps</p>
+<p class="List-Step"><img src="../number_onestep.gif" alt="" border="0" class="hcp4"><a href="javascript:void(0);" style="position: relative;" id="A4" onmouseover="if (parseInt(navigator.appVersion) >= 4 &amp;&amp; typeof(BSPSPopupOnMouseOver) == 'function') BSPSPopupOnMouseOver(event);" class="BSSCPopup" onclick="BSSCPopup('../Popup_Actions/SpecifyCommandLineOption.htm');return false;">Specify a command line option.</a></p>
+<p class="Option-Head">Options</p>
+<p class="Option-Title">CPlane</p>
+<p class="Option-Description">Sets the active view (camera, target, etc.) to a plan view based on one of Rhino's pre-defined construction planes (Back, Bottom, Front, Left, Right, and Top). The view's projection is not modified, and this option does not update the view's construction plane. Since there is no definition for a Perspective construction plane, there is no Perspective option. The following illustrations show views of the Right construction plane.</p>
+<table class="TableNormal" cellspacing="0px">
+<col>
+<col>
+<tr>
+<td class="hcp6">
+<p class="Option-Title-2"><img src="../image/Command_Icons/Top%20view%20of%20CPlane.png" alt="" border="0" class="hcp4">Top<a name="CPlaneTop" id="CPlaneTop"></a></p>
+<p class="Menu-Descriptions-2">Sets the view to look at the Top of the current construction plane.</p>
+<p class="Menu-Descriptions-2"><img src="../image/Topic_Illustrations/CPlaneTopView.png" alt="" border="0" class="hcp4"></p>
+</td>
+<td class="hcp6">
+<p class="Option-Title"><img src="../image/Command_Icons/Bottom%20view%20of%20CPlane.png" alt="" border="0">Bottom<a name="CPlaneBottom" id="CPlaneBottom"></a></p>
+<p class="Menu-Descriptions">Sets the view to look at the bottom of the current construction plane.</p>
+<p class="Menu-Descriptions-2"><img src="../image/Topic_Illustrations/CPlaneBottomView.png" alt="" border="0" class="hcp4"></p>
+</td>
+</tr>
+<tr>
+<td class="hcp6">
+<p class="Option-Title-2"><img src="../image/Command_Icons/Front%20view%20of%20CPlane.png" alt="" border="0">Front<a name="CPlaneFront" id="CPlaneFront"></a></p>
+<p class="Menu-Descriptions-2">Sets the view to look at the Front of the current construction plane.</p>
+<p class="Menu-Descriptions-2"><img src="../image/Topic_Illustrations/CPlaneFrontView.png" alt="" border="0" class="hcp4"></p>
+</td>
+<td class="hcp6">
+<p class="Option-Title"><img src="../image/Command_Icons/Back%20view%20of%20CPlane.png" alt="" border="0">Back<a name="CPlaneBack" id="CPlaneBack"></a></p>
+<p class="Menu-Descriptions">Sets the view to look at the back of the current construction plane.</p>
+<p class="Menu-Descriptions-2"><img src="../image/Topic_Illustrations/CPlaneBackView.png" alt="" border="0" class="hcp4"></p>
+</td>
+</tr>
+<tr>
+<td class="hcp6">
+<p class="Option-Title-2"><img src="../image/Command_Icons/Right%20view%20of%20CPlane.png" alt="" border="0" class="hcp4">Right<a name="CPlaneRight" id="CPlaneRight"></a></p>
+<p class="Menu-Descriptions-2">Sets the view to look at the Right of the current construction plane.</p>
+<p class="Menu-Descriptions-2"><img src="../image/Topic_Illustrations/CPlaneRightView.png" alt="" border="0" class="hcp4"></p>
+</td>
+<td class="hcp6">
+<p class="Option-Title"><img src="../image/Command_Icons/Left%20view%20of%20CPlane.png" alt="" border="0" class="hcp4">Left<a name="CPlaneLeft" id="CPlaneLeft"></a></p>
+<p class="Menu-Descriptions">Sets the view to look at the Left of the current construction plane.</p>
+<p class="Menu-Descriptions-2"><img src="../image/Topic_Illustrations/CPlaneLeftView.png" alt="" border="0" class="hcp4"></p>
+</td>
+</tr>
+</table>
+<p class="Option-Title">World</p>
+<p class="Option-Description">Sets the active view (camera, target, etc.) to one of Rhino's pre-defined view orientations (Back, Bottom, Front, Left, Right, Top, and Perspective). Also, the view's projection is modified to match the pre-defined view orientation.</p>
+<p class="Option-Description">In addition to setting the view orientation, the World options also modify the active view's construction plane, setting it to the corresponding, pre-defined construction plane. The exception to this is the Perspective option, which sets only the view orientation and projection to Rhino's pre-defined Perspective view and does not modify the view's construction plane.</p>
+<table class="TableNormal" cellspacing="0px">
+<col>
+<col>
+<tr>
+<td class="hcp6">
+<p class="Option-Title-2"><img src="../image/Command_Icons/Top%20view.png" alt="" border="0">Top<a name="WorldTop" id="WorldTop"></a></p>
+<p class="Menu-Descriptions-2">Sets the view to look at the Top of the world view.</p>
+<p class="Menu-Descriptions-2"><img src="../image/Topic_Illustrations/WorldTopView.png" alt="" border="0" class="hcp4"></p>
+</td>
+<td class="hcp6">
+<p class="Option-Title"><img src="../image/Command_Icons/Bottom%20view.png" alt="" border="0">Bottom<a name="WorldBottom" id="WorldBottom"></a></p>
+<p class="Menu-Descriptions">Sets the view to look at the Bottom of the world view.</p>
+<p class="Menu-Descriptions-2"><img src="../image/Topic_Illustrations/WorldBottomView.png" alt="" border="0" class="hcp4"></p>
+</td>
+</tr>
+<tr>
+<td class="hcp6">
+<p class="Option-Title-2"><img src="../image/Command_Icons/Front%20view.png" alt="" border="0">Front<a name="WorldFront" id="WorldFront"></a></p>
+<p class="Menu-Descriptions-2">Sets the view to look at the Front of the world view.</p>
+<p class="Menu-Descriptions-2"><img src="../image/Topic_Illustrations/WorldFrontView.png" alt="" border="0" class="hcp4"></p>
+</td>
+<td class="hcp6">
+<p class="Option-Title"><img src="../image/Command_Icons/Back%20view.png" alt="" border="0">Back<a name="WorldBack" id="WorldBack"></a></p>
+<p class="Menu-Descriptions">Sets the view to look at the Back of the world view.</p>
+<p class="Menu-Descriptions-2"><img src="../image/Topic_Illustrations/WorldBackView.png" alt="" border="0" class="hcp4"></p>
+</td>
+</tr>
+<tr>
+<td class="hcp6">
+<p class="Option-Title-2"><img src="../image/Command_Icons/Right%20view.png" alt="" border="0">Right<a name="WorldRight" id="WorldRight"></a></p>
+<p class="Menu-Descriptions-2">Sets the view to look at the Right of the world view.</p>
+<p class="Menu-Descriptions-2"><img src="../image/Topic_Illustrations/WorldRightView.png" alt="" border="0" class="hcp4"></p>
+</td>
+<td class="hcp6">
+<p class="Option-Title"><img src="../image/Command_Icons/Left%20view.png" alt="" border="0">Left<a name="WorldLeft" id="WorldLeft"></a></p>
+<p class="Menu-Descriptions">Sets the view to look at the Left of the world view.</p>
+<p class="Menu-Descriptions-2"><img src="../image/Topic_Illustrations/WorldLeftView.png" alt="" border="0" class="hcp4"></p>
+</td>
+</tr>
+<tr>
+<td class="hcp6">
+<p class="Option-Title-2"><img src="../image/Command_Icons/Perspective%20view.png" alt="" border="0">Perspective<a name="WorldPerspective" id="WorldPerspective"></a></p>
+<p class="Menu-Descriptions-2">Sets the view to look at a world view in perspective mode.</p>
+<p class="Menu-Descriptions-2"><img src="../image/Topic_Illustrations/WorldPerspectiveView.png" alt="" border="0" class="hcp4"></p>
+</td>
+<td class="hcp6">
+<p class="option-title"><img src="../_nobutton.png" alt="" border="0" class="hcp4">Two Point Perspective<a name="WorldTwo-point" id="WorldTwo-point"></a></p>
+<p class="Menu-Descriptions">Sets the view to look at a world view in two-point perspective mode.</p>
+<p class="Menu-Descriptions-2"><img src="../image/Topic_Illustrations/World2PointPerspective.png" alt="" border="0" class="hcp4"></p>
+</td>
+</tr>
+</table>
+<table class="CommandSubStyle" style="left: 0px; top: 16px;" cellspacing="0" width="100%">
+<col style="width: 95%;">
+<col style="width: 5%;">
+<tr>
+<td bgcolor="#E6E6E6">
+<p class="CommandTop"><img src="../image/Command_Icons/Plan%20view%20of%20CPlane.png" alt="" border="0" class="hcp4">Plan<a name="Plan_command" id="Plan_command"></a></p>
+</td>
+<td bgcolor="#E6E6E6">
+<p class="hcp1">&#160;</p>
+</td>
+</tr>
+</table>
+<script type="text/javascript" language="JavaScript1.2">
+//<![CDATA[
+$(document).ready((function() { $("#accordion2" ).accordion({collapsible:true, active: false, icons: { "header": "ui-icon-circle-plus", "headerSelected": "ui-icon-circle-minus" }}); }));
+//]]>
+</script>
+<div id="accordion2">
+<h3><a href="#" id="a9" class="hcp2">Where can I find this command?</a></h3>
+<table class="TableNormal" style="margin-left: 0px; left: 0px; top: 0px; height: 130px; margin-right: 0pt; margin-top: 0pt;" cellspacing="0px" width="100%" bgcolor="#E6E6E6">
+<col style="width: 33.333%;">
+<col style="width: 33.333%;">
+<col style="width: 33.333%;">
+<tr>
+<td class="hcp3">
+<p class="InfoHead-5"><img src="../image/Command_Icons/Plan%20view%20of%20CPlane.png" alt="" border="0" class="hcp4">Toolbars</p>
+<p class="Menu-Descriptions"><a href="javascript:void(0);" style="position: relative;" id="a8" onmouseover="if (parseInt(navigator.appVersion) >= 4 &amp;&amp; typeof(BSPSPopupOnMouseOver) == 'function') BSPSPopupOnMouseOver(event);" class="BSSCPopup" onclick="BSSCPopup('../ToolbarMap/Set_View_Toolbar.htm');return false;">Set View</a></p>
+</td>
+<td class="hcp5">
+<p class="InfoHead-5"><img src="../image/icons/MenuIcon.png" alt="" border="0" class="hcp4">Menus</p>
+<p class="Menu-Descriptions"><a href="javascript:void(0);" style="position: relative;" id="a1" onmouseover="if (parseInt(navigator.appVersion) >= 4 &amp;&amp; typeof(BSPSPopupOnMouseOver) == 'function') BSPSPopupOnMouseOver(event);" class="BSSCPopup" onclick="BSSCPopup('../MenuMap/View_menu.htm');return false;">View</a></p>
+<p class="Menu-Descriptions"><a href="../User_Interface/Rhino_window.htm#Viewport_title_menu" id="a5" class="hcp2">Viewport&#160;title</a></p>
+<p class="Menu-Descriptions-2">Set&#160;View<img src="../menuarrow.gif" alt="" border="0"></p>
+<p class="Menu-Descriptions-3">Plan</p>
+</td>
+<td class="hcp5">
+<p class="InfoHead-5"><img src="../ctrlplus.png" alt="" border="0" class="hcp4">Shortcut</p>
+</td>
+</tr>
+</table>
+</div>
+<p class="Dialog-Box-Title">Plan command</p>
+<p>Sets the active view aligned down toward the current construction plane at 0,0, and sets the viewport projection to parallel.</p>
+<h2>See Also</h2>
+<div>
+
+<p><a href="javascript:void(0);" id="a20" onmouseover="if (parseInt(navigator.appVersion) >= 4 &amp;&amp; typeof(BSPSPopupOnMouseOver) == 'function') BSPSPopupOnMouseOver(event);" class="BSSCPopup" onclick="BSSCPopup('../SeeAlso/SAK_Navigate.htm');return false;">Navigate
+ in the viewports.</a></p>
+
+</div>
+
+<script type="text/javascript" language="JavaScript1.2">//<![CDATA[
+	if( typeof( InitEffects ) != 'function' ) InitEffects = new Function();
+	InitEffects('a1','');
+	InitEffects('a19','');
+	InitEffects('A4','');
+	InitEffects('a2','');
+	InitEffects('a5','');
+	InitEffects('a6','');
+	InitEffects('a7','');
+	InitEffects('a8','');
+	InitEffects('a9','');
+//]]></script>
+</body>
+</html>

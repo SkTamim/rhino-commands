@@ -1,0 +1,176 @@
+
+<!doctype HTML public "-//W3C//DTD HTML 4.0 Frameset//EN">
+<html>
+<head>
+<meta http-equiv="Content-Type" content="text/html; charset=windows-1252">
+<meta http-equiv="Content-Language" content="en-US">
+<meta name="MS-HAID" content="Extrude">
+ <meta name="generator" content="Adobe RoboHelp 9">
+<title>ExtrudeSrf</title>
+<link rel="StyleSheet" href="../RhinoHelp.css" type="text/css">
+<link rel="StyleSheet" href="../jquery-ui-1.8.19.custom.css" type="text/css">
+<style title="hcp" type="text/css">
+<!--
+img.hcp1 { border:none; }
+a.hcp2 { position:relative; }
+td.hcp3 { border-top:Solid 1px #c0c0c0;
+vertical-align:top;
+padding-bottom:9px; }
+span.hcp4 { font-weight:bold; }
+-->
+</style>
+</head>
+<body><a name="642b3b9347ca42c9b00b820c00c373fa=1"></a>
+<script src="../ehlpdhtm.js" type="text/javascript" language="JavaScript1.2">
+</script><script type="text/javascript" language="JavaScript1.2" src="../RmaMedia.js">
+</script><script type="text/javascript" src="../jquery-1.7.1.min.js" language="JavaScript1.2">
+</script><script type="text/javascript" src="../jquery-ui-1.8.19.custom.min.js" language="JavaScript1.2">
+</script><script type="text/javascript" language="JavaScript1.2">
+//<![CDATA[
+$(document).ready((function() { $("#accordion" ).accordion({collapsible:true, active: false, icons: { "header": "ui-icon-circle-plus", "headerSelected": "ui-icon-circle-minus" }}); }));
+//]]>
+</script>
+<table class="CommandTopStyle" style="left: 0px; top: 16px;" cellspacing="0" width="100%">
+<col style="width: 33.333%;">
+<col style="width: 33.333%;">
+<col style="width: 33.333%;">
+<tr>
+<td bgcolor="#E6E6E6">
+<p class="CommandTop"><img src="../image/Command_Icons/Extrude%20straight.png" alt="" border="0" class="hcp1">ExtrudeSrf</p>
+</td>
+<td bgcolor="#E6E6E6">
+<p class="CommandTop"><a href="javascript:void(0);" style="position: relative;" id="a1" onmouseover="if (parseInt(navigator.appVersion) >= 4 &amp;&amp; typeof(BSPSPopupOnMouseOver) == 'function') BSPSPopupOnMouseOver(event);" class="BSSCPopup" onclick="BSSCPopup('../Popup_MoreInformation/HistoryInfo-001.htm');return false;"><img onmouseover="this.src = '../historyinfo.png'" onmouseout="this.src = '../historyinfo_gray.png'" src="../image/icons/historyinfo_gray.png" alt="" border="0"></a></p>
+</td>
+<td bgcolor="#E6E6E6">
+<p>&#160;</p>
+</td>
+</tr>
+</table>
+<div id="accordion">
+<h3><a href="#" id="a19" class="hcp2">Where can I find this command?</a></h3>
+<table class="TableNormal" style="margin-left: 0px; left: 0px; top: 0px; height: 130px; margin-right: 0pt; margin-top: 0pt;" cellspacing="0px" width="100%" bgcolor="#E6E6E6">
+<col style="width: 33.333%;">
+<col style="width: 33.333%;">
+<col style="width: 33.333%;">
+<tr>
+<td style="border-top: Solid 1px #c0c0c0; vertical-align: top;">
+<p class="InfoHead-5"><img src="../image/Command_Icons/Extrude%20straight.png" alt="" border="0" class="hcp1">Toolbars</p>
+<p class="Menu-Descriptions"><a href="javascript:void(0);" style="position: relative;" id="a3" onmouseover="if (parseInt(navigator.appVersion) >= 4 &amp;&amp; typeof(BSPSPopupOnMouseOver) == 'function') BSPSPopupOnMouseOver(event);" class="BSSCPopup" onclick="BSSCPopup('../ToolbarMap/Extrude_Solid_Toolbar.htm');return false;">Extrude&#160;Solid</a></p>
+<p class="Menu-Descriptions"><a href="javascript:void(0);" style="position: relative;" id="a4" onmouseover="if (parseInt(navigator.appVersion) >= 4 &amp;&amp; typeof(BSPSPopupOnMouseOver) == 'function') BSPSPopupOnMouseOver(event);" class="BSSCPopup" onclick="BSSCPopup('../ToolbarMap/Solids_Sidebar_toolbar.htm');return false;">Solids&#160;Sidebar</a></p>
+<p class="Menu-Descriptions"><a href="javascript:void(0);" style="position: relative;" id="a5" onmouseover="if (parseInt(navigator.appVersion) >= 4 &amp;&amp; typeof(BSPSPopupOnMouseOver) == 'function') BSPSPopupOnMouseOver(event);" class="BSSCPopup" onclick="BSSCPopup('../ToolbarMap/Solid_Tools_Toolbar.htm');return false;">Solid Tools</a></p>
+<p class="Menu-Descriptions"><a href="javascript:void(0);" style="position: relative;" id="a6" onmouseover="if (parseInt(navigator.appVersion) >= 4 &amp;&amp; typeof(BSPSPopupOnMouseOver) == 'function') BSPSPopupOnMouseOver(event);" class="BSSCPopup" onclick="BSSCPopup('../ToolbarMap/Solid_Creation_toolbar.htm');return false;">Solids&#160;Creation</a></p>
+<p class="Menu-Descriptions"><a href="javascript:void(0);" style="position: relative;" id="a7" onmouseover="if (parseInt(navigator.appVersion) >= 4 &amp;&amp; typeof(BSPSPopupOnMouseOver) == 'function') BSPSPopupOnMouseOver(event);" class="BSSCPopup" onclick="BSSCPopup('../ToolbarMap/Solid_Editing_Toolbar.htm');return false;">Solid&#160;Editing</a></p>
+</td>
+<td class="hcp3">
+<p class="InfoHead-5"><img src="../image/icons/MenuIcon.png" alt="" border="0" class="hcp1">Menus</p>
+<p class="Menu-Descriptions"><a href="javascript:void(0);" style="position: relative;" id="a2" onmouseover="if (parseInt(navigator.appVersion) >= 4 &amp;&amp; typeof(BSPSPopupOnMouseOver) == 'function') BSPSPopupOnMouseOver(event);" class="BSSCPopup" onclick="BSSCPopup('../MenuMap/Solid_menu.htm');return false;">Solid</a></p>
+<p class="Menu-Descriptions-2">Extrude&#160;Surface<img src="../menuarrow.gif" alt="" border="0"></p>
+<p class="Menu-Descriptions-3">Straight</p>
+</td>
+<td class="hcp3">
+<p class="InfoHead-5"><img src="../ctrlplus.png" alt="" border="0" class="hcp1">Shortcut</p>
+</td>
+</tr>
+</table>
+</div>
+<p class="Dialog-Box-Title">ExtrudeSrf command</p>
+<p>Creates a solid by tracing the path of the surface edges in a straight line.</p>
+<p><script type="text/javascript" language="javascript">
+//<![CDATA[
+RhEmbedFlash("ExtrudeSrf_Straight.swf",200,190);
+//]]>
+</script></p>
+<div>
+
+<p class="Option-Head"><img src="../image/Command_Icons/Extrude%20straight.png" alt="" border="0" class="hcp1">Extrusion
+ objects note</p>
+<p>By default, this command uses <a href="javascript:void(0);" target="_top" id="a30" style="position: relative; " onmouseover="if (parseInt(navigator.appVersion) >= 4 &amp;&amp; typeof(BSPSPopupOnMouseOver) == 'function') BSPSPopupOnMouseOver(event);" class="BSSCPopup" onclick="BSSCPopup('../Information/Lightweight_extrusion_objects.htm');return false;">lightweight
+ extrusion</a> objects where possible. The <span class="hcp4"><a href="UseExtrusions.htm" target="_top" id="a31" class="hcp2">UseExtrusions</a></span>
+ command controls whether extrusions or polysurfaces are created. Extrusion
+ objects can be selected with the <span class="hcp4"><a href="Selection_Commands.htm#SelExtrusion" target="_top" id="a32" class="hcp2">SelExtrusion</a></span> command.</p>
+
+
+</div>
+<p class="Procedure-Head" id="p1">Steps</p>
+<p class="List-Step"><img src="../number-1.png" alt="" border="0" class="hcp1"><a href="javascript:void(0);" style="position: relative;" id="a29" onmouseover="if (parseInt(navigator.appVersion) >= 4 &amp;&amp; typeof(BSPSPopupOnMouseOver) == 'function') BSPSPopupOnMouseOver(event);" class="BSSCPopup" onclick="BSSCPopup('../Popup_Actions/Select_objects.htm');return false;">Select</a> a surface.</p>
+<p class="List-Step"><img src="../number-2.png" alt="" border="0" class="hcp1"><a href="javascript:void(0);" style="position: relative;" id="a10" onmouseover="if (parseInt(navigator.appVersion) >= 4 &amp;&amp; typeof(BSPSPopupOnMouseOver) == 'function') BSPSPopupOnMouseOver(event);" class="BSSCPopup" onclick="BSSCPopup('../Popup_Actions/Distance_pick_2pts.htm');return false;">Specify a distance</a>.</p>
+<div>
+
+<p class="Option-Head"><span class="hcp4">Notes:</span> </p>
+<p class="List-Step"><img src="../round_bullet.gif" alt="" border="0" class="hcp1">If the
+ curve is not planar, then it will be extruded in the z-direction of the
+ active viewport's construction plane. If the curve is planar, it will
+ be extruded in the normal direction of the plane of the curve. </p>
+<p class="List-Step"><img src="../round_bullet.gif" alt="" border="0" class="hcp1">Unlike
+ <span class="hcp4"><a href="Loft.htm" target="_top" id="a25" class="hcp2">Lofts</a></span>
+ and <span class="hcp4"><a href="Sweep1.htm" target="_top" id="a35" class="hcp2">Sweeps</a></span>,
+ the initial orientation of the profile curve or surface is maintained
+ through the extrusion.</p>
+<p class="List-Step"><img src="../round_bullet.gif" alt="" border="0" class="hcp1">If the
+ input is a non-planar polycurve or a planar polycurve where the extrusion
+ direction is not normal to the curve plane, the result will be a <a href="../Popup_MoreInformation/Polysurface.htm" target="_top" id="A36" class="hcp2">polysurface</a> rather than an
+ <a href="UseExtrusions.htm#Extrusion_objects_definition" target="_top" id="A37" class="hcp2">extrusion object</a>.</p>
+
+</div>
+<p class="Option-Head">Options</p>
+<div>
+<p class="Option-Title">SetBasePoint</p>
+<p class="Option-Description">Specify a location that serves as the first 
+ point when picking two points that set the extrusion distance.</p>
+</div><div>
+
+<p class="Option-Title">Direction</p>
+<p class="Option-Description">Two points establish the direction angle.</p>
+<p class="Procedure-Head-2">Steps</p>
+<p class="List-Step-2"><img src="../number-1.png" alt="" border="0" class="hcp1"><a href="../Popup_Actions/Pick_location.htm" target="_self" id="a38" class="hcp2">Pick</a>
+ a base point.</p>
+<p class="List-Step-2"><img src="../number-2.png" alt="" border="0" class="hcp1">Pick a second point that establishes
+ the direction angle.</p>
+
+</div><div>
+<p class="Option-Title"><script type="text/javascript" language="JavaScript1.2" src="../RmaMedia.js"></script>BothSides</p>
+<p class="Option-Description">Draws the object on both sides of the start 
+ point, creating the object twice as long as you indicate.</p>
+<p class="Option-Description"><script type="text/javascript" language="javascript">//<![CDATA[
+RhEmbedFlash("Line_BothSides.swf",100,100);
+//]]></script></p>
+</div><div>
+<p class="Option-Title">Solid</p>
+<p class="Option-Description">If the profile curve is closed and planar, 
+ both ends of the extruded object are filled with planar surfaces and joined 
+ to make a closed polysurface.</p>
+</div><div>
+<p class="Option-Title">DeleteInput</p>
+<p class="Option-Description">Deletes the original geometry from the file.</p>
+</div><div>
+<p class="Option-Title"><script type="text/javascript" language="JavaScript1.2" src="../RmaMedia.js"></script>ToBoundary</p>
+<p class="Option-Description">Extrudes the object to a boundary surface.</p>
+</div>
+<h2>See Also</h2>
+<div>
+
+<p><a href="javascript:void(0);" id="a39" style="position: relative; " onmouseover="if (parseInt(navigator.appVersion) >= 4 &amp;&amp; typeof(BSPSPopupOnMouseOver) == 'function') BSPSPopupOnMouseOver(event);" class="BSSCPopup" onclick="BSSCPopup('../SeeAlso/SAK_Extrude.htm');return false;">Extrude 
+ curves and surfaces.</a></p>
+
+
+</div>
+
+<script type="text/javascript" language="JavaScript1.2">//<![CDATA[
+	if( typeof( InitEffects ) != 'function' ) InitEffects = new Function();
+	InitEffects('a39','');
+	InitEffects('a29','');
+	InitEffects('a19','');
+	InitEffects('a1','');
+	InitEffects('a2','');
+	InitEffects('a3','');
+	InitEffects('a4','');
+	InitEffects('a5','');
+	InitEffects('a6','');
+	InitEffects('a7','');
+	InitEffects('a30','');
+	InitEffects('a31','');
+	InitEffects('a10','');
+	InitEffects('a32','');
+//]]></script>
+</body>
+</html>

@@ -1,0 +1,140 @@
+
+<!doctype HTML public "-//W3C//DTD HTML 4.0 Frameset//EN">
+<html>
+<head>
+<meta http-equiv="Content-Type" content="text/html; charset=windows-1252">
+<meta http-equiv="Content-Language" content="en-US">
+<meta name="MS-HAID" content="CurveTools">
+ <meta name="generator" content="Adobe RoboHelp 9">
+<title>Convert</title>
+<link rel="StyleSheet" href="../RhinoHelp.css" type="text/css">
+<link rel="StyleSheet" href="../jquery-ui-1.8.19.custom.css" type="text/css">
+<style title="hcp" type="text/css">
+<!--
+img.hcp1 { border:none; }
+a.hcp2 { position:relative; }
+td.hcp3 { border-top:Solid 1px #c0c0c0;
+vertical-align:top;
+padding-bottom:9px; }
+span.hcp4 { font-weight:bold; }
+-->
+</style>
+</head>
+<body>
+<script src="../ehlpdhtm.js" type="text/javascript" language="JavaScript1.2">
+</script><script type="text/javascript" language="JavaScript1.2" src="../RmaMedia.js">
+</script><script type="text/javascript" src="../jquery-1.7.1.min.js" language="JavaScript1.2">
+</script><script type="text/javascript" src="../jquery-ui-1.8.19.custom.min.js" language="JavaScript1.2">
+</script><script type="text/javascript" language="JavaScript1.2">
+//<![CDATA[
+$(document).ready((function() { $("#accordion" ).accordion({collapsible:true, active: false, icons: { "header": "ui-icon-circle-plus", "headerSelected": "ui-icon-circle-minus" }}); }));
+//]]>
+</script>
+<table class="CommandTopStyle" style="left: 0px; top: 16px;" cellspacing="0" width="100%">
+<col style="width: 95%;">
+<col style="width: 5%;">
+<tr>
+<td bgcolor="#E6E6E6">
+<p class="CommandTop"><img src="../image/Command_Icons/Convert%20curve%20to%20arcs1.png" alt="" border="0" class="hcp1">Convert</p>
+</td>
+<td bgcolor="#E6E6E6">
+<p style="text-align: right;">&#160;</p>
+</td>
+</tr>
+</table>
+<div id="accordion">
+<h3><a href="#" id="a19" class="hcp2">Where can I find this command?</a></h3>
+<table class="TableNormal" style="margin-left: 0px; left: 0px; top: 0px; height: 130px; margin-right: 0pt; margin-top: 0pt;" cellspacing="0px" width="100%" bgcolor="#E6E6E6">
+<col style="width: 33.333%;">
+<col style="width: 33.333%;">
+<col style="width: 33.333%;">
+<tr>
+<td style="border-top: Solid 1px #c0c0c0; vertical-align: top;">
+<p class="InfoHead-5"><img src="../image/Command_Icons/Convert%20curve%20to%20arcs1.png" alt="" border="0" class="hcp1">Toolbars</p>
+<p class="Menu-Descriptions"><a href="javascript:void(0);" style="position: relative;" id="a1" onmouseover="if (parseInt(navigator.appVersion) >= 4 &amp;&amp; typeof(BSPSPopupOnMouseOver) == 'function') BSPSPopupOnMouseOver(event);" class="BSSCPopup" onclick="BSSCPopup('../ToolbarMap/Arc_Toolbar.htm');return false;">Arc</a></p>
+<p class="Menu-Descriptions"><a href="javascript:void(0);" style="position: relative;" id="a3" onmouseover="if (parseInt(navigator.appVersion) >= 4 &amp;&amp; typeof(BSPSPopupOnMouseOver) == 'function') BSPSPopupOnMouseOver(event);" class="BSSCPopup" onclick="BSSCPopup('../ToolbarMap/Curve_Tools_Toolbar.htm');return false;">Curve Tools</a></p>
+<p class="Menu-Descriptions"><a href="javascript:void(0);" style="position: relative;" id="a4" onmouseover="if (parseInt(navigator.appVersion) >= 4 &amp;&amp; typeof(BSPSPopupOnMouseOver) == 'function') BSPSPopupOnMouseOver(event);" class="BSSCPopup" onclick="BSSCPopup('../ToolbarMap/Lines_Toolbar.htm');return false;">Lines</a></p>
+</td>
+<td class="hcp3">
+<p class="InfoHead-5"><img src="../image/icons/MenuIcon.png" alt="" border="0" class="hcp1">Menus</p>
+<p class="Menu-Descriptions"><a href="javascript:void(0);" style="position: relative;" id="a2" onmouseover="if (parseInt(navigator.appVersion) >= 4 &amp;&amp; typeof(BSPSPopupOnMouseOver) == 'function') BSPSPopupOnMouseOver(event);" class="BSSCPopup" onclick="BSSCPopup('../MenuMap/Curve_menu.htm');return false;">Curve</a></p>
+<p class="Menu-Descriptions-2">Convert</p>
+</td>
+<td class="hcp3">
+<p class="InfoHead-5"><img src="../ctrlplus.png" alt="" border="0" class="hcp1">Shortcut</p>
+</td>
+</tr>
+</table>
+</div>
+<p class="Dialog-Box-Title">Convert command</p>
+<p>Changes the structure of a curve to polyline or arc segments.</p>
+<p class="Procedure-Head">Steps</p>
+<p class="List-Step"><img src="../number-1.png" alt="" border="0" class="hcp1"><a href="javascript:void(0);" style="position: relative;" id="a55" onmouseover="if (parseInt(navigator.appVersion) >= 4 &amp;&amp; typeof(BSPSPopupOnMouseOver) == 'function') BSPSPopupOnMouseOver(event);" class="BSSCPopup" onclick="BSSCPopup('../Popup_Actions/Select_objects.htm');return false;">Select</a> curves to convert.</p>
+<p class="List-Step"><img src="../number-2.png" alt="" border="0" class="hcp1">Select options.</p>
+<p class="Option-Head">Options</p>
+<p class="Option-Title">Output</p>
+<p class="Option-Title-2"><a name="Arcs" id="Arcs"></a>Arcs</p>
+<p class="Option-Description-2">Converts the curve to arc segments. Sections of curves that are nearly straight are converted to straight-line segments.</p>
+<p class="Option-Title-2"><a name="Lines" id="Lines"></a>Lines</p>
+<p class="Option-Description-2">Converts the curve to polyline segments.</p>
+<p class="Option-Title">SimplifyInput</p>
+<p class="Option-Title-2">Yes</p>
+<p class="Option-Description-2">Combines co-linear line segments and co-circular arc segments.</p>
+<p class="Option-Description-2">Simplifying ensures that NURBS curves that consist of arc and line segments are split into proper arc and line segments making the conversion to arcs and lines more accurate.</p>
+<p class="Option-Description-2"><span class="hcp4">Note:</span> The simplification step is done using the absolute and angle tolerance, not the custom tolerance settings set in the command.</p>
+<p class="Option-Title-2">No</p>
+<p class="Option-Description-2">Simplifying can be too aggressive, converting normal NURBS curves into arcs or lines, especially if the curves are very small in relation to the absolute tolerance. In that case turning off simplifying may give a better and more accurate answer.</p>
+<div>
+<p class="Option-Title">DeleteInput</p>
+<p class="Option-Description">Deletes the original geometry from the file.</p>
+</div>
+<p class="Option-Title">AngleTolerance</p>
+<p class="Option-Description">The maximum angle between segments at endpoints.</p>
+<p class="Option-Description">Specify 0 (zero) to allow non-tangent arcs. The output will have kinks, but since it consists of arc segments, there will be fewer segments than if the <span class="hcp4">Lines</span> option was used. This is useful for approximating a curve with the smallest number of segments.</p>
+<p class="Option-Title">Tolerance</p>
+<p class="Option-Description">The tolerance at segment midpoints, overriding the <a href="../DocumentProperties/Units.htm#AbsoluteTolerance" id="A59" class="hcp2">system tolerance</a> setting.</p>
+<p class="Option-Title">MinLength</p>
+<p class="Option-Description">The minimum segment length. Specify 0 (zero) for no minimum limit.</p>
+<p class="Option-Title">MaxLength</p>
+<p class="Option-Description">The maximum segment length. Specify 0 (zero) for no maximum limit.Options</p>
+<div>
+<p class="Option-Title">OutputLayer</p>
+<p class="Option-Description">Specifies the layer for the results of the 
+ command.</p>
+<p class="Option-Title-2">Current</p>
+<p class="Option-Description-2">Places the results on the current layer.</p>
+<p class="Option-Title-2">Input</p>
+<p class="Option-Description-2">Places the results on the same layer as 
+ the input curve.</p>
+<p class="Option-Title-2">TargetObject</p>
+<p class="Option-Description-2">Places the results on the same layer as 
+ the target surface.</p>
+</div>
+<h2>See Also</h2>
+<div>
+
+<p><a href="javascript:void(0);" id="a60" style="position: relative; " onmouseover="if (parseInt(navigator.appVersion) >= 4 &amp;&amp; typeof(BSPSPopupOnMouseOver) == 'function') BSPSPopupOnMouseOver(event);" class="BSSCPopup" onclick="BSSCPopup('../SeeAlso/SAK_CurveTools.htm');return false;">Edit curves.</a></p>
+
+
+</div><div>
+
+<p class="Command-Title"><a href="ConvertToBeziers.htm" target="_top" id="A61" class="hcp2">ConvertToBeziers</a>
+ </p>
+<p class="Command-Description">Change the structure of a NURBS object to
+ a Bézier object.</p>
+
+</div>
+
+<script type="text/javascript" language="JavaScript1.2">//<![CDATA[
+	if( typeof( InitEffects ) != 'function' ) InitEffects = new Function();
+	InitEffects('A59','');
+	InitEffects('a1','');
+	InitEffects('a19','');
+	InitEffects('a2','');
+	InitEffects('a3','');
+	InitEffects('a4','');
+	InitEffects('a60','');
+	InitEffects('a55','');
+//]]></script>
+</body>
+</html>

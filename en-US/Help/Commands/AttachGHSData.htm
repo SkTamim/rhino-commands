@@ -1,0 +1,253 @@
+
+<!doctype HTML public "-//W3C//DTD HTML 4.0 Frameset//EN">
+<html>
+<head>
+<meta http-equiv="Content-Type" content="text/html; charset=windows-1252">
+<meta http-equiv="Content-Language" content="en-US">
+<meta name="MS-HAID" content="MassProperties">
+ <meta name="generator" content="Adobe RoboHelp 9">
+<title>AttachGHSData</title>
+<link rel="StyleSheet" href="../RhinoHelp.css" type="text/css">
+<link rel="StyleSheet" href="../jquery-ui-1.8.19.custom.css" type="text/css">
+<style title="hcp" type="text/css">
+<!--
+img.hcp1 { border:none; }
+a.hcp2 { position:relative; }
+td.hcp3 { border-top:Solid 1px #c0c0c0;
+vertical-align:top;
+padding-bottom:9px; }
+span.hcp4 { font-weight:bold; }
+-->
+</style>
+</head>
+<body><a name="642b3b9347ca42c9b00b820c00c373fa=1"></a>
+<script src="../ehlpdhtm.js" type="text/javascript" language="JavaScript1.2">
+</script><script type="text/javascript" language="JavaScript1.2" src="../RmaMedia.js">
+</script><script type="text/javascript" src="../jquery-1.7.1.min.js" language="JavaScript1.2">
+</script><script type="text/javascript" src="../jquery-ui-1.8.19.custom.min.js" language="JavaScript1.2">
+</script><script type="text/javascript" language="JavaScript1.2">
+//<![CDATA[
+$(document).ready((function() { $("#accordion" ).accordion({collapsible:true, active: false, icons: { "header": "ui-icon-circle-plus", "headerSelected": "ui-icon-circle-minus" }}); }));
+//]]>
+</script>
+<table class="CommandTopStyle" style="left: 0px; top: 16px;" cellspacing="0" width="100%">
+<col style="width: 95%;">
+<col style="width: 5%;">
+<tr>
+<td bgcolor="#E6E6E6">
+<p class="CommandTop"><img src="../image/Command_Icons/Attach%20GHS%20data.png" alt="" border="0" class="hcp1">AttachGHSData</p>
+</td>
+<td bgcolor="#E6E6E6">
+<p style="text-align: right;">&#160;</p>
+</td>
+</tr>
+</table>
+<div id="accordion">
+<h3><a href="#" id="a19" class="hcp2">Where can I find this command?</a></h3>
+<table class="TableNormal" style="margin-left: 0px; left: 0px; top: 0px; height: 130px; margin-right: 0pt; margin-top: 0pt;" cellspacing="0px" width="100%" bgcolor="#E6E6E6">
+<col style="width: 33.333%;">
+<col style="width: 33.333%;">
+<col style="width: 33.333%;">
+<tr>
+<td style="border-top: Solid 1px #c0c0c0; vertical-align: top;">
+<p class="InfoHead-5"><img src="../image/Command_Icons/Attach%20GHS%20data.png" alt="" border="0" class="hcp1">Toolbars</p>
+<p class="Menu-Descriptions"><a href="javascript:void(0);" style="position: relative;" id="a4" onmouseover="if (parseInt(navigator.appVersion) >= 4 &amp;&amp; typeof(BSPSPopupOnMouseOver) == 'function') BSPSPopupOnMouseOver(event);" class="BSSCPopup" onclick="BSSCPopup('../ToolbarMap/Utilities_Toolbar.htm');return false;">Utilities</a></p>
+</td>
+<td class="hcp3">
+<p class="InfoHead-5"><img src="../image/icons/MenuIcon.png" alt="" border="0" class="hcp1">Menus</p>
+<p class="Menu-Descriptions"><a href="javascript:void(0);" style="position: relative;" id="a1" onmouseover="if (parseInt(navigator.appVersion) >= 4 &amp;&amp; typeof(BSPSPopupOnMouseOver) == 'function') BSPSPopupOnMouseOver(event);" class="BSSCPopup" onclick="BSSCPopup('../MenuMap/Tools_menu.htm');return false;">Tools</a></p>
+<p class="Menu-Descriptions-2">Attach GHS Data</p>
+</td>
+<td class="hcp3">
+<p class="InfoHead-5"><img src="../ctrlplus.png" alt="" border="0" class="hcp1">Shortcut</p>
+</td>
+</tr>
+</table>
+</div>
+<p class="Dialog-Box-Title">AttachGHSData command</p>
+<p>Adds GHS-specific information to a Rhino model by flagging geometry as GHS objects.</p>
+<p>GHS geometry files analyze floating vessels (boats, ships, docks).</p>
+<p class="Procedure-Head" id="p5">Steps</p>
+<p>Creating a GHS file is a two-step process:</p>
+<p class="List-Step"><img src="../number-1.png" alt="" border="0" class="hcp1">Use the <span class="hcp4">AttachGHSData</span> command to define portions of the hull.</p>
+<p class="Option-Description-2"><span class="hcp4">Note</span>: Click the <span class="hcp4">Apply</span> button to save the data as you create it.</p>
+<p class="List-Step"><img src="../number-2.png" alt="" border="0" class="hcp1">Use the <span class="hcp4"><a href="SaveAs.htm" id="A2" class="hcp2">SaveAs</a></span> command to export data to a <a href="../FileIO/GHS_Geometry_gf_gft_Import_Export.htm" id="A7" class="hcp2">GHS file format</a>.</p>
+<p class="InfoHead-3">GHS Geometry Files (GF)</p>
+<p>Before saving a GHS Geometry file, GHS data needs to be associated the surfaces or meshes through the <span class="hcp4">AttachGHSData</span> command.</p>
+<p>The <span class="hcp4">AttachGHSData</span> command adds GHS specific information to a Rhino model by flagging surfaces and meshes as GHS shapes. The <span class="hcp4">AttachGHSData</span> command defines various parts of a GHS hull, tanks, etc. Only the information defined by the <span class="hcp4">AttachGHSData</span> command is exported to a GHS file when you use the <span class="hcp4">SaveAs</span> command to save the data.</p>
+<p>You can define hulls, tanks, sails, and critical points to be exported to a GHS Geometry File without splitting up Rhino geometry. This includes creating tanks and compartments that are mated with the hull. The exporter has an advanced adaptive sectioning algorithm that will automatically adapt to abrupt changes in section in the hull without having to specify special station points. As you edit the Rhino model, the compartments and tanks are updated.</p>
+<p><span class="hcp4">Note:</span> All data defined using this command are saved with the Rhino model and can be reused when the model is reloaded.</p>
+<p class="InfoHead-3">File Structure Reference</p>
+<p>The Attach GHS Data dialog box is organized to accommodate the GHS file structure and provides easy access to the GHS file components.</p>
+<p class="CommandSub">General Data</p>
+<p class="Option-Title">Title, Vessel Reference, Owner Reference, Comments</p>
+<p class="Option-Description">Provide for defining descriptive text associated with a GHS model.</p>
+<p class="Option-Title">Units</p>
+<p class="Option-Description">Sets the <a href="../User_Interface/Unit_systems.htm" id="A20" class="hcp2">units</a> preference for how the model is initially loaded into GHS. This does not affect the way points are stored in the model and can be changed in GHS using the GHS UNITS command.</p>
+<p class="CommandSub">Hull Items, Tank Items, Sail Items</p>
+<p>These tree nodes provide for grouping GHS parts into three available categories:</p>
+<p class="Option-Title-2">Hull Items</p>
+<p class="Option-Description-2">Define spaces that displace water.</p>
+<p class="Option-Title-2">Tank Items</p>
+<p class="Option-Description-2">Define spaces that contain liquids.</p>
+<p class="Option-Title-2">Sail Items</p>
+<p class="Option-Description-2">Items that do not contain or displace liquids, but are used during wind heeling calculations.</p>
+<p class="Procedure-Head-2">To add a part</p>
+<p class="List-Step-2"><img src="../number_onestep.gif" alt="" border="0" class="hcp1">Click the <span class="hcp4">Add Part</span> button, and select an object or an existing shape definition on which to base the new component.</p>
+<p class="Option-Description-3"><span class="hcp4">Note</span>: Each page contains only the <span class="hcp4">Add Part</span> button for adding new parts for each specific category.</p>
+<p class="CommandSub">Part</p>
+<p class="Option-Description">A GHS part is a collection of one or more 3-dimensional volumes (components). The tree's part node will always have one or more child component nodes.</p>
+<p class="Option-Title">Part Name</p>
+<p class="Option-Description">A unique 12-character name.</p>
+<p class="Option-Title">Contents</p>
+<p class="Option-Description">The fluid that this part contains. Custom fluids may be defined on the Options node of the tree.</p>
+<p class="Option-Title">Description</p>
+<p class="Option-Description">Additional description of the part (up to 20 characters).</p>
+<p class="Option-Title">Add Component</p>
+<p class="Option-Description">Add an additional 3-D volume to this part. All components in a part are treated as a single space.</p>
+<p class="Option-Title">Reference Point (Feet)</p>
+<p class="Option-Description">The reference point is used for various purposes depending on the type of the part. For Tanks, the reference point can mark the point of suction, the point from which an ullage is taken, the point of damage or spilling, etc.</p>
+<p class="Option-Title-2">Longitudinal/Transverse/Vertical</p>
+<p class="Option-Description-2">Specify the relative distance from the vessel's origin.</p>
+<p class="Option-Title-2">Pick button</p>
+<p class="Option-Description-2">Pick a location in the model.</p>
+<p class="Option-Title">No/Has Sounding Tube</p>
+<p class="Option-Description">Measures the volume of a liquid inside a tank.</p>
+<p class="Option-Title-2">Set Tube</p>
+<p class="Option-Description-2">Select a curve that represents a sounding tube.</p>
+<p class="Option-Description-2"><span class="hcp4">Note:</span> The curve information is copied. Deleting the curve in Rhino has no effect on the part's sounding tube definition.</p>
+<p class="Option-Description-2">Deletes the sounding tube information from a part.</p>
+<p class="Option-Description-2"><span class="hcp4">Note:</span> Removing tube information has no effect on the Rhino geometry.</p>
+<p class="Option-Title">Delete this Part</p>
+<p class="Option-Description">Deletes the GHS part information from the Rhino model. This has no effect on the Rhino geometry.</p>
+<p class="CommandSub">Component</p>
+<p class="Option-Description">A component is a single 3-D volume that is defined by a shape and a transformation of that shape.</p>
+<p class="Option-Title">Component Name</p>
+<p class="Option-Description">Each component name must be unique for a given part.</p>
+<p class="Option-Title">Reference Shape</p>
+<p class="Option-Description">Each component uses a single reference shape to help define its volume. Select a currently defined shape from the menu.</p>
+<p class="Option-Title-2">Edit Shape</p>
+<p class="Option-Description-2">Edits the reference shape data.</p>
+<p class="Option-Title-2">New Shape</p>
+<p class="Option-Description-2">Creates a new shape and sets the component to reference the new shape. Old referenced shape is not deleted.</p>
+<p class="Option-Title">Effectiveness (permeability)</p>
+<p class="Option-Description">Multiplier for GHS volume and waterplane calculations. These are typically 1.0 for displacers, 0.985 for tanks, and -1.0 or -0.985 for deducting components.</p>
+<p class="Option-Title">Side</p>
+<p class="Option-Description">Specifies the mirror transformation on the referenced component.</p>
+<p class="Option-Title-2">Port (flipped)</p>
+<p class="Option-Description-2">The component is a mirror of the shape definition about the centerplane.</p>
+<p class="Option-Title-2">Starboard (same)</p>
+<p class="Option-Description-2">The component is the same as the shape definition.</p>
+<p class="Option-Title-2">Centerline (mirror)</p>
+<p class="Option-Description-2">The component is a combination of the shape and a shape mirrored about the centerplane.</p>
+<p class="Option-Title">Origin Shift (Feet)</p>
+<p class="Option-Description">The component's volume is actually the shape translated to a location in space based on a vector.</p>
+<p class="Option-Title-2">Longitudinal/Transverse/Vertical</p>
+<p class="Option-Description-2">Define the location vector.</p>
+<p class="Option-Title">Margins (Feet)</p>
+<p class="Option-Description">Optional values.</p>
+<p class="Option-Title-2">Forward/Middle/Aft</p>
+<p class="Option-Description-2">Freeboard margins relative to the deck edge.</p>
+<p class="Option-Title">Create Stations</p>
+<p class="Option-Description">Creates closed polylines that represent the component and show what would be saved in the GHS file.</p>
+<p class="Option-Title">Delete This Component</p>
+<p class="Option-Description">Deletes the component definition. This does not affect Rhino geometry.</p>
+<p class="CommandSub">Shapes</p>
+<p class="Option-Description">Shape definitions are independent of components. This means that multiple components can reference the same shape. This mimics the GHS file format.</p>
+<p class="Option-Description">Shapes can be defined as intersection of surface and bounding box or as a group of selected curves.</p>
+<p class="Option-Description"><span class="hcp4">Note:</span> Shapes that are read from a geometry file with shell thickness keep the shell thickness information.</p>
+<p class="Option-Title">Shape name</p>
+<p class="Option-Description">Shape names must be unique.</p>
+<p class="Option-Title-2">Select Geometry</p>
+<p class="Option-Description-2">Select what defines the shape.</p>
+<p class="Option-Title-3">BySurface</p>
+<p class="Option-Description-3">Defines the shape as the intersection of a Rhino surface and a bounding box.</p>
+<p class="Option-Description-3">Select a surface.</p>
+<p class="Option-Title-3">ByCurves</p>
+<p class="Option-Description-3">Defines the shape as a set of curves. This is the closest match to what is actually exported to the GHS file.</p>
+<p class="Option-Description-3">Select a set of curves that represent the stations in a shape. The curve information is copied and saved with the shape. You can delete the Rhino curves without affecting the shape definition.</p>
+<p class="Option-Title-3">ByShape</p>
+<p class="Option-Description-3">Copy an existing shape definition.</p>
+<p class="Option-Title">Components that use this shape</p>
+<p class="Option-Description">Displays all of the components whose geometry is based on this shape.</p>
+<p class="Option-Title-2">Edit Component</p>
+<p class="Option-Description-2">Select a component and click the <span class="hcp4">Edit Component</span> button to edit the component.</p>
+<p class="Option-Title-2">Preview component</p>
+<p class="Option-Description-2">When selected, a preview of the selected component is displayed.</p>
+<p class="Option-Description-2">When cleared, a preview of the shape definition is displayed.</p>
+<p class="Option-Title">Geometry defined as a group of curves</p>
+<p class="Option-Title">Geometry defined as intersection of surface and boundary box</p>
+<p class="Option-Title-2"># of Stations</p>
+<p class="Option-Description-2">GHS represents volumes by a series of closed polylines (stations). These are cut from the meshes for Rhino geometry. This option defines the minimum number of stations to use to define the shape. Note: It usually does not take a lot of stations to get a good match to the shape. Try to keep the station count to something around 20. This only works if <span class="hcp4">Refine Stations</span> is cleared.</p>
+<p class="Option-Title-2">Refine Stations</p>
+<p class="Option-Description-2">Automatically inserts stations and attempts to create stations where significant changes in station area or shape occur. In most cases, it is best to leave this checked.</p>
+<p class="Option-Title">Boundary Box Extents</p>
+<p class="Option-Description">Defines the Longitudinal, Transverse, and Vertical extents of the component. If the entire Rhino geometry is inside the box, all of the geometry will be used.</p>
+<p class="Option-Description">Click the <span class="hcp4">Pick</span> button to select the extents in the model.</p>
+<p class="Option-Title-2">Fit Rhino Geometry</p>
+<p class="Option-Description-2">Fits a boundary box to the extents of Rhino geometry.</p>
+<p class="Option-Title">Delete this Shape</p>
+<p class="Option-Description">Deletes the current shape. If a component refers to this shape, the component will also be deleted.</p>
+<p class="Option-Head">Create Stations</p>
+<p class="Option-Description">Creates stations at the shape level.</p>
+<p class="CommandSub">Critical Points</p>
+<p class="Option-Description">The Critical Points page lets you define locations that are of interest during hydrostatic calculations. This could include downflooding points or measured heights above the waterline.</p>
+<p class="Option-Title">Add</p>
+<p class="Option-Title">Edit</p>
+<p class="Option-Title">Delete</p>
+<p class="Option-Title">Display Critical Points as <a href="Dot.htm" id="A11" class="hcp2">Text Dots</a></p>
+<p class="Option-Title">Point Position</p>
+<p class="CommandSub">Options</p>
+<p class="Option-Description">Specify how the Rhino coordinate system should map to the GHS coordinate system.</p>
+<p class="Option-Title">Axis Mapping</p>
+<p class="Option-Description">Maps Rhino x,y,z coordinates to longitudinal, transverse, and vertical coordinates.</p>
+<p class="Option-Title">Available Fluids</p>
+<p class="Option-Description">Defines fluids and their specific gravities.</p>
+<p class="Option-Title-2">Add</p>
+<p class="Option-Title-2">Edit Name</p>
+<p class="Option-Title-2">Edit Sprg</p>
+<p class="Option-Title-2">Delete</p>
+<p class="CommandSub">Conditions</p>
+<p class="Option-Description">Defines and runs stability conditions on the model while still inside of Rhino. You must own the appropriate applications to run conditions. Contact <a href="http://www.ghsport.com/home.htm" id="A3" class="hcp2">Creative Systems</a> (makers of GHS) for more information.</p>
+<p class="Option-Title">Add</p>
+<p class="Option-Title">Rename</p>
+<p class="Option-Title">Delete</p>
+<p class="Option-Title">Copy</p>
+<p class="Option-Title">Run GHS</p>
+<p class="Option-Description">Run the analysis.</p>
+<p class="Procedure-Head">To save a GHS Geometry file</p>
+<p class="List-Step"><img src="../number-1.png" alt="" border="0" class="hcp1">On the <span class="hcp4">File</span> menu, click <span class="hcp4">Save As</span>.</p>
+<p class="List-Step"><img src="../number-2.png" alt="" border="0" class="hcp1">Select the <span class="hcp4">GHS Geometry File (*.gf)</span> type.</p>
+<p class="List-Step"><img src="../number-3.png" alt="" border="0" class="hcp1">Type a filename.</p>
+<p class="List-Step"><img src="../number-4.png" alt="" border="0" class="hcp1">Click the <span class="hcp4">Save</span> button.</p>
+<p class="CommandSub">GHS Part Maker File (PM)</p>
+<p>A GHS Part Maker file is a script that is processed by the Part Maker application to create or modify a GHS geometry file. In many cases this is a better alternative than the straight GHS Geometry File export because the script can be modified with notepad to include additional geometric information.</p>
+<p class="Procedure-Head">To save GHS Part Maker Files (PM)</p>
+<p class="List-Step"><img src="../number-1.png" alt="" border="0" class="hcp1">From the <span class="hcp4">File</span> menu, click <span class="hcp4">Save As</span>.</p>
+<p class="List-Step"><img src="../number-2.png" alt="" border="0" class="hcp1">Select <span class="hcp4">GHS Part Maker File (*.pm)</span> type.</p>
+<p class="List-Step"><img src="../number-3.png" alt="" border="0" class="hcp1">Type a filename.</p>
+<p class="List-Step"><img src="../number-4.png" alt="" border="0" class="hcp1">Click the <span class="hcp4">Save</span> button.</p>
+<h2>See Also</h2>
+<div>
+
+<p><a href="javascript:void(0);" id="a21" style="position: relative; " onmouseover="if (parseInt(navigator.appVersion) >= 4 &amp;&amp; typeof(BSPSPopupOnMouseOver) == 'function') BSPSPopupOnMouseOver(event);" class="BSSCPopup" onclick="BSSCPopup('../SeeAlso/SAK_MassProperties.htm');return false;">Analyze an object's mass properties.</a></p>
+
+
+</div>
+<p>&#160;</p>
+
+
+<script type="text/javascript" language="JavaScript1.2">//<![CDATA[
+	if( typeof( InitEffects ) != 'function' ) InitEffects = new Function();
+	InitEffects('A2','');
+	InitEffects('A3','');
+	InitEffects('a1','');
+	InitEffects('a19','');
+	InitEffects('a4','');
+	InitEffects('A7','');
+	InitEffects('a21','');
+	InitEffects('A20','');
+	InitEffects('A11','');
+//]]></script>
+</body>
+</html>

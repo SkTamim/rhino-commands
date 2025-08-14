@@ -1,0 +1,182 @@
+
+<!doctype HTML public "-//W3C//DTD HTML 4.0 Frameset//EN">
+<html>
+<head>
+<meta http-equiv="Content-Type" content="text/html; charset=windows-1252">
+<meta http-equiv="Content-Language" content="en-US">
+<meta name="MS-HAID" content="ObjectDiagnosis">
+ <meta name="generator" content="Adobe RoboHelp 9">
+<title>Zebra</title>
+<link rel="StyleSheet" href="../RhinoHelp.css" type="text/css">
+<link rel="StyleSheet" href="../jquery-ui-1.8.19.custom.css" type="text/css">
+<style title="hcp" type="text/css">
+<!--
+img.hcp1 { border:none; }
+a.hcp2 { position:relative; }
+td.hcp3 { border-top:Solid 1px #c0c0c0;
+vertical-align:top; }
+td.hcp4 { border-top:Solid 1px #c0c0c0;
+vertical-align:top;
+padding-bottom:9px; }
+span.hcp5 { font-weight:bold; }
+-->
+</style>
+</head>
+<body>
+<script src="../ehlpdhtm.js" type="text/javascript" language="JavaScript1.2">
+</script><script type="text/javascript" language="JavaScript1.2" src="../RmaMedia.js">
+</script><script type="text/javascript" src="../jquery-1.7.1.min.js" language="JavaScript1.2">
+</script><script type="text/javascript" src="../jquery-ui-1.8.19.custom.min.js" language="JavaScript1.2">
+</script><script type="text/javascript" language="JavaScript1.2">
+//<![CDATA[
+$(document).ready((function() { $("#accordion1" ).accordion({collapsible:true, active: false, icons: { "header": "ui-icon-circle-plus", "headerSelected": "ui-icon-circle-minus" }}); }));
+//]]>
+</script>
+<table class="CommandTopStyle" style="left: 0px; top: 16px;" cellspacing="0" width="100%">
+<col style="width: 95%;">
+<col style="width: 5%;">
+<tr>
+<td bgcolor="#E6E6E6">
+<p class="CommandTop"><img src="../image/Command_Icons/Zebra%20analysis.png" alt="" border="0" class="hcp1">Zebra</p>
+</td>
+<td bgcolor="#E6E6E6">
+<p style="text-align: right;">&#160;</p>
+</td>
+</tr>
+</table>
+<div id="accordion1">
+<h3><a href="#" id="a19" class="hcp2">Where can I find this command?</a></h3>
+<table class="TableNormal" style="margin-left: 0px; left: 0px; top: 0px; height: 130px; margin-right: 0pt; margin-top: 0pt;" cellspacing="0px" width="100%" bgcolor="#E6E6E6">
+<col style="width: 33.333%;">
+<col style="width: 33.333%;">
+<col style="width: 33.333%;">
+<tr>
+<td class="hcp3">
+<p class="InfoHead-5"><img src="../image/Command_Icons/Zebra%20analysis.png" alt="" border="0" class="hcp1">Toolbars</p>
+<p class="Menu-Descriptions"><a href="javascript:void(0);" style="position: relative;" id="a3" onmouseover="if (parseInt(navigator.appVersion) >= 4 &amp;&amp; typeof(BSPSPopupOnMouseOver) == 'function') BSPSPopupOnMouseOver(event);" class="BSSCPopup" onclick="BSSCPopup('../ToolbarMap/Surface_Analysis_Toolbar.htm');return false;">Surface Analysis</a></p>
+</td>
+<td class="hcp4">
+<p class="InfoHead-5"><img src="../image/icons/MenuIcon.png" alt="" border="0" class="hcp1">Menus</p>
+<p class="Menu-Descriptions"><a href="javascript:void(0);" style="position: relative;" id="a1" onmouseover="if (parseInt(navigator.appVersion) >= 4 &amp;&amp; typeof(BSPSPopupOnMouseOver) == 'function') BSPSPopupOnMouseOver(event);" class="BSSCPopup" onclick="BSSCPopup('../MenuMap/Analyze_menu.htm');return false;">Analyze</a></p>
+<p class="Menu-Descriptions-2">Surface<img src="../menuarrow.gif" alt="" border="0" class="hcp1"></p>
+<p class="Menu-Descriptions-3">Zebra</p>
+</td>
+<td class="hcp4">
+<p class="InfoHead-5"><img src="../ctrlplus.png" alt="" border="0" class="hcp1">Shortcut</p>
+</td>
+</tr>
+</table>
+</div>
+<p class="Dialog-Box-Title">Zebra command</p>
+<p>Visually evaluates surface smoothness and <a href="javascript:void(0);" style="position: relative;" id="a2" onmouseover="if (parseInt(navigator.appVersion) >= 4 &amp;&amp; typeof(BSPSPopupOnMouseOver) == 'function') BSPSPopupOnMouseOver(event);" class="BSSCPopup" onclick="BSSCPopup('../Popup_MoreInformation/Continuity_Descriptions.htm');return false;">continuity</a> using a stripe map.</p>
+<p class="Procedure-Head">Steps</p>
+<p class="List-Step"><img src="../number-1.png" alt="" border="0" class="hcp1">Set the stripe direction, size, and color.</p>
+<p class="List-Step"><img src="../number-2.png" alt="" border="0" class="hcp1">Set the stripe color to contrast with the base color of the object to see the zebra stripes.</p>
+<p class="Option-Description-2">The first stage is to set the detail level for the analysis mesh. You can increase the density of the mesh if the level of detail is not fine enough.</p>
+<p class="Option-Description-2"><img src="../image/Topic_Illustrations/zebra-002.png" alt="" border="0"></p>
+<p class="Option-Description-2">The <span class="hcp5">Zebra</span> command is one of a series of visual surface analysis commands. These commands use NURBS surface evaluation and rendering techniques to help you visually analyze surface smoothness, curvature, and other important properties.</p>
+<p class="Option-Head">Interpreting the stripes</p>
+<p class="Option-Title">Position Only (G0)</p>
+<p class="Option-Description">If the stripes have <a href="javascript:void(0);" style="position: relative;" id="a55" onmouseover="if (parseInt(navigator.appVersion) >= 4 &amp;&amp; typeof(BSPSPopupOnMouseOver) == 'function') BSPSPopupOnMouseOver(event);" class="BSSCPopup" onclick="BSSCPopup('../Popup_MoreInformation/Kink.htm');return false;">kinks</a> or jump sideways as they cross the connection from one surface to the next, the surfaces touch, but have a kink or crease at the point where the zebra stripes jag. This indicates G0 (position only) <a href="javascript:void(0);" style="position: relative;" id="a56" onmouseover="if (parseInt(navigator.appVersion) >= 4 &amp;&amp; typeof(BSPSPopupOnMouseOver) == 'function') BSPSPopupOnMouseOver(event);" class="BSSCPopup" onclick="BSSCPopup('../Popup_MoreInformation/Continuity_Descriptions.htm');return false;">continuity</a> between the surfaces.</p>
+<p class="Option-Description"><img src="../image/Topic_Illustrations/zebra_901_position.png" alt="" border="0"></p>
+<p class="Option-Title">Tangent matches; curvature does not match (G1)</p>
+<p class="Option-Description">If the stripes line up as they cross the connection but turn sharply at the connection, the position and tangency between the surfaces match. This indicates G1 (position + tangency) <a href="javascript:void(0);" style="position: relative;" id="a58" onmouseover="if (parseInt(navigator.appVersion) >= 4 &amp;&amp; typeof(BSPSPopupOnMouseOver) == 'function') BSPSPopupOnMouseOver(event);" class="BSSCPopup" onclick="BSSCPopup('../Popup_MoreInformation/Continuity_Descriptions.htm');return false;">continuity</a> between the surfaces. Surfaces that are connected with the <span class="hcp5"><a href="FilletSrf.htm" id="a59" class="hcp2">FilletSrf</a></span> command display this behavior.</p>
+<p class="Option-Description"><img src="../image/Topic_Illustrations/zebra_902_tangent.png" alt="" border="0"></p>
+<p class="Option-Title">Position, curvature, and tangency match (G2)</p>
+<p class="Option-Description">If the stripes match and continue smoothly over the connection, this means that the position, tangency, and curvature between the surfaces match. This matching indicates G2 (position + tangency + curvature) <a href="javascript:void(0);" style="position: relative;" id="a61" onmouseover="if (parseInt(navigator.appVersion) >= 4 &amp;&amp; typeof(BSPSPopupOnMouseOver) == 'function') BSPSPopupOnMouseOver(event);" class="BSSCPopup" onclick="BSSCPopup('../Popup_MoreInformation/Continuity_Descriptions.htm');return false;">continuity</a> between the surfaces. Surfaces connected with the <span class="hcp5"><a href="BlendSrf.htm" id="a62" class="hcp2">BlendSrf</a></span>, <span class="hcp5"><a href="MatchSrf.htm" id="a63" class="hcp2">MatchSrf</a></span>, or <span class="hcp5"><a href="NetworkSrf.htm" id="a64" class="hcp2">NetworkSrf</a></span> commands display this behavior. When you use surface edges as part of the curve network, the <span class="hcp5"><a href="NetworkSrf.htm" id="a99" class="hcp2">NetworkSrf</a></span> options allow any of these connections.</p>
+<p class="Option-Description"><img src="../image/Topic_Illustrations/zebra_903_curvature.png" alt="" border="0"></p>
+<p class="Option-Description">If, when you use the <span class="hcp5">Zebra</span> command, the selected objects do not already have a surface analysis mesh, an invisible mesh will be created based on the settings in the <span class="hcp5">Polygon Mesh Options</span> dialog box.</p>
+<div>
+
+<p class="Option-Title">Fewer polygons – More polygons</p>
+<p class="Option-Description">The slider roughly controls the density and 
+ number of mesh polygons. Set the slider and click</p>
+<p class="Option-Title"><span class="buttontext">Preview</span></p>
+<p class="Option-Description">The mesh is drawn as a preview in the viewports, 
+ and the dialog box stays on screen for more adjustments.</p>
+<p class="Option-Title"><span class="buttontext"><a href="../Popup_MoreInformation/Polygon_Mesh_Detailed_Options.htm" id="a100" class="hcp2">Detailed 
+ Controls</a></span></p>
+
+
+</div>
+<p class="Option-Description">The surface analysis meshes save in the Rhino files. These meshes can be large. The <span class="hcp5"><a href="RefreshShade.htm" id="a66" class="hcp2">RefreshShade</a></span> command and the <span class="hcp5">Save geometry only</span> option of the <span class="hcp5"><a href="Save.htm" id="a67" class="hcp2">Save</a></span> and <span class="hcp5"><a href="SaveAs.htm" id="a68" class="hcp2">SaveAs</a></span> commands remove any existing surface analysis meshes.</p>
+<p class="Option-Description">To properly analyze a free-form <a href="http://www.rhino3d.com/nurbs" target="_blank" id="a7" class="hcp2">NURBS</a> surface, the analysis commands generally require a detailed mesh.</p>
+<table class="CommandSubStyle" cellspacing="0" width="100%">
+<col style="width: 95%;">
+<col style="width: 5%;">
+<tr>
+<td><a name="ZebraOff642b3b9347ca42c9b00b820c00c373fa=1"></a><a name="ZebraOff" id="ZebraOff"></a> <img src="../image/Command_Icons/Zebra%20analysis.png" alt="" border="0" class="hcp1">ZebraOff</td>
+<td>
+<p style="text-align: right; position: relative;">&#160;</p>
+</td>
+</tr>
+</table>
+<script type="text/javascript" language="JavaScript1.2">
+//<![CDATA[
+$(document).ready((function() { $("#accordion2" ).accordion({collapsible:true, active: false, icons: { "header": "ui-icon-circle-plus", "headerSelected": "ui-icon-circle-minus" }}); }));
+//]]>
+</script>
+<div id="accordion2">
+<h3><a href="#" id="a5" class="hcp2">Where can I find this command?</a></h3>
+<table class="TableNormal" style="margin-left: 0px; left: 0px; top: 0px; height: 130px; margin-right: 0pt; margin-top: 0pt;" cellspacing="0px" width="100%" bgcolor="#E6E6E6">
+<col style="width: 33.333%;">
+<col style="width: 33.333%;">
+<col style="width: 33.333%;">
+<tr>
+<td class="hcp3">
+<p class="InfoHead-5"><img src="../image/Command_Icons/Zebra%20analysis.png" alt="" border="0" class="hcp1"><img src="../_rightbuttononly.png" alt="" border="0" class="hcp1">Toolbars</p>
+<p class="Menu-Descriptions"><a href="javascript:void(0);" style="position: relative;" id="a4" onmouseover="if (parseInt(navigator.appVersion) >= 4 &amp;&amp; typeof(BSPSPopupOnMouseOver) == 'function') BSPSPopupOnMouseOver(event);" class="BSSCPopup" onclick="BSSCPopup('../ToolbarMap/Surface_Analysis_Toolbar.htm');return false;">Surface Analysis</a></p>
+</td>
+<td class="hcp4">
+<p class="InfoHead-5"><img src="../image/icons/MenuIcon.png" alt="" border="0" class="hcp1">Menus</p>
+<div>
+
+<p class="Menu-Descriptions" style="position: relative;"><a href="javascript:void(0);" id="a101" style="position: relative; " onmouseover="if (parseInt(navigator.appVersion) >= 4 &amp;&amp; typeof(BSPSPopupOnMouseOver) == 'function') BSPSPopupOnMouseOver(event);" class="BSSCPopup" onclick="BSSCPopup('../Popup_MoreInformation/MenuWhatToDo.htm');return false;">Not&#160;on&#160;menus.</a></p>
+
+
+</div>
+<p class="Menu-Descriptions">Close <span class="hcp5">Zebra Options</span> box.</p>
+</td>
+<td class="hcp4">
+<p class="InfoHead-5"><img src="../ctrlplus.png" alt="" border="0" class="hcp1">Shortcut</p>
+</td>
+</tr>
+</table>
+</div>
+<p class="Dialog-Box-Title">ZebraOff command</p>
+<p>Turn off zebra analysis and closes the Zebra dialog box.</p>
+<p class="Procedure-Head">Steps</p>
+<p class="List-Step"><img src="../number_onestep.gif" alt="" border="0" class="hcp1">Close the <span class="hcp5">Zebra Options</span> dialog box.</p>
+<h2>See Also</h2>
+<div>
+
+<p><a href="javascript:void(0);" id="a102" onmouseover="if (parseInt(navigator.appVersion) >= 4 &amp;&amp; typeof(BSPSPopupOnMouseOver) == 'function') BSPSPopupOnMouseOver(event);" class="BSSCPopup" onclick="BSSCPopup('../SeeAlso/SAK_ObjectDiagnostics.htm');return false;">Analyze objects.</a></p>
+
+</div>
+
+<script type="text/javascript" language="JavaScript1.2">//<![CDATA[
+	if( typeof( InitEffects ) != 'function' ) InitEffects = new Function();
+	InitEffects('a1','');
+	InitEffects('a19','');
+	InitEffects('a100','');
+	InitEffects('a2','');
+	InitEffects('a101','');
+	InitEffects('a3','');
+	InitEffects('a4','');
+	InitEffects('a5','');
+	InitEffects('a61','');
+	InitEffects('a62','');
+	InitEffects('a7','');
+	InitEffects('a63','');
+	InitEffects('a64','');
+	InitEffects('a66','');
+	InitEffects('a99','');
+	InitEffects('a55','');
+	InitEffects('a67','');
+	InitEffects('a56','');
+	InitEffects('a68','');
+	InitEffects('a58','');
+	InitEffects('a59','');
+//]]></script>
+</body>
+</html>

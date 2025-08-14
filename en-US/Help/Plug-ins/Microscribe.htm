@@ -1,0 +1,80 @@
+
+<!doctype HTML public "-//W3C//DTD HTML 4.0 Frameset//EN">
+<html>
+<head>
+<meta http-equiv="Content-Type" content="text/html; charset=windows-1252">
+ <meta name="generator" content="Adobe RoboHelp 9">
+<title>Microscribe</title>
+<link rel="StyleSheet" href="../RhinoHelp.css" type="text/css">
+<style title="hcp" type="text/css">
+<!--
+span.hcp1 { font-weight:bold; }
+a.hcp2 { position:relative; }
+img.hcp3 { border:none; }
+-->
+</style>
+</head>
+
+<body>
+<script src="../ehlpdhtm.js" type="text/javascript" language="JavaScript1.2"></script>
+<p class="CommandTop"><a name="Microscribe"></a>Microscribe</p>
+<p>These commands apply when a MicroScribe digitizing arm is connected 
+ to your computer.</p>
+<p class="CommandSub"><a name="MicroScribeCalibrateTip"></a>MicroScribeCalibrateTip</p>
+<p>The following steps assume that the digitizer is properly connected 
+ and functioning. &#160;Run the Rhino <span class="hcp1"><a href="../Commands/DigCalibrate.htm" id="a1" class="hcp2">DigCalibrate</a></span> 
+ command or use MicroScribe Utility Software (MUS) to confirm this before 
+ proceeding. &#160;Using <span class="hcp1"><a href="../Commands/DigCalibrate.htm" id="a2" class="hcp2">DigCalibrate</a></span> 
+ will eliminate the need to home the digitizer with the default tip at 
+ the start of the command. </p>
+<p class="Option-Head">To calibrate a MicroScribe tip</p>
+<p class="List-Step"><img src="../number-1.png" alt="" border="0" class="hcp3">Select a tip profile.</p>
+<p class="List-Step"><img src="../number-2.png" alt="" border="0" class="hcp3">Type in your tip profile name.</p>
+<p class="Option-Description-2">For example, &quot;Extra long ball&quot;.</p>
+<p class="Option-Description-2"><span class="hcp1">Note</span>: 
+ Names with spaces in must be enclosed in quotes. </p>
+<p class="List-Step"><img src="../number-3.png" alt="" border="0" class="hcp3">At the prompt, place the default 
+ tip on the digitizer, return it to the home position, and click OK. </p>
+<p class="List-Step"><img src="../number-4.png" alt="" border="0" class="hcp3">At the prompt, place the custom 
+ tip on the digitizer, and return it to the home position and click <span class="hcp1">OK</span>. </p>
+<p class="List-Step"><img src="../number-5.png" alt="" border="0" class="hcp3">Using a calibration fixture, 
+ enter 20 points with the digitizer. </p>
+<p class="Option-Description-2">If it is successful, the command will complete. 
+ &#160;</p>
+<p class="Option-Description-2">If there is a problem, there will be a 
+ prompt to try again. </p>
+<p class="List-Step"><img src="../number-6.png" alt="" border="0" class="hcp3">Repeat steps 1-5 for up to three 
+ additional custom tips. </p>
+<p><span class="hcp1">Note</span>: All of the above can also 
+ be accomplished using the MUS outside of Rhino. &#160;The results from 
+ Rhino and MUS are saved in the registry and changes made in either application 
+ will show up in both.</p>
+<p class="CommandSub"><a name="MicroScribeDeviceInfo"></a>MicroScribeDeviceInfo</p>
+<p>When a MicroScribe digitizer is properly connected, running this command 
+ will displays the model number, serial number, and firmware version at 
+ the command line.</p>
+<p>MicroScribe3D DLX : SN 60158 &#160;(API Version 3.0.2.0, &#160;Arm Firmware 
+ Version HCI 2.0) </p>
+<p>If the digitizer is not connected properly the command will display 
+ an alert dialog.</p>
+<p class="CommandSub"><a name="MicroScribeSelectTip"></a>MicroScribeSelectTip</p>
+<p>Once tips have been configured, either using MUS (MicroScribe Utility 
+ Software) or <span class="hcp1">MicroScribeCalibrateTip</span> 
+ in Rhino, you can use <span class="hcp1">MicroScribeSelectTip</span> 
+ to select a previously configured tip.</p>
+<p class="Option-Head">To change the tip</p>
+<p class="List-Step"><img src="../number-1.png" alt="" border="0" class="hcp3">Select a tip profile. </p>
+<p class="Option-Description-2">You will be prompted to remove the current 
+ tip and replace it with the custom tip. &#160;&#160;</p>
+<p class="List-Step"><img src="../number-2.png" alt="" border="0" class="hcp3">Return the digitizer to its home 
+ position. Do so and press OK. </p>
+<p class="List-Step"><img src="../number-3.png" alt="" border="0" class="hcp3">Continue using Rhino.</p>
+
+
+<script type="text/javascript" language="JavaScript1.2">//<![CDATA[
+	if( typeof( InitEffects ) != 'function' ) InitEffects = new Function();
+	InitEffects('a1','');
+	InitEffects('a2','');
+//]]></script>
+</body>
+</html>

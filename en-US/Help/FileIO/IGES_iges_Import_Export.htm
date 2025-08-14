@@ -1,0 +1,608 @@
+
+<!doctype HTML public "-//W3C//DTD HTML 4.0 Frameset//EN">
+<html>
+<head>
+<meta http-equiv="Content-Type" content="text/html; charset=windows-1252">
+ <meta name="generator" content="Adobe RoboHelp 9">
+<title>Initial Graphics Exchange Specifications (.iges) Import/Export</title>
+<link rel="StyleSheet" href="../RhinoHelp.css" type="text/css">
+<link rel="StyleSheet" href="../jquery-ui-1.8.19.custom.css" type="text/css">
+<style title="hcp" type="text/css">
+<!--
+p.hcp1 { text-align:right; }
+img.hcp2 { border:none; }
+span.hcp3 { font-weight:bold; }
+a.hcp4 { position:relative; }
+a.hcp5 { position:relative;
+font-style:italic; }
+span.hcp6 { font-style:italic; }
+td.hcp7 { border-top:Solid 1px #c0c0c0;
+vertical-align:top; }
+td.hcp8 { border-top:Solid 1px #c0c0c0;
+vertical-align:top;
+padding-bottom:9px; }
+-->
+</style>
+</head>
+
+<body>
+<script src="../ehlpdhtm.js" type="text/javascript" language="JavaScript1.2"></script>
+<script type="text/javascript" language="JavaScript1.2" src="../RmaMedia.js"></script>
+<script type="text/javascript" src="../jquery-1.7.1.min.js" language="JavaScript1.2"></script>
+<script type="text/javascript" src="../jquery-ui-1.8.19.custom.min.js" language="JavaScript1.2"></script>
+<table class="CommandTopStyle" style="left: 0px; top: 16px;" cellspacing="0" 
+		 width="100%">
+	<col style="width: 95%;">
+	<col style="width: 5%;">
+	<tr>
+		<td bgcolor="#E6E6E6"><p class="CommandTop">Initial Graphics Exchange Specifications (.iges) Import/Export</p></td>
+		<td bgcolor="#E6E6E6"><p class="hcp1">&#160;</p></td>
+	</tr>
+</table>
+<p>Initial Graphics Exchange Specification (IGES) defines a vendor-neutral 
+ data format that allows the digital exchange of information.</p>
+<table class="CommandSubStyle" style="left: 0px; top: 16px;" cellspacing="0" 
+		 width="100%">
+	<col style="width: 95%;">
+	<col style="width: 5%;">
+	<tr>
+		<td bgcolor="#E6E6E6"><p class="CommandTop">Import</p></td>
+		<td bgcolor="#E6E6E6"><p class="hcp1">&#160;</p></td>
+	</tr>
+</table>
+<div>
+
+<p class="Procedure-Head">To open, import, insert, and attach a file as
+ a worksession</p>
+<p class="List-Step"><img src="../number-1.png" alt="" border="0" class="hcp2">From the <span class="hcp3">File</span>
+ menu, click <span class="hcp3"><a href="../Commands/Open.htm" target="_top" id="a26" class="hcp4">Open</a></span>
+ or <span class="hcp3"><a href="../Commands/Import.htm" target="_top" id="a27" class="hcp4">Import</a></span>.</p>
+<p class="List-Step"><img src="../number-2.png" alt="" border="0" class="hcp2">In the <span class="hcp3">Open</span>
+ dialog box, select the supported file type.</p>
+<p class="List-Step"><img src="../number-3.png" alt="" border="0" class="hcp2">If the import can be configured,
+ click the <span class="hcp3">Options</span> button to specify
+ import settings.</p>
+<p class="List-Step"><img src="../number-4.png" alt="" border="0" class="hcp2">Click the <span class="hcp3">Open</span>
+ button. or press the <a href="javascript:void(0);" target="_top" id="a28" style="position: relative;" onmouseover="if (parseInt(navigator.appVersion) >= 4 &amp;&amp; typeof(BSPSPopupOnMouseOver) == 'function') BSPSPopupOnMouseOver(event);" class="BSSCPopup" onclick="BSSCPopup('../Popup_Actions/Enter_key.htm');return false;">Enter key</a>.</p>
+<p class="List-Step">&#160;</p>
+<p><span class="hcp3">Note</span>: When Rhino opens a non-3dm
+ model, the title bar reflects the name of the model that was opened. When
+ the model is saved for the first time, this model name is entered as the
+ file name. </p>
+
+
+</div>
+<h2>See Also</h2>
+<p style="font-style: italic;"><a href="http://wiki.mcneel.com/rhino/troubleshootingiges" target="_blank" id="a7" class="hcp5">Troubleshooting 
+ IGES Files with Rhinoceros</a>.</p>
+<table class="CommandSubStyle" style="left: 0px; top: 16px;" cellspacing="0" 
+		 width="100%">
+	<col style="width: 95%;">
+	<col style="width: 5%;">
+	<tr>
+		<td bgcolor="#E6E6E6"><p class="CommandTop">Export</p></td>
+		<td bgcolor="#E6E6E6"><p class="hcp1">&#160;</p></td>
+	</tr>
+</table>
+<div>
+
+<p class="Procedure-Head">To save as or export a Rhino model</p>
+<p class="List-Step"><img src="../number-1.png" alt="" border="0" class="hcp2">From the <span class="hcp3">File</span>
+ menu, click <span class="hcp3"><a href="../Commands/Export.htm" target="_top" id="a29" class="hcp4">Export
+ Selected</a></span> or <span class="hcp3"><a href="../Commands/SaveAs.htm" target="_top" id="a30" class="hcp4">Save
+ As</a></span>.</p>
+<p class="List-Step"><img src="../number-2.png" alt="" border="0" class="hcp2">In the dialog box, the <span class="hcp3">Files of type</span> list displays the
+ currently supported file types for export.</p>
+<p class="List-Step"><img src="../number-3.png" alt="" border="0" class="hcp2">In the <span class="hcp3">Files
+ of type</span> box, select the supported file type.</p>
+<p class="List-Step"><img src="../number-4.png" alt="" border="0" class="hcp2">In the <span class="hcp3">File
+ name</span> box, select or type a file name.</p>
+<p class="List-Step"><img src="../number-5.png" alt="" border="0" class="hcp2">Specify what is to be saved.</p>
+<p class="Option-Description-2"><a href="../Commands/Save.htm#SaveSmall" target="_top" id="a31" class="hcp4">Save Small</a></p>
+<p class="Option-Description-2"><a href="../Commands/Save.htm#Save_geometry_only" target="_top" id="a32" class="hcp4">Save
+ geometry only</a></p>
+<p class="List-Step"><img src="../number-6.png" alt="" border="0" class="hcp2">If the export can be configured,
+ click the <span class="hcp3">Options</span> button to specify
+ export settings.</p>
+<p class="List-Step"><img src="../number-7.png" alt="" border="0" class="hcp2">If the file type creates only
+ mesh objects, in the <a href="../Information/Polygon_Mesh_Simple_Options.htm" target="_top" id="a33" class="hcp4">Polygon Mesh
+ Objects</a> dialog box, specify the mesh settings.</p>
+
+
+</div>
+<p class="Option-Head">Import notes</p>
+<p class="List-Step"><img src="../round_bullet.gif" alt="" border="0" class="hcp2">When Rhino reads an IGES file 
+ using the <span class="hcp3"><a href="../Commands/Open.htm" id="A3" class="hcp4">Open</a></span> 
+ command, the Rhino units are set to those in the IGES file and the Rhino 
+ system tolerance is set to the IGES file tolerance, with some adjustments 
+ made to keep Rhino from setting a too small/big tolerance based on a bogus 
+ IGES file tolerance.</p>
+<p class="List-Step"><img src="../round_bullet.gif" alt="" border="0" class="hcp2">When Rhino reads an IGES file 
+ using the <span class="hcp3"><a href="../Commands/Import.htm" id="a2" class="hcp4">Import</a></span> 
+ command, the Rhino system tolerance is not changed. The tolerance used 
+ in rebuilding incorrect IGES trims is automatically computed and is always 
+ smaller than or equal to the Rhino system tolerance. If the IGES units 
+ do not match the Rhino units, you are given the option of scaling the 
+ imported IGES geometry so that it matches the current Rhino unit system.</p>
+<p class="List-Step"><img src="../round_bullet.gif" alt="" border="0" class="hcp2">Polygon meshes are not exported 
+ to IGES file.</p>
+<p class="List-Step"><img src="../round_bullet.gif" alt="" border="0" class="hcp2">IGES supports only the printable 
+ subset of ASCII characters from character 32 to 127. This causes layer 
+ names to be truncated at the first occurrence of a non US character (like 
+ é).</p>
+<p class="List-Step"><img src="../round_bullet.gif" alt="" border="0" class="hcp2">Unnecessary knots are removed 
+ from imported curves if the curve has identical geometry and parameterization.</p>
+<p class="Dialog-Box-Title">IGES Export Options</p>
+<p class="Option-Title"><a href="IGES_iges_Import_Export.htm#IGES_Type" id="a14" class="hcp4">IGES 
+ type</a></p>
+<div>
+
+<p class="Option-Title"><img src="../checkbox.png" alt="" border="0" class="hcp2">Always use these settings.
+ Do not show this dialog again.</p>
+<p class="Option-Description">Saves the current settings and turns off
+ the dialog display.</p>
+<p class="Procedure-Head-2">To turn the message back on</p>
+<p class="List-Step-2"><img src="../number_onestep.gif" alt="" border="0" class="hcp2">Click the <a href="../Commands/Save.htm#SaveOptions" target="_top" id="a34" class="hcp4">Options</a>
+ button in the <a href="../Commands/Save.htm" target="_top" id="a35" class="hcp4">Save</a>
+ dialog box.</p>
+
+
+</div>
+<p class="Dialog-Box-Title">IGES Export Detailed Options</p>
+<p class="Option-Title"><a name="IGES_Type"></a>IGES type</p>
+<p class="Option-Description">Specifies a pre-defined IGES type that attempts 
+ to match requirements in target software.</p>
+<p class="Option-Title"><span class="buttontext"><a href="IGES_iges_Import_Export.htm#IGES_Export_Types" id="a8" class="hcp4">Edit 
+ Types</a></span></p>
+<p class="Option-Description">Click to customize existing IGES types or 
+ to create new IGES export types.</p>
+<p class="Option-Title">Author / Organization / Sender's product ID / Receiver's 
+ product ID</p>
+<p class="Option-Description">These are text fields in the IGES file that 
+ can be used for identification purposes.</p>
+<p class="Option-Title">IGES tolerance</p>
+<p class="Option-Description">In general, the IGES tolerance should match 
+ the absolute tolerance setting in Rhino, taking account the possible unit 
+ conversion.</p>
+<p class="Option-Description">The IGES tolerance does not affect the accuracy 
+ of the geometry.</p>
+<p class="Option-Title">IGES units</p>
+<p class="Option-Description">The units used for the IGES export.</p>
+<p class="Option-Title">Include Rhino notes in the IGES file</p>
+<p class="Option-Description">Check to save notes in IGES start section. 
+ Otherwise, the IGES start section is a blank line.</p>
+<p class="Option-Title">Render color as IGES entity color</p>
+<p class="Option-Description">Check to use the render color of objects 
+ as the IGES entity color. Otherwise, Rhino uses the layer color of the 
+ object as the IGES entity color.</p>
+<div>
+
+<p class="Option-Title"><img src="../checkbox.png" alt="" border="0" class="hcp2">Always use these settings.
+ Do not show this dialog again.</p>
+<p class="Option-Description">Saves the current settings and turns off
+ the dialog display.</p>
+<p class="Procedure-Head-2">To turn the message back on</p>
+<p class="List-Step-2"><img src="../number_onestep.gif" alt="" border="0" class="hcp2">Click the <a href="../Commands/Save.htm#SaveOptions" target="_top" id="a36" class="hcp4">Options</a>
+ button in the <a href="../Commands/Save.htm" target="_top" id="a37" class="hcp4">Save</a>
+ dialog box.</p>
+
+
+</div>
+<p class="Option-Head">Export notes</p>
+<p class="List-Step"><img src="../round_bullet.gif" alt="" border="0" class="hcp2">There are two types of solids 
+ modelers: <span class="hcp6">surfaces</span> and <span class="hcp6">solids</span>. Use the surfaces type when 
+ exporting a single surface to those products. Use the solids type when 
+ exporting anything you want to be able to join back together.</p>
+<h2>See Also</h2>
+<p><a href="http://en.wikipedia.org/wiki/IGES" id="a13" class="hcp5">Wikipedia: IGES</a>.</p>
+<p class="Dialog-Box-Title"><a name="IGES_Type_Details"></a>IGES Type Details</p>
+<p class="Option-Head">General</p>
+<p class="Option-Title">Name</p>
+<p class="Option-Description">Type a name for the IGES type.</p>
+<p class="Option-Title">IGES version</p>
+<p class="Option-Description">Choose between IGES version 5.2 and 5.3.</p>
+<p class="Option-Description">The difference is 5.2 stores years if you 
+ use two digits and 5.3 if you use four digits.</p>
+<p class="Option-Title">Text file type</p>
+<p class="Option-Description">Choose among MS-DOS, Unix, and MacOS style 
+ line endings.</p>
+<p class="Option-Title-2">Windows (CRLF)</p>
+<p class="Option-Title-2">Mac OS X Unix (LF)</p>
+<p class="Option-Title-2">Mac OS 9 (CR)</p>
+<p class="Option-Title">Scale</p>
+<p class="Option-Description">Set the default scale factor for the IGES 
+ type. The number must be bigger than zero. In most cases, this number 
+ should be 1.</p>
+<p class="Option-Head">Points and Curves</p>
+<p class="Option-Title">Point Objects</p>
+<p class="Option-Title-2">116 (Separate points)</p>
+<p class="Option-Description-2">Exports points as separate IGES point entities</p>
+<p class="Option-Title-2">106-2 (Layer set points)</p>
+<p class="Option-Description-2">Exports points on a single layer as a single 
+ point set.</p>
+<p class="Option-Title">Max degree</p>
+<p class="Option-Title-2">No limit</p>
+<p class="Option-Title-2">3</p>
+<p class="Option-Description-2">All <a href="http://www.rhino3d.com/nurbs" target="_blank" id="a1" class="hcp4">NURBS</a> 
+ curves with any degree higher than 3 are approximated with non-rational 
+ cubics to the specified IGES tolerance.</p>
+<p class="Option-Title-2">5</p>
+<p class="Option-Description-2">All <a href="http://www.rhino3d.com/nurbs" target="_blank" id="a4" class="hcp4">NURBS</a> 
+ curves with degree higher than 5 are approximated, in non-rational quintics 
+ to the specified IGES tolerance.</p>
+<p class="Option-Title">Composite curves as single B-spline</p>
+<p class="Option-Description">Curve made from two or more B-splines can 
+ be exported as an IGES 102 (composite curve) entity or as IGES 126 entities.</p>
+<p class="Option-Title">Use simple entities when possible</p>
+<p class="Option-Description">Use this setting to export NURBS curves that 
+ are lines, arcs, or circles (within the IGES tolerance) as IGES lines, 
+ IGES arcs, or IGES circles.</p>
+<p class="Option-Title">Fit rational curves</p>
+<p class="Option-Description">With this setting all rational curves (curve 
+ objects and trim curves) are approximated, in non-rational cubics, to 
+ the tolerance specified as the IGES tolerance.</p>
+<p class="Option-Title">Clamp end knots</p>
+<p class="Option-Description">With this setting periodic NURBS curves are 
+ exported as NURBS curves with clamped end knots.</p>
+<p class="Option-Head">Surfaces</p>
+<p class="Option-Title">Solids</p>
+<p class="Option-Title-2">Separate surfaces</p>
+<p class="Option-Title-2">184</p>
+<p class="Option-Title-2">186 (Manifold BRep)</p>
+<p class="Option-Title-2">402-7 (Unordered group)</p>
+<p class="Option-Title">Polysurfaces</p>
+<p class="Option-Title-2">Separate surfaces</p>
+<p class="Option-Title-2">402-7 (Unordered group)</p>
+<p class="Option-Title">Surfaces</p>
+<p class="Option-Title-2">143</p>
+<p class="Option-Title-2">144</p>
+<p class="Option-Title-2">128 + 3D Trim curves</p>
+<p class="Option-Description-2">IGES 128 means all trimmed surfaces are 
+ exported as untrimmed surfaces.</p>
+<p class="Option-Title">Use simple entities when possible</p>
+<p class="Option-Description">With this setting NURBS surfaces that are 
+ planar (within the tolerance specified as the IGES tolerance) export as 
+ IGES planes or IGES trimmed planes.</p>
+<p class="Option-Title">Fit rational surfaces</p>
+<p class="Option-Description">With this setting, when possible, rational 
+ NURBS surfaces are be approximated with non-rational cubics to the tolerance 
+ specified as the IGES tolerance.</p>
+<p class="Option-Title">Clamp end knots</p>
+<p class="Option-Description">With this setting periodic NURBS surfaces 
+ are exported as NURBS surfaces with clamped end knots.</p>
+<p class="Option-Title">Split closed surfaces</p>
+<p class="Option-Description">If a surface is closed (like a cylinder), 
+ the surface will be split into two halves in the IGES file. If a surface 
+ is closed in both directions (like a torus), the surface will be split 
+ into four quarters in the IGES file.</p>
+<p class="Option-Title">Split bipolar surfaces</p>
+<p class="Option-Description">If a surface has poles at both ends (like 
+ a sphere), the surface is split so each half has just one pole.</p>
+<p class="Dialog-Box-Title"><a name="IGES_Export_Types"></a>IGES Export 
+ Types</p>
+<p class="Option-Head">IGES Type</p>
+<p class="Option-Description">Lists the currently defined IGES types.</p>
+<p class="Option-Title"><span class="buttontext">New</span></p>
+<p class="Option-Description">Opens the <a href="IGES_iges_Import_Export.htm#IGES_Type_Details" id="a15" class="hcp4">IGES 
+ Type Details</a> dialog box.</p>
+<p class="Option-Title"><span class="buttontext">Copy Type</span></p>
+<p class="Option-Description">Opens the <a href="IGES_iges_Import_Export.htm#IGES_Type_Details" id="a11" class="hcp4">IGES 
+ Type Details</a> dialog box with settings from the currently selected 
+ IGES type.</p>
+<p class="Option-Title"><span class="buttontext">Edit</span></p>
+<p class="Option-Description">Opens the <a href="IGES_iges_Import_Export.htm#IGES_Type_Details" id="a12" class="hcp4">IGES 
+ Type Details</a> dialog box to edit settings from the currently selected 
+ IGES type.</p>
+<p class="Option-Title"><span class="buttontext">Delete</span></p>
+<p class="Option-Description">Deletes the currently selected IGES type.</p>
+<table class="CommandSubStyle" style="left: 0px; top: 16px;" cellspacing="0" 
+		 width="100%">
+	<col style="width: 95%;">
+	<col style="width: 5%;">
+	<tr>
+		<td bgcolor="#E6E6E6"><p class="CommandTop"><a name="ReadEveryIGESEntity"></a>ReadEveryIGESEntity</p></td>
+		<td bgcolor="#E6E6E6"><p class="hcp1">&#160;</p></td>
+	</tr>
+</table>
+<script type="text/javascript" language="JavaScript1.2">$(document).ready((function() { $("#accordion1" ).accordion({collapsible:true, active: false, icons: { "header": "ui-icon-circle-plus", "headerSelected": "ui-icon-circle-minus" }}); }));</script>
+<div id="accordion1">
+	<h3><a href="#" id="a19" class="hcp4">Where 
+	 can I find this command?</a></h3>
+	<table class="TableNormal" style="margin-left: 0px; left: 0px; top: 0px; 
+			 height: 130px; margin-right: 0pt; margin-top: 0pt;" cellspacing="0px" width="100%" bgcolor="#E6E6E6">
+		<col style="width: 33.333%;">
+		<col style="width: 33.333%;">
+		<col style="width: 33.333%;">
+		<tr>
+			<td class="hcp7"><p 
+				 class="InfoHead-5"><img src="../_a_blank.png" alt="" border="0" class="hcp2">Toolbars</p>
+			<div>
+
+<p class="Menu-Descriptions" style="position: relative;"><a href="javascript:void(0);" id="a38" style="position: relative; " onmouseover="if (parseInt(navigator.appVersion) >= 4 &amp;&amp; typeof(BSPSPopupOnMouseOver) == 'function') BSPSPopupOnMouseOver(event);" class="BSSCPopup" onclick="BSSCPopup('../Popup_MoreInformation/ToolbarWhatToDo.htm');return false;">Not&#160;on&#160;toolbars.</a></p>
+
+
+</div></td>
+			<td class="hcp8"><p class="InfoHead-5"><img src="../image/icons/MenuIcon.png" alt="" border="0" class="hcp2">Menus</p>
+			<p class="Menu-Descriptions">&#160;</p></td>
+			<td class="hcp8"><p class="InfoHead-5"><img src="../ctrlplus.png" alt="" border="0" class="hcp2">Shortcut</p></td>
+		</tr>
+	</table>
+</div>
+<p class="Dialog-Box-Title">ReadEveryIGESEntity command</p>
+<p>Import all IGES entities, regardless of type.</p>
+<p class="Procedure-Head">Steps</p>
+<p class="List-Step"><img src="../number-1.png" alt="" border="0" class="hcp2">Open the questionable IGES file.</p>
+<p class="List-Step"><img src="../number-2.png" alt="" border="0" class="hcp2">If there is any geometry at all 
+ in the IGES file, It will be read. You might, however, get lots of geometry 
+ you didn't want and have to dig through the pile to find the items you 
+ need.</p>
+<p>The <span class="hcp3">ReadEveryIGESEntity</span> command 
+ only effects the next IGES file that is read. If you do something like:</p>
+<p class="Option-Description-2"><span class="code">open alpha.igs<br>
+ReadEveryIgesEntity<br>
+open beta.igs<br>
+open gamma.igs</span></p>
+<p>Rhino attempts to read every entity only from beta.igs.</p>
+<p>Rhino reads alpha.igs and gamma.igs normally, accepting only entities 
+ marked as geometry.</p>
+<table class="CommandSubStyle" style="left: 0px; top: 16px;" cellspacing="0" 
+		 width="100%">
+	<col style="width: 95%;">
+	<col style="width: 5%;">
+	<tr>
+		<td bgcolor="#E6E6E6"><p class="CommandTop"><a name="IGESStudy"></a>IGESStudy</p></td>
+		<td bgcolor="#E6E6E6"><p class="hcp1">&#160;</p></td>
+	</tr>
+</table>
+<script type="text/javascript" language="JavaScript1.2">$(document).ready((function() { $("#accordion2" ).accordion({collapsible:true, active: false, icons: { "header": "ui-icon-circle-plus", "headerSelected": "ui-icon-circle-minus" }}); }));</script>
+<div id="accordion2">
+	<h3><a href="#" id="a5" class="hcp4">Where 
+	 can I find this command?</a></h3>
+	<table class="TableNormal" style="margin-left: 0px; left: 0px; top: 0px; 
+			 height: 130px; margin-right: 0pt; margin-top: 0pt;" cellspacing="0px" width="100%" bgcolor="#E6E6E6">
+		<col style="width: 33.333%;">
+		<col style="width: 33.333%;">
+		<col style="width: 33.333%;">
+		<tr>
+			<td class="hcp7"><p 
+				 class="InfoHead-5"><img src="../_a_blank.png" alt="" border="0" class="hcp2">Toolbars</p>
+			<div>
+
+<p class="Menu-Descriptions" style="position: relative;"><a href="javascript:void(0);" id="a39" style="position: relative; " onmouseover="if (parseInt(navigator.appVersion) >= 4 &amp;&amp; typeof(BSPSPopupOnMouseOver) == 'function') BSPSPopupOnMouseOver(event);" class="BSSCPopup" onclick="BSSCPopup('../Popup_MoreInformation/ToolbarWhatToDo.htm');return false;">Not&#160;on&#160;toolbars.</a></p>
+
+
+</div></td>
+			<td class="hcp8"><p class="InfoHead-5"><img src="../image/icons/MenuIcon.png" alt="" border="0" class="hcp2">Menus</p>
+			<div>
+
+<p class="Menu-Descriptions" style="position: relative;"><a href="javascript:void(0);" id="a40" style="position: relative; " onmouseover="if (parseInt(navigator.appVersion) >= 4 &amp;&amp; typeof(BSPSPopupOnMouseOver) == 'function') BSPSPopupOnMouseOver(event);" class="BSSCPopup" onclick="BSSCPopup('../Popup_MoreInformation/MenuWhatToDo.htm');return false;">Not&#160;on&#160;menus.</a></p>
+
+
+</div></td>
+			<td class="hcp8"><p class="InfoHead-5"><img src="../ctrlplus.png" alt="" border="0" class="hcp2">Shortcut</p></td>
+		</tr>
+	</table>
+</div>
+<p class="Dialog-Box-Title">IGESStudy command</p>
+<p>Examines specific entities in an IGES file by limiting which portions 
+ of the IGES directory are parsed.</p>
+<p class="Option-Head" style="color: #ff0000;">Warning:</p>
+<p style="color: #ff0000;">This command is for users familiar with the 
+ structure of IGES data files. <span class="hcp3">No technical 
+ support</span> is available for this command. The <span class="hcp3">IGESStudy</span> 
+ command is for expert users who need to dig through large IGES files on 
+ piece at a time. Again, expert knowledge of IGES file structure is required.</p>
+<p class="InfoHead-3">Background</p>
+<p>Every entry into an IGES file also has directory entry (DE). The information 
+ that a DE stores determines if the corresponding IGES entity (curve, surface, 
+ solid, color, layer name, etc.) gets read. To further understand the importance 
+ of not blindly reading every entity in an IGES file as a top level piece 
+ of geometry, do this test:</p>
+<p class="Procedure-Head">Steps</p>
+<p class="List-Step"><img src="../number-1.png" alt="" border="0" class="hcp2">Use the <span class="hcp3"><a href="../Commands/BooleanUnion.htm" id="a23" class="hcp4">BooleanUnion</a></span> 
+ command to make a multi-faced solid from a box, torus, and sphere.</p>
+<p class="List-Step"><img src="../number-2.png" alt="" border="0" class="hcp2">Export the solid to an IGES file.</p>
+<p class="List-Step"><img src="../number-3.png" alt="" border="0" class="hcp2">Read the IGES file back in. You 
+ will get an exploded version of what you started with.</p>
+<p class="List-Step"><img src="../number-4.png" alt="" border="0" class="hcp2">Delete all the stuff you just 
+ read in.</p>
+<p class="List-Step"><img src="../number-5.png" alt="" border="0" class="hcp2">Run the <span class="hcp3"><a href="IGES_iges_Import_Export.htm#ReadEveryIGESEntity" id="A24" class="hcp4">ReadEveryIGESEntity</a></span> 
+ command.</p>
+<p class="List-Step"><img src="../number-6.png" alt="" border="0" class="hcp2">Read the IGES file again. You 
+ will get lots of extra curves and surfaces.</p>
+<p class="Option-Description-2">The extra curves and surfaces you got in 
+ step 6 provide the information you need to create trimmed surfaces. These 
+ curves and surfaces were imported in step 6 because the IGES reader ignored 
+ to DE information that flags the corresponding entity as a part of some 
+ &quot;top&quot; level object. The <span class="hcp3"><a href="IGES_iges_Import_Export.htm#ReadEveryIGESEntity" id="A25" class="hcp4">ReadEveryIGESEntity</a></span> 
+ command is used as a last resort to get information out of IGES files 
+ that have &quot;top&quot; level objects that have been flagged as parts.</p>
+<p class="InfoHead-3">Basic scenario:</p>
+<p>You read an IGES file and it looks like some information is coming in 
+ damaged. The first thing you need to find out is the DE of the damaged 
+ objects. Run the <span class="hcp3">IGESStudy</span> command 
+ and turn the <span class="hcp3">Label</span> option on.</p>
+<p><span class="hcp3">IGES debugging options</span> (DEtest=<span 
+	 class="variable">Off</span> FirstDE=<span class="hcp6">1</span> 
+ LastDE=<span class="variable">0</span> ReadEveryEntity=<span class="hcp6">Off</span> 
+ Label=<span class="variable">On</span>)</p>
+<p>Read the file again. This time, every object you read has its Rhino 
+ name set to &quot;DE N&quot;, where &quot;N&quot; is an odd number. The 
+ directory entries in an IGES file are labeled 1, 3, 5, 7, and so on. Select 
+ the bad objects and make a list of the DE's that are troublesome. Let 
+ us say 13, 137, and 9025 were coming in as bad objects.</p>
+<p>Now you use the <span class="hcp3">IGESStudy</span> command 
+ to read just the problem entitles, one at a time.</p>
+<p><span class="hcp3">IGES debugging options</span> (DEtest=<span 
+	 class="variable">On</span> FirstDE=<span class="hcp6">13</span> 
+ LastDE=<span class="variable">13</span> ReadEveryEntity=<span class="hcp6">Off</span> 
+ Label=<span class="variable">On</span>)</p>
+<p>You verify that DE 13 is coming in as junk. Then, look at the IGES file 
+ (in a text editor or a program like IGESure) and see what DE 13 is supposed 
+ to be. If you understand the entity, you can use the <span class="hcp3">IGESStudy</span> 
+ command to read in the parts that are used to make the entity. For example, 
+ you can look at the base surface and trimming curves to see what might 
+ be going on. As you do this, you will find blocks of entities you need 
+ to read. In those cases, you can use the <span class="hcp3">IGESStudy</span> 
+ command to read chunks of the file. For example:</p>
+<p><span class="hcp3">IGES debugging options</span> (DEtest=<span 
+	 class="variable">On</span> FirstDE=<span class="hcp6">123</span> 
+ LastDE=<span class="variable">199</span> ReadEveryEntity=<span class="hcp6">On</span> 
+ Label=<span class="variable">On</span>)</p>
+<p>will read every entry with DE number between 123 and 199. If you only 
+ want to read top level entities you set <span class="hcp3">ReadEveryEntity</span>=<span 
+	 class="variable">Off</span>.</p>
+<table class="CommandSubStyle" style="left: 0px; top: 16px;" cellspacing="0" 
+		 width="100%">
+	<col style="width: 95%;">
+	<col style="width: 5%;">
+	<tr>
+		<td bgcolor="#E6E6E6"><p class="CommandTop"><a name="SetIGESLayerLevelMap"></a>SetIGESLayerLevelMap</p></td>
+		<td bgcolor="#E6E6E6"><p class="hcp1">&#160;</p></td>
+	</tr>
+</table>
+<script type="text/javascript" language="JavaScript1.2">$(document).ready((function() { $("#accordion3" ).accordion({collapsible:true, active: false, icons: { "header": "ui-icon-circle-plus", "headerSelected": "ui-icon-circle-minus" }}); }));</script>
+<div id="accordion3">
+	<h3><a href="#" id="a6" class="hcp4">Where 
+	 can I find this command?</a></h3>
+	<table class="TableNormal" style="margin-left: 0px; left: 0px; top: 0px; 
+			 height: 130px; margin-right: 0pt; margin-top: 0pt;" cellspacing="0px" width="100%" bgcolor="#E6E6E6">
+		<col style="width: 33.333%;">
+		<col style="width: 33.333%;">
+		<col style="width: 33.333%;">
+		<tr>
+			<td class="hcp7"><p 
+				 class="InfoHead-5"><img src="../_a_blank.png" alt="" border="0" class="hcp2">Toolbars</p>
+			<div>
+
+<p class="Menu-Descriptions" style="position: relative;"><a href="javascript:void(0);" id="a41" style="position: relative; " onmouseover="if (parseInt(navigator.appVersion) >= 4 &amp;&amp; typeof(BSPSPopupOnMouseOver) == 'function') BSPSPopupOnMouseOver(event);" class="BSSCPopup" onclick="BSSCPopup('../Popup_MoreInformation/ToolbarWhatToDo.htm');return false;">Not&#160;on&#160;toolbars.</a></p>
+
+
+</div></td>
+			<td class="hcp8"><p class="InfoHead-5"><img src="../image/icons/MenuIcon.png" alt="" border="0" class="hcp2">Menus</p>
+			<div>
+
+<p class="Menu-Descriptions" style="position: relative;"><a href="javascript:void(0);" id="a42" style="position: relative; " onmouseover="if (parseInt(navigator.appVersion) >= 4 &amp;&amp; typeof(BSPSPopupOnMouseOver) == 'function') BSPSPopupOnMouseOver(event);" class="BSSCPopup" onclick="BSSCPopup('../Popup_MoreInformation/MenuWhatToDo.htm');return false;">Not&#160;on&#160;menus.</a></p>
+
+
+</div></td>
+			<td class="hcp8"><p class="InfoHead-5"><img src="../ctrlplus.png" alt="" border="0" class="hcp2">Shortcut</p></td>
+		</tr>
+	</table>
+</div>
+<p class="Dialog-Box-Title">SetIGESLayerLevelMap command</p>
+<p>Controls the correspondence between Rhino layers and IGES levels on 
+ IGES import and export from the command line or a script.</p>
+<p>IGES &quot;levels&quot; are like Rhino layers, except they use a number 
+ as an identifier instead of a text name. If you have layer standards for 
+ products that use IGES to exchange data, you will need a way to define 
+ a correspondence between Rhino layer names and IGES level numbers. Rhino 
+ has a layer to level function.</p>
+<p class="Procedure-Head">To set up correspondence between Rhino layers 
+ and IGES levels:</p>
+<p class="List-Step"><img src="../number_onestep.gif" alt="" border="0" class="hcp2">Create a text file like the following 
+ example:<span class="code"><br>
+;IGES level translation rules<br>
+[3Stooges]<br>
+&quot;Default&quot; = 0<br>
+&quot;Larry&quot; = 13<br>
+&quot;Curley&quot; = 7<br>
+&quot;Moe&quot; = 32000<br>
+<br>
+[FruitStand]<br>
+&quot;Default&quot; = 0<br>
+&quot;Orange&quot; = 9876<br>
+&quot;Apple - Delicious&quot; = 13<br>
+&quot;Apple - Granny Smith&quot; = 7232<br>
+&quot;Grape&quot; = 1</span></p>
+<p class="Option-Description-2">This file defines rules for mapping Rhino 
+ layers to IGES level numbers that will be used during IGES export and 
+ for mapping IGES level numbers to Rhino layers that will be used during 
+ IGES import.</p>
+<p class="Option-Description-2">This example file defines two sets of Rhino 
+ layer-IGES level correspondence rules (flavors) named &quot;3Stooges&quot; 
+ and &quot;FruitStand.&quot;</p>
+<p class="Procedure-Head">Steps</p>
+<p class="List-Step"><img src="../number-1.png" alt="" border="0" class="hcp2">Select the map file you created.</p>
+<p class="List-Step"><img src="../number-2.png" alt="" border="0" class="hcp2">Select the <span class="hcp3">flavor</span> 
+ option.</p>
+<p class="Option-Description-2">For example, if your file is called &quot;iges_level_mapping.txt&quot; 
+ and you want to use the &quot;FruitStand&quot; type, set the <span class="hcp3">Flavor</span> 
+ option to <span class="hcp3">FruitStand</span>.</p>
+<p class="Option-Head">Flavor Options</p>
+<p class="Option-Title">LayerMapping</p>
+<p class="Option-Title">Flavor</p>
+<p class="Option-Title">File</p>
+<p class="Option-Head">Notes</p>
+<p class="List-Step"><img src="../round_bullet.gif" alt="" border="0" class="hcp2">In general, it is a good idea 
+ for Rhino's &quot;Default&quot; layer to correspond to IGES's level 0, 
+ but this is not required.</p>
+<p class="List-Step"><img src="../round_bullet.gif" alt="" border="0" class="hcp2">This file can contain multiple 
+ flavors. A flavor has a name enclosed in square brackets [ ] followed 
+ by lines that look like:</p>
+<p class="Option-Description-2"><span class="code">&quot;&lt;RhinoLayerName&gt;&quot; 
+ = N</span></p>
+<p class="Option-Description-2">where N is a non-negative integer (0, 1, 
+ 2, 3, ... ).</p>
+<p class="Option-Description-2">The Rhino layer name appears between the 
+ quotation marks.</p>
+<p class="Option-Description-2">A flavor is terminated by a blank line.</p>
+<p class="Option-Description-2">The converter/map program ignores spaces 
+ and tabs.</p>
+<p class="Option-Description-2">The converter/map program ignores lines 
+ that begin with semi-colon (;).</p>
+<p class="Option-Description-2">If an imported IGES file contains a level 
+ number that is not listed in the set of rules and does have a IGES level 
+ name, that level will automatically import to a layer called &quot;IGES_LEVEL_N&quot;.</p>
+<p class="Option-Description-2">If an exported Rhino layer name is not 
+ listed in the set of rules, an IGES level number is automatically selected.</p>
+<h2>See Also</h2>
+<div>
+
+<p><a href="javascript:void(0);" id="a43" style="position: relative; " onmouseover="if (parseInt(navigator.appVersion) >= 4 &amp;&amp; typeof(BSPSPopupOnMouseOver) == 'function') BSPSPopupOnMouseOver(event);" class="BSSCPopup" onclick="BSSCPopup('../SeeAlso/SAK_ImportExport.htm');return false;">Import and export objects.</a></p>
+
+
+</div>
+<p>&#160;</p>
+
+
+<script type="text/javascript" language="JavaScript1.2">//<![CDATA[
+	if( typeof( InitEffects ) != 'function' ) InitEffects = new Function();
+	InitEffects('A25','');
+	InitEffects('a38','');
+	InitEffects('a27','');
+	InitEffects('a39','');
+	InitEffects('a28','');
+	InitEffects('a29','');
+	InitEffects('a19','');
+	InitEffects('a1','');
+	InitEffects('A3','');
+	InitEffects('a2','');
+	InitEffects('a4','');
+	InitEffects('a5','');
+	InitEffects('a6','');
+	InitEffects('a40','');
+	InitEffects('a7','');
+	InitEffects('a41','');
+	InitEffects('a30','');
+	InitEffects('a8','');
+	InitEffects('a42','');
+	InitEffects('a31','');
+	InitEffects('a43','');
+	InitEffects('a32','');
+	InitEffects('a11','');
+	InitEffects('a33','');
+	InitEffects('a23','');
+	InitEffects('a12','');
+	InitEffects('a34','');
+	InitEffects('a13','');
+	InitEffects('a35','');
+	InitEffects('a14','');
+	InitEffects('a36','');
+	InitEffects('A24','');
+	InitEffects('a15','');
+	InitEffects('a37','');
+	InitEffects('a26','');
+//]]></script>
+</body>
+</html>

@@ -1,0 +1,164 @@
+
+<!doctype HTML public "-//W3C//DTD HTML 4.0 Frameset//EN">
+<html>
+<head>
+<meta http-equiv="Content-Type" content="text/html; charset=windows-1252">
+ <meta name="generator" content="Adobe RoboHelp 9">
+<title>Polygon Mesh Detailed Options</title>
+<link rel="StyleSheet" href="../RhinoHelp.css" type="text/css">
+<style title="hcp" type="text/css">
+<!--
+span.hcp1 { font-weight:bold; }
+a.hcp2 { position:relative; }
+-->
+</style>
+</head>
+
+<body>
+<script src="../ehlpdhtm.js" type="text/javascript" language="JavaScript1.2"></script>
+<p class="CommandTop">Polygon Mesh Detailed Options</p>
+<p class="Option-Title">Density</p>
+<p class="Option-Description">Uses a formula to control how close the polygon 
+ edges are to the original surface. Values between 0 and 1. Larger values 
+ result in a mesh with a higher polygon count.</p>
+<p class="Option-Title">Maximum angle</p>
+<p class="Option-Description">Sets the maximum allowable angle between 
+ input surface normals at neighboring mesh vertices. If the angle between 
+ surface normals is greater than this setting, the mesh is further refined 
+ (more vertices are inserted) and the mesh is made denser. Two vertices 
+ are neighbors if they are at the opposite ends of a single facet edge.</p>
+<p class="Option-Description">The Maximum angle setting will influence 
+ the meshing of objects of the same shape in the same way regardless of 
+ the size of the objects. It will tend to make meshes denser in areas of 
+ high curvature and less dense in flatter areas.</p>
+<p class="Option-Title">Maximum aspect ratio</p>
+<p class="Option-Description">Surfaces are initially tessellated with a 
+ regular quadrangle mesh and then that mesh is refined. The initial quad 
+ mesh is constructed so that on average, the maximum aspect ratio of the 
+ quads is less than or equal to Maximum aspect ratio.</p>
+<p class="Option-Description">Smaller values result in slower meshing and 
+ a higher polygon count with more equilateral and nicely shaped polygons. 
+ This is approximately the maximum aspect ratio of the quads in the <span class="hcp1">Minimum initial grid quads</span>. Setting 
+ Maximum aspect ratio to zero turns off the option. Zero means no limit.</p>
+<p class="Option-Description">The default value for this option is zero 
+ and the suggested range, when not zero, is from 1 to 100.</p>
+<p class="Option-Description">This setting is scale independent.</p>
+<p class="Option-Title-2">Application</p>
+<p class="Option-Description-2">When shading long, skinny objects, use 
+ 0.0 for the this value. This allows infinite ratios. Control the smoothness 
+ of the mesh with other parameters.</p>
+<p class="Option-Title">Minimum edge length</p>
+<p class="Option-Description">If any edge is shorter than the Minimum edge 
+ length, no further division of the mesh faces occurs. This is also, approximately, 
+ the minimum edge length of the quads in the Minimum initial grid quads.</p>
+<p class="Option-Description">The default value for this option is 0.0001 
+ units and the usable range depends on the size of the model. Bigger values 
+ result in faster meshing, less accurate meshes and a lower polygon count. 
+ Setting this value to zero turns off the minimum edge length option.</p>
+<p class="Option-Description">This option is scale dependent.</p>
+<p class="Option-Description">The value is always in the current unit system.</p>
+<p class="Option-Title">Maximum edge length</p>
+<p class="Option-Description">Polygons are further divided until all polygon 
+ edges are shorter than this value. This is also, approximately, the maximum 
+ edge length of the quads in the <span class="hcp1">Minimum 
+ initial grid quads</span>.</p>
+<p class="Option-Description">Smaller values result in slower meshing and 
+ a higher polygon count with more equally sized polygons. Setting this 
+ value to zero turns off the option.</p>
+<p class="Option-Description">The default value is zero and the usable 
+ range depends on the size of the model.</p>
+<p class="Option-Description">This option is scale dependent.</p>
+<p class="Option-Title-2">Application</p>
+<p class="Option-Description-2">Use for making sure the polygons are approximately 
+ the same size.</p>
+<p class="Option-Title">Maximum distance, edge to surface</p>
+<p class="Option-Description">Polygons divide until the distance from a 
+ polygon edge midpoint to the NURBS surface is smaller than this value. 
+ This distance is also the approximate maximum distance from polygon edge 
+ midpoints to the NURBS surface in the <span class="hcp1">Minimum 
+ initial grid quads</span>.</p>
+<p class="Option-Description">Smaller values result in slower meshing, 
+ more accurate meshes, and a higher polygon count. Setting this value to 
+ zero turns off the option.</p>
+<p class="Option-Description">The default value is zero and the usable 
+ range depends on the size of the model.</p>
+<p class="Option-Title-2">Application</p>
+<p class="Option-Description-2">Use as a general polygon mesh tolerance 
+ setting.</p>
+<p class="Option-Title">Minimum initial grid quads</p>
+<p class="Option-Description">Initial mesh grid is a quad mesh Rhino creates 
+ on each <a href="http://www.rhino3d.com/nurbs" id="a7" target="_blank" class="hcp2">NURBS</a> surface in the first 
+ stage of meshing. When the initial mesh grid is made, trim curves are 
+ ignored. After the initial grid is made, Rhino meshes all trim edges, 
+ connects the initial grid to the trim edges and then refines the mesh 
+ if the <span class="hcp1">Refine mesh</span> option is selected.</p>
+<p class="Option-Description">The number of quadrangles per surface in 
+ the initial mesh grid. In practice, Rhino will use at least this many 
+ polygons on each surface.</p>
+<p class="Option-Description">Bigger values result in slower meshing, more 
+ accurate meshes and a higher polygon count with more evenly distributed 
+ polygons. Setting this value to zero turns off the option.</p>
+<p class="Option-Description">The default value is 16. The suggested range 
+ is from 0 to 10000.</p>
+<p class="Option-Description">This option is scale independent.</p>
+<p class="Option-Title-2">Application</p>
+<p class="Option-Description-2">Use to make sure that surfaces with very 
+ subtle details are meshed with a high enough polygon count.</p>
+<p class="Option-Title-2" style="border-top: Solid 1px #c0c0c0;">Refine 
+ mesh</p>
+<p class="Option-Description">After its initial meshing, Rhino uses a recursive 
+ process to refine the mesh until it meets the criteria defined by <span class="hcp1">Maximum angle</span>, <span class="hcp1">Minimum 
+ edge length</span>, <span class="hcp1">Maximum edge length</span>, 
+ and <span class="hcp1">Maximum distance, edge to surface</span> 
+ options.</p>
+<p class="Option-Description">The mesh is refined until the angle between 
+ surface normals along a polygon edge is smaller than this value. The default 
+ is 20 degrees and the suggested range is from 5 to 90 degrees. Setting 
+ Maximum angle to 0 turns off the option. Scale independent.</p>
+<p class="Option-Description">No refinement results in faster meshing, 
+ less accurate meshes, and lower polygon count. Clearing this checkbox 
+ also means untrimmed individual surfaces and surface areas away from trim 
+ edges and joined edges are meshed with evenly sized quadrangles.</p>
+<p class="Option-Title">Jagged seams</p>
+<p class="Option-Description">All surfaces mesh independently and Rhino 
+ does not stitch the edges of joined surface edges together. Meshes for 
+ each surface in a polysurface do not necessary meet to form a watertight 
+ mesh.</p>
+<p class="Option-Description">If <span class="hcp1">Jagged 
+ seams</span> is not checked, watertight meshes are created.</p>
+<p class="Option-Description">This causes faster meshing, a lower polygon 
+ count and cracks between joined surfaces in the rendered image.</p>
+<p class="Option-Title-2">Application</p>
+<p class="Option-Description-2">Rhino does not support watertight quadrangle 
+ meshes unless you are meshing a single untrimmed surface. In this case, 
+ clear <span class="hcp1">Refine mesh</span> and use <span class="hcp1">Jagged seams</span> to generate quadrangle 
+ meshes.</p>
+<p class="Option-Title">Simple planes</p>
+<p class="Option-Description">All planar surfaces are meshed by meshing 
+ the surface edges and then filling the area bounded by the edges with 
+ triangles.</p>
+<p class="Option-Description">Causes a slower meshing and a minimum polygon 
+ count on planar surface, especially for complex trimmed surfaces.</p>
+<p class="Option-Description">If <span class="hcp1">Simple 
+ planes</span> is selected, the settings, except <span class="hcp1">Jagged 
+ seams</span>, are ignored for planar surfaces and the planar surface is 
+ meshed with as few polygons as possible.</p>
+<p class="Option-Title"><a href="../Commands/PackTextures.htm" id="a1" class="hcp2">Pack Textures</a></p>
+<p class="Option-Title"><span class="buttontext">Preview</span></p>
+<p class="Option-Description">Click to display a preview of the output. 
+ If you change the settings, click the <span class="hcp1">Preview</span> 
+ button again to refresh the display.</p>
+<p class="Option-Title"><span class="buttontext">Simple Controls</span></p>
+<p class="Option-Description">Opens the <a href="../Information/Polygon_Mesh_Simple_Options.htm" id="a2" class="hcp2">Polygon 
+ Mesh Options</a> dialog box.</p>
+<p class="Option-Description">&#160;</p>
+
+
+<script type="text/javascript" language="JavaScript1.2">//<![CDATA[
+	if( typeof( InitEffects ) != 'function' ) InitEffects = new Function();
+	InitEffects('a1','');
+	InitEffects('a2','');
+	InitEffects('a7','');
+//]]></script>
+</body>
+</html>

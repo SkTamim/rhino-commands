@@ -1,0 +1,217 @@
+
+<!doctype HTML public "-//W3C//DTD HTML 4.0 Frameset//EN">
+<html>
+<head>
+<meta http-equiv="Content-Type" content="text/html; charset=windows-1252">
+<meta http-equiv="Content-Language" content="en-US">
+<meta name="MS-HAID" content="Flatten">
+<meta name="MS-HAID" content="SurfaceTools">
+ <meta name="generator" content="Adobe RoboHelp 9">
+<title>Smash</title>
+<link rel="StyleSheet" href="../RhinoHelp.css" type="text/css">
+<link rel="StyleSheet" href="../jquery-ui-1.8.19.custom.css" type="text/css">
+<style title="hcp" type="text/css">
+<!--
+img.hcp1 { border:none; }
+a.hcp2 { position:relative; }
+td.hcp3 { border-top:Solid 1px #c0c0c0;
+vertical-align:top; }
+td.hcp4 { border-top:Solid 1px #c0c0c0;
+vertical-align:top;
+padding-bottom:9px; }
+span.hcp5 { font-weight:bold; }
+font.hcp6 { font-weight:bold; }
+-->
+</style>
+</head>
+
+<body>
+<script src="../ehlpdhtm.js" type="text/javascript" language="JavaScript1.2"></script>
+<script type="text/javascript" language="JavaScript1.2" src="../RmaMedia.js"></script>
+<script type="text/javascript" src="../jquery-1.7.1.min.js" language="JavaScript1.2"></script>
+<script type="text/javascript" src="../jquery-ui-1.8.19.custom.min.js" language="JavaScript1.2"></script>
+<script type="text/javascript" language="JavaScript1.2">//<![CDATA[
+$(document).ready((function() { $("#accordion" ).accordion({collapsible:true, active: false, icons: { "header": "ui-icon-circle-plus", "headerSelected": "ui-icon-circle-minus" }}); }));
+//]]></script>
+<table class="CommandTopStyle" style="left: 0px; top: 16px;" cellspacing="0" 
+		 width="100%">
+	<col style="width: 95%;">
+	<col style="width: 5%;">
+	<tr>
+		<td bgcolor="#E6E6E6"><p class="CommandTop"><img src="../image/Command_Icons/smash.png" alt="" border="0" class="hcp1">Smash</p></td>
+		<td bgcolor="#E6E6E6"><p style="text-align: right;">&#160;</p></td>
+	</tr>
+</table>
+<div id="accordion">
+	<h3><a href="#" id="a19" class="hcp2">Where can I find 
+	 this command?</a></h3>
+	<table class="TableNormal" style="margin-left: 0px; left: 0px; top: 0px; 
+			 height: 130px; margin-right: 0pt; margin-top: 0pt;" cellspacing="0px" width="100%" bgcolor="#E6E6E6">
+		<col style="width: 33.333%;">
+		<col style="width: 33.333%;">
+		<col style="width: 33.333%;">
+		<tr>
+			<td class="hcp3"><p 
+				 class="InfoHead-5"><img src="../image/Command_Icons/smash.png" alt="" border="0" class="hcp1">Toolbars</p>
+			<p class="Menu-Descriptions"><a href="javascript:void(0);" id="a7" style="position: relative;" onmouseover="if (parseInt(navigator.appVersion) >= 4 &amp;&amp; typeof(BSPSPopupOnMouseOver) == 'function') BSPSPopupOnMouseOver(event);" class="BSSCPopup" onclick="BSSCPopup('../ToolbarMap/Surface_Tools_Toolbar.htm');return false;">Surface 
+			 Tools</a></p></td>
+			<td class="hcp4"><p class="InfoHead-5"><img src="../image/icons/MenuIcon.png" alt="" border="0" class="hcp1">Menus</p>
+			<p class="Menu-Descriptions"><a href="javascript:void(0);" id="a5" style="position: relative;" onmouseover="if (parseInt(navigator.appVersion) >= 4 &amp;&amp; typeof(BSPSPopupOnMouseOver) == 'function') BSPSPopupOnMouseOver(event);" class="BSSCPopup" onclick="BSSCPopup('../MenuMap/Surface_menu.htm');return false;">Surface</a></p>
+			<p class="Menu-Descriptions-2">Smash</p></td>
+			<td class="hcp4"><p class="InfoHead-5"><img src="../ctrlplus.png" alt="" border="0" class="hcp1">Shortcut</p></td>
+		</tr>
+	</table>
+</div>
+<p class="Dialog-Box-Title">Smash 
+ command</p>
+<p>Flattens a surface without restriction to single-directional curvature.</p>
+<p class="Option-Head">Notes</p>
+<p class="List-Step"><img src="../round_bullet.gif" alt="" border="0" class="hcp1">Makes an approximate 2-D development 
+ of surfaces that have compound curvature.</p>
+<p class="List-Step"><img src="../round_bullet.gif" alt="" border="0" class="hcp1">This command can be used to deal 
+ with fabrics that have a certain amount of flexibility and stretch.</p>
+<p class="List-Step"><img src="../round_bullet.gif" alt="" border="0" class="hcp1">The <span class="hcp5">Smash</span> 
+ command is a modified version of the <a href="UnrollSrf.htm" id="A3" class="hcp2"><span class="hcp5">UnrollSrf</span></a> command. With <font class="hcp6"><a href="UnrollSrf.htm" id="A11" class="hcp2">UnrollSrf</a></font>, 
+ the surface has to be linear in one direction to unroll, and with the 
+ <font class="hcp6">Smash</font> command it does not.</p>
+<p class="List-Step"><span class="hcp5"><img src="../round_bullet.gif" alt="" border="0" class="hcp1">Smash</span> 
+ does not preserve input u- and v-directions in the smashed surface, so 
+ <span class="hcp5"><a href="FlowAlongSrf.htm" id="a9" class="hcp2">FlowAlongSrf</a></span> 
+ from a smashed surface back to its input does not work as well as <span class="hcp5"><a href="Smash.htm#UnrollSrfUV" id="a13" class="hcp2">UnrollSrfUV</a> 
+ </span>in these situations.</p>
+<p class="List-Step"><img src="../round_bullet.gif" alt="" border="0" class="hcp1">Since it is not possible to flatten 
+ a double-curved object (like a half a coconut shell) to get a paper pattern, 
+ the answer is always inaccurate to some degree. This command is useful 
+ if the object you are flattening is not extremely curved and you want 
+ to make the pattern out of a stretchy material like rubber.</p>
+<p class="Option-Description-2"><script type="text/javascript" language="javascript">//<![CDATA[
+RhEmbedFlash("Smash_header.swf",200,200);
+//]]></script></p>
+<p class="Procedure-Head">Steps</p>
+<p class="List-Step"><img src="../number-1.png" alt="" border="0" class="hcp1"><a href="javascript:void(0);" id="a1" style="position: relative;" onmouseover="if (parseInt(navigator.appVersion) >= 4 &amp;&amp; typeof(BSPSPopupOnMouseOver) == 'function') BSPSPopupOnMouseOver(event);" class="BSSCPopup" onclick="BSSCPopup('../Popup_Actions/Select_objects.htm');return false;">Select</a> 
+ surfaces or polysurfaces.</p>
+<p class="List-Step"><img src="../number-2.png" alt="" border="0" class="hcp1">Select curves on the surface.</p>
+<p class="Option-Head">Options</p>
+<p class="Option-Title">LinearDirection</p>
+<p class="Option-Title-2">Natural</p>
+<p class="Option-Description-2">Allows the command to choose one direction 
+ to be the straight one.</p>
+<p class="Option-Title-2">U</p>
+<p class="Option-Description-2">Select the surface <a href="Dir.htm#UVDirections" id="A4" class="hcp2">u-direction</a> 
+ as the linear (straight) direction.</p>
+<p class="Option-Title-2">V</p>
+<p class="Option-Description-2">Select the surface <a href="Dir.htm#UVDirections" id="A6" class="hcp2">v-direction</a> 
+ as the linear (straight) direction.</p>
+<p class="Option-Title">Explode</p>
+<p class="Option-Description"><script type="text/javascript" language="javascript">//<![CDATA[
+RhEmbedFlash("Smash_Explode.swf",200,200);
+//]]></script></p>
+<p class="Option-Title-2">Yes</p>
+<p class="Option-Description-2">Resulting surfaces are not joined.</p>
+<p class="Option-Title-2">No</p>
+<p class="Option-Description-2">The resulting surfaces are joined along 
+ the same edges that were joined in the original polysurface.</p>
+<p class="Option-Title">Labels</p>
+<p class="Option-Description">Matching numbered dots are placed on the 
+ edges of the original polysurface and the flattened surfaces.</p>
+<p class="Option-Description"><script type="text/javascript" language="javascript">//<![CDATA[
+RhEmbedFlash("Smash_Labels.swf",200,200);
+//]]></script></p>
+<p class="Option-Title">KeepProperties</p>
+<p class="Option-Description">The object's <a href="Properties.htm" id="a2" class="hcp2">properties</a> 
+ are transferred to the smashed object.</p>
+<table class="CommandSubStyle" cellspacing="0" width="100%">
+	<col style="width: 95%;">
+	<col style="width: 5%;">
+	<tr>
+		<td><a name="UnrollSrfUV642b3b9347ca42c9b00b820c00c373fa=1"></a><a name="UnrollSrfUV" id="HideRenderMesh"></a>
+		UnrollSrfUV</td>
+		<td><p style="text-align: right; position: relative;">&#160;</p></td>
+	</tr>
+</table>
+<script type="text/javascript" language="JavaScript1.2">//<![CDATA[
+$(document).ready((function() { $("#accordion2" ).accordion({collapsible:true, active: false, icons: { "header": "ui-icon-circle-plus", "headerSelected": "ui-icon-circle-minus" }}); }));
+//]]></script>
+<div id="accordion2">
+	<h3><a href="#" id="a8" class="hcp2">Where can I find 
+	 this command?</a></h3>
+	<table class="TableNormal" style="margin-left: 0px; left: 0px; top: 0px; 
+			 height: 130px; margin-right: 0pt; margin-top: 0pt;" cellspacing="0px" width="100%" bgcolor="#E6E6E6">
+		<col style="width: 33.333%;">
+		<col style="width: 33.333%;">
+		<col style="width: 33.333%;">
+		<tr>
+			<td class="hcp3"><p 
+				 class="InfoHead-5"><img src="../_a_blank.png" alt="" border="0" class="hcp1">Toolbars</p>
+			<div>
+
+<p class="Menu-Descriptions" style="position: relative;"><a href="javascript:void(0);" id="a20" style="position: relative; " onmouseover="if (parseInt(navigator.appVersion) >= 4 &amp;&amp; typeof(BSPSPopupOnMouseOver) == 'function') BSPSPopupOnMouseOver(event);" class="BSSCPopup" onclick="BSSCPopup('../Popup_MoreInformation/ToolbarWhatToDo.htm');return false;">Not&#160;on&#160;toolbars.</a></p>
+
+
+</div></td>
+			<td class="hcp4"><p class="InfoHead-5"><img src="../image/icons/MenuIcon.png" alt="" border="0" class="hcp1">Menus</p>
+			<div>
+
+<p class="Menu-Descriptions" style="position: relative;"><a href="javascript:void(0);" id="a21" style="position: relative; " onmouseover="if (parseInt(navigator.appVersion) >= 4 &amp;&amp; typeof(BSPSPopupOnMouseOver) == 'function') BSPSPopupOnMouseOver(event);" class="BSSCPopup" onclick="BSSCPopup('../Popup_MoreInformation/MenuWhatToDo.htm');return false;">Not&#160;on&#160;menus.</a></p>
+
+
+</div></td>
+			<td class="hcp4"><p class="InfoHead-5"><img src="../ctrlplus.png" alt="" border="0" class="hcp1">Shortcut</p></td>
+		</tr>
+	</table>
+</div>
+<p class="Dialog-Box-Title">UnrollSrfUV command</p>
+<p>Preserves the u- and v-directions of the input on the unrolled, smashed 
+ surfaces. </p>
+<p>The result can be returned to the input object with <span class="hcp5"><a href="FlowAlongSrf.htm" id="a10" class="hcp2">FlowAlongSrf</a></span> 
+ since these UVs match nicely.</p>
+<p><span class="hcp5">Note: </span>The<span class="hcp5"> 
+ <a href="Smash.htm" id="a14" class="hcp2">Smash</a></span> 
+ command does not preserve input u- and v-directions in the smashed surface, 
+ so <span class="hcp5"><a href="FlowAlongSrf.htm" id="a12" class="hcp2">FlowAlongSrf</a></span> 
+ from a smashed surface back to its input does not work as well as <span class="hcp5">UnrollSrfUV </span>in these situations.</p>
+<h2>See Also</h2>
+<div>
+
+<p><a href="javascript:void(0);" id="a22" style="position: relative; " onmouseover="if (parseInt(navigator.appVersion) >= 4 &amp;&amp; typeof(BSPSPopupOnMouseOver) == 'function') BSPSPopupOnMouseOver(event);" class="BSSCPopup" onclick="BSSCPopup('../SeeAlso/SAK_Flatten.htm');return false;">Flatten 
+ curves and surfaces.</a></p>
+
+
+</div>
+<div>
+
+<p class="Command-Title"><a href="Squish.htm" target="_top" id="A23" class="hcp2">Squish</a></p>
+<p class="Command-Description">Flatten a non-developable (curved in two
+ directions) 3-D mesh or NURBS surface into a flat 2-D pattern.</p>
+
+
+</div>
+<div><p class="Command-Title"><a href="UnrollSrf.htm" target="_top" id="A24" class="hcp2">UnrollSrf</a></p>
+<p class="Command-Description">Flatten (develop) a surface or polysurface with curvature in one direction to a planar surface.</p></div>
+<p>&#160;</p>
+
+
+<script type="text/javascript" language="JavaScript1.2">//<![CDATA[
+	if( typeof( InitEffects ) != 'function' ) InitEffects = new Function();
+	InitEffects('a1','');
+	InitEffects('A3','');
+	InitEffects('a19','');
+	InitEffects('a2','');
+	InitEffects('A4','');
+	InitEffects('A6','');
+	InitEffects('a5','');
+	InitEffects('a7','');
+	InitEffects('a8','');
+	InitEffects('a20','');
+	InitEffects('a10','');
+	InitEffects('a9','');
+	InitEffects('a21','');
+	InitEffects('a22','');
+	InitEffects('a12','');
+	InitEffects('a13','');
+	InitEffects('A11','');
+	InitEffects('a14','');
+	InitEffects('A23','');
+//]]></script>
+</body>
+</html>

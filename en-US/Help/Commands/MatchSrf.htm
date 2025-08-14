@@ -1,0 +1,194 @@
+
+<!doctype HTML public "-//W3C//DTD HTML 4.0 Frameset//EN">
+<html>
+<head>
+<meta http-equiv="Content-Type" content="text/html; charset=windows-1252">
+<meta http-equiv="Content-Language" content="en-US">
+ <meta name="generator" content="Adobe RoboHelp 9">
+<title>MatchSrf</title>
+<link rel="StyleSheet" href="../RhinoHelp.css" type="text/css">
+<link rel="StyleSheet" href="../jquery-ui-1.8.19.custom.css" type="text/css">
+<style title="hcp" type="text/css">
+<!--
+img.hcp1 { border:none; }
+a.hcp2 { position:relative; }
+td.hcp3 { border-top:Solid 1px #c0c0c0;
+vertical-align:top;
+padding-bottom:9px; }
+span.hcp4 { font-weight:bold; }
+-->
+</style>
+</head>
+<body><a name="642b3b9347ca42c9b00b820c00c373fa=1"></a>
+<script src="../ehlpdhtm.js" type="text/javascript" language="JavaScript1.2">
+</script><script type="text/javascript" language="JavaScript1.2" src="../RmaMedia.js">
+</script><script type="text/javascript" src="../jquery-1.7.1.min.js" language="JavaScript1.2">
+</script><script type="text/javascript" src="../jquery-ui-1.8.19.custom.min.js" language="JavaScript1.2">
+</script><script type="text/javascript" language="JavaScript1.2">
+//<![CDATA[
+$(document).ready((function() { $("#accordion" ).accordion({collapsible:true, active: false, icons: { "header": "ui-icon-circle-plus", "headerSelected": "ui-icon-circle-minus" }}); }));
+//]]>
+</script>
+<table class="CommandTopStyle" style="left: 0px; top: 16px;" cellspacing="0" width="100%">
+<col style="width: 95%;">
+<col style="width: 5%;">
+<tr>
+<td bgcolor="#E6E6E6">
+<p class="CommandTop"><img src="../image/Command_Icons/Match%20surface.png" alt="" border="0" class="hcp1">MatchSrf</p>
+</td>
+<td bgcolor="#E6E6E6">
+<p style="text-align: right;">&#160;</p>
+</td>
+</tr>
+</table>
+<div id="accordion">
+<h3><a href="#" id="a19" class="hcp2">Where can I find this command?</a></h3>
+<table class="TableNormal" style="margin-left: 0px; left: 0px; top: 0px; height: 130px; margin-right: 0pt; margin-top: 0pt;" cellspacing="0px" width="100%" bgcolor="#E6E6E6">
+<col style="width: 33.333%;">
+<col style="width: 33.333%;">
+<col style="width: 33.333%;">
+<tr>
+<td style="border-top: Solid 1px #c0c0c0; vertical-align: top;">
+<p class="InfoHead-5"><img src="../image/Command_Icons/Match%20surface.png" alt="" border="0" class="hcp1">Toolbars</p>
+<p class="Menu-Descriptions"><a href="javascript:void(0);" style="position: relative;" id="a8" onmouseover="if (parseInt(navigator.appVersion) >= 4 &amp;&amp; typeof(BSPSPopupOnMouseOver) == 'function') BSPSPopupOnMouseOver(event);" class="BSSCPopup" onclick="BSSCPopup('../ToolbarMap/Surface_Tools_Toolbar.htm');return false;">Surface Tools</a></p>
+</td>
+<td class="hcp3">
+<p class="InfoHead-5"><img src="../image/icons/MenuIcon.png" alt="" border="0" class="hcp1">Menus</p>
+<p class="Menu-Descriptions"><a href="javascript:void(0);" style="position: relative;" id="a7" onmouseover="if (parseInt(navigator.appVersion) >= 4 &amp;&amp; typeof(BSPSPopupOnMouseOver) == 'function') BSPSPopupOnMouseOver(event);" class="BSSCPopup" onclick="BSSCPopup('../MenuMap/Surface_menu.htm');return false;">Surface</a></p>
+<p class="Menu-Descriptions-2">Surface Edit Tools<img src="../menuarrow.gif" alt="" border="0"></p>
+<p class="Menu-Descriptions-3">Match</p>
+</td>
+<td class="hcp3">
+<p class="InfoHead-5"><img src="../ctrlplus.png" alt="" border="0" class="hcp1">Shortcut</p>
+</td>
+</tr>
+</table>
+</div>
+<p class="Dialog-Box-Title">MatchSrf command</p>
+<p>Adjusts the edge of a surface to have position, tangent, or curvature continuity with another surface.</p>
+<p><script type="text/javascript" language="javascript">
+//<![CDATA[
+RhEmbedFlash("MatchSrf_Topic_Header.swf",200,200);
+//]]>
+</script></p>
+<p class="Procedure-Head">Steps</p>
+<p class="List-Step"><img src="../number-1.png" alt="" border="0" class="hcp1"><a href="javascript:void(0);" style="position: relative;" id="a15" onmouseover="if (parseInt(navigator.appVersion) >= 4 &amp;&amp; typeof(BSPSPopupOnMouseOver) == 'function') BSPSPopupOnMouseOver(event);" class="BSSCPopup" onclick="BSSCPopup('../Popup_Actions/Select_objects.htm');return false;">Select</a> an untrimmed surface edge.</p>
+<p class="List-Step"><img src="../number-2.png" alt="" border="0" class="hcp1">Select a surface edge or curve to match.</p>
+<p class="Option-Description-2">Pick the two surfaces near same ends. This surface can be either trimmed or untrimmed.</p>
+<p class="List-Step"><img src="../number-3.png" alt="" border="0" class="hcp1">Choose options.</p>
+<p class="Option-Title">MultipleMatches</p>
+<p class="Option-Description">Allows selection of more than one edge to match.</p>
+<p class="Option-Description"><script type="text/javascript" language="javascript">
+//<![CDATA[
+RhEmbedFlash("MatchSrf_MultipleMatches.swf",200,200);
+//]]>
+</script></p>
+<p class="Option-Title"><a href="javascript:void(0);" style="position: relative;" id="a1" onmouseover="if (parseInt(navigator.appVersion) >= 4 &amp;&amp; typeof(BSPSPopupOnMouseOver) == 'function') BSPSPopupOnMouseOver(event);" class="BSSCPopup" onclick="BSSCPopup('../Popup_MoreInformation/Chain_Edges_Options.htm');return false;">Chain Edges Options...</a></p>
+<p class="Dialog-Box-Title">Match Surface Options</p>
+<p class="Option-Head">Continuity</p>
+<p>Sets the <a href="javascript:void(0);" style="position: relative;" id="a3" onmouseover="if (parseInt(navigator.appVersion) >= 4 &amp;&amp; typeof(BSPSPopupOnMouseOver) == 'function') BSPSPopupOnMouseOver(event);" class="BSSCPopup" onclick="BSSCPopup('../Popup_MoreInformation/Continuity_Descriptions.htm');return false;">continuity</a> for the match.</p>
+<p class="Option-Description"><script type="text/javascript" language="javascript">
+//<![CDATA[
+RhEmbedFlash("MatchSrf_G012.swf",200,200);
+//]]>
+</script></p>
+<p class="Option-Title-2"><img src="../radiobutton.png" alt="" border="0" class="hcp1">Position</p>
+<p class="Option-Description-2">Location only.</p>
+<p class="Option-Title-2"><img src="../radiobutton.png" alt="" border="0" class="hcp1">Tangency</p>
+<p class="Option-Description-2">Position and direction.</p>
+<p class="Option-Title-2"><img src="../radiobutton.png" alt="" border="0" class="hcp1">Curvature</p>
+<p class="Option-Description-2">Position, direction, and radius of curvature.</p>
+<p class="Option-Head">Preserve other end</p>
+<p>Changes the surface structure to prevent modification of the curvature at the edge opposite the match.</p>
+<p class="Option-Description"><script type="text/javascript" language="javascript">
+//<![CDATA[
+RhEmbedFlash("MatchSrf_PreserveOtherEnd.swf",200,200);
+//]]>
+</script></p>
+<p class="Option-Title-2"><img src="../radiobutton.png" alt="" border="0" class="hcp1">None</p>
+<p class="Option-Description-2">No constraint.</p>
+<p class="Option-Title-2"><img src="../radiobutton.png" alt="" border="0" class="hcp1">Position</p>
+<p class="Option-Description-2">Location only.</p>
+<p class="Option-Title-2"><img src="../radiobutton.png" alt="" border="0" class="hcp1">Tangency</p>
+<p class="Option-Description-2">Position and curve direction.</p>
+<p class="Option-Title-2"><img src="../radiobutton.png" alt="" border="0" class="hcp1">Curvature</p>
+<p class="Option-Description-2">Position, direction, and radius of curvature.</p>
+<p class="Option-Title"><img src="../checkbox.png" alt="" border="0" class="hcp1">Average surfaces</p>
+<p class="Option-Description">Both surfaces are modified to an intermediate shape. If the target surface is also untrimmed, the surfaces match by averaging the two.</p>
+<p class="Option-Description"><script type="text/javascript" language="javascript">
+//<![CDATA[
+RhEmbedFlash("MatchSrf_Average.swf",200,200);
+//]]>
+</script></p>
+<p class="Option-Title"><img src="../checkbox.png" alt="" border="0" class="hcp1">Match edges by closest points</p>
+<p class="Option-Description">Aligns the surface being changed to the target edge in two ways:</p>
+<p class="Option-Description">Stretches or compresses the surface to match the entire edge end to end, or pulls each point object on the edge to the closest point object on the other edge.</p>
+<p class="Option-Description"><script type="text/javascript" language="javascript">
+//<![CDATA[
+RhEmbedFlash("MatchSrf_ClosestPoints.swf",200,200);
+//]]>
+</script></p>
+<p class="Option-Title"><img src="../checkbox.png" alt="" border="0" class="hcp1">Refine match</p>
+<p class="Option-Description">Determines if the match results should be tested for accuracy and refined so the faces match within <a href="../DocumentProperties/Units.htm#AbsoluteTolerance" id="A16" class="hcp2">tolerance</a>. If necessary, Rhino adds <a href="javascript:void(0);" style="position: relative;" id="a11" onmouseover="if (parseInt(navigator.appVersion) >= 4 &amp;&amp; typeof(BSPSPopupOnMouseOver) == 'function') BSPSPopupOnMouseOver(event);" class="BSSCPopup" onclick="BSSCPopup('../Popup_MoreInformation/Knot.htm');return false;">knot</a> lines to the modified surface or surfaces until the surfaces are within <a href="../DocumentProperties/Units.htm#AbsoluteTolerance" id="A25" class="hcp2">tolerance</a>.</p>
+<p class="Option-Description"><script type="text/javascript" language="javascript">
+//<![CDATA[
+RhEmbedFlash("MatchSrf_RefineMatch.swf",200,200);
+//]]>
+</script></p>
+<p class="Option-Title-2">Distance __ units</p>
+<p class="Option-Description-2">Position matching in model units.</p>
+<p class="Option-Title-2">Tangency __ degrees</p>
+<p class="Option-Description-2">Tangency matching.</p>
+<p class="Option-Title-2">Curvature __ percent</p>
+<p class="Option-Description-2">Curvature matching, in percent of the radius of curvature.</p>
+<p class="Option-Head">Isocurve direction adjustment</p>
+<p>Specifies the way the parameterization of the matched surfaces is determined.</p>
+<p class="Option-Description"><script type="text/javascript" language="javascript">
+//<![CDATA[
+RhEmbedFlash("MatchSrf_IsocurveDirection.swf",200,200);
+//]]>
+</script></p>
+<p class="Option-Title"><img src="../radiobutton.png" alt="" border="0" class="hcp1">Automatic</p>
+<p class="Option-Description">If the target edge is not trimmed, it works like the <span class="hcp4">Match target isocurve direction</span> option.</p>
+<p class="Option-Description">If the target edge is trimmed, it works like the <span class="hcp4">Make perpendicular to the target edge</span> option.</p>
+<p class="Option-Title"><img src="../radiobutton.png" alt="" border="0" class="hcp1">Preserve isocurve direction</p>
+<p class="Option-Description">Does not change the existing <a href="Properties.htm#Isoparametric_curve" id="a5" class="hcp2">isoparametric curves</a> directions.</p>
+<p class="Option-Title"><img src="../radiobutton.png" alt="" border="0" class="hcp1">Match target isocurve direction</p>
+<p class="Option-Description">The <a href="Properties.htm#Isoparametric_curve" id="a12" class="hcp2">isoparametric curves</a> of the surface will be parallel to those of the target surface.</p>
+<p class="Option-Title"><img src="../radiobutton.png" alt="" border="0" class="hcp1">Make perpendicular to target edge</p>
+<p class="Option-Description">The <a href="Properties.htm#Isoparametric_curve" id="a13" class="hcp2">isoparametric curves</a> of the surface will be perpendicular to the target surface edge.</p>
+<p class="Option-Head">Notes</p>
+<p class="List-Step"><img src="../round_bullet.gif" alt="" border="0">The edge of a surface being modified must be an untrimmed edge.</p>
+<p class="List-Step"><img src="../round_bullet.gif" alt="" border="0">A closed edge cannot be matched to an open edge.</p>
+<p class="List-Step"><img src="../round_bullet.gif" alt="" border="0">Only single complete edge curves can be matched. If you need to match to part of an edge, trim the surface or split the edge (using the <span class="hcp4"><a href="SplitEdge.htm" id="A4" class="hcp2">SplitEdge</a></span> command).</p>
+<p class="List-Step"><img src="../round_bullet.gif" alt="" border="0"><span class="hcp4">MatchSrf</span> is the most reliable when the surfaces are nearly matched already and require only a small amount of movement to get an accurate match.</p>
+<p class="List-Step"><img src="../round_bullet.gif" alt="" border="0"><span class="hcp4">MatchSrf</span> can be useful for matches that are more similar to geometry creation than to fine-tuning. It is possible to move edges a long way and change their shape drastically, but it might take some experimenting to get what you want.</p>
+<p class="List-Step"><img src="../round_bullet.gif" alt="" border="0">You can sometimes change the results of <span class="hcp4">MatchSrf</span> by adding or removing knots manually before you do the match using the <span class="hcp4"><a href="InsertKnot.htm" id="A2" class="hcp2">InsertKnot</a></span> and <span class="hcp4"><a href="InsertKnot.htm#RemoveKnot" id="A6" class="hcp2">RemoveKnot</a></span> commands.</p>
+<h2>See Also</h2>
+<div>
+
+<p><a href="javascript:void(0);" id="a26" onmouseover="if (parseInt(navigator.appVersion) >= 4 &amp;&amp; typeof(BSPSPopupOnMouseOver) == 'function') BSPSPopupOnMouseOver(event);" class="BSSCPopup" onclick="BSSCPopup('../SeeAlso/SAK_SurfaceTools.htm');return false;">Edit
+ surfaces.</a></p>
+
+</div>
+
+<script type="text/javascript" language="JavaScript1.2">//<![CDATA[
+	if( typeof( InitEffects ) != 'function' ) InitEffects = new Function();
+	InitEffects('A25','');
+	InitEffects('A2','');
+	InitEffects('A16','');
+	InitEffects('a1','');
+	InitEffects('a19','');
+	InitEffects('A4','');
+	InitEffects('a3','');
+	InitEffects('A6','');
+	InitEffects('a5','');
+	InitEffects('a7','');
+	InitEffects('a8','');
+	InitEffects('a11','');
+	InitEffects('a12','');
+	InitEffects('a13','');
+	InitEffects('a15','');
+//]]></script>
+</body>
+</html>

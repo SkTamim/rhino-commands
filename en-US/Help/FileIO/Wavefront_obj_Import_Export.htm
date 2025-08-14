@@ -1,0 +1,243 @@
+
+<!doctype HTML public "-//W3C//DTD HTML 4.0 Frameset//EN">
+<html>
+<head>
+<meta http-equiv="Content-Type" content="text/html; charset=windows-1252">
+ <meta name="generator" content="Adobe RoboHelp 9">
+<title>OBJ Import/Export</title>
+<link rel="StyleSheet" href="../RhinoHelp.css" type="text/css">
+<style title="hcp" type="text/css">
+<!--
+p.hcp1 { text-align:right; }
+img.hcp2 { border:none; }
+span.hcp3 { font-weight:bold; }
+a.hcp4 { position:relative; }
+-->
+</style>
+</head>
+
+<body>
+<script src="../ehlpdhtm.js" type="text/javascript" language="JavaScript1.2"></script>
+<table class="CommandTopStyle" style="left: 0px; top: 16px;" cellspacing="0" 
+		 width="100%">
+	<col style="width: 95%;">
+	<col style="width: 5%;">
+	<tr>
+		<td bgcolor="#E6E6E6"><p class="CommandTop">OBJ Import/Export</p></td>
+		<td bgcolor="#E6E6E6"><p class="hcp1">&#160;</p></td>
+	</tr>
+</table>
+<p>The OBJ file format is a simple data-format that represents 3-D geometry 
+ alone include only the position of each vertex, the UV position of each 
+ texture coordinate vertex, normals, and the faces that make each polygon 
+ defined as a list of vertices, and texture vertices. Vertices are stored 
+ in a counter-clockwise order by default, making explicit declaration of 
+ normals unnecessary.</p>
+<table class="CommandSubStyle" style="left: 0px; top: 16px;" cellspacing="0" 
+		 width="100%">
+	<col style="width: 95%;">
+	<col style="width: 5%;">
+	<tr>
+		<td bgcolor="#E6E6E6"><p class="CommandTop">Import</p></td>
+		<td bgcolor="#E6E6E6"><p class="hcp1">&#160;</p></td>
+	</tr>
+</table>
+<div>
+
+<p class="Procedure-Head">To open, import, insert, and attach a file as
+ a worksession</p>
+<p class="List-Step"><img src="../number-1.png" alt="" border="0" class="hcp2">From the <span class="hcp3">File</span>
+ menu, click <span class="hcp3"><a href="../Commands/Open.htm" target="_top" id="a2" class="hcp4">Open</a></span>
+ or <span class="hcp3"><a href="../Commands/Import.htm" target="_top" id="a3" class="hcp4">Import</a></span>.</p>
+<p class="List-Step"><img src="../number-2.png" alt="" border="0" class="hcp2">In the <span class="hcp3">Open</span>
+ dialog box, select the supported file type.</p>
+<p class="List-Step"><img src="../number-3.png" alt="" border="0" class="hcp2">If the import can be configured,
+ click the <span class="hcp3">Options</span> button to specify
+ import settings.</p>
+<p class="List-Step"><img src="../number-4.png" alt="" border="0" class="hcp2">Click the <span class="hcp3">Open</span>
+ button. or press the <a href="javascript:void(0);" target="_top" id="a87" style="position: relative;" onmouseover="if (parseInt(navigator.appVersion) >= 4 &amp;&amp; typeof(BSPSPopupOnMouseOver) == 'function') BSPSPopupOnMouseOver(event);" class="BSSCPopup" onclick="BSSCPopup('../Popup_Actions/Enter_key.htm');return false;">Enter key</a>.</p>
+<p class="List-Step">&#160;</p>
+<p><span class="hcp3">Note</span>: When Rhino opens a non-3dm
+ model, the title bar reflects the name of the model that was opened. When
+ the model is saved for the first time, this model name is entered as the
+ file name. </p>
+
+
+</div>
+<p class="Dialog-Box-Title">OBJ Import Options</p>
+<p class="Option-Head">Import OBJ groups as</p>
+<p class="Option-Title">Nothing</p>
+<p class="Option-Title">Groups</p>
+<p class="Option-Title">Layers</p>
+<p class="Option-Title">Object names</p>
+<p class="Option-Title">Import OBJ objects</p>
+<p class="Option-Title" style="border-top: Solid 1px #c0c0c0;">Import as 
+ morph target only</p>
+<p class="Option-Title">Reverse group order</p>
+<p class="Option-Title">Ignore textures</p>
+<p class="Option-Title">Map OBJ Y to Rhino Z</p>
+<p class="Option-Title">Split 32-bit textures into separate files</p>
+<p class="Option-Head">&#160;</p>
+<div>
+
+<p class="Option-Title"><img src="../checkbox.png" alt="" border="0" class="hcp2">Always use these settings.
+ Do not show this dialog again.</p>
+<p class="Option-Description">Saves the current settings and turns off
+ the dialog display.</p>
+<p class="Procedure-Head-2">To turn the message back on</p>
+<p class="List-Step-2"><img src="../number_onestep.gif" alt="" border="0" class="hcp2">Click the <a href="../Commands/Save.htm#SaveOptions" target="_top" id="a88" class="hcp4">Options</a>
+ button in the <a href="../Commands/Save.htm" target="_top" id="a89" class="hcp4">Save</a>
+ dialog box.</p>
+
+
+</div>
+<table class="CommandSubStyle" style="left: 0px; top: 16px;" cellspacing="0" 
+		 width="100%">
+	<col style="width: 95%;">
+	<col style="width: 5%;">
+	<tr>
+		<td bgcolor="#E6E6E6"><p class="CommandTop">Export</p></td>
+		<td bgcolor="#E6E6E6"><p class="hcp1">&#160;</p></td>
+	</tr>
+</table>
+<div>
+
+<p class="Procedure-Head">To save as or export a Rhino model</p>
+<p class="List-Step"><img src="../number-1.png" alt="" border="0" class="hcp2">From the <span class="hcp3">File</span>
+ menu, click <span class="hcp3"><a href="../Commands/Export.htm" target="_top" id="a4" class="hcp4">Export
+ Selected</a></span> or <span class="hcp3"><a href="../Commands/SaveAs.htm" target="_top" id="a5" class="hcp4">Save
+ As</a></span>.</p>
+<p class="List-Step"><img src="../number-2.png" alt="" border="0" class="hcp2">In the dialog box, the <span class="hcp3">Files of type</span> list displays the
+ currently supported file types for export.</p>
+<p class="List-Step"><img src="../number-3.png" alt="" border="0" class="hcp2">In the <span class="hcp3">Files
+ of type</span> box, select the supported file type.</p>
+<p class="List-Step"><img src="../number-4.png" alt="" border="0" class="hcp2">In the <span class="hcp3">File
+ name</span> box, select or type a file name.</p>
+<p class="List-Step"><img src="../number-5.png" alt="" border="0" class="hcp2">Specify what is to be saved.</p>
+<p class="Option-Description-2"><a href="../Commands/Save.htm#SaveSmall" target="_top" id="a90" class="hcp4">Save Small</a></p>
+<p class="Option-Description-2"><a href="../Commands/Save.htm#Save_geometry_only" target="_top" id="a91" class="hcp4">Save
+ geometry only</a></p>
+<p class="List-Step"><img src="../number-6.png" alt="" border="0" class="hcp2">If the export can be configured,
+ click the <span class="hcp3">Options</span> button to specify
+ export settings.</p>
+<p class="List-Step"><img src="../number-7.png" alt="" border="0" class="hcp2">If the file type creates only
+ mesh objects, in the <a href="../Information/Polygon_Mesh_Simple_Options.htm" target="_top" id="a92" class="hcp4">Polygon Mesh
+ Objects</a> dialog box, specify the mesh settings.</p>
+
+
+</div>
+<p class="Dialog-Box-Title">OBJ Export Options</p>
+<p class="Option-Head">Save objects as</p>
+<p class="Option-Title">NURBS</p>
+<p class="Option-Description">Rhino curves and surfaces export as NURBS 
+ curves and surfaces.</p>
+<p class="Option-Title">Polygon mesh</p>
+<p class="Option-Description">Surfaces are approximated with polygon mesh 
+ objects. In the <a href="../Commands/Mesh.htm" id="a85" class="hcp4">Create mesh from NURBS object</a> 
+ dialog box, set the way Rhino creates a polygon mesh from the NURBS geometry. 
+ Curves do not export.</p>
+<p class="Option-Head">Save surface trim curves as</p>
+<p class="Option-Title">Polylines</p>
+<p class="Option-Description">When exporting NURBS surfaces, polylines 
+ approximate the trimming curves. The geometry does not match the accuracy 
+ of exporting trims as curves. This option was originally included for 
+ exporting to Alias. Now you should be able to use IGES for exporting to 
+ Alias instead.</p>
+<p class="Option-Title">Curves</p>
+<p class="Option-Description">When exporting NURBS surfaces, the trim curves 
+ are NURBS. NURBS trim curves provide more accuracy than exporting trims 
+ as polylines.</p>
+<p class="Option-Head">End-of-line characters</p>
+<p class="Option-Title">Windows (CRLF)</p>
+<p class="Option-Description">Return + line feed.</p>
+<p class="Option-Title">Unix (LF)</p>
+<p class="Option-Description">Line feed only.</p>
+<p class="Option-Title">Mac OS (CR)</p>
+<p class="Option-Description">Return only.</p>
+<p class="Option-Head">Export Rhino object names</p>
+<p class="Option-Description">Exports object names.</p>
+<p class="Option-Title">Do not export object names</p>
+<p class="Option-Title">As OBJ groups</p>
+<p class="Option-Title">As OBJ objects</p>
+<p class="Option-Head">Export Rhino layer/group names</p>
+<p class="Option-Description">Exports layer names.</p>
+<p class="Option-Description">These settings make it possible to export 
+ data to programs that do not support nested grouping. The OBJ import plug-in 
+ for 3ds max is one example. To export to 3ds max, select <span class="hcp3">Do 
+ not export layer/group names</span>.</p>
+<p class="Option-Title">Do not export layer/group names</p>
+<p class="Option-Title">Layers as OBJ groups</p>
+<p class="Option-Title">Groups as OBJ groups</p>
+<p class="Option-Title">Sort by OBJ groups</p>
+<p class="Option-Head">Vertex welding</p>
+<p class="Option-Title">Unmodified</p>
+<p class="Option-Title">Completely unwelded</p>
+<p class="Option-Description">Unwelds the entire mesh before exporting 
+ it</p>
+<p class="Option-Title">Welded</p>
+<p class="Option-Description">Exports a single vertex for any given location 
+ (i.e., the topological vertex) but exports all of the normals and texture 
+ coordinates associated with the mesh vertex.</p>
+<p class="Option-Title">__ Significant digits</p>
+<p class="Option-Title">Export mesh texture coordinates</p>
+<p class="Option-Title">Export mesh vertex normals</p>
+<p class="Option-Title">Export material definitions</p>
+<p class="Option-Description">Creates an .mtl file with the same name as 
+ the .obj file. The .mtl file contains one material definition per object. 
+ There are also references to these materials added to the .obj file.</p>
+<p class="Option-Title">Map Rhino Z to OBJ Y</p>
+<p class="Option-Description">Translates the exported model from a z-up 
+ orientation to a y-up orientation.</p>
+<p class="Option-Title">Wrap long lines</p>
+<div>
+
+<p class="Option-Title"><img src="../checkbox.png" alt="" border="0" class="hcp2">Always use these settings.
+ Do not show this dialog again.</p>
+<p class="Option-Description">Saves the current settings and turns off
+ the dialog display.</p>
+<p class="Procedure-Head-2">To turn the message back on</p>
+<p class="List-Step-2"><img src="../number_onestep.gif" alt="" border="0" class="hcp2">Click the <a href="../Commands/Save.htm#SaveOptions" target="_top" id="a93" class="hcp4">Options</a>
+ button in the <a href="../Commands/Save.htm" target="_top" id="a94" class="hcp4">Save</a>
+ dialog box.</p>
+
+
+</div>
+<p class="Option-Head">Export notes</p>
+<p class="List-Step"><img src="../round_bullet.gif" alt="" border="0">Attempting 
+ to export invalid objects will cause the export to fail. Use the <span class="hcp3"><a href="../Commands/Selection_Commands.htm#SelBadObjects" id="a86" class="hcp4">SelBadObjects</a></span> 
+ command to find invalid objects before exporting.</p>
+<p class="List-Step"><img src="../round_bullet.gif" alt="" border="0">Assign 
+ a material name to an object in <a href="../Properties/Material.htm" id="A6" class="hcp4">Material 
+ Properties</a>. This material name is exported for use by the renderer.</p>
+<p class="List-Step"><img src="../round_bullet.gif" alt="" border="0">Layer 
+ names and object names export into the OBJ file as OBJ group names. Spaces 
+ in the layer or object names are converted into underbar (_) characters.</p>
+<h2 class="InfoHead-3">See Also</h2>
+<p><span style="font-style: italic;"><a href="http://en.wikipedia.org/wiki/Wavefront_OBJ" 
+										 target="_blank" id="a1" style="font-style: italic; 
+										 position: relative;">Wikipedia: 
+ Wavefront OBJ</a>.</span></p>
+<p>&#160;</p>
+
+
+<script type="text/javascript" language="JavaScript1.2">//<![CDATA[
+	if( typeof( InitEffects ) != 'function' ) InitEffects = new Function();
+	InitEffects('a1','');
+	InitEffects('a90','');
+	InitEffects('a91','');
+	InitEffects('a2','');
+	InitEffects('a92','');
+	InitEffects('a3','');
+	InitEffects('A6','');
+	InitEffects('a93','');
+	InitEffects('a4','');
+	InitEffects('a94','');
+	InitEffects('a5','');
+	InitEffects('a85','');
+	InitEffects('a86','');
+	InitEffects('a87','');
+	InitEffects('a88','');
+	InitEffects('a89','');
+//]]></script>
+</body>
+</html>

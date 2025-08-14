@@ -1,0 +1,189 @@
+
+<!doctype HTML public "-//W3C//DTD HTML 4.0 Frameset//EN">
+<html>
+<head>
+<meta http-equiv="Content-Type" content="text/html; charset=windows-1252">
+<meta http-equiv="Content-Language" content="en-US">
+<meta name="MS-HAID" content="BlocksGroups">
+ <meta name="generator" content="Adobe RoboHelp 9">
+<title>Block</title>
+<link rel="StyleSheet" href="../RhinoHelp.css" type="text/css">
+<link rel="StyleSheet" href="../jquery-ui-1.8.19.custom.css" type="text/css">
+<style title="hcp" type="text/css">
+<!--
+img.hcp1 { border:none; }
+a.hcp2 { position:relative; }
+td.hcp3 { border-top:Solid 1px #c0c0c0;
+vertical-align:top;
+padding-bottom:9px; }
+span.hcp4 { font-weight:bold; }
+span.hcp5 { font-style:italic; }
+-->
+</style>
+</head>
+
+<body><a name="642b3b9347ca42c9b00b820c00c373fa=1"></a>
+<script src="../ehlpdhtm.js" type="text/javascript" language="JavaScript1.2"></script>
+<script type="text/javascript" language="JavaScript1.2" src="../RmaMedia.js"></script>
+<script type="text/javascript" src="../jquery-1.7.1.min.js" language="JavaScript1.2"></script>
+<script type="text/javascript" src="../jquery-ui-1.8.19.custom.min.js" language="JavaScript1.2"></script>
+<script type="text/javascript" language="JavaScript1.2">//<![CDATA[
+$(document).ready((function() { $("#accordion" ).accordion({collapsible:true, active: false, icons: { "header": "ui-icon-circle-plus", "headerSelected": "ui-icon-circle-minus" }}); }));
+//]]></script>
+<table class="CommandTopStyle" style="left: 0px; top: 16px;" cellspacing="0" 
+		 width="100%">
+	<col style="width: 95%;">
+	<col style="width: 5%;">
+	<tr>
+		<td bgcolor="#E6E6E6"><p class="CommandTop"><img src="../image/Command_Icons/Block%20definition.png" alt="" border="0" class="hcp1">Block</p></td>
+		<td bgcolor="#E6E6E6"><p style="text-align: right;">&#160;</p></td>
+	</tr>
+</table>
+<div id="accordion">
+	<h3><a href="#" id="a19" class="hcp2">Where can I find 
+	 this command?</a></h3>
+	<table class="TableNormal" style="margin-left: 0px; left: 0px; top: 0px; 
+			 height: 130px; margin-right: 0pt; margin-top: 0pt;" cellspacing="0px" width="100%" bgcolor="#E6E6E6">
+		<col style="width: 33.333%;">
+		<col style="width: 33.333%;">
+		<col style="width: 33.333%;">
+		<tr>
+			<td style="border-top: Solid 1px #c0c0c0; vertical-align: top;"><p 
+				 class="InfoHead-5"><img src="../image/Command_Icons/Block%20definition.png" alt="" border="0" class="hcp1">Toolbars</p>
+			<p class="Menu-Descriptions"><a href="javascript:void(0);" id="a6" style="position: relative;" onmouseover="if (parseInt(navigator.appVersion) >= 4 &amp;&amp; typeof(BSPSPopupOnMouseOver) == 'function') BSPSPopupOnMouseOver(event);" class="BSSCPopup" onclick="BSSCPopup('../ToolbarMap/Block_Toolbar.htm');return false;">Block</a></p>
+			<p class="Menu-Descriptions"><a href="javascript:void(0);" id="a11" style="position: relative;" onmouseover="if (parseInt(navigator.appVersion) >= 4 &amp;&amp; typeof(BSPSPopupOnMouseOver) == 'function') BSPSPopupOnMouseOver(event);" class="BSSCPopup" onclick="BSSCPopup('../ToolbarMap/Main1_Toolbar.htm');return false;">Main1</a></p></td>
+			<td class="hcp3"><p class="InfoHead-5"><img src="../image/icons/MenuIcon.png" alt="" border="0" class="hcp1">Menus</p>
+			<p class="Menu-Descriptions"><a href="javascript:void(0);" id="a4" style="position: relative;" onmouseover="if (parseInt(navigator.appVersion) >= 4 &amp;&amp; typeof(BSPSPopupOnMouseOver) == 'function') BSPSPopupOnMouseOver(event);" class="BSSCPopup" onclick="BSSCPopup('../MenuMap/Edit_menu.htm');return false;">Edit</a></p>
+			<p class="Menu-Descriptions-2">Blocks<img src="../menuarrow.gif" alt="" border="0" class="hcp1"></p>
+			<p class="Menu-Descriptions-3">Create Block Definition</p></td>
+			<td class="hcp3"><p class="InfoHead-5"><img src="../ctrlplus.png" alt="" border="0" class="hcp1">Shortcut</p>
+			<p class="Menu-Descriptions"><img src="../image/Keys_Mice/ctrlkey.png" alt="" title="Ctrl key" border="0" class="hcp1"><img src="../image/Keys_Mice/Plus.png" alt="" border="0" class="hcp1"><img src="../image/Keys_Mice/b-key.png" alt="" border="0" class="hcp1"></p></td>
+		</tr>
+	</table>
+</div>
+<p class="Dialog-Box-Title">Block 
+ command</p>
+<p>Defines a block object from the selected objects and replaces the selected 
+ objects with an instance of the block.</p>
+<p class="Procedure-Head">Using blocks lets you</p>
+<p class="List-Step"><img src="../round_bullet.gif" alt="" border="0">Create 
+ parts libraries.</p>
+<p class="List-Step"><img src="../round_bullet.gif" alt="" border="0">Update 
+ all instances by modifying the block definition.</p>
+<p class="List-Step"><img src="../round_bullet.gif" alt="" border="0">Keep 
+ a smaller model size by using block instances instead of copying identical 
+ geometry.</p>
+<p class="List-Step"><img src="../round_bullet.gif" alt="" border="0">Use 
+ the <span class="hcp4"><a href="BlockManager.htm" id="A1" class="hcp2">BlockManager</a></span> 
+ command to view information about the blocks defined in the model.</p>
+<p class="List-Step"><img src="../round_bullet.gif" alt="" border="0">Use 
+ the <span class="hcp4"><a href="Insert.htm" id="A2" class="hcp2">Insert</a></span> 
+ command to place block instances into your model, which scales and rotates 
+ the instance.</p>
+<p class="Procedure-Head">Define a block in a model</p>
+<p class="List-Step"><img src="../number-1.png" alt="" border="0" class="hcp1"><a href="javascript:void(0);" id="a20" style="position: relative;" onmouseover="if (parseInt(navigator.appVersion) >= 4 &amp;&amp; typeof(BSPSPopupOnMouseOver) == 'function') BSPSPopupOnMouseOver(event);" class="BSSCPopup" onclick="BSSCPopup('../Popup_Actions/Select_objects.htm');return false;">Select</a> 
+ the objects.</p>
+<p class="List-Step"><img src="../number-2.png" alt="" border="0" class="hcp1"><a href="javascript:void(0);" id="a21" style="position: relative;" onmouseover="if (parseInt(navigator.appVersion) >= 4 &amp;&amp; typeof(BSPSPopupOnMouseOver) == 'function') BSPSPopupOnMouseOver(event);" class="BSSCPopup" onclick="BSSCPopup('../Popup_Actions/Pick_location.htm');return false;">Pick</a> 
+ a base point for the block.</p>
+<p class="Option-Description-2">This is the point around which the instance 
+ will be located, scaled, and rotated when it is inserted.</p>
+<p class="Option-Description-2">A control point is placed at the base point 
+ of the block.</p>
+<p class="List-Step"><img src="../number-3.png" alt="" border="0" class="hcp1">Type a name for the block definition.</p>
+<p class="Dialog-Box-Title">Block Definition Properties</p>
+<p class="Option-Title">Name</p>
+<p class="Option-Description">The name of the block definition.</p>
+<p class="Option-Head">Description</p>
+<p class="Option-Description">Optional descriptive information.</p>
+<div>
+
+<p class="Option-Head">Hyperlink</p>
+<p class="Option-Description">Adds hyperlink information to a block definition.
+ This information can be retrieved with the <span class="hcp4"><a href="Hyperlink.htm" target="_top" id="a22" class="hcp2">Hyperlink</a></span>
+ command.</p>
+<p class="Option-Title-2">Description</p>
+<p class="Option-Description-2">A description of the URL.</p>
+<p class="Option-Title-2">URL</p>
+<p class="Option-Description-2">A web address. Click the address to open
+ the page in the default browser.</p>
+
+
+</div>
+<p class="Procedure-Head">Define a block by inserting another file into 
+ a model</p>
+<p class="List-Step"><img src="../number_onestep.gif" alt="" border="0" class="hcp1">Use the <span class="hcp4"><a href="Insert.htm" id="a3" class="hcp2">Insert</a></span> 
+ command with the <span class="hcp4">Insert as</span> option 
+ set to <span class="hcp4">Block Instance</span>.</p>
+<p class="Option-Description-2">A block definition will be added to the 
+ model.</p>
+<p class="Option-Head">Define a block by dragging another file onto a model</p>
+<p class="List-Step"><img src="../number-1.png" alt="" border="0" class="hcp1"><a href="../User_Interface/Drag_and_Drop_File.htm" id="A8" class="hcp2">Drag 
+ and drop</a> a supported file from Windows Explorer onto the model.</p>
+<p class="List-Step"><img src="../number-2.png" alt="" border="0" class="hcp1">Specify the <span class="hcp4">Insert 
+ file</span> option.</p>
+<p class="Option-Description-2">A block definition will be added to the 
+ model.</p>
+<p class="Procedure-Head">To redefine a block</p>
+<p class="List-Step"><img src="../number_onestep.gif" alt="" border="0" class="hcp1">Follow the steps for defining 
+ a block and re-use the same block name.</p>
+<p class="Option-Head"><span class="hcp4">Notes</span></p>
+<p class="List-Step"><img src="../round_bullet.gif" alt="" border="0" class="hcp1">Do not create blocks in a model 
+ that are named the same as the model itself.</p>
+<p class="List-Step"><img src="../round_bullet.gif" alt="" border="0" class="hcp1">When inserting a file with the 
+ <span class="hcp4"><a href="Insert.htm" id="A7" class="hcp2">Insert</a></span> 
+ command, the file's <a href="ModelBasepoint.htm" id="A10" class="hcp2"><b>ModelBasepoint</b></a> 
+ will determine how the geometry is being located in the new file.</p>
+<p class="InfoHead-3">Block Instances and Layers</p>
+<p>The properties of the <span class="hcp5">geometry</span> 
+ (curves, surfaces, etc.) that are contained in the block instance are 
+ controlled either by the layer properties or object properties of the 
+ geometry itself. Block instances that you insert to the model insert onto 
+ the current layer and can be moved to any other layer. There is no relationship 
+ between the block instance's layer and the geometry contained in the block. 
+ For example, the block geometry does not change to match the layer color 
+ onto which the block instance is inserted.</p>
+<p>When the block contains objects on a specific layer, turning that layer 
+ off will turn off only the objects on that layer. However, if the layer 
+ the block instance is inserted on is turned off, all of the objects will 
+ disappear.</p>
+<p class="InfoHead-3">Locking Layers</p>
+<p>When you lock a layer, only the layer that contains the <span class="hcp5">insertion 
+ point</span> of the block instance is locked. If a block has objects that 
+ are on the locked layer, but the block instance insertion point is not 
+ on that layer, the object itself is not locked because the controlling 
+ factor is the layer of the block insertion point.</p>
+<p class="InfoHead-3">Groups</p>
+<p><a href="Group.htm" id="a5" class="hcp2">Grouped</a> 
+ objects will not maintain their grouped status inside a block.</p>
+<h2>See Also</h2>
+<div>
+
+<p><a href="javascript:void(0);" id="a23" style="position: relative; " onmouseover="if (parseInt(navigator.appVersion) >= 4 &amp;&amp; typeof(BSPSPopupOnMouseOver) == 'function') BSPSPopupOnMouseOver(event);" class="BSSCPopup" onclick="BSSCPopup('../SeeAlso/SAK_BlocksGroups.htm');return false;">Work with blocks, groups, and worksessions.</a></p>
+
+
+</div>
+<p><a href="http://wiki.mcneel.com/rhino/usingblocks" id="a9" class="hcp2">McNeel 
+ Wiki Using blocks</a>.</p>
+
+
+<script type="text/javascript" language="JavaScript1.2">//<![CDATA[
+	if( typeof( InitEffects ) != 'function' ) InitEffects = new Function();
+	InitEffects('A1','');
+	InitEffects('A2','');
+	InitEffects('a19','');
+	InitEffects('a3','');
+	InitEffects('a4','');
+	InitEffects('a5','');
+	InitEffects('A7','');
+	InitEffects('A8','');
+	InitEffects('a6','');
+	InitEffects('a20','');
+	InitEffects('a9','');
+	InitEffects('a21','');
+	InitEffects('a11','');
+	InitEffects('a22','');
+	InitEffects('A10','');
+	InitEffects('a23','');
+//]]></script>
+</body>
+</html>

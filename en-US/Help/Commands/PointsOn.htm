@@ -1,0 +1,333 @@
+
+<!doctype HTML public "-//W3C//DTD HTML 4.0 Frameset//EN">
+<html>
+<head>
+<meta http-equiv="Content-Type" content="text/html; charset=windows-1252">
+<meta http-equiv="Content-Language" content="en-US">
+<meta name="MS-HAID" content="CurveTools">
+<meta name="MS-HAID" content="SurfaceTools">
+ <meta name="generator" content="Adobe RoboHelp 9">
+<title>PointsOn</title>
+<link rel="StyleSheet" href="../RhinoHelp.css" type="text/css">
+<link rel="StyleSheet" href="../jquery-ui-1.8.19.custom.css" type="text/css">
+<style title="hcp" type="text/css">
+<!--
+img.hcp1 { border:none; }
+a.hcp2 { position:relative; }
+td.hcp3 { border-top:Solid 1px #c0c0c0;
+vertical-align:top; }
+td.hcp4 { border-top:Solid 1px #c0c0c0;
+vertical-align:top;
+padding-bottom:9px; }
+span.hcp5 { font-style:italic; }
+span.hcp6 { font-weight:bold; }
+p.hcp7 { text-align:right;
+position:relative; }
+-->
+</style>
+</head>
+<body><a name="642b3b9347ca42c9b00b820c00c373fa=6"></a><a name="642b3b9347ca42c9b00b820c00c373fa=5"></a><a name="642b3b9347ca42c9b00b820c00c373fa=2"></a>
+<script src="../ehlpdhtm.js" type="text/javascript" language="JavaScript1.2">
+</script><script type="text/javascript" language="JavaScript1.2" src="../RmaMedia.js">
+</script><script type="text/javascript" src="../jquery-1.7.1.min.js" language="JavaScript1.2">
+</script><script type="text/javascript" src="../jquery-ui-1.8.19.custom.min.js" language="JavaScript1.2">
+</script><script type="text/javascript" language="JavaScript1.2">
+//<![CDATA[
+$(document).ready((function() { $("#accordion1" ).accordion({collapsible:true, active: false, icons: { "header": "ui-icon-circle-plus", "headerSelected": "ui-icon-circle-minus" }}); }));
+//]]>
+</script>
+<table class="CommandTopStyle" style="left: 0px; top: 16px;" cellspacing="0" width="100%">
+<col style="width: 95%;">
+<col style="width: 5%;">
+<tr>
+<td bgcolor="#E6E6E6">
+<p class="CommandTop"><img src="../image/Command_Icons/Points%20on.png" alt="" border="0" class="hcp1">PointsOn</p>
+</td>
+<td bgcolor="#E6E6E6">
+<p style="text-align: right;">&#160;</p>
+</td>
+</tr>
+</table>
+<div id="accordion1">
+<h3><a href="#" id="a19" class="hcp2">Where can I find this command?</a></h3>
+<table class="TableNormal" style="margin-left: 0px; left: 0px; top: 0px; height: 130px; margin-right: 0pt; margin-top: 0pt;" cellspacing="0px" width="100%" bgcolor="#E6E6E6">
+<col style="width: 33.333%;">
+<col style="width: 33.333%;">
+<col style="width: 33.333%;">
+<tr>
+<td class="hcp3">
+<p class="InfoHead-5"><img src="../image/Command_Icons/Points%20on.png" alt="" border="0" class="hcp1">Toolbars</p>
+<p class="Menu-Descriptions"><a href="javascript:void(0);" style="position: relative;" id="a16" onmouseover="if (parseInt(navigator.appVersion) >= 4 &amp;&amp; typeof(BSPSPopupOnMouseOver) == 'function') BSPSPopupOnMouseOver(event);" class="BSSCPopup" onclick="BSSCPopup('../ToolbarMap/Curve_Tools_Toolbar.htm');return false;">Curve Tools</a></p>
+<p class="Menu-Descriptions"><a href="javascript:void(0);" style="position: relative;" id="a18" onmouseover="if (parseInt(navigator.appVersion) >= 4 &amp;&amp; typeof(BSPSPopupOnMouseOver) == 'function') BSPSPopupOnMouseOver(event);" class="BSSCPopup" onclick="BSSCPopup('../ToolbarMap/Geometry_Fix_Toolbar.htm');return false;">Geometry Fix</a></p>
+<p class="Menu-Descriptions"><a href="javascript:void(0);" style="position: relative;" id="a21" onmouseover="if (parseInt(navigator.appVersion) >= 4 &amp;&amp; typeof(BSPSPopupOnMouseOver) == 'function') BSPSPopupOnMouseOver(event);" class="BSSCPopup" onclick="BSSCPopup('../ToolbarMap/Main2_Toolbar.htm');return false;">Main2</a></p>
+<p class="Menu-Descriptions"><a href="javascript:void(0);" style="position: relative;" id="a22" onmouseover="if (parseInt(navigator.appVersion) >= 4 &amp;&amp; typeof(BSPSPopupOnMouseOver) == 'function') BSPSPopupOnMouseOver(event);" class="BSSCPopup" onclick="BSSCPopup('../ToolbarMap/Organic_Toolbar.htm');return false;">Organic</a></p>
+<p class="Menu-Descriptions"><a href="javascript:void(0);" style="position: relative;" id="a26" onmouseover="if (parseInt(navigator.appVersion) >= 4 &amp;&amp; typeof(BSPSPopupOnMouseOver) == 'function') BSPSPopupOnMouseOver(event);" class="BSSCPopup" onclick="BSSCPopup('../ToolbarMap/point_edit_toolbar.htm');return false;">Point Edit</a></p>
+<p class="Menu-Descriptions"><a href="javascript:void(0);" style="position: relative;" id="a27" onmouseover="if (parseInt(navigator.appVersion) >= 4 &amp;&amp; typeof(BSPSPopupOnMouseOver) == 'function') BSPSPopupOnMouseOver(event);" class="BSSCPopup" onclick="BSSCPopup('../ToolbarMap/STL_Tools_Toolbar.htm');return false;">STL Tools</a></p>
+<p class="Menu-Descriptions"><a href="javascript:void(0);" style="position: relative;" id="a29" onmouseover="if (parseInt(navigator.appVersion) >= 4 &amp;&amp; typeof(BSPSPopupOnMouseOver) == 'function') BSPSPopupOnMouseOver(event);" class="BSSCPopup" onclick="BSSCPopup('../ToolbarMap/Surface_Tools_Toolbar.htm');return false;">Surface Tools</a></p>
+</td>
+<td class="hcp4">
+<p class="InfoHead-5"><img src="../image/icons/MenuIcon.png" alt="" border="0" class="hcp1">Menus</p>
+<p class="Menu-Descriptions"><a href="javascript:void(0);" style="position: relative;" id="a15" onmouseover="if (parseInt(navigator.appVersion) >= 4 &amp;&amp; typeof(BSPSPopupOnMouseOver) == 'function') BSPSPopupOnMouseOver(event);" class="BSSCPopup" onclick="BSSCPopup('../MenuMap/Edit_menu.htm');return false;">Edit</a></p>
+<p class="Menu-Descriptions-2">Control&#160;Points<img src="../menuarrow.gif" alt="" border="0"></p>
+<p class="Menu-Descriptions-3">Control&#160;Points&#160;On</p>
+</td>
+<td class="hcp4">
+<p class="InfoHead-5"><img src="../ctrlplus.png" alt="" border="0" class="hcp1">Shortcut</p>
+<p class="Menu-Descriptions"><img src="../image/Keys_Mice/F10Key.png" alt="" border="0" class="hcp1"></p>
+</td>
+</tr>
+</table>
+</div>
+<p class="Dialog-Box-Title">PointsOn command</p>
+<p>Displays control points.</p>
+<p>Control points are coefficients of <a href="http://www.rhino3d.com/nurbs" target="_blank" id="a30" class="hcp2">NURBS</a> basis functions. Sometimes also called <span class="hcp5">control vertex</span> or <span class="hcp5">node</span>.</p>
+<p>Control points are used as "grips" on objects such as <a href="../SeeAlso/SAK_Curve.htm" id="a8" class="hcp2">curves</a>, <a href="../SeeAlso/SAK_Surface.htm" id="a11" class="hcp2">surfaces</a>, <a href="Lights.htm" id="a12" class="hcp2">lights</a>, <a href="Hatch.htm" id="a13" class="hcp2">hatch boundaries</a>, and <a href="Dim.htm" id="a14" class="hcp2">dimensions</a> and cannot be separated from their objects.</p>
+<p><img src="../image/Topic_Illustrations/ControPoints.png" alt="" border="0"></p>
+<p class="Procedure-Head">Steps</p>
+<p class="List-Step"><img src="../number_onestep.gif" alt="" border="0" class="hcp1"><a href="javascript:void(0);" style="position: relative;" id="a3" onmouseover="if (parseInt(navigator.appVersion) >= 4 &amp;&amp; typeof(BSPSPopupOnMouseOver) == 'function') BSPSPopupOnMouseOver(event);" class="BSSCPopup" onclick="BSSCPopup('../Popup_Actions/Select_objects.htm');return false;">Select</a> objects.</p>
+<p class="Option-Head">Notes</p>
+<p class="List-Step"><img src="../round_bullet.gif" alt="" border="0">When you control-point edit curves that are smooth and consist of several curve segments joined together, the curve will fuse into a single curve that cannot be exploded. If necessary you can use the <span class="hcp6"><a href="Split.htm" id="a10" class="hcp2">Split</a></span> command with the <span class="hcp6">Point</span> option and <span class="hcp6"><a href="../User_Interface/Object_Snaps.htm#Osnap_Knot" id="A2" class="hcp2">Knot</a></span> object snap to break the curve into segments.</p>
+<p class="List-Step"><img src="../round_bullet.gif" alt="" border="0">To ensure the seams of <a href="javascript:void(0);" style="position: relative;" id="A55" onmouseover="if (parseInt(navigator.appVersion) >= 4 &amp;&amp; typeof(BSPSPopupOnMouseOver) == 'function') BSPSPopupOnMouseOver(event);" class="BSSCPopup" onclick="BSSCPopup('../Popup_MoreInformation/Polysurface.htm');return false;">polysurfaces</a> do not accidentally crack open, polysurface control points cannot be turned on. To control-point edit a polysurface, <span class="hcp6"><a href="Explode.htm" id="a6" class="hcp2">Explode</a></span> the object into separate surfaces first or use the <span class="hcp6"><a href="ExtractSrf.htm" id="a17" class="hcp2">ExtractSrf</a></span> command to separate the surfaces you want to edit.</p>
+<p class="List-Step"><img src="../round_bullet.gif" alt="" border="0">While control points are on, they can be selected and deleted. This changes the shape of the curve or surface.</p>
+<table class="CommandSubStyle" cellspacing="0" width="100%">
+<col style="width: 95%;">
+<col style="width: 5%;">
+<tr>
+<td>PointsOff<a name="PointsOff642b3b9347ca42c9b00b820c00c373fa=1"></a><a name="PointsOff" id="PointsOff"></a></td>
+<td>
+<p class="hcp7">&#160;</p>
+</td>
+</tr>
+</table>
+<script type="text/javascript" language="JavaScript1.2">
+//<![CDATA[
+$(document).ready((function() { $("#accordion2" ).accordion({collapsible:true, active: false, icons: { "header": "ui-icon-circle-plus", "headerSelected": "ui-icon-circle-minus" }}); }));
+//]]>
+</script>
+<div id="accordion2">
+<h3><a href="#" id="a40" class="hcp2">Where can I find this command?</a></h3>
+<table class="TableNormal" style="margin-left: 0px; left: 0px; top: 0px; height: 130px; margin-right: 0pt; margin-top: 0pt;" cellspacing="0px" width="100%" bgcolor="#E6E6E6">
+<col style="width: 33.333%;">
+<col style="width: 33.333%;">
+<col style="width: 33.333%;">
+<tr>
+<td class="hcp3">
+<p class="InfoHead-5"><img src="../image/Command_Icons/Points%20on.png" alt="" border="0" class="hcp1"><img src="../_rightbuttononly.png" alt="" border="0" class="hcp1">Toolbars</p>
+<p class="Menu-Descriptions"><a href="javascript:void(0);" style="position: relative;" id="a31" onmouseover="if (parseInt(navigator.appVersion) >= 4 &amp;&amp; typeof(BSPSPopupOnMouseOver) == 'function') BSPSPopupOnMouseOver(event);" class="BSSCPopup" onclick="BSSCPopup('../ToolbarMap/Curve_Tools_Toolbar.htm');return false;">Curve Tools</a></p>
+<p class="Menu-Descriptions"><a href="javascript:void(0);" style="position: relative;" id="a32" onmouseover="if (parseInt(navigator.appVersion) >= 4 &amp;&amp; typeof(BSPSPopupOnMouseOver) == 'function') BSPSPopupOnMouseOver(event);" class="BSSCPopup" onclick="BSSCPopup('../ToolbarMap/Geometry_Fix_Toolbar.htm');return false;">Geometry Fix</a></p>
+<p class="Menu-Descriptions"><a href="javascript:void(0);" style="position: relative;" id="a9" onmouseover="if (parseInt(navigator.appVersion) >= 4 &amp;&amp; typeof(BSPSPopupOnMouseOver) == 'function') BSPSPopupOnMouseOver(event);" class="BSSCPopup" onclick="BSSCPopup('../ToolbarMap/Main1_Toolbar.htm');return false;">Main1</a></p>
+<p class="Menu-Descriptions"><a href="javascript:void(0);" style="position: relative;" id="a33" onmouseover="if (parseInt(navigator.appVersion) >= 4 &amp;&amp; typeof(BSPSPopupOnMouseOver) == 'function') BSPSPopupOnMouseOver(event);" class="BSSCPopup" onclick="BSSCPopup('../ToolbarMap/Main2_Toolbar.htm');return false;">Main2</a></p>
+<p class="Menu-Descriptions"><a href="javascript:void(0);" style="position: relative;" id="a34" onmouseover="if (parseInt(navigator.appVersion) >= 4 &amp;&amp; typeof(BSPSPopupOnMouseOver) == 'function') BSPSPopupOnMouseOver(event);" class="BSSCPopup" onclick="BSSCPopup('../ToolbarMap/Organic_Toolbar.htm');return false;">Organic</a></p>
+<p class="Menu-Descriptions"><a href="javascript:void(0);" style="position: relative;" id="a35" onmouseover="if (parseInt(navigator.appVersion) >= 4 &amp;&amp; typeof(BSPSPopupOnMouseOver) == 'function') BSPSPopupOnMouseOver(event);" class="BSSCPopup" onclick="BSSCPopup('../ToolbarMap/point_edit_toolbar.htm');return false;">Point Edit</a></p>
+<p class="Menu-Descriptions"><a href="javascript:void(0);" style="position: relative;" id="a37" onmouseover="if (parseInt(navigator.appVersion) >= 4 &amp;&amp; typeof(BSPSPopupOnMouseOver) == 'function') BSPSPopupOnMouseOver(event);" class="BSSCPopup" onclick="BSSCPopup('../ToolbarMap/STL_Tools_Toolbar.htm');return false;">STL Tools</a></p>
+<p class="Menu-Descriptions"><a href="javascript:void(0);" style="position: relative;" id="a38" onmouseover="if (parseInt(navigator.appVersion) >= 4 &amp;&amp; typeof(BSPSPopupOnMouseOver) == 'function') BSPSPopupOnMouseOver(event);" class="BSSCPopup" onclick="BSSCPopup('../ToolbarMap/Surface_Tools_Toolbar.htm');return false;">Surface Tools</a></p>
+</td>
+<td class="hcp4">
+<p class="InfoHead-5"><img src="../image/icons/MenuIcon.png" alt="" border="0" class="hcp1">Menus</p>
+<p class="Menu-Descriptions"><a href="javascript:void(0);" style="position: relative;" id="a39" onmouseover="if (parseInt(navigator.appVersion) >= 4 &amp;&amp; typeof(BSPSPopupOnMouseOver) == 'function') BSPSPopupOnMouseOver(event);" class="BSSCPopup" onclick="BSSCPopup('../MenuMap/Edit_menu.htm');return false;">Edit</a></p>
+<p class="Menu-Descriptions-2">Control&#160;Points<img src="../menuarrow.gif" alt="" border="0"></p>
+<p class="Menu-Descriptions-3">Control&#160;Points&#160;Off</p>
+</td>
+<td class="hcp4">
+<p class="InfoHead-5"><img src="../ctrlplus.png" alt="" border="0" class="hcp1">Shortcut</p>
+<p class="Menu-Descriptions"><img src="../image/Keys_Mice/F11Key.png" alt="" border="0" class="hcp1"></p>
+</td>
+</tr>
+</table>
+</div>
+<p class="Dialog-Box-Title">PointsOff command</p>
+<p>Turns off control points and <a href="#EditPtOn" id="a24" class="hcp2">edit points</a> display.</p>
+<table class="CommandSubStyle" cellspacing="0" width="100%">
+<col style="width: 95%;">
+<col style="width: 5%;">
+<tr>
+<td><img src="../image/Command_Icons/Points%20off%20selected%20objects.png" alt="" border="0" class="hcp1">PtOffSelected<a name="PtOffSelected642b3b9347ca42c9b00b820c00c373fa=3"></a><a name="PtOffSelected" id="PtOffSelected"></a></td>
+<td>
+<p class="hcp7">&#160;</p>
+</td>
+</tr>
+</table>
+<script type="text/javascript" language="JavaScript1.2">
+//<![CDATA[
+$(document).ready((function() { $("#accordion3" ).accordion({collapsible:true, active: false, icons: { "header": "ui-icon-circle-plus", "headerSelected": "ui-icon-circle-minus" }}); }));
+//]]>
+</script>
+<div id="accordion3">
+<h3><a href="#" id="a5" class="hcp2">Where can I find this command?</a></h3>
+<table class="TableNormal" style="margin-left: 0px; left: 0px; top: 0px; height: 130px; margin-right: 0pt; margin-top: 0pt;" cellspacing="0px" width="100%" bgcolor="#E6E6E6">
+<col style="width: 33.333%;">
+<col style="width: 33.333%;">
+<col style="width: 33.333%;">
+<tr>
+<td class="hcp3">
+<p class="InfoHead-5"><img src="../image/Command_Icons/Points%20off%20selected%20objects.png" alt="" border="0" class="hcp1">Toolbars</p>
+<p class="Menu-Descriptions"><a href="javascript:void(0);" style="position: relative;" id="a1" onmouseover="if (parseInt(navigator.appVersion) >= 4 &amp;&amp; typeof(BSPSPopupOnMouseOver) == 'function') BSPSPopupOnMouseOver(event);" class="BSSCPopup" onclick="BSSCPopup('../ToolbarMap/point_edit_toolbar.htm');return false;">Point Edit</a></p>
+</td>
+<td class="hcp4">
+<p class="InfoHead-5"><img src="../image/icons/MenuIcon.png" alt="" border="0" class="hcp1">Menus</p>
+<div>
+
+<p class="Menu-Descriptions" style="position: relative;"><a href="javascript:void(0);" id="a56" style="position: relative; " onmouseover="if (parseInt(navigator.appVersion) >= 4 &amp;&amp; typeof(BSPSPopupOnMouseOver) == 'function') BSPSPopupOnMouseOver(event);" class="BSSCPopup" onclick="BSSCPopup('../Popup_MoreInformation/MenuWhatToDo.htm');return false;">Not&#160;on&#160;menus.</a></p>
+
+
+</div></td>
+<td class="hcp4">
+<p class="InfoHead-5"><img src="../ctrlplus.png" alt="" border="0" class="hcp1">Shortcut</p>
+</td>
+</tr>
+</table>
+</div>
+<p class="Dialog-Box-Title">PtOffSelected command</p>
+<p>Turns off control points and <a href="#EditPtOn" id="a25" class="hcp2">edit points</a> for selected objects.</p>
+<table class="CommandSubStyle" cellspacing="0" width="100%">
+<col style="width: 95%;">
+<col style="width: 5%;">
+<tr>
+<td>SolidPtOn<a name="SolidPtOn642b3b9347ca42c9b00b820c00c373fa=4"></a><a name="SolidPtOn" id="SolidPtOn"></a></td>
+<td>
+<p class="hcp7">&#160;</p>
+</td>
+</tr>
+</table>
+<script type="text/javascript" language="JavaScript1.2">
+//<![CDATA[
+$(document).ready((function() { $("#accordion4" ).accordion({collapsible:true, active: false, icons: { "header": "ui-icon-circle-plus", "headerSelected": "ui-icon-circle-minus" }}); }));
+//]]>
+</script>
+<div id="accordion4">
+<h3><a href="#" id="a42" class="hcp2">Where can I find this command?</a></h3>
+<table class="TableNormal" style="margin-left: 0px; left: 0px; top: 0px; height: 130px; margin-right: 0pt; margin-top: 0pt;" cellspacing="0px" width="100%" bgcolor="#E6E6E6">
+<col style="width: 33.333%;">
+<col style="width: 33.333%;">
+<col style="width: 33.333%;">
+<tr>
+<td class="hcp3">
+<p class="InfoHead-5"><img src="../image/Command_Icons/Solid%20Edit_SolidPtOn.png" alt="" border="0" class="hcp1">Toolbars</p>
+<p class="Menu-Descriptions"><a href="javascript:void(0);" style="position: relative;" id="a41" onmouseover="if (parseInt(navigator.appVersion) >= 4 &amp;&amp; typeof(BSPSPopupOnMouseOver) == 'function') BSPSPopupOnMouseOver(event);" class="BSSCPopup" onclick="BSSCPopup('../ToolbarMap/Solid_Tools_Toolbar.htm');return false;">Solid Tools</a></p>
+</td>
+<td class="hcp4">
+<p class="InfoHead-5"><img src="../image/icons/MenuIcon.png" alt="" border="0" class="hcp1">Menus</p>
+<p class="Menu-Descriptions"><a href="javascript:void(0);" style="position: relative;" id="a36" onmouseover="if (parseInt(navigator.appVersion) >= 4 &amp;&amp; typeof(BSPSPopupOnMouseOver) == 'function') BSPSPopupOnMouseOver(event);" class="BSSCPopup" onclick="BSSCPopup('../MenuMap/Solid_menu.htm');return false;">Solid</a></p>
+<p class="Menu-Descriptions-2">Solid&#160;Edit&#160;Tools</p>
+<p class="Menu-Descriptions-3">Turn&#160;On&#160;Points</p>
+</td>
+<td class="hcp4">
+<p class="InfoHead-5"><img src="../ctrlplus.png" alt="" border="0" class="hcp1">Shortcut</p>
+</td>
+</tr>
+</table>
+</div>
+<p class="Dialog-Box-Title">SolidPtOn command</p>
+<p>Turns on grips at the ends of surface and joined polysurface edges, including closed solids.</p>
+<table class="CommandSubStyle" cellspacing="0" width="100%">
+<col style="width: 95%;">
+<col style="width: 5%;">
+<tr>
+<td><img src="../image/Command_Icons/Edit%20points%20on.png" alt="" border="0" class="hcp1">EditPtOn<a name="EditPtOn" id="EditPtOn"></a></td>
+<td>
+<p class="hcp7">&#160;</p>
+</td>
+</tr>
+</table>
+<script type="text/javascript" language="JavaScript1.2">
+//<![CDATA[
+$(document).ready((function() { $("#accordion5" ).accordion({collapsible:true, active: false, icons: { "header": "ui-icon-circle-plus", "headerSelected": "ui-icon-circle-minus" }}); }));
+//]]>
+</script>
+<div id="accordion5">
+<h3><a href="#" id="a44" class="hcp2">Where can I find this command?</a></h3>
+<table class="TableNormal" style="margin-left: 0px; left: 0px; top: 0px; height: 130px; margin-right: 0pt; margin-top: 0pt;" cellspacing="0px" width="100%" bgcolor="#E6E6E6">
+<col style="width: 33.333%;">
+<col style="width: 33.333%;">
+<col style="width: 33.333%;">
+<tr>
+<td class="hcp3">
+<p class="InfoHead-5"><img src="../image/Command_Icons/Edit%20points%20on.png" alt="" border="0" class="hcp1">Toolbars</p>
+<p class="Menu-Descriptions"><a href="javascript:void(0);" style="position: relative;" id="a43" onmouseover="if (parseInt(navigator.appVersion) >= 4 &amp;&amp; typeof(BSPSPopupOnMouseOver) == 'function') BSPSPopupOnMouseOver(event);" class="BSSCPopup" onclick="BSSCPopup('../ToolbarMap/point_edit_toolbar.htm');return false;">Point Edit</a></p>
+<p class="Menu-Descriptions"><a href="javascript:void(0);" style="position: relative;" id="a4" onmouseover="if (parseInt(navigator.appVersion) >= 4 &amp;&amp; typeof(BSPSPopupOnMouseOver) == 'function') BSPSPopupOnMouseOver(event);" class="BSSCPopup" onclick="BSSCPopup('../ToolbarMap/Main1_Toolbar.htm');return false;">Main1</a></p>
+</td>
+<td class="hcp4">
+<p class="InfoHead-5"><img src="../image/icons/MenuIcon.png" alt="" border="0" class="hcp1">Menus</p>
+<p class="Menu-Descriptions"><a href="javascript:void(0);" style="position: relative;" id="a7" onmouseover="if (parseInt(navigator.appVersion) >= 4 &amp;&amp; typeof(BSPSPopupOnMouseOver) == 'function') BSPSPopupOnMouseOver(event);" class="BSSCPopup" onclick="BSSCPopup('../MenuMap/Edit_menu.htm');return false;">Edit</a></p>
+<p class="Menu-Descriptions-2">Control&#160;Points<img src="../menuarrow.gif" alt="" border="0"></p>
+<p class="Menu-Descriptions-3">Show&#160;Edit&#160;Points</p>
+</td>
+<td class="hcp4">
+<p class="InfoHead-5"><img src="../ctrlplus.png" alt="" border="0" class="hcp1">Shortcut</p>
+</td>
+</tr>
+</table>
+</div>
+<p class="Dialog-Box-Title">EditPtOn command</p>
+<p>Displays points on the curve evaluated at <a href="javascript:void(0);" style="position: relative;" id="a28" onmouseover="if (parseInt(navigator.appVersion) >= 4 &amp;&amp; typeof(BSPSPopupOnMouseOver) == 'function') BSPSPopupOnMouseOver(event);" class="BSSCPopup" onclick="BSSCPopup('../Popup_MoreInformation/Knot.htm');return false;">knot</a> averages.</p>
+<p><img src="../image/Topic_Illustrations/EditPoints.png" alt="" border="0"></p>
+<p class="Option-Description">For example, if the curve degree is three and the knot vector is</p>
+<p class="Option-Description-2">0, 0, 0, 1, 2, 3, 3, 3</p>
+<p class="Option-Description">the edit points are points on the curve evaluated at these parameter values:</p>
+<p class="Option-Description-2">0, 1/3, 1, 2, 8/3, 3</p>
+<p>Edit points are like control points except they are always located on the curve and moving one edit point generally changes the shape of the entire curve (moving one control point only changes the shape of the curve in a sub region). Edit points are most useful when you need a point on the interior of a curve to pass exactly through a certain location. Control point editing is preferred when you need to change the look of a curve and maintaining "fairness" is important.</p>
+<p class="Procedure-Head">Steps</p>
+<p class="List-Step"><img src="../number_onestep.gif" alt="" border="0" class="hcp1"><a href="javascript:void(0);" style="position: relative;" id="a23" onmouseover="if (parseInt(navigator.appVersion) >= 4 &amp;&amp; typeof(BSPSPopupOnMouseOver) == 'function') BSPSPopupOnMouseOver(event);" class="BSSCPopup" onclick="BSSCPopup('../Popup_Actions/Select_objects.htm');return false;">Select</a> curves.</p>
+<p class="Option-Title"><span class="hcp6">Notes</span></p>
+<p class="List-Step"><img src="../round_bullet.gif" alt="" border="0">The edit points in Rhino are points on the curve evaluated at knot averages. They are not knots themselves.</p>
+<p class="List-Step"><img src="../round_bullet.gif" alt="" border="0">While edit points are on, they can be selected and deleted. This changes the shape of the curve.</p>
+<h2>See Also</h2>
+<div>
+
+<p><a href="javascript:void(0);" id="a57" style="position: relative; " onmouseover="if (parseInt(navigator.appVersion) >= 4 &amp;&amp; typeof(BSPSPopupOnMouseOver) == 'function') BSPSPopupOnMouseOver(event);" class="BSSCPopup" onclick="BSSCPopup('../SeeAlso/SAK_Curve.htm');return false;">Draw 
+ curves and lines.</a></p>
+
+
+</div>
+
+<script type="text/javascript" language="JavaScript1.2">//<![CDATA[
+	if( typeof( InitEffects ) != 'function' ) InitEffects = new Function();
+	InitEffects('a38','');
+	InitEffects('a27','');
+	InitEffects('a16','');
+	InitEffects('a28','');
+	InitEffects('a39','');
+	InitEffects('a17','');
+	InitEffects('A2','');
+	InitEffects('a29','');
+	InitEffects('a18','');
+	InitEffects('a1','');
+	InitEffects('a19','');
+	InitEffects('a3','');
+	InitEffects('a4','');
+	InitEffects('a5','');
+	InitEffects('a40','');
+	InitEffects('a6','');
+	InitEffects('a7','');
+	InitEffects('a41','');
+	InitEffects('a30','');
+	InitEffects('a42','');
+	InitEffects('a31','');
+	InitEffects('a8','');
+	InitEffects('a43','');
+	InitEffects('a9','');
+	InitEffects('a32','');
+	InitEffects('a10','');
+	InitEffects('a21','');
+	InitEffects('a44','');
+	InitEffects('a33','');
+	InitEffects('a11','');
+	InitEffects('a22','');
+	InitEffects('a23','');
+	InitEffects('a34','');
+	InitEffects('a12','');
+	InitEffects('a56','');
+	InitEffects('a24','');
+	InitEffects('a35','');
+	InitEffects('A55','');
+	InitEffects('a13','');
+	InitEffects('a57','');
+	InitEffects('a36','');
+	InitEffects('a25','');
+	InitEffects('a14','');
+	InitEffects('a37','');
+	InitEffects('a15','');
+	InitEffects('a26','');
+//]]></script>
+</body>
+</html>

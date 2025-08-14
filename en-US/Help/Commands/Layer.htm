@@ -1,0 +1,482 @@
+
+<!doctype HTML public "-//W3C//DTD HTML 4.0 Frameset//EN">
+<html>
+<head>
+<meta http-equiv="Content-Type" content="text/html; charset=windows-1252">
+<meta http-equiv="Content-Language" content="en-US">
+ <meta name="generator" content="Adobe RoboHelp 9">
+<title>Layer</title>
+<link rel="StyleSheet" href="../RhinoHelp.css" type="text/css">
+<link rel="StyleSheet" href="../jquery-ui-1.8.19.custom.css" type="text/css">
+<style title="hcp" type="text/css">
+<!--
+img.hcp1 { border:none; }
+a.hcp2 { position:relative; }
+td.hcp3 { border-top:Solid 1px #c0c0c0;
+vertical-align:top;
+padding-bottom:9px; }
+span.hcp4 { font-weight:bold; }
+span.hcp5 { font-style:italic; }
+-->
+</style>
+</head>
+
+<body><a name="642b3b9347ca42c9b00b820c00c373fa=1"></a>
+<script src="../ehlpdhtm.js" type="text/javascript" language="JavaScript1.2"></script>
+<script type="text/javascript" language="JavaScript1.2" src="../RmaMedia.js"></script>
+<script type="text/javascript" src="../jquery-1.7.1.min.js" language="JavaScript1.2"></script>
+<script type="text/javascript" src="../jquery-ui-1.8.19.custom.min.js" language="JavaScript1.2"></script>
+<script type="text/javascript" language="JavaScript1.2">$(document).ready((function() { $("#accordion" ).accordion({collapsible:true, active: false, icons: { "header": "ui-icon-circle-plus", "headerSelected": "ui-icon-circle-minus" }}); }));</script>
+<table class="CommandTopStyle" style="left: 0px; top: 16px;" cellspacing="0" 
+		 width="100%" bgcolor="#E6E6E6">
+	<col style="width: 100%;">
+	<tr>
+		<td><p class="CommandTop"><img src="../image/Command_Icons/Edit%20Layers.png" alt="" border="0" class="hcp1">Layer</p></td>
+	</tr>
+</table>
+<div id="accordion">
+	<h3><a href="#" id="a19" class="hcp2">Where can I find 
+	 this command?</a></h3>
+	<table class="TableNormal" style="margin-left: 0px; left: 0px; top: 0px; 
+			 height: 130px; margin-right: 0pt; margin-top: 0pt;" cellspacing="0px" width="100%" bgcolor="#E6E6E6">
+		<col style="width: 33.333%;">
+		<col style="width: 33.333%;">
+		<col style="width: 33.333%;">
+		<tr>
+			<td style="border-top: Solid 1px #c0c0c0; vertical-align: top;"><p 
+				 class="InfoHead-5"><img src="../image/Command_Icons/Edit%20Layers.png" alt="" border="0" class="hcp1">Toolbars</p>
+			<p class="Menu-Descriptions"><a href="javascript:void(0);" id="a30" style="position: relative;" onmouseover="if (parseInt(navigator.appVersion) >= 4 &amp;&amp; typeof(BSPSPopupOnMouseOver) == 'function') BSPSPopupOnMouseOver(event);" class="BSSCPopup" onclick="BSSCPopup('../ToolbarMap/Layer_Toolbar.htm');return false;">Layer</a></p>
+			<p class="Menu-Descriptions"><a href="javascript:void(0);" id="a31" style="position: relative;" onmouseover="if (parseInt(navigator.appVersion) >= 4 &amp;&amp; typeof(BSPSPopupOnMouseOver) == 'function') BSPSPopupOnMouseOver(event);" class="BSSCPopup" onclick="BSSCPopup('../ToolbarMap/Standard_Toolbar.htm');return false;">Standard</a></p></td>
+			<td class="hcp3"><p class="InfoHead-5"><img src="../image/icons/MenuIcon.png" alt="" border="0" class="hcp1">Menus</p>
+			<p class="Menu-Descriptions"><a href="javascript:void(0);" id="a28" style="position: relative;" onmouseover="if (parseInt(navigator.appVersion) >= 4 &amp;&amp; typeof(BSPSPopupOnMouseOver) == 'function') BSPSPopupOnMouseOver(event);" class="BSSCPopup" onclick="BSSCPopup('../MenuMap/Edit_menu.htm');return false;">Edit</a></p>
+			<p class="Menu-Descriptions-2">Layers<img src="../menuarrow.gif" alt="" border="0"></p>
+			<p class="Menu-Descriptions-3">Edit Layers</p>
+			<p class="Menu-Descriptions" style="position: relative;"><a href="javascript:void(0);" id="a29" style="position: relative;" onmouseover="if (parseInt(navigator.appVersion) >= 4 &amp;&amp; typeof(BSPSPopupOnMouseOver) == 'function') BSPSPopupOnMouseOver(event);" class="BSSCPopup" onclick="BSSCPopup('../MenuMap/Panels_Menu.htm');return false;">Panels</a></p>
+			<p class="Menu-Descriptions-2">Layers</p></td>
+			<td class="hcp3"><p class="InfoHead-5"><img src="../ctrlplus.png" alt="" border="0" class="hcp1">Shortcut</p></td>
+		</tr>
+	</table>
+</div>
+<p class="Dialog-Box-Title">Layer 
+ command</p>
+<p>Manages layer properties.</p>
+<p>Layers are a way of organizing objects so you can manipulate them all 
+ at once or keep track of them in some way. When objects are on a layer, 
+ you can turn them all off at once, change their <a href="javascript:void(0);" id="A49" style="position: relative;" onmouseover="if (parseInt(navigator.appVersion) >= 4 &amp;&amp; typeof(BSPSPopupOnMouseOver) == 'function') BSPSPopupOnMouseOver(event);" class="BSSCPopup" onclick="BSSCPopup('../Options/View/Display_Mode_Options.htm#Wireframe');return false;">wireframe</a> 
+ display color, and select them all with one selection.</p>
+<p>The layer panel gives you tools for managing the layers in your model.</p>
+<p class="Procedure-Head"><a name="To_display_a_shortcut_window" id="To_display_a_shortcut_window"></a>To 
+ display a shortcut window</p>
+<p class="List-Step"><img src="../number_onestep.gif" alt="" border="0" class="hcp1"><a href="javascript:void(0);" id="a8" style="position: relative;" onmouseover="if (parseInt(navigator.appVersion) >= 4 &amp;&amp; typeof(BSPSPopupOnMouseOver) == 'function') BSPSPopupOnMouseOver(event);" class="BSSCPopup" onclick="BSSCPopup('../Popup_Actions/Mouse_buttons.htm');return false;">Click</a> 
+ the <a href="../User_Interface/Rhino_window.htm#Layer" id="a15" class="hcp2"><span class="hcp4">Layer</span> pane</a> in the status bar.</p>
+<p class="Option-Description-2">The <span class="hcp4">Layers</span> 
+ popup gives you access to common layer settings: on/off, locked/unlocked, 
+ color, and current status.</p>
+<p class="List-Step-2"><img src="../round_bullet.gif" alt="" border="0" class="hcp1">If no objects are selected, selecting 
+ a layer from the status bar layer popup window sets the selected layer 
+ as the current layer.</p>
+<p class="List-Step-2"><img src="../round_bullet.gif" alt="" border="0" class="hcp1">If objects are selected, selecting 
+ a layer from the status bar layer popup window changes the objects to 
+ the selected layer. The current layer is not changed.</p>
+<p class="List-Step-2"><img src="../round_bullet.gif" alt="" border="0" class="hcp1">The status bar <a href="../User_Interface/Rhino_window.htm#Layer" id="a9" class="hcp2"><span class="hcp4">Layer</span> pane</a> shows the current 
+ layer unless objects are selected. When objects are selected, the status 
+ bar <a href="../User_Interface/Rhino_window.htm#Layer" id="a32" class="hcp2"><span class="hcp4">Layer</span> pane</a> shows the layer of 
+ select objects or &quot;varies&quot; if objects fell on more than one 
+ layer.</p>
+<p class="Procedure-Head"><a name="To_open_the_Layers_panel" id="To_open_the_Layers_panel"></a>To 
+ open the Layers panel</p>
+<p class="List-Step"><img src="../number_onestep.gif" alt="" border="0" class="hcp1"><a href="javascript:void(0);" id="a5" style="position: relative;" onmouseover="if (parseInt(navigator.appVersion) >= 4 &amp;&amp; typeof(BSPSPopupOnMouseOver) == 'function') BSPSPopupOnMouseOver(event);" class="BSSCPopup" onclick="BSSCPopup('../Popup_Actions/Mouse_buttons.htm');return false;">Right-click</a> 
+ the <a href="../User_Interface/Rhino_window.htm#Layer" id="a11" class="hcp2"><span class="hcp4">Layer</span> pane</a> in the status bar.</p>
+<p class="Dialog-Box-Title">Layers Panel</p>
+<p>The Layers panel displays the layers in the model.</p>
+<p>When a layout view is involved, an extended set of columns displays.</p>
+<p>When linked blocks or worksessions are involved, layers from those external 
+ files are displayed in a tree format under the block name.</p>
+<p class="Option-Title"><span class="hcp5"><a href="javascript:void(0);" id="a33" style="position: relative;" onmouseover="if (parseInt(navigator.appVersion) >= 4 &amp;&amp; typeof(BSPSPopupOnMouseOver) == 'function') BSPSPopupOnMouseOver(event);" class="BSSCPopup" onclick="BSSCPopup('../Popup_MoreInformation/Panel_Options.htm');return false;"><img src="../image/icons/PanelOptions.png" alt="" border="0" class="hcp1"></a></span><a href="javascript:void(0);" id="a34" style="position: relative;" onmouseover="if (parseInt(navigator.appVersion) >= 4 &amp;&amp; typeof(BSPSPopupOnMouseOver) == 'function') BSPSPopupOnMouseOver(event);" class="BSSCPopup" onclick="BSSCPopup('../Popup_MoreInformation/Panel_Options.htm');return false;">Options</a></p>
+<p class="Option-Head">Layer Toolbar Options</p>
+<p class="Option-Title"><img src="../image/icons/layer_new.png" alt="" border="0">New Layer</p>
+<p class="Option-Description">Layer names are created with incremented 
+ numbers. Edit the layer to change its name. In addition to using the context 
+ menu, you can select the layer and click the layer name or press F2. Both 
+ of these actions will highlight the layer name so you can type a new one.</p>
+<p class="Option-Description"><span class="hcp4">Note</span>: 
+ Layer names on the same level must be unique.</p>
+<p class="Option-Title-2">Tab key</p>
+<p class="Option-Description-2"><img src="../image/Keys_Mice/TabKey.png" alt="" border="0" class="hcp1"></p>
+<p class="Option-Description-2">While editing a layer name, press the <span class="hcp4">Tab</span> key to save the layer and create 
+ a new layer. This lets you create multiple layer names more easily.</p>
+<p class="Option-Title"><img src="../image/icons/layer_new_sublayer.png" alt="" border="0" class="hcp1">New 
+ Sublayer</p>
+<p class="Option-Description">Creates a new layer subordinate to the selected 
+ layer.</p>
+<p class="Option-Description">Layers can be dragged under other layers 
+ to make them sublayers.</p>
+<p class="Option-Description"><span class="hcp4">Note</span>: 
+ Sublayer names under a parent layer must be unique.</p>
+<p class="Option-Title"><img src="../image/icons/layer_delete.png" alt="" border="0">Delete</p>
+<p class="Option-Description">If a layer you want to delete has objects 
+ on it, a warning dialog appears.</p>
+<p class="Option-Title"><img src="../image/icons/MoveUp.png" alt="" border="0" class="hcp1">Move Up</p>
+<p class="Option-Description">Move the selected layers up in the list.</p>
+<p class="Option-Title"><img src="../image/icons/MoveDown.png" alt="" border="0" class="hcp1">Move Down</p>
+<p class="Option-Description">Move the selected layers down in the list.</p>
+<p class="Option-Title"><img src="../image/icons/layer_move_uponeparent.png" alt="" border="0" class="hcp1">Move 
+ Up One Parent</p>
+<p class="Option-Description">Moves the selected layer up one level in 
+ the layer tree structure.</p>
+<p class="Option-Title"><img src="../image/icons/layer_selectsome.png" alt="" border="0">Filters</p>
+<p class="Option-Description">When a model has a large number of layers, 
+ the list of layers may be difficult to manage. Layer filters let you adjust 
+ the visibility of the layers in the panel.</p>
+<p class="Option-Head-2">Layer Filter Options<a name="Layer_Filter_Options" 
+												 id="Layer_Filter_Options"></a></p>
+<p class="Option-Title-2">All Layers</p>
+<p class="Option-Title-2">On Layers</p>
+<p class="Option-Title-2">Off Layers</p>
+<p class="Option-Title-2">Locked Layers</p>
+<p class="Option-Title-2">Unlocked Layers</p>
+<p class="Option-Title-2">Layers with Objects</p>
+<p class="Option-Title-2">Empty Layers</p>
+<p class="Option-Title-2">Selected Layers</p>
+<p class="Option-Title-2">Filtered Layers</p>
+<p class="Option-Description-2">Allows a custom filter.</p>
+<p class="Option-Head-3">Filter Options</p>
+<p class="Option-Title-3">Match</p>
+<p class="Option-Description-3">Type a string of characters to match the 
+ layer name to. You can include wildcard characters:</p>
+<p class="Option-Description-3">* = match zero or more characters<br>
+? = exactly one character<br>
+# = exactly one numeric (0-9) character<br>
+&amp; = exactly one alpha (a-z, A-Z) character</p>
+<p class="Option-Description-3">Set the layer attributes to match (on, 
+ off, or locked, and whether or not there are objects on the layer).</p>
+<p class="Option-Title-3">And are:</p>
+<p class="Option-Description-3">On</p>
+<p class="Option-Description-3">Off</p>
+<p class="Option-Description-3">Locked</p>
+<p class="Option-Description-3">Unlocked</p>
+<p class="Option-Title-3">And have:</p>
+<p class="Option-Description-3">Objects</p>
+<p class="Option-Description-3">No objects</p>
+<p class="Option-Title"><img src="../image/icons/Layer_View.png" alt="" border="0" class="hcp1">View <span class="hcp5">(Layout viewports only)</span></p>
+<p class="Option-Description">When a layout view is active, allows restricting 
+ the layers to layout layers only.</p>
+<p class="Option-Title-2">View all layer settings</p>
+<p class="Option-Description-2">Displays model and layout layer settings 
+ columns.</p>
+<p class="Option-Title-2">View model layer settings</p>
+<p class="Option-Description-2">Displays model layer settings columns:</p>
+<p class="Option-Description-3">Current</p>
+<p class="Option-Description-3">On</p>
+<p class="Option-Description-3">Lock</p>
+<p class="Option-Description-3">Color</p>
+<p class="Option-Description-3">Linetype</p>
+<p class="Option-Description-3">Print Color</p>
+<p class="Option-Description-3">Print Width</p>
+<p class="Option-Title-2">View layout layer settings</p>
+<p class="Option-Description-2">Displays layout settings columns:</p>
+<p class="Option-Description-3">Layout On</p>
+<p class="Option-Description-3">Layout Color</p>
+<p class="Option-Description-3">Layout Print Color</p>
+<p class="Option-Description-3">Layout Print Width</p>
+<p class="Option-Title"><img src="../image/icons/layer_tools.png" alt="" border="0" class="hcp1">Tools</p>
+<p class="Option-Title-2">Layer State Manager</p>
+<p class="Option-Description-2">Opens the <a href="LayerStateManager.htm" id="a12" class="hcp2">Layer 
+ States</a> panel.</p>
+<p class="Option-Title-2">Select All</p>
+<p class="Option-Description-2">Select all layers currently displayed in 
+ the list.</p>
+<p class="Option-Title-2">Select Object Layer</p>
+<p class="Option-Description-2">Selects the layer of the currently selected 
+ object.</p>
+<p class="Option-Title-2">Invert Selection</p>
+<p class="Option-Description-2">Inverts the selection state. All selected 
+ layers are unselected and all unselected layers are selected.</p>
+<p class="Option-Title-2">Select Objects</p>
+<p class="Option-Description-2">Select objects for on the currently selected 
+ layer.</p>
+<p class="Option-Title-2">Select Sublayer Objects</p>
+<p class="Option-Description-2">Selects object on the currently selected 
+ layer and its sublayers.</p>
+<p class="Option-Title-2">Change Object Layer</p>
+<p class="Option-Description-2">Change object to selected layer.</p>
+<p class="Option-Title-2">Copy Objects to Layer</p>
+<p class="Option-Description-2">Copy objects to selected layer.</p>
+<p class="Option-Title-2">Collapse All</p>
+<p class="Option-Description-2">Hide all child layers.</p>
+<p class="Option-Title-2">Expand All</p>
+<p class="Option-Description-2">Show all child layers.</p>
+<p class="Option-Title-2">Columns</p>
+<p class="Option-Description-2">Select which columns to display in the 
+ Layer panel.</p>
+<p class="Option-Title-2">Column Sort</p>
+<p class="Option-Description-2">Allows layers to be sorted by columns. 
+ Clear the check to prevent accidental sorting by name.</p>
+<p class="Option-Title"><img src="../image/icons/layer_help.png" alt="" border="0">Help</p>
+<p class="Option-Description">Display the Layer Help topic.</p>
+<p class="Procedure-Head">To sort the list</p>
+<p class="List-Step"><img src="../number_onestep.gif" alt="" border="0" class="hcp1">Click the column heading.</p>
+<p class="Procedure-Head">To hide or show columns</p>
+<p class="List-Step"><img src="../number_onestep.gif" alt="" border="0" class="hcp1"><a href="javascript:void(0);" id="a52" style="position: relative;" onmouseover="if (parseInt(navigator.appVersion) >= 4 &amp;&amp; typeof(BSPSPopupOnMouseOver) == 'function') BSPSPopupOnMouseOver(event);" class="BSSCPopup" onclick="BSSCPopup('../Popup_Actions/Mouse_buttons.htm');return false;">Right-click</a> 
+ the column heading, and check or clear the column name.</p>
+<p class="Procedure-Head">To change a column width</p>
+<p class="List-Step"><img src="../number_onestep.gif" alt="" border="0" class="hcp1">Drag the column heading dividers.</p>
+<p class="Procedure-Head">To edit a layer</p>
+<p class="List-Step"><img src="../number_onestep.gif" alt="" border="0" class="hcp1"><a href="javascript:void(0);" id="a53" style="position: relative;" onmouseover="if (parseInt(navigator.appVersion) >= 4 &amp;&amp; typeof(BSPSPopupOnMouseOver) == 'function') BSPSPopupOnMouseOver(event);" class="BSSCPopup" onclick="BSSCPopup('../Popup_Actions/Mouse_buttons.htm');return false;">Right-click</a> 
+ the layer name and select an option from the context menu.</p>
+<p class="Option-Head">Layer Properties</p>
+<p class="Option-Title">Name<a name="Name" id="Name"></a></p>
+<p class="Option-Description">Layer name.</p>
+<p class="Option-Title">Current<a name="Current" id="Current"></a></p>
+<p class="Option-Description"><img src="../image/icons/layer_current.png" alt="" border="0">A check and <a href="../Options/Appearance/Colors.htm#LayerDialog" id="a3" class="hcp2">shading</a> 
+ indicates current layer.</p>
+<p class="Option-Title">On/Off (Layout On/Off and Detail On/Off)<a name="On" 
+	 id="On"></a></p>
+<p class="List-Step"><img src="../image/icons/layer_on.png" alt="" border="0">The 
+ layer is visible and you can see objects on this layer.</p>
+<p class="List-Step"><img src="../image/icons/layer_off.png" alt="" border="0">The 
+ layer is not visible and you cannot see objects on this layer.</p>
+<p class="Option-Title">Locked/Unlocked<a name="Lock" id="Lock"></a></p>
+<p class="List-Step"><img src="../image/icons/layer_unlock.png" alt="" border="0">The layer is visible and you 
+ can edit objects on this layer.</p>
+<p class="List-Step"><img src="../image/icons/layer_lock.png" alt="" border="0">The 
+ layer is visible, but you cannot edit objects on this layer.</p>
+<p class="Option-Title">Color (Layout Color and Detail Color)<a name="DisplayColor" 
+	 id="DisplayColor"></a></p>
+<p class="List-Step"><img src="../image/icons/layer_color.png" alt="" border="0">The 
+ default screen display color for objects on this layer.</p>
+<p class="Option-Title">Material<a name="Material" id="Material"></a></p>
+<p class="List-Step"><img src="../image/icons/layer_material.png" alt="" border="0">The material is the color and 
+ other <a href="MaterialEditor.htm#LayerAndObject_BasicMaterialProperties" id="A14" class="hcp2">properties</a> used for 
+ rendering.</p>
+<p class="Option-Title">Linetype<a name="Linetype" id="Linetype"></a></p>
+<p class="Option-Description">The linetype assigned to the layer.</p>
+<p class="Option-Title"><a name="PrintColor" id="PrintColor"></a>Print 
+ Color (Layout Print Color and Detail Print Color)</p>
+<p class="List-Step"><img src="../image/icons/layer_printcolor.png" alt="" border="0" class="hcp1">The color 
+ assigned to the layer for printing only.</p>
+<p class="Option-Title"><a name="PrintWidth" id="PrintWidth"></a>Print 
+ Width (Layout Print Width and Detail Print Width)</p>
+<p class="Option-Description">The line width assigned to the layer for 
+ printing only.</p>
+<p class="Option-Description"><span class="hcp4">Note:</span> 
+ Change the properties of individual objects with the <span class="hcp4"><a href="Properties.htm" id="a4" class="hcp2">Properties</a></span> 
+ command.</p>
+<p class="Procedure-Head">To select layers</p>
+<p class="List-Step"><img src="../number_onestep.gif" alt="" border="0" class="hcp1">In the Layers panel, select layers. 
+ Use normal Windows selection tools: hold the <a href="javascript:void(0);" id="a6" style="position: relative;" onmouseover="if (parseInt(navigator.appVersion) >= 4 &amp;&amp; typeof(BSPSPopupOnMouseOver) == 'function') BSPSPopupOnMouseOver(event);" class="BSSCPopup" onclick="BSSCPopup('../Popup_Actions/Shift_key.htm');return false;">Shift 
+ key</a> to select a group of adjacent layer names, and hold the <a href="javascript:void(0);" id="a10" style="position: relative;" onmouseover="if (parseInt(navigator.appVersion) >= 4 &amp;&amp; typeof(BSPSPopupOnMouseOver) == 'function') BSPSPopupOnMouseOver(event);" class="BSSCPopup" onclick="BSSCPopup('../Popup_Actions/Ctrl_Key.htm');return false;">Ctrl key</a> to select individual 
+ layer names. Click and drag the cursor over a list of layers to select 
+ them.</p>
+<p class="Option-Description-2">You can select all layers, select a set 
+ of layers, and <span class="hcp4"><a href="Layer.htm#Invert_layer_selection" id="A2" class="hcp2">Invert</a></span> 
+ the selection.</p>
+<p class="Procedure-Head">To edit a layer</p>
+<p class="List-Step"><img src="../number_onestep.gif" alt="" border="0" class="hcp1">Click the layer name and select 
+ an option from the Layer Toolbar.</p>
+<p class="Option-Head"><a name="LayerContextMenu" id="LayerContextMenu"></a>Layer 
+ context menu options</p>
+<p>Right-click a layer name to display the layer context menu.</p>
+<p class="Option-Title">Worksession Reference <span class="hcp5">(Worksession 
+ layers only)</span></p>
+<p class="Option-Title-2"><a href="Worksession.htm#Active" id="a7" class="hcp2">Set 
+ Active Model</a></p>
+<p class="Option-Title-2"><a href="Worksession.htm#Detach" id="a16" class="hcp2">Detach 
+ Model</a></p>
+<p class="Option-Title-2"><a href="Worksession.htm#Update" id="a17" class="hcp2">Update 
+ Model</a></p>
+<p class="Option-Title-2"><a href="Worksession.htm#Attach" id="a18" class="hcp2">Attach 
+ Model</a></p>
+<p class="Option-Title"><a href="Layer.htm#Current" id="a27" class="hcp2">Set 
+ Current</a></p>
+<p class="Option-Description">Makes the selected layer current.</p>
+<p class="Option-Title">Set Properties</p>
+<p class="Option-Title-2"><a href="Layer.htm#On" id="a20" class="hcp2">On/Off</a></p>
+<p class="Option-Title-2"><a href="Layer.htm#Lock" id="a21" class="hcp2">Lock/Unlock</a></p>
+<p class="Option-Title-2"><a href="Layer.htm#DisplayColor" id="a22" class="hcp2">Color</a></p>
+<p class="Option-Title-2"><a href="Layer.htm#Material" id="a23" class="hcp2">Material</a></p>
+<p class="Option-Title-2"><a href="Layer.htm#Linetype" id="a24" class="hcp2">Linetype</a></p>
+<p class="Option-Title-2"><a href="Layer.htm#PrintColor" id="a25" class="hcp2">Print 
+ Color</a></p>
+<p class="Option-Title-2"><a href="Layer.htm#PrintWidth" id="a26" class="hcp2">Print 
+ Width</a></p>
+<p class="Option-Title"><a href="OneLayerOn.htm" id="a13" class="hcp2">OneLayerOn</a></p>
+<p class="Option-Description">Sets the selected layer on and turns all 
+ others off.</p>
+<p class="Option-Title">Match Properties</p>
+<p class="Option-Description">Select a layer to match.</p>
+<p class="Option-Title">Remove Material <span class="hcp5">(Material 
+ column only)</span></p>
+<p class="Option-Description">Restores the layer material to the default 
+ material.</p>
+<p class="Option-Title">Reset Print Color <span class="hcp5">(Print 
+ color column only)</span></p>
+<p class="Option-Description">Resets the print color to the layer color.</p>
+<p class="Option-Title">New Layer</p>
+<p class="Option-Description">Creates a new layer.</p>
+<p class="Option-Title">New Sublayer</p>
+<p class="Option-Description">Creates a new sublayer.</p>
+<p class="Option-Title">Rename Layer</p>
+<p class="Option-Description">Renames the current layer.</p>
+<p class="Option-Title">Delete Layer</p>
+<p class="Option-Description">Deletes the selected layers.</p>
+<p class="Option-Title">Duplicate Layer</p>
+<p class="Option-Description">Copies the layer with its attributes.</p>
+<p class="Option-Title">Duplicate Layer and Objects</p>
+<p class="Option-Description">Copies the layer with its attributes and 
+ all of the objects on the layer.</p>
+<p class="Option-Title">Select All</p>
+<p class="Option-Description">Selects all layers currently displayed in 
+ the list.</p>
+<p class="Option-Title"><a name="Invert_layer_selection" id="Invert_layer_selection"></a>Invert 
+ selection</p>
+<p class="Option-Description">Inverts the selection state. All selected 
+ layers are unselected and unselected layers are selected.</p>
+<p class="Option-Title">Select Objects</p>
+<p class="Option-Description">Selects objects on the selected layers.</p>
+<p class="Option-Title">Select Sublayer Objects</p>
+<p class="Option-Description">Selects objects on the sublayers of the selected 
+ layer.</p>
+<p class="Option-Title">Change Object Layer</p>
+<p class="Option-Description">Selects objects in the model to change to 
+ selected layer.</p>
+<p class="Option-Title">Copy Objects to Layer</p>
+<p class="Option-Description">Selects objects to copy to selected layer.</p>
+<p class="Option-Title">Collapse Sublayers</p>
+<p class="Option-Description">Collapses the layer name tree.</p>
+<p class="Option-Title">Expand Sublayers</p>
+<p class="Option-Description">Expands the layer name tree for the selected 
+ &#160;layer.</p>
+<p class="Dialog-Box-Title">Layer Keyboard Shortcuts</p>
+<p class="Option-Head"><a name="Layer_Keyboard_Shortcuts" id="Layer_Keyboard_Shortcuts"></a>Standard 
+ list control shortcuts</p>
+<p class="Option-Title">Up</p>
+<p class="Option-Description">Moves the selection up.</p>
+<p class="Option-Title">Down</p>
+<p class="Option-Description">Moves the selection down.</p>
+<p class="Option-Title">PageUp</p>
+<p class="Option-Description">Moves the selection a page up.</p>
+<p class="Option-Title">PageDown</p>
+<p class="Option-Description">Moves the selection a page down.</p>
+<p class="Option-Title">Home</p>
+<p class="Option-Description">Moves the selection to the first item.</p>
+<p class="Option-Title">End</p>
+<p class="Option-Description">Moves the selection to the last item.</p>
+<p class="Option-Title">Ctrl</p>
+<p class="Option-Description">Adds individual layer to the selection.</p>
+<p class="Option-Title">Shift</p>
+<p class="Option-Description">Adds a range of layers to the selection.</p>
+<p class="Option-Head">Layer-specific shortcuts</p>
+<p class="Option-Title">F2</p>
+<p class="Option-Description">Renames the selected layer.</p>
+<p class="Option-Title">F5</p>
+<p class="Option-Description">Refresh the layer list.</p>
+<p class="Option-Title">Insert</p>
+<p class="Option-Description">Creates a new layer below the selected layer.</p>
+<p class="Option-Title">Delete</p>
+<p class="Option-Description">Deletes the selected layers.</p>
+<p class="Option-Title">Plus (+)</p>
+<p class="Option-Description">Expands the selected layer.</p>
+<p class="Option-Title-2">Ctrl+ or Shift+</p>
+<p class="Option-Description-2">Expands all child layers of the selected 
+ layer.</p>
+<p class="Option-Title">Minus (-)</p>
+<p class="Option-Description">Collapses the selected layer</p>
+<p class="Option-Title-2">Ctrl- or Shift -</p>
+<p class="Option-Description-2">Collapses all child layers of the selected 
+ layer.</p>
+<p class="Option-Head"><a name="Column_options" id="Column_options"></a>Column 
+ options</p>
+<p class="Option-Title">Displays/hides columns in the layer dialog</p>
+<p class="Option-Title-2">Name</p>
+<p class="Option-Title-2">Current</p>
+<p class="Option-Title-2">On</p>
+<p class="Option-Title-2">Lock</p>
+<p class="Option-Title-2">Color</p>
+<p class="Option-Title-2">Material</p>
+<p class="Option-Title-2">Linetype</p>
+<p class="Option-Title-2">Print Color</p>
+<p class="Option-Title-2">Print Width</p>
+<p class="Option-Description">When Layout views exist, additional options 
+ appear:</p>
+<p class="Option-Title-3">Layout On <span class="hcp5">(Layout 
+ views active only)</span></p>
+<p class="Option-Title-3">Layout Color <span class="hcp5">(Layout 
+ views active only)</span></p>
+<p class="Option-Title-3">Layout Print Color <span class="hcp5">(Layout 
+ views active only)</span></p>
+<p class="Option-Title-3">Layout Print Width <span class="hcp5">(Layout 
+ views active only)</span></p>
+<p class="Option-Description">When Detail views exist, additional options 
+ appear:</p>
+<p class="Option-Title-3">Detail On <span class="hcp5">(Detail 
+ views active only)</span></p>
+<p class="Option-Title-3">Detail Color&#160;<span class="hcp5">(Detail 
+ views active only)</span></p>
+<p class="Option-Title-3">Detail Print Color&#160;<span class="hcp5">(Detail 
+ views active only)</span></p>
+<p class="Option-Title-3">Detail Print Width&#160;<span class="hcp5">(Detail 
+ views active only)</span></p>
+<h2>See Also</h2>
+<p><a href="http://wiki.mcneel.com/rhino/rhinov5status_layernames#examplelinked_block_layer_names" 
+		 target="_blank" id="a1" style="font-style: italic; position: relative;">Wiki: 
+ Imported and linked block layer names</a>.</p>
+<div>
+
+<p><a href="javascript:void(0);" id="a54" style="position: relative; " onmouseover="if (parseInt(navigator.appVersion) >= 4 &amp;&amp; typeof(BSPSPopupOnMouseOver) == 'function') BSPSPopupOnMouseOver(event);" class="BSSCPopup" onclick="BSSCPopup('../SeeAlso/SAK_Layer.htm');return false;">Use 
+ layers.</a></p>
+
+
+</div>
+<div>
+
+<p><a href="javascript:void(0);" id="a55" style="position: relative; " onmouseover="if (parseInt(navigator.appVersion) >= 4 &amp;&amp; typeof(BSPSPopupOnMouseOver) == 'function') BSPSPopupOnMouseOver(event);" class="BSSCPopup" onclick="BSSCPopup('../SeeAlso/SAK_BlocksGroups.htm');return false;">Work with blocks, groups, and worksessions.</a></p>
+
+
+</div>
+
+
+<script type="text/javascript" language="JavaScript1.2">//<![CDATA[
+	if( typeof( InitEffects ) != 'function' ) InitEffects = new Function();
+	InitEffects('a27','');
+	InitEffects('a16','');
+	InitEffects('A14','');
+	InitEffects('a17','');
+	InitEffects('a28','');
+	InitEffects('a18','');
+	InitEffects('A2','');
+	InitEffects('A49','');
+	InitEffects('a29','');
+	InitEffects('a1','');
+	InitEffects('a19','');
+	InitEffects('a3','');
+	InitEffects('a4','');
+	InitEffects('a5','');
+	InitEffects('a6','');
+	InitEffects('a7','');
+	InitEffects('a52','');
+	InitEffects('a30','');
+	InitEffects('a20','');
+	InitEffects('a53','');
+	InitEffects('a8','');
+	InitEffects('a31','');
+	InitEffects('a21','');
+	InitEffects('a10','');
+	InitEffects('a32','');
+	InitEffects('a9','');
+	InitEffects('a54','');
+	InitEffects('a22','');
+	InitEffects('a33','');
+	InitEffects('a11','');
+	InitEffects('a55','');
+	InitEffects('a23','');
+	InitEffects('a12','');
+	InitEffects('a34','');
+	InitEffects('a13','');
+	InitEffects('a24','');
+	InitEffects('a25','');
+	InitEffects('a26','');
+	InitEffects('a15','');
+//]]></script>
+</body>
+</html>

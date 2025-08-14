@@ -1,0 +1,182 @@
+
+<!doctype HTML public "-//W3C//DTD HTML 4.0 Frameset//EN">
+<html>
+<head>
+<meta http-equiv="Content-Type" content="text/html; charset=windows-1252">
+ <meta name="generator" content="Adobe RoboHelp 9">
+<title>LightWave (.lwo) Import/Export</title>
+<link rel="StyleSheet" href="../RhinoHelp.css" type="text/css">
+<style title="hcp" type="text/css">
+<!--
+p.hcp1 { text-align:right; }
+img.hcp2 { border:none; }
+span.hcp3 { font-weight:bold; }
+a.hcp4 { position:relative; }
+-->
+</style>
+</head>
+
+<body>
+<script src="../ehlpdhtm.js" type="text/javascript" language="JavaScript1.2"></script>
+<table class="CommandTopStyle" style="left: 0px; top: 16px;" cellspacing="0" 
+		 width="100%">
+	<col style="width: 95%;">
+	<col style="width: 5%;">
+	<tr>
+		<td bgcolor="#E6E6E6"><p class="CommandTop">LightWave (.lwo) Import/Export</p></td>
+		<td bgcolor="#E6E6E6"><p class="hcp1">&#160;</p></td>
+	</tr>
+</table>
+<p>LightWave is used for rendering animated and static 3-D images.</p>
+<table class="CommandSubStyle" style="left: 0px; top: 16px;" cellspacing="0" 
+		 width="100%">
+	<col style="width: 95%;">
+	<col style="width: 5%;">
+	<tr>
+		<td bgcolor="#E6E6E6"><p class="CommandTop">Import</p></td>
+		<td bgcolor="#E6E6E6"><p class="hcp1">&#160;</p></td>
+	</tr>
+</table>
+<div>
+
+<p class="Procedure-Head">To open, import, insert, and attach a file as
+ a worksession</p>
+<p class="List-Step"><img src="../number-1.png" alt="" border="0" class="hcp2">From the <span class="hcp3">File</span>
+ menu, click <span class="hcp3"><a href="../Commands/Open.htm" target="_top" id="a2" class="hcp4">Open</a></span>
+ or <span class="hcp3"><a href="../Commands/Import.htm" target="_top" id="a3" class="hcp4">Import</a></span>.</p>
+<p class="List-Step"><img src="../number-2.png" alt="" border="0" class="hcp2">In the <span class="hcp3">Open</span>
+ dialog box, select the supported file type.</p>
+<p class="List-Step"><img src="../number-3.png" alt="" border="0" class="hcp2">If the import can be configured,
+ click the <span class="hcp3">Options</span> button to specify
+ import settings.</p>
+<p class="List-Step"><img src="../number-4.png" alt="" border="0" class="hcp2">Click the <span class="hcp3">Open</span>
+ button. or press the <a href="javascript:void(0);" target="_top" id="a80" style="position: relative;" onmouseover="if (parseInt(navigator.appVersion) >= 4 &amp;&amp; typeof(BSPSPopupOnMouseOver) == 'function') BSPSPopupOnMouseOver(event);" class="BSSCPopup" onclick="BSSCPopup('../Popup_Actions/Enter_key.htm');return false;">Enter key</a>.</p>
+<p class="List-Step">&#160;</p>
+<p><span class="hcp3">Note</span>: When Rhino opens a non-3dm
+ model, the title bar reflects the name of the model that was opened. When
+ the model is saved for the first time, this model name is entered as the
+ file name. </p>
+
+
+</div>
+<p class="Option-Head">Import Notes</p>
+<p class="List-Step"><img src="../round_bullet.gif" alt="" border="0">Rhino 
+ imports line and point objects from LightWave.</p>
+<p class="List-Step"><img src="../round_bullet.gif" alt="" border="0">Rhino 
+ breaks apart objects into separate meshes and sorts them into layers by 
+ surface type.</p>
+<p class="List-Step"><img src="../round_bullet.gif" alt="" border="0">LightWave 
+ files contain polygon mesh objects. They are not converted to <a href="http://www.rhino3d.com/nurbs" id="a7" target="_blank" class="hcp4">NURBS</a>.</p>
+<p class="Dialog-Box-Title">LWO Import Options</p>
+<div>
+<p class="Option-Title">Unweld ___ degrees</p>
+<p class="Option-Description">The minimum angle between mesh polygon normals 
+ where unwelding of points should occur.</p>
+</div>
+<div>
+
+<p class="Option-Title"><img src="../checkbox.png" alt="" border="0" class="hcp2">Always use these settings.
+ Do not show this dialog again.</p>
+<p class="Option-Description">Saves the current settings and turns off
+ the dialog display.</p>
+<p class="Procedure-Head-2">To turn the message back on</p>
+<p class="List-Step-2"><img src="../number_onestep.gif" alt="" border="0" class="hcp2">Click the <a href="../Commands/Save.htm#SaveOptions" target="_top" id="a81" class="hcp4">Options</a>
+ button in the <a href="../Commands/Save.htm" target="_top" id="a82" class="hcp4">Save</a>
+ dialog box.</p>
+
+
+</div>
+<table class="CommandSubStyle" style="left: 0px; top: 16px;" cellspacing="0" 
+		 width="100%">
+	<col style="width: 95%;">
+	<col style="width: 5%;">
+	<tr>
+		<td bgcolor="#E6E6E6"><p class="CommandTop">Export</p></td>
+		<td bgcolor="#E6E6E6"><p class="hcp1">&#160;</p></td>
+	</tr>
+</table>
+<div>
+
+<p class="Procedure-Head">To save as or export a Rhino model</p>
+<p class="List-Step"><img src="../number-1.png" alt="" border="0" class="hcp2">From the <span class="hcp3">File</span>
+ menu, click <span class="hcp3"><a href="../Commands/Export.htm" target="_top" id="a4" class="hcp4">Export
+ Selected</a></span> or <span class="hcp3"><a href="../Commands/SaveAs.htm" target="_top" id="a5" class="hcp4">Save
+ As</a></span>.</p>
+<p class="List-Step"><img src="../number-2.png" alt="" border="0" class="hcp2">In the dialog box, the <span class="hcp3">Files of type</span> list displays the
+ currently supported file types for export.</p>
+<p class="List-Step"><img src="../number-3.png" alt="" border="0" class="hcp2">In the <span class="hcp3">Files
+ of type</span> box, select the supported file type.</p>
+<p class="List-Step"><img src="../number-4.png" alt="" border="0" class="hcp2">In the <span class="hcp3">File
+ name</span> box, select or type a file name.</p>
+<p class="List-Step"><img src="../number-5.png" alt="" border="0" class="hcp2">Specify what is to be saved.</p>
+<p class="Option-Description-2"><a href="../Commands/Save.htm#SaveSmall" target="_top" id="a83" class="hcp4">Save Small</a></p>
+<p class="Option-Description-2"><a href="../Commands/Save.htm#Save_geometry_only" target="_top" id="a84" class="hcp4">Save
+ geometry only</a></p>
+<p class="List-Step"><img src="../number-6.png" alt="" border="0" class="hcp2">If the export can be configured,
+ click the <span class="hcp3">Options</span> button to specify
+ export settings.</p>
+<p class="List-Step"><img src="../number-7.png" alt="" border="0" class="hcp2">If the file type creates only
+ mesh objects, in the <a href="../Information/Polygon_Mesh_Simple_Options.htm" target="_top" id="a85" class="hcp4">Polygon Mesh
+ Objects</a> dialog box, specify the mesh settings.</p>
+
+
+</div>
+<p class="Dialog-Box-Title">LWO Export Options</p>
+<p class="Option-Title">Version 5 or earlier (65535 points maximum)</p>
+<p class="Option-Description">If exporting to a version of LightWave version 
+ 5 or earlier, the LightWave file is limited to 65,535 points for the entire 
+ file. Export large Rhino models in pieces or export as <a href="Wavefront_obj_Import_Export.htm" id="A27" class="hcp4">OBJ 
+ file format</a>, which does not have the 65,000 polygon limitation.</p>
+<p class="Option-Title">Version 6 or later</p>
+<p class="Option-Description">No point limitation.</p>
+<div>
+
+<p class="Option-Title"><img src="../checkbox.png" alt="" border="0" class="hcp2">Always use these settings.
+ Do not show this dialog again.</p>
+<p class="Option-Description">Saves the current settings and turns off
+ the dialog display.</p>
+<p class="Procedure-Head-2">To turn the message back on</p>
+<p class="List-Step-2"><img src="../number_onestep.gif" alt="" border="0" class="hcp2">Click the <a href="../Commands/Save.htm#SaveOptions" target="_top" id="a86" class="hcp4">Options</a>
+ button in the <a href="../Commands/Save.htm" target="_top" id="a87" class="hcp4">Save</a>
+ dialog box.</p>
+
+
+</div>
+<p class="Option-Head">Export Notes</p>
+<p class="List-Step"><img src="../round_bullet.gif" alt="" border="0">LWO 
+ only exports mesh or meshable (surfaces, polysurfaces, etc.) objects, 
+ NOT curves, polylines, points, etc.</p>
+<p class="List-Step"><img src="../round_bullet.gif" alt="" border="0">Use 
+ the <span class="hcp3"><a href="../Commands/ExtractControlPolygon.htm" id="a79" class="hcp4">ExtractControlPolygon</a></span> 
+ command to convert smooth Rhino surfaces into polygon meshes that you 
+ can convert into MetaNURBS objects in LightWave.</p>
+<p class="List-Step"><img src="../round_bullet.gif" alt="" border="0">Object 
+ names will be used when exporting the LightWave file instead of a generic 
+ name.</p>
+<h2 class="InfoHead-3">See Also</h2>
+<p><a href="http://en.wikipedia.org/wiki/LightWave" target="_blank" id="a1" 
+		 style="font-style: italic; position: relative;">LightWave 3D</a> 
+ </p>
+
+
+<script type="text/javascript" language="JavaScript1.2">//<![CDATA[
+	if( typeof( InitEffects ) != 'function' ) InitEffects = new Function();
+	InitEffects('A27','');
+	InitEffects('a1','');
+	InitEffects('a2','');
+	InitEffects('a80','');
+	InitEffects('a81','');
+	InitEffects('a3','');
+	InitEffects('a4','');
+	InitEffects('a82','');
+	InitEffects('a5','');
+	InitEffects('a83','');
+	InitEffects('a84','');
+	InitEffects('a7','');
+	InitEffects('a85','');
+	InitEffects('a86','');
+	InitEffects('a87','');
+	InitEffects('a79','');
+//]]></script>
+</body>
+</html>

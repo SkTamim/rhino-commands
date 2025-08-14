@@ -1,0 +1,595 @@
+
+<!doctype HTML public "-//W3C//DTD HTML 4.0 Frameset//EN">
+<html>
+<head>
+<meta http-equiv="Content-Type" content="text/html; charset=windows-1252">
+<meta http-equiv="Content-Language" content="en-US">
+<meta name="MS-HAID" content="Render">
+ <meta name="generator" content="Adobe RoboHelp 9">
+<title>TexturePalette</title>
+<link rel="StyleSheet" href="../RhinoHelp.css" type="text/css">
+<link rel="StyleSheet" href="../jquery-ui-1.8.19.custom.css" type="text/css">
+<style title="hcp" type="text/css">
+<!--
+a.hcp1 { position:relative; }
+img.hcp2 { border:none; }
+td.hcp3 { border-top:Solid 1px #c0c0c0;
+vertical-align:top;
+padding-bottom:9px; }
+span.hcp4 { font-weight:bold; }
+span.hcp5 { font-style:italic; }
+tr.hcp6 { vertical-align:top; }
+td.hcp7 { padding-left:0px;
+padding-right:0px; }
+-->
+</style>
+</head>
+<body><a name="642b3b9347ca42c9b00b820c00c373fa=1"></a>
+<script src="../ehlpdhtm.js" type="text/javascript" language="JavaScript1.2">
+</script><script type="text/javascript" language="JavaScript1.2" src="../RmaMedia.js">
+</script><script type="text/javascript" src="../jquery-1.7.1.min.js" language="JavaScript1.2">
+</script><script type="text/javascript" src="../jquery-ui-1.8.19.custom.min.js" language="JavaScript1.2">
+</script><script type="text/javascript" language="JavaScript1.2">
+//<![CDATA[
+$(document).ready((function() { $("#accordion" ).accordion({collapsible:true, active: false, icons: { "header": "ui-icon-circle-plus", "headerSelected": "ui-icon-circle-minus" }}); }));
+//]]>
+</script>
+<table class="CommandTopStyle" style="left: 0px; top: 16px;" cellspacing="0" width="100%">
+<col style="width: 95%;">
+<col style="width: 5%;">
+<tr>
+<td bgcolor="#E6E6E6">
+<p class="CommandTop">TexturePalette</p>
+</td>
+<td bgcolor="#E6E6E6">
+<p style="text-align: right;">&#160;</p>
+</td>
+</tr>
+</table>
+<div id="accordion">
+<h3><a href="#" id="a19" class="hcp1">Where can I find this command?</a></h3>
+<table class="TableNormal" style="margin-left: 0px; left: 0px; top: 0px; height: 130px; margin-right: 0pt; margin-top: 0pt;" cellspacing="0px" width="100%" bgcolor="#E6E6E6">
+<col style="width: 33.333%;">
+<col style="width: 33.333%;">
+<col style="width: 33.333%;">
+<tr>
+<td style="border-top: Solid 1px #c0c0c0; vertical-align: top;">
+<p class="InfoHead-5"><img src="../_a_blank.png" alt="" border="0" class="hcp2">Toolbars</p>
+<div>
+
+<p class="Menu-Descriptions" style="position: relative;"><a href="javascript:void(0);" id="a52" style="position: relative; " onmouseover="if (parseInt(navigator.appVersion) >= 4 &amp;&amp; typeof(BSPSPopupOnMouseOver) == 'function') BSPSPopupOnMouseOver(event);" class="BSSCPopup" onclick="BSSCPopup('../Popup_MoreInformation/ToolbarWhatToDo.htm');return false;">Not&#160;on&#160;toolbars.</a></p>
+
+
+</div></td>
+<td class="hcp3">
+<p class="InfoHead-5"><img src="../image/icons/MenuIcon.png" alt="" border="0" class="hcp2">Menus</p>
+<p class="Menu-Descriptions"><a href="javascript:void(0);" style="position: relative;" id="a5" onmouseover="if (parseInt(navigator.appVersion) >= 4 &amp;&amp; typeof(BSPSPopupOnMouseOver) == 'function') BSPSPopupOnMouseOver(event);" class="BSSCPopup" onclick="BSSCPopup('../MenuMap/Panels_Menu.htm');return false;">Panels</a></p>
+<p class="Menu-Descriptions"><a href="javascript:void(0);" style="position: relative;" id="a4" onmouseover="if (parseInt(navigator.appVersion) >= 4 &amp;&amp; typeof(BSPSPopupOnMouseOver) == 'function') BSPSPopupOnMouseOver(event);" class="BSSCPopup" onclick="BSSCPopup('../MenuMap/Render_menu.htm');return false;">Render</a></p>
+<p class="Menu-Descriptions-2">Texture&#160;Palette</p>
+</td>
+<td class="hcp3">
+<p class="InfoHead-5"><img src="../ctrlplus.png" alt="" border="0" class="hcp2">Shortcut</p>
+</td>
+</tr>
+</table>
+</div>
+<p class="Dialog-Box-Title">TexturePalette command</p>
+<p>Textures can be dragged and dropped onto <a href="MaterialEditor.htm" id="A15" class="hcp1">Material</a> and <a href="EnvironmentEditor.htm" id="A18" class="hcp1">Environment</a> controls.</p>
+<p>Any number of textures can be stored in the model. Textures can also be designed in-place in the material and environment editors by adding textures as child. Opening a floating preview allows visualization of the texture during its development.</p>
+<p>Lower-level procedural textures such as <span class="hcp4">Perturbing</span>, <span class="hcp4">Noise</span>, and <span class="hcp4">Waves</span> allow the design of complex new procedural textures. The high-level textures (<span class="hcp4">Wood</span>, <span class="hcp4">Marble</span>, etc.) are made by combining lower-level components.</p>
+<p>Textures can be assigned as children to many other content types. The texture list (shown in the <span class="hcp4">Texture Editor</span>) is typically used as a palette of stored ready-to-use textures.</p>
+<p>Specifies the color, finish, transparency, texture, and bump for use by the built-in Rhino renderer.</p>
+<p class="Dialog-Box-Title">Textures Panel</p>
+<p class="Option-Title"><span class="hcp5"><a href="javascript:void(0);" style="position: relative;" id="a9" onmouseover="if (parseInt(navigator.appVersion) >= 4 &amp;&amp; typeof(BSPSPopupOnMouseOver) == 'function') BSPSPopupOnMouseOver(event);" class="BSSCPopup" onclick="BSSCPopup('../Popup_MoreInformation/Panel_Options.htm');return false;"><img src="../image/icons/PanelOptions.png" alt="" border="0" class="hcp2"></a></span><a href="javascript:void(0);" style="position: relative;" id="a16" onmouseover="if (parseInt(navigator.appVersion) >= 4 &amp;&amp; typeof(BSPSPopupOnMouseOver) == 'function') BSPSPopupOnMouseOver(event);" class="BSSCPopup" onclick="BSSCPopup('../Popup_MoreInformation/Panel_Options.htm');return false;">Options</a></p>
+<p class="Option-Title"><img src="../image/icons/MET_LeftArrow.png" alt="" border="0" class="hcp2">Back</p>
+<p class="Option-Description">Walks back though the previously selected textures.</p>
+<p class="Option-Title"><img src="../image/icons/MET_RightArrow.png" alt="" border="0" class="hcp2">Forward</p>
+<p class="Option-Description">Walks forward through the previously selected textures.</p>
+<p class="Option-Title"><img src="../image/icons/TextureTabIcon.png" alt="" border="0" class="hcp2">Currently selected texture name</p>
+<p class="Option-Description">Displays the current texture icon and name.</p>
+<p class="Option-Title"><img src="../image/icons/PanelWrench.png" alt="" border="0" class="hcp2">Menu</p>
+<p class="Option-Description">Displays the <a href="TexturePalette.htm#Tools_menu" id="a23" class="hcp1">Tools menu</a><a href="EnvironmentEditor.htm#Tools_menu" id="a24" class="hcp1">.</a></p>
+<p class="Option-Title"><img src="../image/icons/PanelHelp.png" alt="" border="0" class="hcp2">Help</p>
+<p class="Dialog-Box-Title">Previews</p>
+<p>Displays the preview thumbnail.</p>
+<p class="List-Step"><img src="../number_onestep.gif" alt="" border="0" class="hcp2">Right-click a thumbnail to display the <a href="javascript:void(0);" style="position: relative;" id="a22" onmouseover="if (parseInt(navigator.appVersion) >= 4 &amp;&amp; typeof(BSPSPopupOnMouseOver) == 'function') BSPSPopupOnMouseOver(event);" class="BSSCPopup" onclick="BSSCPopup('../Popup_MoreInformation/TextureToolsMenu.htm');return false;">texture context menu</a>.</p>
+<p class="List-Step"><img src="../number_onestep.gif" alt="" border="0" class="hcp2">Right-click the blank area to display the <a href="javascript:void(0);" style="position: relative;" id="a28" onmouseover="if (parseInt(navigator.appVersion) >= 4 &amp;&amp; typeof(BSPSPopupOnMouseOver) == 'function') BSPSPopupOnMouseOver(event);" class="BSSCPopup" onclick="BSSCPopup('../Popup_MoreInformation/New_Texture_tools_menu.htm');return false;">new texture context menu</a>.</p>
+<p class="Option-Title"><img src="../image/icons/AddNewPlus.png" alt="" border="0" class="hcp2"><a href="TexturePalette.htm#Create_New" id="a29" class="hcp1">Add new</a></p>
+<p class="Option-Description">Creates a new texture with the default settings.</p>
+<p class="Option-Title"><img src="../image/icons/WindowBlind.png" alt="" border="0" class="hcp2">Window blind control</p>
+<p class="Option-Description">Closes/Opens the editor.</p>
+<p class="Dialog-Box-Title"><a name="Name" id="Name"></a>Name</p>
+<p>Names the texture.</p>
+<p><span class="hcp4">Note</span>: When a texture or image file is dragged to a Rhino object, a material with that image is assigned to the object.</p>
+<p class="Dialog-Box-Title"><a name="Colors" id="Colors"></a><a name="Texture_Summary" id="Texture_Summary"></a>Colors</p>
+<p>The colors panel lists the color controls available for the texture and allows assignment of child nodes and adjustment of the amounts.</p>
+<p class="Option-Head">Color 1 / Color 2</p>
+<p>Sets the colors for the texture.</p>
+<p class="Procedure-Head">To assign colors</p>
+<p class="List-Step"><img src="../number-1.png" alt="" border="0" class="hcp2">Click in the <span class="hcp4">(empty - click to assign)</span> control.</p>
+<p class="List-Step">The checkbox automatically becomes checked the first time you do this. You can clear the checkbox to turn off the assignment.</p>
+<p class="List-Step"><img src="../number-2.png" alt="" border="0" class="hcp2">Select a texture to use.</p>
+<p class="List-Step"><img src="../number-3.png" alt="" border="0" class="hcp2">In the edit box, specify the percentage of strength the image will use to affect the color, transparency, bump, or environment.</p>
+<p class="Option-Title"><img src="../checkbox.png" alt="" border="0" class="hcp2">Swap colors</p>
+<p class="Option-Description">Reverses the color on the texture.</p>
+<p class="Option-Title"><img src="../checkbox.png" alt="" border="0" class="hcp2">Super sample</p>
+<p class="Option-Description">Performs a basic randomized multi-sampling of the texture. This can help with moiré effects in sub-pixel ray sampling conditions.</p>
+<p class="Dialog-Box-Title"><a name="Mapping" id="Mapping"></a>Mapping</p>
+<p>A local mapping panel, 2-D or 3-D depending on the texture type, appears when a texture is added.</p>
+<p class="Dialog-Box-Title-2"><a name="2DTexture_Mapping"></a>2-D Texture Mapping</p>
+<p class="Option-Description">The 2-D local mapping panel provides access to the offset, repeat and rotation values for a texture in uv space.</p>
+<p class="Option-Title-2">Offset</p>
+<p class="Option-Description-2">Offsets the texture in the u- and v-directions.</p>
+<p class="Option-Title-3">U</p>
+<p class="Option-Description-3">The amount of offset in the u-direction.</p>
+<p class="Option-Title-3">V</p>
+<p class="Option-Description-3">The amount of offset in the v-direction.</p>
+<p class="Option-Title-3"><img src="../image/icons/LockAspect.png" alt="" border="0" class="hcp2">Lock</p>
+<p class="Option-Description-3">Sets the u-offset and the v-offset to the same value.</p>
+<p class="Option-Title-3"><img src="../image/icons/UnlockAspect.png" alt="" border="0" class="hcp2">Unlock</p>
+<p class="Option-Description-3">Allows setting the u-offset and the v-offset to different values.</p>
+<p class="Option-Title-2">Repeat</p>
+<p class="Option-Description-2">Repeats the texture in the u- and v-directions.</p>
+<p class="Option-Title-3">U</p>
+<p class="Option-Description-3">The number of times the texture repeats in the u-direction.</p>
+<p class="Option-Title-3">V</p>
+<p class="Option-Description-3">The number of times the texture repeats in the v-direction.</p>
+<p class="Option-Title-3"><img src="../image/icons/LockAspect.png" alt="" border="0" class="hcp2">Lock</p>
+<p class="Option-Description-3">Sets the u-repeat and the v-repeat to the same value.</p>
+<p class="Option-Title-3"><img src="../image/icons/UnlockAspect.png" alt="" border="0" class="hcp2">Unlock</p>
+<p class="Option-Description-3">Allows setting the u-repeat and the v-repeat to different values.</p>
+<p class="Option-Title-2">Rotation</p>
+<p class="Option-Description-2">The rotation angle for the texture.</p>
+<p class="Option-Title-2"><img src="../checkbox.png" alt="" border="0" class="hcp2">Decal</p>
+<p class="Option-Description-2">The texture renders transparently outside the 0-1 domain of uv space.</p>
+<p class="Option-Title-2"><img src="../radiobutton.png" alt="" border="0" class="hcp2">View based</p>
+<p class="Option-Description-2">Maps view plane coordinates to uv space.</p>
+<p class="Option-Title-2"><img src="../radiobutton.png" alt="" border="0" class="hcp2">Environment map</p>
+<p class="Option-Description-2">Map environment map coordinates on the object to uv space on the texture.</p>
+<p class="Option-Title-2"><img src="../radiobutton.png" alt="" border="0" class="hcp2">Screen</p>
+<p class="Option-Description-2"><img src="../infonotavailableatthistime.png" alt="" border="0" class="hcp2"></p>
+<p class="Option-Title-2"><img src="../radiobutton.png" alt="" border="0" class="hcp2">WCS</p>
+<p class="Option-Description-2"><img src="../infonotavailableatthistime.png" alt="" border="0" class="hcp2"></p>
+<p class="Option-Title-2"><img src="../radiobutton.png" alt="" border="0" class="hcp2">WCS (box style)</p>
+<p class="Option-Description-2"><img src="../infonotavailableatthistime.png" alt="" border="0" class="hcp2"></p>
+<p class="Option-Title-2">Mapping Channel</p>
+<p class="Option-Description-2">Specifies which mapping channel on the object the uv coordinates are taken from.</p>
+<p class="Option-Title-2"><img src="../checkbox.png" alt="" border="0" class="hcp2">Preview local mapping</p>
+<p class="Option-Description-2"><img src="../infonotavailableatthistime.png" alt="" border="0" class="hcp2"></p>
+<p class="Option-Title-2"><span class="buttontext">Display in Viewport</span></p>
+<p class="Option-Description-2"><img src="../infonotavailableatthistime.png" alt="" border="0" class="hcp2"></p>
+<p class="Dialog-Box-Title-2"><a name="3DTexture_Mapping"></a>3-D Texture Mapping</p>
+<p class="Option-Description">The 3-D local mapping panel provides access to the offset, rotation, and repeat controls for U, V and W in texture space.</p>
+<p class="Option-Title-2">Offset</p>
+<p class="Option-Description-2">Offsets the texture in the u-, v-, and w-directions.</p>
+<p class="Option-Title-3">U</p>
+<p class="Option-Description-3">The amount of offset in the u-direction.</p>
+<p class="Option-Title-3">V</p>
+<p class="Option-Description-3">The amount of offset in the v-direction.</p>
+<p class="Option-Title-3">W</p>
+<p class="Option-Description-3">The amount of offset in the w-direction.</p>
+<p class="Option-Title-3"><img src="../image/icons/LockAspect3d.png" alt="" border="0" class="hcp2">Lock</p>
+<p class="Option-Description-3">Sets the u-offset and the v-offset to the same value.</p>
+<p class="Option-Title-3"><img src="../image/icons/UnlockAspect3d.png" alt="" border="0" class="hcp2">Unlock</p>
+<p class="Option-Description-3">Allows setting the u-offset and the v-offset to different values.</p>
+<p class="Option-Title-2">Repeat</p>
+<p class="Option-Description-2">Repeats the texture in the u-, v-, w-directions.</p>
+<p class="Option-Title-3">U</p>
+<p class="Option-Description-3">The number of times the texture repeats in the u-direction.</p>
+<p class="Option-Title-3">V</p>
+<p class="Option-Description-3">The number of times the texture repeats in the v-direction.</p>
+<p class="Option-Title-3">W</p>
+<p class="Option-Description-3">The number of times the texture repeats in the w-direction.</p>
+<p class="Option-Title-3"><img src="../image/icons/LockAspect3d.png" alt="" border="0" class="hcp2">Lock</p>
+<p class="Option-Description-3">Sets the u-repeat and the v-repeat to the same value.</p>
+<p class="Option-Title-3"><img src="../image/icons/UnlockAspect3d.png" alt="" border="0" class="hcp2">Unlock</p>
+<p class="Option-Description-3">Allows setting the u-repeat and the v-repeat to different values.</p>
+<p class="Option-Title-2">Rotation</p>
+<p class="Option-Description-2">The rotation angle for the texture in the u-, v-, w-directions.</p>
+<p class="Option-Title-3">U</p>
+<p class="Option-Description-3">The rotation angle for the texture in the u-direction.</p>
+<p class="Option-Title-3">V</p>
+<p class="Option-Description-3">The rotation angle for the texture in the v-direction.</p>
+<p class="Option-Title-3">W</p>
+<p class="Option-Description-3">The rotation angle for the texture in the w-direction.</p>
+<p class="Option-Title-2"><img src="../checkbox.png" alt="" border="0" class="hcp2">WCS</p>
+<p class="Option-Description-2">Texture will be mapped to world coordinates on the object, rather than UVW.</p>
+<p class="Option-Title-3"><img src="../checkbox.png" alt="" border="0" class="hcp2">WCS (box style)</p>
+<p class="Option-Description-2"><img src="../infonotavailableatthistime.png" alt="" border="0" class="hcp2"></p>
+<p class="Option-Title-2">Mapping Channel</p>
+<p class="Option-Description-2">Specifies which mapping channel on the object the UVW coordinates are taken from.</p>
+<p class="Option-Title-2"><img src="../checkbox.png" alt="" border="0" class="hcp2">Preview in 3D</p>
+<p class="Option-Description-2">Specifies whether the preview thumbnail in the editor is shown in a rendered scene or on a flat section through UVW space.</p>
+<p class="Option-Title-2"><img src="../checkbox.png" alt="" border="0" class="hcp2">Preview local mapping</p>
+<p class="Option-Description-2"><img src="../infonotavailableatthistime.png" alt="" border="0" class="hcp2"></p>
+<p class="Option-Title-2"><span class="buttontext">Display in Viewport</span></p>
+<p class="Option-Description-2"><img src="../infonotavailableatthistime.png" alt="" border="0" class="hcp2"></p>
+<p class="Dialog-Box-Title"><a name="Graph" id="Graph"></a>Graph</p>
+<p>Provides a view of the color values through a section of UVW space.</p>
+<p class="Option-Title"><img src="../image/icons/RedButton.png" alt="" border="0" class="hcp2">Red</p>
+<p class="Option-Description">Changes the graph to display the red channel.</p>
+<p class="Option-Title"><img src="../image/icons/GreenButton.png" alt="" border="0" class="hcp2">Green</p>
+<p class="Option-Description">Changes the graph to display the green channel.</p>
+<p class="Option-Title"><img src="../image/icons/BlueButton.png" alt="" border="0" class="hcp2">Blue</p>
+<p class="Option-Description">Changes the graph to display the blue channel.</p>
+<p class="Option-Title"><img src="../image/icons/AlphaButton.png" alt="" border="0" class="hcp2">Alpha</p>
+<p class="Option-Description">Changes the graph to display the alpha channel.</p>
+<p class="Option-Title"><img src="../image/icons/Luminance.png" alt="" border="0" class="hcp2">Luminance</p>
+<p class="Option-Description">Changes the graph to display the luminance channel.</p>
+<p class="Option-Title"><img src="../radiobutton.png" alt="" border="0" class="hcp2">U</p>
+<p class="Option-Description">Specifies the u-plane.</p>
+<p class="Option-Description">The value specifies the position along the u-axis the section is taken through.</p>
+<p class="Option-Title"><img src="../radiobutton.png" alt="" border="0" class="hcp2">V</p>
+<p class="Option-Description">Specifies the v-plane.</p>
+<p class="Option-Description">The value specifies the position along the v-axis the section is taken through.</p>
+<p class="Option-Title"><img src="../radiobutton.png" alt="" border="0" class="hcp2">W</p>
+<p class="Option-Description">Specifies the w-plane.</p>
+<p class="Option-Description">The value specifies the position along the w-axis the section is taken through.</p>
+<p class="Dialog-Box-Title"><a name="Output_adjustment" id="Output_adjustment"></a>Output Adjustment</p>
+<p>Allows modification of the colors in the texture without using the full Adjustment Texture utility.</p>
+<p class="Option-Head"><a name="Clamping" id="Clamping"></a>Clamping</p>
+<p class="Option-Title"><img src="../checkbox.png" alt="" border="0" class="hcp2">Clamp</p>
+<p class="Option-Description">Turns clamping on/off.</p>
+<p class="Option-Title"><img src="../checkbox.png" alt="" border="0" class="hcp2">Scale to clamp range</p>
+<p class="Option-Description">Causes the color values to be scaled so that the Min and Max values are set to 0 and 1 in the texture luminance.</p>
+<p class="Option-Description">View clamping effects using the graph panel.</p>
+<p class="Option-Title">Min/Max</p>
+<p class="Option-Description">Forces values above or below to be clamped to the Min and Max values. This is done on the luminance of the pixel.</p>
+<p class="Option-Head"><a name="Color_adjustment" id="Color_adjustment"></a>Color adjustment</p>
+<p class="Option-Title"><img src="../checkbox.png" alt="" border="0" class="hcp2">Invert</p>
+<p class="Option-Description">Creates a negative version of the texture.</p>
+<p class="Option-Title"><img src="../checkbox.png" alt="" border="0" class="hcp2">Grayscale</p>
+<p class="Option-Description">Sets the texture to gray values.</p>
+<p class="Option-Title">Gamma</p>
+<p class="Option-Description">Gamma correction codes luminance&#160;values&#160;in&#160;images. Powers larger than 1 make the shadows darker, while powers smaller than 1 make dark regions lighter.</p>
+<p class="Option-Title">Multiplier</p>
+<p class="Option-Description">Like brightness, the color values are simply multiplied by the value.</p>
+<p class="Option-Title">Saturation</p>
+<p class="Option-Description">Changes the amount of color in an image. At 0.0, the image will be converted to grayscale.</p>
+<p class="Option-Title">Gain</p>
+<p class="Option-Description">Changes the gain of the texture colors. At 0.5, the color mapping is linear. Lower numbers cause the midranges to be exaggerated, while higher numbers cause the extremities to be exaggerated.</p>
+<p class="Option-Title">Hue shift</p>
+<p class="Option-Description">Changes the hue of colors in the texture.</p>
+<p class="Dialog-Box-Title"><a name="Notes" id="Notes"></a>Notes</p>
+<p>Add notes to a content to provide extra information about it. The notes are saved with the document and all <a href="Libraries.htm" id="a1" class="hcp1">library</a> files and is displayed in the tooltip for the preview thumbnail.</p>
+<p class="CommandSub">Texture Settings</p>
+<p class="Option-Head">Image-Based Textures</p>
+<p>Image-based textures use bitmaps or other image files to create the basis for the texture.</p>
+<p class="Option-Title"><a href="javascript:void(0);" style="position: relative;" id="a2" onmouseover="if (parseInt(navigator.appVersion) >= 4 &amp;&amp; typeof(BSPSPopupOnMouseOver) == 'function') BSPSPopupOnMouseOver(event);" class="BSSCPopup" onclick="BSSCPopup('../Popup_Textures/Bitmap_Texture.htm');return false;"><img src="../image/icons/BitmapTextureIcon1.png" alt="" border="0" class="hcp2">Bitmap</a></p>
+<p class="Option-Title"><a href="javascript:void(0);" style="position: relative;" id="a3" onmouseover="if (parseInt(navigator.appVersion) >= 4 &amp;&amp; typeof(BSPSPopupOnMouseOver) == 'function') BSPSPopupOnMouseOver(event);" class="BSSCPopup" onclick="BSSCPopup('../Popup_Textures/High_Dynamic_Range_Texture.htm');return false;"><img src="../image/icons/HDRTextureIcon1.png" alt="" border="0" class="hcp2">High Dynamic Range</a>/<a href="javascript:void(0);" style="position: relative;" id="a10" onmouseover="if (parseInt(navigator.appVersion) >= 4 &amp;&amp; typeof(BSPSPopupOnMouseOver) == 'function') BSPSPopupOnMouseOver(event);" class="BSSCPopup" onclick="BSSCPopup('../Popup_Textures/High_Dynamic_Range_Texture.htm');return false;">OpenEXR Image</a></p>
+<p class="Option-Head"><a name="TextureType_Procedural" id="TextureType_Procedural"></a><a name="Procedural_Textures" id="Procedural_Textures"></a>Procedural Textures</p>
+<p>Procedural textures are defined by a mathematical function internal to the definition of the texture.</p>
+<p class="Option-Head-2">2D Procedural Textures</p>
+<p class="Option-Description">2-D textures are a function in uv space on the object as determined by the <a href="../Properties/TextureMapping.htm" id="a14" class="hcp1">texture mapping</a> on the object.</p>
+<p class="Option-Title-2"><a href="javascript:void(0);" style="position: relative;" id="a25" onmouseover="if (parseInt(navigator.appVersion) >= 4 &amp;&amp; typeof(BSPSPopupOnMouseOver) == 'function') BSPSPopupOnMouseOver(event);" class="BSSCPopup" onclick="BSSCPopup('../Popup_Textures/2D_Checker_Texture.htm');return false;"><img src="../image/icons/Texture_2DChecker.png" alt="" border="0" class="hcp2">2D Checker</a></p>
+<p class="Option-Title-2"><a href="javascript:void(0);" style="position: relative;" id="a27" onmouseover="if (parseInt(navigator.appVersion) >= 4 &amp;&amp; typeof(BSPSPopupOnMouseOver) == 'function') BSPSPopupOnMouseOver(event);" class="BSSCPopup" onclick="BSSCPopup('../Popup_Textures/Cube_Map_Texture.htm');return false;"><img src="../image/icons/Texture_CubeMap.png" alt="" border="0" class="hcp2">Cube Map</a></p>
+<p class="Option-Title-2"><a href="javascript:void(0);" style="position: relative;" id="a30" onmouseover="if (parseInt(navigator.appVersion) >= 4 &amp;&amp; typeof(BSPSPopupOnMouseOver) == 'function') BSPSPopupOnMouseOver(event);" class="BSSCPopup" onclick="BSSCPopup('../Popup_Textures/Dots_Texture.htm');return false;"><img src="../image/icons/Texture_Dots.png" alt="" border="0" class="hcp2">Dots</a></p>
+<p class="Option-Title-2"><a href="javascript:void(0);" style="position: relative;" id="a31" onmouseover="if (parseInt(navigator.appVersion) >= 4 &amp;&amp; typeof(BSPSPopupOnMouseOver) == 'function') BSPSPopupOnMouseOver(event);" class="BSSCPopup" onclick="BSSCPopup('../Popup_Textures/Exposure_Texture.htm');return false;"><img src="../image/icons/Texture_Exposure.png" alt="" border="0" class="hcp2">Exposure</a></p>
+<p class="Option-Title-2"><a href="javascript:void(0);" style="position: relative;" id="a20" onmouseover="if (parseInt(navigator.appVersion) >= 4 &amp;&amp; typeof(BSPSPopupOnMouseOver) == 'function') BSPSPopupOnMouseOver(event);" class="BSSCPopup" onclick="BSSCPopup('../Popup_Textures/Grid_Texture.htm');return false;"><img src="../image/icons/Texture_Grid.png" alt="" border="0" class="hcp2">Grid</a></p>
+<p class="Option-Title-2"><a href="javascript:void(0);" style="position: relative;" id="a26" onmouseover="if (parseInt(navigator.appVersion) >= 4 &amp;&amp; typeof(BSPSPopupOnMouseOver) == 'function') BSPSPopupOnMouseOver(event);" class="BSSCPopup" onclick="BSSCPopup('../Popup_Textures/Mask_Texture.htm');return false;"><img src="../image/icons/Texture_Mask.png" alt="" border="0" class="hcp2">Mask</a></p>
+<p class="Option-Title-2"><a href="javascript:void(0);" style="position: relative;" id="a32" onmouseover="if (parseInt(navigator.appVersion) >= 4 &amp;&amp; typeof(BSPSPopupOnMouseOver) == 'function') BSPSPopupOnMouseOver(event);" class="BSSCPopup" onclick="BSSCPopup('../Popup_Textures/Resample_Texture.htm');return false;"><img src="../image/icons/Texture_Resample.png" alt="" border="0" class="hcp2">Resample</a></p>
+<p class="Option-Title-2"><a href="javascript:void(0);" style="position: relative;" id="a33" onmouseover="if (parseInt(navigator.appVersion) >= 4 &amp;&amp; typeof(BSPSPopupOnMouseOver) == 'function') BSPSPopupOnMouseOver(event);" class="BSSCPopup" onclick="BSSCPopup('../Popup_Textures/Single_Color_Texture.htm');return false;"><img src="../image/icons/Texture_SingleColor.png" alt="" border="0" class="hcp2">Single Color</a></p>
+<p class="Option-Title-2"><a href="javascript:void(0);" style="position: relative;" id="a34" onmouseover="if (parseInt(navigator.appVersion) >= 4 &amp;&amp; typeof(BSPSPopupOnMouseOver) == 'function') BSPSPopupOnMouseOver(event);" class="BSSCPopup" onclick="BSSCPopup('../Popup_Textures/Texture_Adjustment_Texture.htm');return false;"><img src="../image/icons/Texture_TextureAdjustment.png" alt="" border="0" class="hcp2">Texture Adjustment</a></p>
+<p class="Option-Title-2"><a href="javascript:void(0);" style="position: relative;" id="a35" onmouseover="if (parseInt(navigator.appVersion) >= 4 &amp;&amp; typeof(BSPSPopupOnMouseOver) == 'function') BSPSPopupOnMouseOver(event);" class="BSSCPopup" onclick="BSSCPopup('../Popup_Textures/Waves_Texture.htm');return false;"><img src="../image/icons/Texture_Waves.png" alt="" border="0" class="hcp2">Waves</a></p>
+<p class="Option-Head-2">3-D Procedural Textures</p>
+<p class="Option-Description">3-D textures are a function in uvw space on the object&#160;as determined by the <a href="../Properties/TextureMapping.htm" id="a36" class="hcp1">texture mapping</a> on the object.</p>
+<p class="Option-Title-2"><a href="javascript:void(0);" style="position: relative;" id="a37" onmouseover="if (parseInt(navigator.appVersion) >= 4 &amp;&amp; typeof(BSPSPopupOnMouseOver) == 'function') BSPSPopupOnMouseOver(event);" class="BSSCPopup" onclick="BSSCPopup('../Popup_Textures/3D_Checker_Texture.htm');return false;"><img src="../image/icons/Texture_3DChecker.png" alt="" border="0" class="hcp2">3D Checker</a></p>
+<p class="Option-Title-2"><a href="javascript:void(0);" style="position: relative;" id="a38" onmouseover="if (parseInt(navigator.appVersion) >= 4 &amp;&amp; typeof(BSPSPopupOnMouseOver) == 'function') BSPSPopupOnMouseOver(event);" class="BSSCPopup" onclick="BSSCPopup('../Popup_Textures/Blend_Texture.htm');return false;"><img src="../image/icons/Texture_Blend.png" alt="" border="0" class="hcp2">Blend</a></p>
+<p class="Option-Title-2"><a href="javascript:void(0);" style="position: relative;" id="a39" onmouseover="if (parseInt(navigator.appVersion) >= 4 &amp;&amp; typeof(BSPSPopupOnMouseOver) == 'function') BSPSPopupOnMouseOver(event);" class="BSSCPopup" onclick="BSSCPopup('../Popup_Textures/fBm_Texture.htm');return false;"><img src="../image/icons/Texture_fBm.png" alt="" border="0" class="hcp2">fBm</a></p>
+<p class="Option-Title-2"><a href="javascript:void(0);" style="position: relative;" id="a40" onmouseover="if (parseInt(navigator.appVersion) >= 4 &amp;&amp; typeof(BSPSPopupOnMouseOver) == 'function') BSPSPopupOnMouseOver(event);" class="BSSCPopup" onclick="BSSCPopup('../Popup_Textures/Gradient_Texture.htm');return false;"><img src="../image/icons/Texture_Gradient.png" alt="" border="0" class="hcp2">Gradient</a></p>
+<p class="Option-Title-2"><a href="javascript:void(0);" style="position: relative;" id="a41" onmouseover="if (parseInt(navigator.appVersion) >= 4 &amp;&amp; typeof(BSPSPopupOnMouseOver) == 'function') BSPSPopupOnMouseOver(event);" class="BSSCPopup" onclick="BSSCPopup('../Popup_Textures/Granite_Texture.htm');return false;"><img src="../image/icons/Texture_Granite.png" alt="" border="0" class="hcp2">Granite</a></p>
+<p class="Option-Title-2"><a href="javascript:void(0);" style="position: relative;" id="a42" onmouseover="if (parseInt(navigator.appVersion) >= 4 &amp;&amp; typeof(BSPSPopupOnMouseOver) == 'function') BSPSPopupOnMouseOver(event);" class="BSSCPopup" onclick="BSSCPopup('../Popup_Textures/Marble_Texture.htm');return false;"><img src="../image/icons/Texture_Marble.png" alt="" border="0" class="hcp2">Marble</a></p>
+<p class="Option-Title-2"><a href="javascript:void(0);" style="position: relative;" id="a43" onmouseover="if (parseInt(navigator.appVersion) >= 4 &amp;&amp; typeof(BSPSPopupOnMouseOver) == 'function') BSPSPopupOnMouseOver(event);" class="BSSCPopup" onclick="BSSCPopup('../Popup_Textures/Noise_Texture.htm');return false;"><img src="../image/icons/Texture_Noise.png" alt="" border="0" class="hcp2">Noise</a></p>
+<p class="Option-Title-2"><a href="javascript:void(0);" style="position: relative;" id="a44" onmouseover="if (parseInt(navigator.appVersion) >= 4 &amp;&amp; typeof(BSPSPopupOnMouseOver) == 'function') BSPSPopupOnMouseOver(event);" class="BSSCPopup" onclick="BSSCPopup('../Popup_Textures/Perlin_Marble_Texture.htm');return false;"><img src="../image/icons/Texture_Perturbing.png" alt="" border="0" class="hcp2">Perlin Marble</a></p>
+<p class="Option-Title-2"><a href="javascript:void(0);" style="position: relative;" id="a45" onmouseover="if (parseInt(navigator.appVersion) >= 4 &amp;&amp; typeof(BSPSPopupOnMouseOver) == 'function') BSPSPopupOnMouseOver(event);" class="BSSCPopup" onclick="BSSCPopup('../Popup_Textures/Perturbing_Texture.htm');return false;"><img src="../image/icons/Texture_PerlinMarble.png" alt="" border="0" class="hcp2">Perturbing</a></p>
+<p class="Option-Title-2"><a href="javascript:void(0);" style="position: relative;" id="a46" onmouseover="if (parseInt(navigator.appVersion) >= 4 &amp;&amp; typeof(BSPSPopupOnMouseOver) == 'function') BSPSPopupOnMouseOver(event);" class="BSSCPopup" onclick="BSSCPopup('../Popup_Textures/Stucco_Texture.htm');return false;"><img src="../image/icons/Texture_Stucco.png" alt="" border="0" class="hcp2">Stucco</a></p>
+<p class="Option-Title-2"><a href="javascript:void(0);" style="position: relative;" id="a47" onmouseover="if (parseInt(navigator.appVersion) >= 4 &amp;&amp; typeof(BSPSPopupOnMouseOver) == 'function') BSPSPopupOnMouseOver(event);" class="BSSCPopup" onclick="BSSCPopup('../Popup_Textures/Tile_Texture.htm');return false;"><img src="../image/icons/Texture_Tile.png" alt="" border="0" class="hcp2">Tile</a></p>
+<p class="Option-Title-2"><a href="javascript:void(0);" style="position: relative;" id="a48" onmouseover="if (parseInt(navigator.appVersion) >= 4 &amp;&amp; typeof(BSPSPopupOnMouseOver) == 'function') BSPSPopupOnMouseOver(event);" class="BSSCPopup" onclick="BSSCPopup('../Popup_Textures/Turbulence_Texture.htm');return false;"><img src="../image/icons/Texture_Turbulence.png" alt="" border="0" class="hcp2">Turbulence</a></p>
+<p class="Option-Title-2"><a href="javascript:void(0);" style="position: relative;" id="a49" onmouseover="if (parseInt(navigator.appVersion) >= 4 &amp;&amp; typeof(BSPSPopupOnMouseOver) == 'function') BSPSPopupOnMouseOver(event);" class="BSSCPopup" onclick="BSSCPopup('../Popup_Textures/Wood_Texture.htm');return false;"><img src="../image/icons/Texture_Wood.png" alt="" border="0" class="hcp2">Wood</a></p>
+<p class="Option-Head">General Textures</p>
+<p class="Option-Title"><a href="javascript:void(0);" style="position: relative;" id="a50" onmouseover="if (parseInt(navigator.appVersion) >= 4 &amp;&amp; typeof(BSPSPopupOnMouseOver) == 'function') BSPSPopupOnMouseOver(event);" class="BSSCPopup" onclick="BSSCPopup('../Popup_Textures/Projection_Changer_Texture.htm');return false;"><img src="../image/icons/Texture_ProjectionChanger.png" alt="" border="0" class="hcp2">Projection Changer</a></p>
+<p class="Option-Head">Utility Textures</p>
+<p class="Option-Title"><a href="javascript:void(0);" style="position: relative;" id="a51" onmouseover="if (parseInt(navigator.appVersion) >= 4 &amp;&amp; typeof(BSPSPopupOnMouseOver) == 'function') BSPSPopupOnMouseOver(event);" class="BSSCPopup" onclick="BSSCPopup('../Popup_Textures/Physical_Sky_Texture.htm');return false;"><img src="../image/icons/Texture_PhysicalSky.png" alt="" border="0" class="hcp2">Physical Sky</a></p>
+<div>
+
+<p class="CommandSub">Saving render content</p>
+<p>Materials, environments, and textures are stored in the model, but render
+ content can also be saved to files that can be shared between models.
+ Content can be dragged between Rhino sessions and into a folder. </p>
+<p>Color swatches can be dragged and dropped in the same way.</p>
+<p>The <span class="hcp4"><a href="Libraries.htm" target="_top" id="a53" class="hcp1">Libraries</a></span>
+ panel displays the default content folder. Use this to drag and drop content
+ into the model or to drag and drop model content to an external file.</p>
+</div>
+<p class="CommandSub"><img src="../image/icons/PanelWrench.png" alt="" border="0" class="hcp2">Tools menu<a name="Tools_menu" id="Tools_menu"></a></p>
+<p>These settings also appear on right-click context menus for the thumbnail previews and the thumbnail background.</p>
+<hr size="1" align="center">
+<p class="Option-Title"><img src="../image/icons/ToolbarPlus.png" alt="" border="0" class="hcp2">Create New Texture<a name="Create_New" id="Create_New"></a></p>
+<p class="Option-Description">Creates a new bitmap or procedural texture.</p>
+<p class="Option-Title"><img src="../image/icons/Import.png" alt="" border="0" class="hcp2">Import texture from File<a name="Import_Material_from_File" id="Import_Material_from_File"></a></p>
+<p class="Option-Description">Imports textures from a saved Rhino .rtex file.</p>
+<p class="Option-Title"><img src="../image/icons/SaveToFile.png" alt="" border="0" class="hcp2">Save to File<a name="Save_to_File" id="Save_to_File"></a></p>
+<p class="Option-Description">Saves a texture to a Rhino .rtex file.</p>
+<hr size="1" align="center">
+<p class="Option-Title"><img src="../image/icons/ChangeType.png" alt="" border="0" class="hcp2">Change Type<a name="Change_Type" id="Change_Type"></a></p>
+<p class="Option-Description">Changes the texture to a different type.</p>
+<p class="Dialog-Box-Title-2">Types</p>
+<p class="Option-Head-2">Start from scratch</p>
+<p class="Option-Description">Provides templates for textures.</p>
+<p class="Option-Title-2"><img src="../image/icons/Import.png" alt="" border="0" class="hcp2">Import from file</p>
+<p class="Option-Description-2">Imports textures from a saved Rhino .rtex file.</p>
+<p class="Option-Head-2">Start from existing</p>
+<p class="Option-Description">Displays the textures in the model to use as templates.</p>
+<p class="Option-Title"><img src="../image/icons/ChangeType.png" alt="" border="0" class="hcp2">Change Type (Copy Similar Settings)<a name="Change_Type_Copy_Similar_Settings" id="Change_Type_Copy_Similar_Settings"></a></p>
+<p class="Option-Description">Changes the texture to a different type.</p>
+<p class="Option-Description">The default behavior depends on the current state of the <a href="../Options/rendering.htm" id="a17" class="hcp1">Rendering Options</a> &gt; <span class="hcp4"><a href="../Options/rendering.htm#Copy_similar_settings_when_content_type_is_changed" id="a8" class="hcp1">Copy similar settings when content type is changed</a></span> box. If checked, compatible settings from the old content will be copied to the new one.</p>
+<p class="Option-Title"><img src="../image/icons/Reset.png" alt="" border="0" class="hcp2">Reset to Defaults<a name="Reset_to_Defaults" id="Reset_to_Defaults"></a></p>
+<p class="Option-Description">Changes all of the texture settings to the default white, matte, non-reflective, untextured texture.</p>
+<hr size="1" align="center">
+<p class="Option-Title"><img src="../image/icons/Copy.png" alt="" border="0" class="hcp2">Copy<a name="Copy" id="Copy"></a></p>
+<p class="Option-Description">Copies the selected texture to the Windows Clipboard. The Clipboard can then be pasted into the editor to create a new texture or pasted directly into a folder to create a <a href="Libraries.htm" id="a11" class="hcp1">library</a> file.</p>
+<p class="Option-Title"><img src="../image/icons/Paste.png" alt="" border="0" class="hcp2">Paste<a name="Paste" id="Paste"></a></p>
+<p class="Option-Description">Creates a new texture based on the contents of the Clipboard.</p>
+<p class="Option-Title"><img src="../image/icons/PasteAsInstance.png" alt="" border="0" class="hcp2">Paste as Instance<a name="Paste_as_Instance" id="Paste_as_Instance"></a></p>
+<p class="Option-Description">Creates a new texture based on the contents of the Clipboard that is linked to the original through instancing.</p>
+<hr size="1" align="center">
+<p class="Option-Title"><img src="../image/icons/Delete.png" alt="" border="0" class="hcp2">Delete<a name="Delete" id="Delete"></a></p>
+<p class="Option-Description">Deletes the selected texture.</p>
+<p class="Option-Title"><img src="../image/icons/Rename.png" alt="" border="0" class="hcp2">Rename<a name="Rename" id="Rename"></a></p>
+<p class="Option-Description">Renames the selected texture.</p>
+<p class="Option-Title"><img src="../image/icons/Duplicate.png" alt="" border="0" class="hcp2">Duplicate<a name="Duplicate" id="Duplicate"></a></p>
+<p class="Option-Description">Copies the selected texture to a new texture with the same settings.</p>
+<p class="Option-Title"><img src="../image/icons/RemoveInstancing.png" alt="" border="0" class="hcp2">Remove Instancing<a name="Remove_Instancing" id="Remove_Instancing"></a></p>
+<p class="Option-Description">Removes the connection between <a href="#Paste_as_Instance" id="a6" class="hcp1">instanced</a> textures.</p>
+<div>
+<hr size="1" align="center">
+<p class="Option-Title"><img src="../image/icons/FloatingPreview.png" alt="" border="0" class="hcp2">Floating 
+ Preview</p>
+<p class="Option-Description">Floats the preview image in a resizable window.</p>
+<hr size="1" align="center">
+<p class="Option-Title"><img src="../image/icons/Grid.png" alt="" border="0" class="hcp2">Grid</p>
+<p class="Option-Description">Displays the previews as a grid of thumbnails. 
+ The editors default to <span class="hcp4">Grid</span> mode.</p>
+<p class="Option-Title"><img src="../image/icons/List.png" alt="" border="0" class="hcp2">List</p>
+<p class="Option-Description">Displays the previews as a list of thumbnails. 
+ </p>
+<hr size="1" align="center">
+<p class="Option-Title"><img src="../image/icons/Tree.png" alt="" border="0" class="hcp2">Tree</p>
+<p class="Option-Description">Displays the previews as a tree showing nesting.</p>
+<hr size="1" align="center">
+<p class="Option-Title"><img src="../image/icons/Small.png" alt="" border="0" class="hcp2">Small</p>
+<p class="Option-Description">Sets the thumbnail size to the smallest size.</p>
+<p class="Option-Title"><img src="../image/icons/Medium.png" alt="" border="0" class="hcp2">Medium</p>
+<p class="Option-Description">Sets the thumbnail size to medium size.</p>
+<p class="Option-Title"><img src="../image/icons/Large.png" alt="" border="0" class="hcp2">Large</p>
+<p class="Option-Description">Sets the thumbnail size to large size.</p>
+<hr size="1" align="center">
+<p class="Option-Title"><img src="../image/icons/Horizontal.png" alt="" border="0" class="hcp2">Horizontal Layout</p>
+<p class="Option-Description">Displays the previews to the left of the 
+ controls.</p>
+<hr size="1" align="center">
+<p class="Option-Title"><img src="../image/icons/ShowLabels.png" alt="" border="0" class="hcp2">Show Labels</p>
+<p class="Option-Description">Displays thumbnail name labels when in <span class="hcp4">Grid</span> mode.</p>
+<p class="Option-Description"><span class="hcp4">List</span> 
+ mode always displays labels.</p>
+<p class="Option-Description"><img src="../image/Topic_Illustrations/ThumbnailLabel-001.png" alt="" border="0" class="hcp2"></p>
+<p class="Option-Title"><img src="../image/icons/ShowUnits.png" alt="" border="0" class="hcp2">Show Units</p>
+<p class="Option-Description">Displays size in model units.</p>
+<p class="Option-Description"><img src="../image/Topic_Illustrations/ThumbnailLabel-002.png" alt="" border="0" class="hcp2"></p>
+<p class="Option-Title"><img src="../image/icons/ShowPreview.png" alt="" border="0" class="hcp2">Show Preview Pane</p>
+<p class="Option-Description">Displays the preview properties for the currently-selected 
+ thumbnail. Set the preview geometry, size, background, rotation behavior.</p>
+</div>
+<p class="Option-Title"><img src="../image/icons/ContentFilter.png" alt="" border="0" class="hcp2">Content Filter<a name="Content_Filter" id="Content_Filter"></a></p>
+<p class="Option-Description">Opens the <span class="hcp4">Content Filters</span> dialog box.</p>
+<div>
+
+<p class="Dialog-Box-Title-2">Content Filters</p>
+<p class="Option-Head-2">Name filter</p>
+<p class="Option-Description">Use wildcards to select content items by
+ name.</p>
+<p class="Option-Title-2"><img src="../checkbox.png" alt="" border="0" class="hcp2">Invert</p>
+<p class="Option-Description-2">Reverse the name filtering.</p>
+<p class="Option-Title-3">Clear</p>
+<p class="Option-Description-3">Clear the name filtering</p>
+<p class="Option-Title-2"><img src="../checkbox.png" alt="" border="0" class="hcp2">Show unassigned materials</p>
+<p class="Option-Description-2">Displays materials that are not assigned
+ to objects or layers.</p>
+<p class="Option-Title-2"><img src="../checkbox.png" alt="" border="0" class="hcp2">Show V4 materials</p>
+<p class="Option-Description-2">Displays materials that were created in
+ Rhino V4.</p>
+<p class="Option-Title-2"><img src="../checkbox.png" alt="" border="0" class="hcp2">Show hidden materials, environments
+ and textures</p>
+<p class="Option-Description-2">Displays items that are hidden by their
+ rendering engine.</p>
+<p class="Option-Title-2"><img src="../checkbox.png" alt="" border="0" class="hcp2">Show reference materials,
+ environments and textures</p>
+<p class="Option-Description-2">Displays items that are generated by <a href="Worksession.htm" target="_top" id="a54" class="hcp1">worksession
+ references</a> or <a href="Insert.htm" target="_top" id="a55" class="hcp1">linked
+ blocks</a>.</p>
+<p class="Option-Head-2">Show content for these render engines</p>
+<p class="Option-Title-2"><img src="../checkbox.png" alt="" border="0" class="hcp2">Universal</p>
+<p class="Option-Title-3"><span class="buttontext">Check All</span></p>
+<p class="Option-Title-3"><span class="buttontext">Uncheck All</span></p>
+<p class="Option-Title-3"><span class="buttontext">Invert</span></p>
+
+
+</div>
+<p class="Option-Title"><img src="../image/icons/MaterialEditorProperties.png" alt="" border="0" class="hcp2">Properties<a name="Properties" id="Properties"></a></p>
+<p class="Option-Description">Opens the <span class="hcp4">Preview Properties</span> dialog box.</p>
+<div>
+
+<p class="Dialog-Box-Title-2">Preview Properties</p>
+<p class="Option-Description-2">Preview thumbnail images and the background 
+ area between thumbnail images both have context menus.</p>
+<p class="Option-Title-2">Thumbnail preview actions</p>
+<p class="List-Step-2"><img src="../number_onestep.gif" alt="" border="0" class="hcp2">Right-click and drag to change 
+ the view. </p>
+<p class="Option-Description-3">This does not have much affect if the preview 
+ object is a sphere, but if it is a cube, cone, or other shape, rotating 
+ the view or object shows the preview object from different viewpoints.</p>
+<p class="List-Step-2"><img src="../number_onestep.gif" alt="" border="0" class="hcp2">Right-click to display a context 
+ menu. </p>
+<p class="List-Step-2"><img src="../number_onestep.gif" alt="" border="0" class="hcp2">Double-click to display a larger 
+ preview window below the thumbnails.</p>
+<p class="List-Step-2"><img src="../number_onestep.gif" alt="" border="0" class="hcp2">Drag the preview thumbnails to 
+ reorder the list. </p>
+<p class="List-Step-2"><img src="../number_onestep.gif" alt="" border="0" class="hcp2">Press the <a href="javascript:BSSCPopup('../Popup_Actions/Ctrl_Key.htm');" onmouseover="if (parseInt(navigator.appVersion) &gt;= 4 &amp;&amp; typeof(BSPSPopupOnMouseOver) == 'function') BSPSPopupOnMouseOver(event)" onclick="javascript:BSSCPopup('../Popup_Actions/Ctrl_Key.htm');;return false" id="a56" style="position: relative; 
+														 font-weight: normal;">Ctrl</a> 
+ key while dragging to duplicate a material.</p>
+<p class="List-Step-2"><img src="../number_onestep.gif" alt="" border="0" class="hcp2">Double-click the larger preview 
+ to open a floating window that can be resized to get a higher resolution 
+ view of the preview. </p>
+<p class="Option-Description-3">This window has all the same functionality 
+ as the original preview image including the context menu and the ability 
+ to drag and drop onto other materials or objects in the model.</p>
+<p class="Option-Head-2">Geometry</p>
+<p class="Option-Title-2">Materials</p>
+<p class="Option-Description-2">Materials can use various geometry types. 
+ </p>
+<table style="vertical-align: top;" cellspacing="0">
+	<col>
+	<col>
+	<tr style="height:133px;" class="hcp6">
+		<td class="hcp7"><p class="Option-Description-2"><img src="../image/Topic_Illustrations/ThumbnailSphere.png" alt="" border="0" class="hcp2"><span class="hcp5"><br>
+		Sphere</span></p></td>
+		<td class="hcp7"><p><img src="../image/Topic_Illustrations/ThumbnailPyramid.png" alt="" border="0" class="hcp2"><span class="hcp5"><br>
+		Pyramid</span></p></td>
+	</tr>
+	<tr style="height:137px;" class="hcp6">
+		<td class="hcp7"><p class="Option-Description-2"><img src="../image/Topic_Illustrations/ThumbnailCube.png" alt="" border="0" class="hcp2"><span class="hcp5"><br>
+		Cube</span></p></td>
+		<td class="hcp7"><p><img src="../image/Topic_Illustrations/Thumbnailtorus.png" alt="" border="0" class="hcp2"><span class="hcp5"><br>
+		Torus</span></p></td>
+	</tr>
+	<tr style="height:137px;" class="hcp6">
+		<td class="hcp7"><p class="Option-Description-2"><img src="../image/Topic_Illustrations/ThumbnailCone.png" alt="" border="0" class="hcp2"><span class="hcp5"><br>
+		Cone</span></p></td>
+		<td class="hcp7"><p><img src="../image/Topic_Illustrations/ThumbnailPlane.png" alt="" border="0" class="hcp2"><span class="hcp5"><br>
+		Plane</span></p></td>
+	</tr>
+</table>
+<p class="Option-Title-2">Environments</p>
+<p class="Option-Description-2">Environments only use the cone and sphere. 
+ </p>
+<p class="Option-Description-2"><img src="../image/Topic_Illustrations/EnvironmentThumbnail.png" alt="" border="0" class="hcp2"><br>
+<span class="hcp5">Cone and sphere</span></p>
+<p class="Option-Title-2">Textures</p>
+<p class="Option-Description-2">Textures are displayed only as a two-dimensional, 
+ flat surface facing the camera.</p>
+<p class="Option-Description-2"><img src="../image/Topic_Illustrations/TexturePreview.png" alt="" border="0" class="hcp2"></p>
+<p class="Option-Title-2"><a name="Thumbnail_Size"></a>Size</p>
+<p class="Option-Description-2">Sets the unit size for the thumbnail.</p>
+<p class="Option-Head-2"><a name="View"></a>View</p>
+<p class="Option-Description">Controls the right-mouse drag object or camera 
+ rotation.</p>
+<p class="Option-Title-2">Rotate object</p>
+<p class="Option-Description-2">Right-mouse drag rotates the object.</p>
+<p class="Option-Title-2">Rotate camera</p>
+<p class="Option-Description-2">Right-mouse drag rotates the camera.</p>
+<p class="Option-Title-2">X angle</p>
+<p class="Option-Description-2">Sets the horizontal rotation angle for 
+ the object or camera.</p>
+<p class="Option-Title-2">Y angle</p>
+<p class="Option-Description-2">Sets the vertical rotation angle for the 
+ object or camera.</p>
+<p class="Option-Head-2">Background</p>
+<p class="Option-Description">Controls the appearance of the thumbnail 
+ background.</p>
+<p class="Option-Title-2">None</p>
+<p class="Option-Description-2">The default gray environment is used.</p>
+<p class="Option-Description-2"><img src="../image/Topic_Illustrations/ThumbnailBackground-001.png" alt="" border="0" class="hcp2"></p>
+<p class="Option-Title-2">Checkered</p>
+<p class="Option-Description-2">A gray checkered background is used.</p>
+<p class="Option-Description-2"><img src="../image/Topic_Illustrations/ThumbnailBackground-002.png" alt="" border="0" class="hcp2"></p>
+<p class="Option-Title-2">Custom</p>
+<p class="Option-Description-2">Any material or texture can be used as 
+ a custom background.</p>
+<p class="Option-Description-2"><img src="../image/Topic_Illustrations/ThumbnailBackground-003.png" alt="" border="0" class="hcp2"></p>
+<p class="Option-Title-2"><span class="buttontext">Save as Defaults</span></p>
+<p class="Option-Description-2">Saves the thumbnail properties as the default 
+ settings.</p>
+<p class="Option-Title-2"><span class="buttontext">Load from Defaults</span></p>
+<p class="Option-Description-2">Loads the thumbnail properties from the 
+ default settings.</p>
+
+
+</div>
+<h2 class="Option-Description">See Also</h2>
+<div>
+
+<p class="Command-Title"><a href="EnvironmentEditor.htm" id="a57" class="hcp1">EnvironmentEditor</a>
+ </p>
+<p class="Command-Description">Background color, image, projection.</p>
+
+</div><div>
+
+<p class="Command-Title"><a href="MaterialEditor.htm" target="_top" id="A58" class="hcp1">MaterialEditor</a></p>
+<p class="Command-Description">Open the Material Editor to manage materials
+ in the model.</p>
+
+
+</div><div>
+
+<p><a href="javascript:void(0);" id="a59" onmouseover="if (parseInt(navigator.appVersion) >= 4 &amp;&amp; typeof(BSPSPopupOnMouseOver) == 'function') BSPSPopupOnMouseOver(event);" class="BSSCPopup" onclick="BSSCPopup('../SeeAlso/SAK_Render.htm');return false;">Render
+ your model scene.</a></p>
+
+</div>
+
+<script type="text/javascript" language="JavaScript1.2">//<![CDATA[
+	if( typeof( InitEffects ) != 'function' ) InitEffects = new Function();
+	InitEffects('a49','');
+	InitEffects('a38','');
+	InitEffects('a27','');
+	InitEffects('a16','');
+	InitEffects('A58','');
+	InitEffects('a17','');
+	InitEffects('a39','');
+	InitEffects('a28','');
+	InitEffects('A15','');
+	InitEffects('a29','');
+	InitEffects('a1','');
+	InitEffects('a19','');
+	InitEffects('a2','');
+	InitEffects('A18','');
+	InitEffects('a3','');
+	InitEffects('a4','');
+	InitEffects('a50','');
+	InitEffects('a5','');
+	InitEffects('a6','');
+	InitEffects('a51','');
+	InitEffects('a40','');
+	InitEffects('a41','');
+	InitEffects('a30','');
+	InitEffects('a52','');
+	InitEffects('a8','');
+	InitEffects('a42','');
+	InitEffects('a20','');
+	InitEffects('a31','');
+	InitEffects('a43','');
+	InitEffects('a32','');
+	InitEffects('a10','');
+	InitEffects('a9','');
+	InitEffects('a54','');
+	InitEffects('a11','');
+	InitEffects('a44','');
+	InitEffects('a33','');
+	InitEffects('a22','');
+	InitEffects('a55','');
+	InitEffects('a45','');
+	InitEffects('a34','');
+	InitEffects('a23','');
+	InitEffects('a56','');
+	InitEffects('a46','');
+	InitEffects('a35','');
+	InitEffects('a24','');
+	InitEffects('a47','');
+	InitEffects('a36','');
+	InitEffects('a25','');
+	InitEffects('a14','');
+	InitEffects('a48','');
+	InitEffects('a37','');
+	InitEffects('a26','');
+//]]></script>
+</body>
+</html>

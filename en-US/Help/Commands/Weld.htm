@@ -1,0 +1,488 @@
+
+<!doctype HTML public "-//W3C//DTD HTML 4.0 Frameset//EN">
+<html>
+<head>
+<meta http-equiv="Content-Type" content="text/html; charset=windows-1252">
+<meta http-equiv="Content-Language" content="en-US">
+<meta name="MS-HAID" content="MeshTools">
+ <meta name="generator" content="Adobe RoboHelp 9">
+<title>Weld</title>
+<link rel="StyleSheet" href="../RhinoHelp.css" type="text/css">
+<link rel="StyleSheet" href="../jquery-ui-1.8.19.custom.css" type="text/css">
+<style title="hcp" type="text/css">
+<!--
+img.hcp1 { border:none; }
+a.hcp2 { position:relative; }
+td.hcp3 { border-top:Solid 1px #c0c0c0;
+vertical-align:top; }
+td.hcp4 { border-top:Solid 1px #c0c0c0;
+vertical-align:top;
+padding-bottom:9px; }
+p.hcp5 { text-align:right;
+position:relative; }
+span.hcp6 { font-weight:bold; }
+td.hcp7 { vertical-align:top;
+padding-right:10px;
+padding-top:5px;
+padding-bottom:5px; }
+-->
+</style>
+</head>
+<body><a name="642b3b9347ca42c9b00b820c00c373fa=5"></a><a name="642b3b9347ca42c9b00b820c00c373fa=2"></a>
+<script src="../ehlpdhtm.js" type="text/javascript" language="JavaScript1.2">
+</script><script type="text/javascript" language="JavaScript1.2" src="../RmaMedia.js">
+</script><script type="text/javascript" src="../jquery-1.7.1.min.js" language="JavaScript1.2">
+</script><script type="text/javascript" src="../jquery-ui-1.8.19.custom.min.js" language="JavaScript1.2">
+</script><script type="text/javascript" language="JavaScript1.2">
+//<![CDATA[
+$(document).ready((function() { $("#accordion1" ).accordion({collapsible:true, active: false, icons: { "header": "ui-icon-circle-plus", "headerSelected": "ui-icon-circle-minus" }}); }));
+//]]>
+</script>
+<table class="CommandTopStyle" style="left: 0px; top: 16px;" cellspacing="0" width="100%">
+<col style="width: 95%;">
+<col style="width: 5%;">
+<tr>
+<td bgcolor="#E6E6E6">
+<p class="CommandTop"><img src="../image/Command_Icons/Weld%20mesh%20.png" alt="" border="0" class="hcp1">Weld</p>
+</td>
+<td bgcolor="#E6E6E6">
+<p style="text-align: right;">&#160;</p>
+</td>
+</tr>
+</table>
+<div id="accordion1">
+<h3><a href="#" id="a19" class="hcp2">Where can I find this command?</a></h3>
+<table class="TableNormal" style="margin-left: 0px; left: 0px; top: 0px; height: 130px; margin-right: 0pt; margin-top: 0pt;" cellspacing="0px" width="100%" bgcolor="#E6E6E6">
+<col style="width: 33.333%;">
+<col style="width: 33.333%;">
+<col style="width: 33.333%;">
+<tr>
+<td class="hcp3">
+<p class="InfoHead-5"><img src="../image/Command_Icons/Weld%20mesh%20.png" alt="" border="0" class="hcp1">Toolbars</p>
+<p class="Menu-Descriptions"><a href="javascript:void(0);" style="position: relative;" id="a3" onmouseover="if (parseInt(navigator.appVersion) >= 4 &amp;&amp; typeof(BSPSPopupOnMouseOver) == 'function') BSPSPopupOnMouseOver(event);" class="BSSCPopup" onclick="BSSCPopup('../ToolbarMap/Mesh_Tools_Toolbar.htm');return false;">Mesh Tools</a></p>
+<p class="Menu-Descriptions"><a href="javascript:void(0);" style="position: relative;" id="a1" onmouseover="if (parseInt(navigator.appVersion) >= 4 &amp;&amp; typeof(BSPSPopupOnMouseOver) == 'function') BSPSPopupOnMouseOver(event);" class="BSSCPopup" onclick="BSSCPopup('../ToolbarMap/STL_Tools_Toolbar.htm');return false;">STL&#160;Tools</a></p>
+<p class="Menu-Descriptions"><a href="javascript:void(0);" style="position: relative;" id="a4" onmouseover="if (parseInt(navigator.appVersion) >= 4 &amp;&amp; typeof(BSPSPopupOnMouseOver) == 'function') BSPSPopupOnMouseOver(event);" class="BSSCPopup" onclick="BSSCPopup('../ToolbarMap/Welding_Toolbar.htm');return false;">Welding</a></p>
+</td>
+<td class="hcp4">
+<p class="InfoHead-5"><img src="../image/icons/MenuIcon.png" alt="" border="0" class="hcp1">Menus</p>
+<p class="Menu-Descriptions"><a href="javascript:void(0);" style="position: relative;" id="a7" onmouseover="if (parseInt(navigator.appVersion) >= 4 &amp;&amp; typeof(BSPSPopupOnMouseOver) == 'function') BSPSPopupOnMouseOver(event);" class="BSSCPopup" onclick="BSSCPopup('../MenuMap/Mesh_menu.htm');return false;">Mesh</a></p>
+<p class="Menu-Descriptions-2">Mesh&#160;Edit&#160;Tools<img src="../menuarrow.gif" alt="" border="0" class="hcp1"></p>
+<p class="Menu-Descriptions-3">Weld</p>
+</td>
+<td class="hcp4">
+<p class="InfoHead-5"><img src="../ctrlplus.png" alt="" border="0" class="hcp1">Shortcut</p>
+</td>
+</tr>
+</table>
+</div>
+<p class="Dialog-Box-Title">Weld command</p>
+<p>Removes creases from a mesh by merging coincident mesh vertices.</p>
+<p>Individual texture mapping, color, and normal vector data is averaged/created/destroyed for the affected vertices.</p>
+<p>Weld will create new vertex normals at each welded vertex that is the average of the adjacent face normals. One vertex is shared by more than one face after welding.</p>
+<p class="Procedure-Head">Steps</p>
+<p class="List-Step"><img src="../number-1.png" alt="" border="0" class="hcp1"><a href="javascript:void(0);" style="position: relative;" id="a22" onmouseover="if (parseInt(navigator.appVersion) >= 4 &amp;&amp; typeof(BSPSPopupOnMouseOver) == 'function') BSPSPopupOnMouseOver(event);" class="BSSCPopup" onclick="BSSCPopup('../Popup_Actions/Select_objects.htm');return false;">Select</a> a mesh.</p>
+<p class="List-Step"><img src="../number-2.png" alt="" border="0" class="hcp1">Specify the angle tolerance value.</p>
+<p class="Option-Head">Options</p>
+<p class="Option-Title">Angle tolerance</p>
+<p class="Option-Description">If two naked mesh edge points of a selected mesh are coincident, and their neighboring faces are within the angle tolerance of each other, they will be replaced by a single mesh point. If the two points are from different "sub-meshes" of a joined mesh, the meshes become one mesh that cannot explode.</p>
+<p class="Option-Description">As you change the tolerance, the mesh edges that are within the tolerance, and will therefore be welded, are highlighted.</p>
+<p class="Option-Description"><script type="text/javascript" language="javascript">
+//<![CDATA[
+RhEmbedFlash("WeldAngle.swf",200,200);
+//]]>
+</script></p>
+<table class="CommandSubStyle" cellspacing="0" width="100%">
+<col style="width: 95%;">
+<col style="width: 5%;">
+<tr>
+<td><a name="WeldEdge642b3b9347ca42c9b00b820c00c373fa=3"></a><a name="WeldEdge" id="WeldEdge"></a> <img src="../image/Command_Icons/Weld%20mesh%20edge.png" alt="" border="0" class="hcp1">WeldEdge</td>
+<td>
+<p class="hcp5">&#160;</p>
+</td>
+</tr>
+</table>
+<script type="text/javascript" language="JavaScript1.2">
+//<![CDATA[
+$(document).ready((function() { $("#accordion2" ).accordion({collapsible:true, active: false, icons: { "header": "ui-icon-circle-plus", "headerSelected": "ui-icon-circle-minus" }}); }));
+//]]>
+</script>
+<div id="accordion2">
+<h3><a href="#" id="a8" class="hcp2">Where can I find this command?</a></h3>
+<table class="TableNormal" style="margin-left: 0px; left: 0px; top: 0px; height: 130px; margin-right: 0pt; margin-top: 0pt;" cellspacing="0px" width="100%" bgcolor="#E6E6E6">
+<col style="width: 33.333%;">
+<col style="width: 33.333%;">
+<col style="width: 33.333%;">
+<tr>
+<td class="hcp3">
+<p class="InfoHead-5"><img src="../image/Command_Icons/Weld%20mesh%20edge.png" alt="" border="0" class="hcp1">Toolbars</p>
+<p class="Menu-Descriptions"><a href="javascript:void(0);" style="position: relative;" id="a21" onmouseover="if (parseInt(navigator.appVersion) >= 4 &amp;&amp; typeof(BSPSPopupOnMouseOver) == 'function') BSPSPopupOnMouseOver(event);" class="BSSCPopup" onclick="BSSCPopup('../ToolbarMap/Welding_Toolbar.htm');return false;">Welding</a></p>
+</td>
+<td class="hcp4">
+<p class="InfoHead-5"><img src="../image/icons/MenuIcon.png" alt="" border="0" class="hcp1">Menus</p>
+<div>
+
+<p class="Menu-Descriptions" style="position: relative;"><a href="javascript:void(0);" id="a36" style="position: relative; " onmouseover="if (parseInt(navigator.appVersion) >= 4 &amp;&amp; typeof(BSPSPopupOnMouseOver) == 'function') BSPSPopupOnMouseOver(event);" class="BSSCPopup" onclick="BSSCPopup('../Popup_MoreInformation/MenuWhatToDo.htm');return false;">Not&#160;on&#160;menus.</a></p>
+
+
+</div></td>
+<td class="hcp4">
+<p class="InfoHead-5"><img src="../ctrlplus.png" alt="" border="0" class="hcp1">Shortcut</p>
+</td>
+</tr>
+</table>
+</div>
+<p class="Dialog-Box-Title">WeldEdge command</p>
+<p>Removes creases from a mesh by merging coincident mesh vertices along selected edges.</p>
+<p class="Procedure-Head">Steps</p>
+<p class="List-Step"><img src="../number-1.png" alt="" border="0" class="hcp1"><a href="javascript:void(0);" style="position: relative;" id="a15" onmouseover="if (parseInt(navigator.appVersion) >= 4 &amp;&amp; typeof(BSPSPopupOnMouseOver) == 'function') BSPSPopupOnMouseOver(event);" class="BSSCPopup" onclick="BSSCPopup('../Popup_Actions/Select_objects.htm');return false;">Select</a> a mesh.</p>
+<p class="List-Step"><img src="../number-2.png" alt="" border="0" class="hcp1">Select edges in the selected mesh.</p>
+<p class="Option-Head">Options</p>
+<p class="Option-Title">Undo</p>
+<p class="Option-Description">Removes the last selected edge.</p>
+<table class="CommandSubStyle" cellspacing="0" width="100%">
+<col style="width: 90%;">
+<col style="width: 5%;">
+<tr>
+<td><a name="WeldVertices642b3b9347ca42c9b00b820c00c373fa=4"></a><a name="WeldVertices" id="WeldVertices"></a> <img src="../image/Command_Icons/Weld%20mesh%20vertices.png" alt="" border="0" class="hcp1">WeldVertices</td>
+<td>
+<p class="hcp5">&#160;</p>
+</td>
+</tr>
+</table>
+<script type="text/javascript" language="JavaScript1.2">
+//<![CDATA[
+$(document).ready((function() { $("#accordion3" ).accordion({collapsible:true, active: false, icons: { "header": "ui-icon-circle-plus", "headerSelected": "ui-icon-circle-minus" }}); }));
+//]]>
+</script>
+<div id="accordion3">
+<h3><a href="#" id="a9" class="hcp2">Where can I find this command?</a></h3>
+<table class="TableNormal" style="margin-left: 0px; left: 0px; top: 0px; height: 130px; margin-right: 0pt; margin-top: 0pt;" cellspacing="0px" width="100%" bgcolor="#E6E6E6">
+<col style="width: 33.333%;">
+<col style="width: 33.333%;">
+<col style="width: 33.333%;">
+<tr>
+<td class="hcp3">
+<p class="InfoHead-5"><img src="../image/Command_Icons/Weld%20mesh%20vertices.png" alt="" border="0" class="hcp1">Toolbars</p>
+<p class="Menu-Descriptions"><a href="javascript:void(0);" style="position: relative;" id="a20" onmouseover="if (parseInt(navigator.appVersion) >= 4 &amp;&amp; typeof(BSPSPopupOnMouseOver) == 'function') BSPSPopupOnMouseOver(event);" class="BSSCPopup" onclick="BSSCPopup('../ToolbarMap/Mesh_Tools_Toolbar.htm');return false;">Mesh Tools</a></p>
+<p class="Menu-Descriptions"><a href="javascript:void(0);" style="position: relative;" id="a26" onmouseover="if (parseInt(navigator.appVersion) >= 4 &amp;&amp; typeof(BSPSPopupOnMouseOver) == 'function') BSPSPopupOnMouseOver(event);" class="BSSCPopup" onclick="BSSCPopup('../ToolbarMap/Welding_Toolbar.htm');return false;">Welding</a></p>
+</td>
+<td class="hcp4">
+<p class="InfoHead-5"><img src="../image/icons/MenuIcon.png" alt="" border="0" class="hcp1">Menus</p>
+<p class="Menu-Descriptions"><a href="javascript:void(0);" style="position: relative;" id="a17" onmouseover="if (parseInt(navigator.appVersion) >= 4 &amp;&amp; typeof(BSPSPopupOnMouseOver) == 'function') BSPSPopupOnMouseOver(event);" class="BSSCPopup" onclick="BSSCPopup('../MenuMap/Mesh_menu.htm');return false;">Mesh</a></p>
+<p class="Menu-Descriptions-2">Mesh&#160;Edit&#160;Tools<img src="../menuarrow.gif" alt="" border="0" class="hcp1"></p>
+<p class="Menu-Descriptions-3">Weld&#160;Selected&#160;Vertices</p>
+</td>
+<td class="hcp4">
+<p class="InfoHead-5"><img src="../ctrlplus.png" alt="" border="0" class="hcp1">Shortcut</p>
+</td>
+</tr>
+</table>
+</div>
+<p class="Dialog-Box-Title">WeldVertices command</p>
+<p>Removes creases from a mesh by merging all selected mesh vertices.</p>
+<p class="Option-Description">The <span class="hcp6">WeldVertices</span> command lets you select mesh vertices to weld, rather than the entire mesh. It does not, however, give you a tolerance angle between faces to weld, like the <span class="hcp6"><a href="Weld.htm" id="A25" class="hcp2">Weld</a></span> command does. You can window select by turning mesh points on and selecting the points prior to the command or you can run the command and then select multiple individual points.</p>
+<p><img src="../image/Topic_Illustrations/weldvertices-002.png" alt="" border="0"> <img src="../image/Topic_Illustrations/weldvertices-003.png" alt="" border="0"></p>
+<div>
+<p class="Option-Title">Mesh vertex</p>
+<p class="Option-Description">The location where the edges of the mesh 
+ faces meet. The mesh vertex (plural <span style="font-style: italic;">vertices</span>) 
+ contains x-, y-, and z-coordinates and may contain a vector normal, a 
+ color value, and texture coordinates.</p>
+<p class="Option-Description"><img src="../image/Topic_Illustrations/MeshVertices.png" alt="" border="0" class="hcp1"></p>
+</div>
+<p class="Procedure-Head">Steps</p>
+<p class="List-Step"><img src="../number_onestep.gif" alt="" border="0" class="hcp1"><a href="javascript:void(0);" style="position: relative;" id="a14" onmouseover="if (parseInt(navigator.appVersion) >= 4 &amp;&amp; typeof(BSPSPopupOnMouseOver) == 'function') BSPSPopupOnMouseOver(event);" class="BSSCPopup" onclick="BSSCPopup('../Popup_Actions/Select_objects.htm');return false;">Select</a> mesh vertices, and press the <a href="../Popup_Actions/Enter_key.htm" id="A23" class="hcp2">Enter key</a>.</p>
+<p class="CommandSub">Why Weld?</p>
+<p>Welding polygon meshes affect rendering, texture mapping on mesh objects, and file export for stereolithography.</p>
+<p class="InfoHead-3">Smoother Rendering</p>
+<p>In wireframe these two meshes look the same.</p>
+<p><img src="../image/Topic_Illustrations/weld-002.png" alt="" border="0"></p>
+<p>When shaded, the red mesh looks smooth and the blue mesh looks chunky.</p>
+<p><img src="../image/Topic_Illustrations/weld-001.png" alt="" border="0"></p>
+<p>Each triangle vertex in the red mesh is welded to its neighbors. This causes the vertices in the red mesh to look smooth. No points in the blue mesh are welded. This causes the vertices in the blue mesh to look sharp.</p>
+<p>Suppose you want the blue mesh to look smoother.</p>
+<p>First you have to determine the angle tolerance. The shaded creases of this angle should look sharp.</p>
+<p class="InfoHead-3">Texture Mapping</p>
+<p>Texture mapping coordinates control how a texture wraps around the object. These are two-dimensional coordinates that are attached to a polygon vertex, and they determine which point on the texture bitmap maps to this vertex. The points between the vertices interpolate from the vertex values.</p>
+<p>The bottom left corner of the bitmap is the origin, the bottom right is (1,0), top left is (0,1) and top right is (1,1). The texture mapping coordinates are always between these values.</p>
+<p>Only one pair of texture mapping coordinates can attach to a single vertex. That is why if you weld vertices, thus removing the overlapping duplicates, you throw away all but one pair of texture mapping coordinates.</p>
+<p>The loss of texture mapping coordinates is irreversible. You cannot recover the mapping coordinates from the remaining mesh information.</p>
+<p>To remove welding (and to also lose the texture mapping coordinates), use the <span class="hcp6"><a href="#Unweld" id="a11" class="hcp2">UnWeld</a></span> or the <span class="hcp6"><a href="#UnweldEdge" id="a12" class="hcp2">UnWeldEdge</a></span> command.</p>
+<p class="InfoHead-3">STL Mesh Export Diagnostics</p>
+<p>In some rapid prototyping machines, STL files must contain completely closed (watertight) polygon mesh objects.</p>
+<p>You might want to use the <span class="hcp6"><a href="Join.htm" id="a13" class="hcp2">Join</a></span> command, then <span class="hcp6">Weld</span> (angle=180), then <span class="hcp6"><a href="UnifyMeshNormals.htm" id="A5" class="hcp2">UnifyMeshNormals</a></span> to turn a group of meshes into a single watertight mesh object, and use <span class="hcp6"><a href="Selection_Commands.htm#SelNakedMeshEdgePt" id="A2" class="hcp2">SelNakedMeshEdgePt</a></span> to find the open (naked) edges. Following this procedure will ensure that the meshes really do fit together before exporting them for use in an expensive STL job.</p>
+<p>See <a href="../FileIO/Stereolithography_stl_Import_Export.htm" id="a6" class="hcp2">Stereolithography (.stl) Import/Export</a>.</p>
+<table class="CommandSubStyle" cellspacing="0" width="100%">
+<col style="width: 95%;">
+<col style="width: 5%;">
+<tr>
+<td><a name="Unweld" id="Unweld"></a> <img src="../image/Command_Icons/Weld%20mesh%20.png" alt="" border="0" class="hcp1">Unweld</td>
+<td>
+<p class="hcp5">&#160;</p>
+</td>
+</tr>
+</table>
+<script type="text/javascript" language="JavaScript1.2">
+//<![CDATA[
+$(document).ready((function() { $("#accordion4" ).accordion({collapsible:true, active: false, icons: { "header": "ui-icon-circle-plus", "headerSelected": "ui-icon-circle-minus" }}); }));
+//]]>
+</script>
+<div id="accordion4">
+<h3><a href="#" id="a16" class="hcp2">Where can I find this command?</a></h3>
+<table class="TableNormal" style="margin-left: 0px; left: 0px; top: 0px; height: 130px; margin-right: 0pt; margin-top: 0pt;" cellspacing="0px" width="100%" bgcolor="#E6E6E6">
+<col style="width: 33.333%;">
+<col style="width: 33.333%;">
+<col style="width: 33.333%;">
+<tr>
+<td class="hcp3">
+<p class="InfoHead-5"><img src="../image/Command_Icons/Weld%20mesh%20.png" alt="" border="0" class="hcp1"><img src="../_rightbuttononly.png" alt="" border="0" class="hcp1">Toolbars</p>
+<p class="Menu-Descriptions"><a href="javascript:void(0);" style="position: relative;" id="a35" onmouseover="if (parseInt(navigator.appVersion) >= 4 &amp;&amp; typeof(BSPSPopupOnMouseOver) == 'function') BSPSPopupOnMouseOver(event);" class="BSSCPopup" onclick="BSSCPopup('../ToolbarMap/Welding_Toolbar.htm');return false;">Welding</a></p>
+</td>
+<td class="hcp4">
+<p class="InfoHead-5"><img src="../image/icons/MenuIcon.png" alt="" border="0" class="hcp1">Menus</p>
+<p class="Menu-Descriptions"><a href="javascript:void(0);" style="position: relative;" id="a34" onmouseover="if (parseInt(navigator.appVersion) >= 4 &amp;&amp; typeof(BSPSPopupOnMouseOver) == 'function') BSPSPopupOnMouseOver(event);" class="BSSCPopup" onclick="BSSCPopup('../MenuMap/Mesh_menu.htm');return false;">Mesh</a></p>
+<p class="Menu-Descriptions-2">Mesh&#160;Edit&#160;Tools<img src="../menuarrow.gif" alt="" border="0" class="hcp1"></p>
+<p class="Menu-Descriptions-3">Unweld</p>
+</td>
+<td class="hcp4">
+<p class="InfoHead-5"><img src="../ctrlplus.png" alt="" border="0" class="hcp1">Shortcut</p>
+</td>
+</tr>
+</table>
+</div>
+<p class="Dialog-Box-Title">Unweld command</p>
+<p>Adds creases to a smooth mesh by creating coincident vertices.</p>
+<p class="Procedure-Head">Steps</p>
+<p class="List-Step"><img src="../number-1.png" alt="" border="0" class="hcp1"><a href="javascript:void(0);" style="position: relative;" id="a27" onmouseover="if (parseInt(navigator.appVersion) >= 4 &amp;&amp; typeof(BSPSPopupOnMouseOver) == 'function') BSPSPopupOnMouseOver(event);" class="BSSCPopup" onclick="BSSCPopup('../Popup_Actions/Select_objects.htm');return false;">Select</a> a mesh.</p>
+<p class="List-Step"><img src="../number-2.png" alt="" border="0" class="hcp1">Specify the angle tolerance value.</p>
+<p class="Option-Head">Options</p>
+<p class="Option-Title"><a name="ModifyNormals" id="ModifyNormals"></a>ModifyNormals</p>
+<p class="Option-Title-2">No</p>
+<p class="Option-Description-2">Each of the vertex normals on either side of the edge is assigned the same value as the original normal that the pair is replacing, keeping a smooth look.</p>
+<p class="Option-Title-2">Yes</p>
+<p class="Option-Description-2">The vertex normals on each side of the edge take the same value as the face to which they belong, giving the mesh a hard edge look.</p>
+<table class="CommandSubStyle" cellspacing="0" width="100%">
+<col style="width: 95%;">
+<col style="width: 5%;">
+<tr>
+<td><a name="UnweldEdge642b3b9347ca42c9b00b820c00c373fa=1"></a><a name="UnweldEdge" id="UnweldEdge"></a> <img src="../image/Command_Icons/Weld%20mesh%20edge.png" alt="" border="0" class="hcp1">UnweldEdge</td>
+<td>
+<p class="hcp5">&#160;</p>
+</td>
+</tr>
+</table>
+<script type="text/javascript" language="JavaScript1.2">
+//<![CDATA[
+$(document).ready((function() { $("#accordion5" ).accordion({collapsible:true, active: false, icons: { "header": "ui-icon-circle-plus", "headerSelected": "ui-icon-circle-minus" }}); }));
+//]]>
+</script>
+<div id="accordion5">
+<h3><a href="#" id="a18" class="hcp2">Where can I find this command?</a></h3>
+<table class="TableNormal" style="margin-left: 0px; left: 0px; top: 0px; height: 130px; margin-right: 0pt; margin-top: 0pt;" cellspacing="0px" width="100%" bgcolor="#E6E6E6">
+<col style="width: 33.333%;">
+<col style="width: 33.333%;">
+<col style="width: 33.333%;">
+<tr>
+<td class="hcp3">
+<p class="InfoHead-5"><img src="../image/Command_Icons/Weld%20mesh%20edge.png" alt="" border="0" class="hcp1"><img src="../_rightbuttononly.png" alt="" border="0" class="hcp1">Toolbars</p>
+<p class="Menu-Descriptions"><a href="javascript:void(0);" style="position: relative;" id="a24" onmouseover="if (parseInt(navigator.appVersion) >= 4 &amp;&amp; typeof(BSPSPopupOnMouseOver) == 'function') BSPSPopupOnMouseOver(event);" class="BSSCPopup" onclick="BSSCPopup('../ToolbarMap/Welding_Toolbar.htm');return false;">Welding</a></p>
+</td>
+<td class="hcp4">
+<p class="InfoHead-5"><img src="../image/icons/MenuIcon.png" alt="" border="0" class="hcp1">Menus</p>
+<p class="Menu-Descriptions"><a href="javascript:void(0);" style="position: relative;" id="a33" onmouseover="if (parseInt(navigator.appVersion) >= 4 &amp;&amp; typeof(BSPSPopupOnMouseOver) == 'function') BSPSPopupOnMouseOver(event);" class="BSSCPopup" onclick="BSSCPopup('../MenuMap/Mesh_menu.htm');return false;">Mesh</a></p>
+<p class="Menu-Descriptions-2">Mesh&#160;Edit&#160;Tools<img src="../menuarrow.gif" alt="" border="0" class="hcp1"></p>
+<p class="Menu-Descriptions-3">Unweld&#160;Selected&#160;Edges</p>
+</td>
+<td class="hcp4">
+<p class="InfoHead-5"><img src="../ctrlplus.png" alt="" border="0" class="hcp1">Shortcut</p>
+</td>
+</tr>
+</table>
+</div>
+<p class="Dialog-Box-Title">UnweldEdge command</p>
+<p>Adds creases to a smooth mesh by creating coincident vertices along selected edges.</p>
+<p><img src="../image/Topic_Illustrations/UnweldEdges.png" alt="" border="0" class="hcp1"></p>
+<p class="Procedure-Head">Steps</p>
+<p class="List-Step"><img src="../number-1.png" alt="" border="0" class="hcp1"><a href="javascript:void(0);" style="position: relative;" id="a28" onmouseover="if (parseInt(navigator.appVersion) >= 4 &amp;&amp; typeof(BSPSPopupOnMouseOver) == 'function') BSPSPopupOnMouseOver(event);" class="BSSCPopup" onclick="BSSCPopup('../Popup_Actions/Select_objects.htm');return false;">Select</a> a mesh.</p>
+<p class="List-Step"><img src="../number-2.png" alt="" border="0" class="hcp1">Select edges in the selected mesh.</p>
+<p class="Option-Head">Options</p>
+<p class="Option-Title"><a href="Weld.htm#ModifyNormals" id="a10" class="hcp2">ModifyNormals</a></p>
+<p class="CommandSub"><a name="What_welding_means" id="What_welding_means"></a>What welding means</p>
+<p>Internally, a mesh is defined by two lists:</p>
+<p class="List-Step"><img src="../round_bullet.gif" alt="" border="0" class="hcp1">A list of vertices and their attributes (position, normal, texture-coordinates, vertex-color).</p>
+<p class="List-Step"><img src="../round_bullet.gif" alt="" border="0" class="hcp1">A list of face definitions describing how these vertices are connected to form faces.</p>
+<p class="Option-Head">Quadrangular mesh example</p>
+<table class="TableNormal" cellspacing="0px">
+<col>
+<col>
+<tr>
+<td class="hcp7">
+<p>This two-part definition describes two quadrangular faces that do not share vertices as shown in the illustration.</p>
+<p class="Option-Title">Vertex list</p>
+<p class="Option-Description">The vertex list is half of the mesh definition, describing the vertices.</p>
+<p class="Option-Description"><span class="hcp6">Note</span>: In this example texture coordinates and vertex colors are left out, but those are per-vertex attributes as well.</p>
+<p class="Option-Description-2">vertex 1 : location, normal</p>
+<p class="Option-Description-2">vertex 2 : location, normal</p>
+<p class="Option-Description-2">vertex 3 : location, normal</p>
+<p class="Option-Description-2">vertex 4 : location, normal</p>
+<p class="Option-Description-2">vertex 5 : location, normal</p>
+<p class="Option-Description-2">vertex 6 : location, normal</p>
+<p class="Option-Description-2">vertex 7 : location, normal</p>
+<p class="Option-Description-2">vertex 8 : location, normal</p>
+<p class="Option-Title">Face definitions</p>
+<p class="Option-Description">This list describes how these vertices are connected to form faces.</p>
+<p class="Option-Description-2">face 1 : vertex 1, vertex 2, vertex 3, vertex 4</p>
+<p class="Option-Description-2">face 2 : vertex 5, vertex 6, vertex 7, vertex 8</p>
+</td>
+<td class="hcp7">
+<p><img src="../image/Topic_Illustrations/MeshAbout-001.png" alt="" border="0" class="hcp1"></p>
+</td>
+</tr>
+</table>
+<p class="Option-Head">Triangular mesh example 1</p>
+<table class="TableNormal" cellspacing="0px">
+<col>
+<col>
+<tr>
+<td class="hcp7">
+<p>A mesh with a list like the following example describes two separate triangular faces, not touching each other, as shown in the illustration.</p>
+<p class="Option-Description-2">vertex 1 : location, normal</p>
+<p class="Option-Description-2">vertex 2 : location, normal</p>
+<p class="Option-Description-2">vertex 3 : location, normal</p>
+<p class="Option-Description-2">vertex 4 : location, normal</p>
+<p class="Option-Description-2">vertex 5 : location, normal</p>
+<p class="Option-Description-2">vertex 6 : location, normal</p>
+<p class="Option-Description-2">face 1 : vertex 1, vertex 2, vertex 3</p>
+<p class="Option-Description-2">face 2 : vertex 4, vertex 5, vertex 6</p>
+</td>
+<td class="hcp7">
+<p><img src="../image/Topic_Illustrations/MeshAbout-002.png" alt="" border="0" class="hcp1"></p>
+</td>
+</tr>
+<tr>
+<td colspan="2" class="hcp7">
+<p class="Option-Head">Triangular mesh example 2</p>
+</td>
+</tr>
+<tr>
+<td class="hcp7">
+<p>In the next example, imagine two of those six vertices share the same position:</p>
+<p class="Option-Description-2">vertex 1 : location, normal</p>
+<p class="Option-Description-2">vertex 2 : location, normal</p>
+<p class="Option-Description-2">vertex 3 : location, normal</p>
+<p class="Option-Description-2">vertex 4 : location, normal</p>
+<p class="Option-Description-2">vertex 5 : location, normal</p>
+<p class="Option-Description-2">vertex 6 : location, normal</p>
+<p class="Option-Description-2">face 1 : vertex 1, vertex 2, vertex 3</p>
+<p class="Option-Description-2">face 2 : vertex 4, vertex 5, vertex 6</p>
+</td>
+<td class="hcp7">
+<p><img src="../image/Topic_Illustrations/MeshAbout-003.png" alt="" border="0" class="hcp1"></p>
+</td>
+</tr>
+<tr>
+<td class="hcp7">
+<p>Here vertices 2 and 4 are at the same position and 3 and 6 are at the same position.</p>
+<p>So we have a mesh consisting of two faces that share one edge, but vertices 2, 3, 4 and 6 all have their own individual attributes. So their normals can be different.</p>
+</td>
+<td class="hcp7">
+<p><img src="../image/Topic_Illustrations/MeshAbout-006.png" alt="" border="0" class="hcp1"></p>
+</td>
+</tr>
+<tr>
+<td colspan="2" class="hcp7">
+<p class="Option-Head">Joined mesh</p>
+</td>
+</tr>
+<tr>
+<td class="hcp7">
+<p>When you <span class="hcp6"><a href="Join.htm" id="a29" class="hcp2">Join</a></span> a mesh, the vertices and faces are in no way merged; the lists are simply appended. The face normals retain their direction.</p>
+</td>
+<td class="hcp7">
+<p><img src="../image/Topic_Illustrations/MeshAbout-004.png" alt="" border="0" class="hcp1"></p>
+<p><img src="../image/Topic_Illustrations/MeshAbout-008.png" alt="" border="0" class="hcp1"></p>
+</td>
+</tr>
+<tr>
+<td colspan="2" class="hcp7">
+<p class="Option-Head">Welded mesh</p>
+</td>
+</tr>
+<tr>
+<td class="hcp7">
+<p>When you <span class="hcp6"><a href="Weld.htm" id="a30" class="hcp2">Weld</a></span> a mesh and the angle between the faces is below the threshold the common edge will be welded.</p>
+<p>The two common vertices are replaced by a new vertex with new attributes:</p>
+<p class="Option-Description-2">vertex 1 : location, normal</p>
+<p class="Option-Description-2">vertex 5 : location, normal</p>
+<p class="Option-Description-2">vertex 7 : location, normal</p>
+<p class="Option-Description-2">vertex 8 : location, normal</p>
+<p class="Option-Description-2">face 1 : vertex 1, vertex 7, vertex 8</p>
+<p class="Option-Description-2">face 2 : vertex 7, vertex 5, vertex 8</p>
+</td>
+<td class="hcp7">
+<p><img src="../image/Topic_Illustrations/MeshAbout-005.png" alt="" border="0" class="hcp1"></p>
+</td>
+</tr>
+<tr>
+<td class="hcp7">
+<p>New normal attributes for vertices 7 and 8 are averaged based on the normals of the faces they are part of, so there is no way to get the previous (pre-weld) normals back.</p>
+</td>
+<td class="hcp7">
+<p><img src="../image/Topic_Illustrations/MeshAbout-007.png" alt="" border="0" class="hcp1"></p>
+</td>
+</tr>
+</table>
+<p class="Option-Title">To conclude</p>
+<p class="List-Step"><img src="../round_bullet.gif" alt="" border="0" class="hcp1"><a href="Join.htm" id="a31" class="hcp2">Joining</a> does not destroy any vertex attributes.</p>
+<p class="List-Step"><img src="../round_bullet.gif" alt="" border="0" class="hcp1"><a href="Weld.htm" id="a32" class="hcp2">Welding</a> "merges" vertices on common edges below the angle threshold.</p>
+<p class="List-Step"><img src="../round_bullet.gif" alt="" border="0" class="hcp1">The resulting new vertex has it's normal calculated based on the average of the faces it belongs to.</p>
+<h2>See Also</h2>
+<div>
+
+<p><a href="javascript:void(0);" id="a37" style="position: relative; " onmouseover="if (parseInt(navigator.appVersion) >= 4 &amp;&amp; typeof(BSPSPopupOnMouseOver) == 'function') BSPSPopupOnMouseOver(event);" class="BSSCPopup" onclick="BSSCPopup('../SeeAlso/SAK_MeshTools.htm');return false;">Edit mesh objects.</a></p>
+
+
+</div>
+
+<script type="text/javascript" language="JavaScript1.2">//<![CDATA[
+	if( typeof( InitEffects ) != 'function' ) InitEffects = new Function();
+	InitEffects('a27','');
+	InitEffects('a16','');
+	InitEffects('A25','');
+	InitEffects('a28','');
+	InitEffects('a17','');
+	InitEffects('a29','');
+	InitEffects('a18','');
+	InitEffects('A2','');
+	InitEffects('a1','');
+	InitEffects('a19','');
+	InitEffects('A5','');
+	InitEffects('a3','');
+	InitEffects('a4','');
+	InitEffects('a6','');
+	InitEffects('a30','');
+	InitEffects('a7','');
+	InitEffects('a31','');
+	InitEffects('a20','');
+	InitEffects('a8','');
+	InitEffects('a32','');
+	InitEffects('a10','');
+	InitEffects('a9','');
+	InitEffects('a21','');
+	InitEffects('a33','');
+	InitEffects('a11','');
+	InitEffects('a22','');
+	InitEffects('a34','');
+	InitEffects('a12','');
+	InitEffects('a24','');
+	InitEffects('a35','');
+	InitEffects('a13','');
+	InitEffects('A23','');
+	InitEffects('a14','');
+	InitEffects('a36','');
+	InitEffects('a26','');
+	InitEffects('a15','');
+	InitEffects('a37','');
+//]]></script>
+</body>
+</html>

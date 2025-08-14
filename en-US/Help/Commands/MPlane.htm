@@ -1,0 +1,129 @@
+
+<!doctype HTML public "-//W3C//DTD HTML 4.0 Frameset//EN">
+<html>
+<head>
+<meta http-equiv="Content-Type" content="text/html; charset=windows-1252">
+<meta http-equiv="Content-Language" content="en-US">
+<meta name="MS-HAID" content="CPlanes">
+ <meta name="generator" content="Adobe RoboHelp 9">
+<title>MPlane</title>
+<link rel="StyleSheet" href="../RhinoHelp.css" type="text/css">
+<link rel="StyleSheet" href="../jquery-ui-1.8.19.custom.css" type="text/css">
+<style title="hcp" type="text/css">
+<!--
+img.hcp1 { border:none; }
+a.hcp2 { position:relative; }
+td.hcp3 { border-top:Solid 1px #c0c0c0;
+vertical-align:top;
+padding-bottom:9px; }
+span.hcp4 { font-weight:bold; }
+-->
+</style>
+</head>
+<body>
+<script src="../ehlpdhtm.js" type="text/javascript" language="JavaScript1.2">
+</script><script type="text/javascript" language="JavaScript1.2" src="../RmaMedia.js">
+</script><script type="text/javascript" src="../jquery-1.7.1.min.js" language="JavaScript1.2">
+</script><script type="text/javascript" src="../jquery-ui-1.8.19.custom.min.js" language="JavaScript1.2">
+</script><script type="text/javascript" language="JavaScript1.2">
+//<![CDATA[
+$(document).ready((function() { $("#accordion" ).accordion({collapsible:true, active: false, icons: { "header": "ui-icon-circle-plus", "headerSelected": "ui-icon-circle-minus" }}); }));
+//]]>
+</script>
+<table class="CommandTopStyle" style="left: 0px; top: 16px;" cellspacing="0" width="100%">
+<col style="width: 95%;">
+<col style="width: 5%;">
+<tr>
+<td bgcolor="#E6E6E6">
+<p class="CommandTop"><img src="../image/Command_Icons/Set%20mobile%20construction%20plane.png" alt="" border="0" class="hcp1">MPlane</p>
+</td>
+<td bgcolor="#E6E6E6">
+<p style="text-align: right;">&#160;</p>
+</td>
+</tr>
+</table>
+<div id="accordion">
+<h3><a href="#" id="a19" class="hcp2">Where can I find this command?</a></h3>
+<table class="TableNormal" style="margin-left: 0px; left: 0px; top: 0px; height: 130px; margin-right: 0pt; margin-top: 0pt;" cellspacing="0px" width="100%" bgcolor="#E6E6E6">
+<col style="width: 33.333%;">
+<col style="width: 33.333%;">
+<col style="width: 33.333%;">
+<tr>
+<td style="border-top: Solid 1px #c0c0c0; vertical-align: top;">
+<p class="InfoHead-5"><img src="../image/Command_Icons/Set%20mobile%20construction%20plane.png" alt="" border="0" class="hcp1">Toolbars</p>
+<p class="Menu-Descriptions"><a href="javascript:void(0);" style="position: relative;" id="a4" onmouseover="if (parseInt(navigator.appVersion) >= 4 &amp;&amp; typeof(BSPSPopupOnMouseOver) == 'function') BSPSPopupOnMouseOver(event);" class="BSSCPopup" onclick="BSSCPopup('../ToolbarMap/CPlanes_Toolbar.htm');return false;">CPlanes</a></p>
+</td>
+<td class="hcp3">
+<p class="InfoHead-5"><img src="../image/icons/MenuIcon.png" alt="" border="0" class="hcp1">Menus</p>
+<p class="Menu-Descriptions"><a href="javascript:void(0);" style="position: relative;" id="a2" onmouseover="if (parseInt(navigator.appVersion) >= 4 &amp;&amp; typeof(BSPSPopupOnMouseOver) == 'function') BSPSPopupOnMouseOver(event);" class="BSSCPopup" onclick="BSSCPopup('../MenuMap/View_menu.htm');return false;">View</a></p>
+<p class="Menu-Descriptions"><a href="javascript:void(0);" style="position: relative;" id="a3" onmouseover="if (parseInt(navigator.appVersion) >= 4 &amp;&amp; typeof(BSPSPopupOnMouseOver) == 'function') BSPSPopupOnMouseOver(event);" class="BSSCPopup" onclick="BSSCPopup('../MenuMap/Viewport_Title_menu.htm');return false;">Viewport Title</a></p>
+<p class="Menu-Descriptions-2">Set CPlane<img src="../menuarrow.gif" alt="" border="0"></p>
+<p class="Menu-Descriptions-3">Mobile Construction Plane</p>
+</td>
+<td class="hcp3">
+<p class="InfoHead-5"><img src="../ctrlplus.png" alt="" border="0" class="hcp1">Shortcut</p>
+</td>
+</tr>
+</table>
+</div>
+<p class="Dialog-Box-Title">MPlane command</p>
+<p>Sets the construction plane to a selected object and maintain the relationship between the construction plane and the object.</p>
+<p>When you move, rotate, or otherwise transform the object, the construction plane attached to the object transforms as well.</p>
+<p>The update mode is controlled by <a href="../Options/Modeling_Aids/Modeling_Aids.htm" id="A52" class="hcp2">Modeling Aids</a> &gt; <a href="../Options/Modeling_Aids/Modeling_Aids.htm#Universal_CPlane" id="A50" class="hcp2">Universal</a> and <a href="../Options/Modeling_Aids/Modeling_Aids.htm#Standard_CPlane" id="A51" class="hcp2">Standard</a> settings. Changing between <a href="../Options/Modeling_Aids/Modeling_Aids.htm#Universal_CPlane" id="a53" class="hcp2">Universal</a> and <a href="../Options/Modeling_Aids/Modeling_Aids.htm#Standard_CPlane" id="a54" class="hcp2">Standard</a> will not update the current <span class="hcp4">MPlane</span> until the object that the current <span class="hcp4">MPlane</span> is attached to is moved or rotated.</p>
+<p class="Procedure-Head" id="p8">Steps</p>
+<p class="List-Step"><img src="../number-1.png" alt="" border="0" class="hcp1"><a href="javascript:void(0);" style="position: relative;" id="a26" onmouseover="if (parseInt(navigator.appVersion) >= 4 &amp;&amp; typeof(BSPSPopupOnMouseOver) == 'function') BSPSPopupOnMouseOver(event);" class="BSSCPopup" onclick="BSSCPopup('../Popup_Actions/Select_objects.htm');return false;">Select</a> an object.</p>
+<p class="List-Step"><img src="../number-2.png" alt="" border="0" class="hcp1"><a href="../Popup_Actions/SpecifyCommandLineOption.htm" id="a27" class="hcp2">Specify a command line option.</a></p>
+<p class="Option-Head">Command-line options</p>
+<p class="Option-Title">Attach</p>
+<p class="Option-Description">Attach a mobile construction plane to an object.</p>
+<p class="Option-Title-2">UseObjectPlane</p>
+<p class="Option-Description-2">The origin and orientation is set automatically and depends on the object type.</p>
+<p class="List-Step-2"><img src="../round_bullet.gif" alt="" border="0" class="hcp1"><span class="hcp4">Surfaces</span>: The tangent plane at location on the surface midway in the U and V domains.</p>
+<p class="List-Step-2"><img src="../round_bullet.gif" alt="" border="0" class="hcp1"><span class="hcp4">Curves</span>: The origin is at the curve start point; the x-direction of the mobile construction plane is tangent to the curve at its start point, with positive x in the curve direction; the y direction is normal to positive y.</p>
+<p class="List-Step-2"><img src="../round_bullet.gif" alt="" border="0" class="hcp1"><span class="hcp4">Clipping planes</span>: The origin goes to the corner of the clipping plane icon, positive z is in the clipping plane's normal direction.</p>
+<p class="List-Step-2"><img src="../round_bullet.gif" alt="" border="0" class="hcp1"><span class="hcp4">Polysurfaces, meshes, point objects</span>: The current construction plane is moved so that the origin is at the center of the object bounding box.</p>
+<p class="Option-Title-2">X-axis direction</p>
+<p class="Option-Title-3">Vertical</p>
+<p class="Option-Description-3">Sets the mobile construction plane vertical to the current construction plane.</p>
+<p class="Option-Title-3">ZAxis</p>
+<p class="Option-Description-3">Sets the z-axis instead of the x-axis.</p>
+<p class="Option-Title-2">Automatic</p>
+<p class="Option-Title-3">Yes</p>
+<p class="Option-Description-3">Automatically updates the construction plane when the object position changes.</p>
+<p class="Option-Title-3">No</p>
+<p class="Option-Description-3">Manually update the construction plane with the <span class="hcp4">Refresh</span> option.</p>
+<p class="Option-Title">Detach</p>
+<p class="Option-Description">Remove the link between the object and the mobile construction plane.</p>
+<p class="Option-Title">Modify</p>
+<p class="Option-Description">Change the <span class="hcp4">Automatic update options</span>.</p>
+<p class="Option-Title">Refresh</p>
+<p class="Option-Description">Updates the construction plane when the <span class="hcp4">Automatic</span> update <span class="hcp4">Mode</span> option is set to <span class="hcp4">No</span>.</p>
+<p class="Option-Title">Show</p>
+<p class="Option-Description">Displays an axis icon on the object to show the orientation of the construction plane.</p>
+<p class="Option-Description"><img src="../image/Topic_Illustrations/MPlane_Show.png" alt="" border="0" class="hcp1"></p>
+<h2>See Also</h2>
+<div>
+
+<p><a href="javascript:void(0);" id="a1" style="position: relative;" onmouseover="if (parseInt(navigator.appVersion) >= 4 &amp;&amp; typeof(BSPSPopupOnMouseOver) == 'function') BSPSPopupOnMouseOver(event);" class="BSSCPopup" onclick="BSSCPopup('../SeeAlso/SAK_CPlanes.htm');return false;">Use 
+ construction planes.</a></p>
+
+
+</div>
+
+<script type="text/javascript" language="JavaScript1.2">//<![CDATA[
+	if( typeof( InitEffects ) != 'function' ) InitEffects = new Function();
+	InitEffects('a27','');
+	InitEffects('a19','');
+	InitEffects('a1','');
+	InitEffects('a2','');
+	InitEffects('a3','');
+	InitEffects('a4','');
+	InitEffects('A50','');
+	InitEffects('a53','');
+	InitEffects('A51','');
+	InitEffects('a54','');
+	InitEffects('A52','');
+	InitEffects('a26','');
+//]]></script>
+</body>
+</html>

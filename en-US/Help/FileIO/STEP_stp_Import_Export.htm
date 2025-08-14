@@ -1,0 +1,239 @@
+
+<!doctype HTML public "-//W3C//DTD HTML 4.0 Frameset//EN">
+<html>
+<head>
+<meta http-equiv="Content-Type" content="text/html; charset=windows-1252">
+ <meta name="generator" content="Adobe RoboHelp 9">
+<title>STEP (.stp; .step) Import/Export</title>
+<link rel="StyleSheet" href="../RhinoHelp.css" type="text/css">
+<link rel="StyleSheet" href="../jquery-ui-1.8.19.custom.css" type="text/css">
+<script type="text/javascript" src="../jquery-1.7.1.min.js" language="JavaScript1.2"></script>
+<script type="text/javascript" src="../jquery-ui-1.8.19.custom.min.js" language="JavaScript1.2"></script>
+<script type="text/javascript" language="JavaScript1.2">//<![CDATA[
+$(document).ready((function() { $("#accordion" ).accordion({collapsible:true, active: false, icons: { "header": "ui-icon-circle-plus", "headerSelected": "ui-icon-circle-minus" }}); }));
+//]]></script>
+<style title="hcp" type="text/css">
+<!--
+p.hcp1 { text-align:right; }
+img.hcp2 { border:none; }
+span.hcp3 { font-weight:bold; }
+a.hcp4 { position:relative; }
+td.hcp5 { border-top:Solid 1px #c0c0c0;
+vertical-align:top;
+padding-bottom:9px; }
+-->
+</style>
+</head>
+
+<body><a name="642b3b9347ca42c9b00b820c00c373fa=1"></a>
+<script src="../ehlpdhtm.js" type="text/javascript" language="JavaScript1.2"></script>
+<table class="CommandTopStyle" style="left: 0px; top: 16px;" cellspacing="0" 
+		 width="100%">
+	<col style="width: 95%;">
+	<col style="width: 5%;">
+	<tr>
+		<td bgcolor="#E6E6E6"><p class="CommandTop">STEP (.stp; .step) Import/Export</p></td>
+		<td bgcolor="#E6E6E6"><p class="hcp1">&#160;</p></td>
+	</tr>
+</table>
+<p>STEP (Standard for the Exchange of Product Data) is an ISO standard 
+ exchange format used for representing three-dimensional data in a format 
+ that can be recognized by multiple programs.</p>
+<table class="CommandSubStyle" style="left: 0px; top: 16px;" cellspacing="0" 
+		 width="100%">
+	<col style="width: 95%;">
+	<col style="width: 5%;">
+	<tr>
+		<td bgcolor="#E6E6E6"><p class="CommandTop">Import</p></td>
+		<td bgcolor="#E6E6E6"><p class="hcp1">&#160;</p></td>
+	</tr>
+</table>
+<div>
+
+<p class="Procedure-Head">To open, import, insert, and attach a file as
+ a worksession</p>
+<p class="List-Step"><img src="../number-1.png" alt="" border="0" class="hcp2">From the <span class="hcp3">File</span>
+ menu, click <span class="hcp3"><a href="../Commands/Open.htm" target="_top" id="a2" class="hcp4">Open</a></span>
+ or <span class="hcp3"><a href="../Commands/Import.htm" target="_top" id="a3" class="hcp4">Import</a></span>.</p>
+<p class="List-Step"><img src="../number-2.png" alt="" border="0" class="hcp2">In the <span class="hcp3">Open</span>
+ dialog box, select the supported file type.</p>
+<p class="List-Step"><img src="../number-3.png" alt="" border="0" class="hcp2">If the import can be configured,
+ click the <span class="hcp3">Options</span> button to specify
+ import settings.</p>
+<p class="List-Step"><img src="../number-4.png" alt="" border="0" class="hcp2">Click the <span class="hcp3">Open</span>
+ button. or press the <a href="javascript:void(0);" target="_top" id="a84" style="position: relative;" onmouseover="if (parseInt(navigator.appVersion) >= 4 &amp;&amp; typeof(BSPSPopupOnMouseOver) == 'function') BSPSPopupOnMouseOver(event);" class="BSSCPopup" onclick="BSSCPopup('../Popup_Actions/Enter_key.htm');return false;">Enter key</a>.</p>
+<p class="List-Step">&#160;</p>
+<p><span class="hcp3">Note</span>: When Rhino opens a non-3dm
+ model, the title bar reflects the name of the model that was opened. When
+ the model is saved for the first time, this model name is entered as the
+ file name. </p>
+
+
+</div>
+<p class="Dialog-Box-Title">STP Import Options</p>
+<p class="Option-Title">Join surfaces</p>
+<p class="Option-Description">Joins surfaces with shared edges.</p>
+<p class="Option-Title-2">Do not join polysurfaces with more than ___ faces</p>
+<p class="Option-Description-2">Restricts the number of faces allowed in 
+ the resulting polysurface.</p>
+<p class="Option-Title">Display nested block warning</p>
+<p class="Option-Description">If nested blocks occur, display a warning 
+ dialog box.</p>
+<div>
+
+<p class="Option-Title"><img src="../checkbox.png" alt="" border="0" class="hcp2">Always use these settings.
+ Do not show this dialog again.</p>
+<p class="Option-Description">Saves the current settings and turns off
+ the dialog display.</p>
+<p class="Procedure-Head-2">To turn the message back on</p>
+<p class="List-Step-2"><img src="../number_onestep.gif" alt="" border="0" class="hcp2">Click the <a href="../Commands/Save.htm#SaveOptions" target="_top" id="a85" class="hcp4">Options</a>
+ button in the <a href="../Commands/Save.htm" target="_top" id="a86" class="hcp4">Save</a>
+ dialog box.</p>
+
+
+</div>
+<p class="Option-Head">Notes</p>
+<p class="List-Step"><img src="../round_bullet.gif" alt="" border="0" class="hcp2">Importing a .step file in a format 
+ that supports units and tolerances does not adjust the units and tolerances 
+ in Rhino. A dialog box will warn you if the units do not match.</p>
+<p class="List-Step"><img src="../round_bullet.gif" alt="" border="0" class="hcp2">When reading .step files where 
+ not all objects have the same unit system, all units are converted to 
+ match the Rhino&#160;file <a href="../DocumentProperties/Units.htm" id="A83" class="hcp4">unit</a> system, 
+ and objects are scaled appropriately.</p>
+<table class="CommandSubStyle" style="left: 0px; top: 16px;" cellspacing="0" 
+		 width="100%">
+	<col style="width: 95%;">
+	<col style="width: 5%;">
+	<tr>
+		<td bgcolor="#E6E6E6"><p class="CommandTop">Export</p></td>
+		<td bgcolor="#E6E6E6"><p class="hcp1">&#160;</p></td>
+	</tr>
+</table>
+<div>
+
+<p class="Procedure-Head">To save as or export a Rhino model</p>
+<p class="List-Step"><img src="../number-1.png" alt="" border="0" class="hcp2">From the <span class="hcp3">File</span>
+ menu, click <span class="hcp3"><a href="../Commands/Export.htm" target="_top" id="a4" class="hcp4">Export
+ Selected</a></span> or <span class="hcp3"><a href="../Commands/SaveAs.htm" target="_top" id="a5" class="hcp4">Save
+ As</a></span>.</p>
+<p class="List-Step"><img src="../number-2.png" alt="" border="0" class="hcp2">In the dialog box, the <span class="hcp3">Files of type</span> list displays the
+ currently supported file types for export.</p>
+<p class="List-Step"><img src="../number-3.png" alt="" border="0" class="hcp2">In the <span class="hcp3">Files
+ of type</span> box, select the supported file type.</p>
+<p class="List-Step"><img src="../number-4.png" alt="" border="0" class="hcp2">In the <span class="hcp3">File
+ name</span> box, select or type a file name.</p>
+<p class="List-Step"><img src="../number-5.png" alt="" border="0" class="hcp2">Specify what is to be saved.</p>
+<p class="Option-Description-2"><a href="../Commands/Save.htm#SaveSmall" target="_top" id="a87" class="hcp4">Save Small</a></p>
+<p class="Option-Description-2"><a href="../Commands/Save.htm#Save_geometry_only" target="_top" id="a88" class="hcp4">Save
+ geometry only</a></p>
+<p class="List-Step"><img src="../number-6.png" alt="" border="0" class="hcp2">If the export can be configured,
+ click the <span class="hcp3">Options</span> button to specify
+ export settings.</p>
+<p class="List-Step"><img src="../number-7.png" alt="" border="0" class="hcp2">If the file type creates only
+ mesh objects, in the <a href="../Information/Polygon_Mesh_Simple_Options.htm" target="_top" id="a89" class="hcp4">Polygon Mesh
+ Objects</a> dialog box, specify the mesh settings.</p>
+
+
+</div>
+<p class="Dialog-Box-Title">STP Export Options</p>
+<p class="Option-Title">STEP schema</p>
+<p class="Option-Description">Your company standards determine which STEP 
+ schema you should use. If you have no standard, choose the default. The 
+ STEP schema number makes no difference to the data exported.</p>
+<p class="Option-Title-2">AP203ConfigControlDesign</p>
+<p class="Option-Title-2">AP214AutomotiveDesign</p>
+<p class="Option-Title-2">AP214AutomotiveDesignCC2</p>
+<p class="Option-Title">Export parameter space curves</p>
+<p class="Option-Description">Some (not most, and not Rhino) importing 
+ applications can make use of the 2-D trimming curves to get a more accurate 
+ and faster import. The size of the step file will be larger.</p>
+<p class="Option-Title">Let importing application set color for black objects</p>
+<p class="Option-Description">If a Rhino object has color black, no color 
+ is assigned to the object in the step file. This will cause the importing 
+ application to give the object its default color. This is desirable because 
+ black objects look like ink blots in some applications. This option is 
+ grayed out if the schema option is AP203ControConfigDesign since that 
+ schema does not include color entities.</p>
+<div>
+
+<p class="Option-Title"><img src="../checkbox.png" alt="" border="0" class="hcp2">Always use these settings.
+ Do not show this dialog again.</p>
+<p class="Option-Description">Saves the current settings and turns off
+ the dialog display.</p>
+<p class="Procedure-Head-2">To turn the message back on</p>
+<p class="List-Step-2"><img src="../number_onestep.gif" alt="" border="0" class="hcp2">Click the <a href="../Commands/Save.htm#SaveOptions" target="_top" id="a90" class="hcp4">Options</a>
+ button in the <a href="../Commands/Save.htm" target="_top" id="a91" class="hcp4">Save</a>
+ dialog box.</p>
+
+
+</div>
+<table class="CommandSubStyle" style="left: 0px; top: 16px;" cellspacing="0" 
+		 width="100%">
+	<col style="width: 95%;">
+	<col style="width: 5%;">
+	<tr>
+		<td bgcolor="#E6E6E6"><p class="CommandTop"><a name="STEPTree_command"></a>STEPTree</p></td>
+		<td bgcolor="#E6E6E6"><p class="hcp1">&#160;</p></td>
+	</tr>
+</table>
+<div id="accordion">
+	<h3><a href="#" id="a19" class="hcp4">Where 
+	 can I find this command?</a></h3>
+	<table class="TableNormal" style="margin-left: 0px; left: 0px; top: 0px; 
+			 height: 130px; margin-right: 0pt; margin-top: 0pt;" cellspacing="0px" width="100%" bgcolor="#E6E6E6">
+		<col style="width: 33.333%;">
+		<col style="width: 33.333%;">
+		<col style="width: 33.333%;">
+		<tr>
+			<td style="border-top: Solid 1px #c0c0c0; vertical-align: top;"><p 
+				 class="InfoHead-5"><img src="../_a_blank.png" alt="" border="0" class="hcp2">Toolbars</p>
+			<div>
+
+<p class="Menu-Descriptions" style="position: relative;"><a href="javascript:void(0);" id="a92" style="position: relative; " onmouseover="if (parseInt(navigator.appVersion) >= 4 &amp;&amp; typeof(BSPSPopupOnMouseOver) == 'function') BSPSPopupOnMouseOver(event);" class="BSSCPopup" onclick="BSSCPopup('../Popup_MoreInformation/ToolbarWhatToDo.htm');return false;">Not&#160;on&#160;toolbars.</a></p>
+
+
+</div></td>
+			<td class="hcp5"><p class="InfoHead-5"><img src="../image/icons/MenuIcon.png" alt="" border="0" class="hcp2">Menus</p>
+			<div>
+
+<p class="Menu-Descriptions" style="position: relative;"><a href="javascript:void(0);" id="a93" style="position: relative; " onmouseover="if (parseInt(navigator.appVersion) >= 4 &amp;&amp; typeof(BSPSPopupOnMouseOver) == 'function') BSPSPopupOnMouseOver(event);" class="BSSCPopup" onclick="BSSCPopup('../Popup_MoreInformation/MenuWhatToDo.htm');return false;">Not&#160;on&#160;menus.</a></p>
+
+
+</div></td>
+			<td class="hcp5"><p class="InfoHead-5"><img src="../ctrlplus.png" alt="" border="0" class="hcp2">Shortcut</p></td>
+		</tr>
+	</table>
+</div>
+<p class="Dialog-Box-Title">StepTREE command</p>
+<p>Browses the structure of a STEP file.</p>
+<p class="Procedure-Head" id="p5">Steps</p>
+<p class="List-Step"><img src="../number_onestep.gif" alt="" border="0" class="hcp2">Select a file.</p>
+<h2 class="InfoHead-3">See Also</h2>
+<p><a href="http://en.wikipedia.org/wiki/ISO_10303" target="_blank" id="a1" 
+		 style="font-style: italic; position: relative;">Wikipedia: ISO 
+ 10303</a>.</p>
+<p>&#160;</p>
+
+
+<script type="text/javascript" language="JavaScript1.2">//<![CDATA[
+	if( typeof( InitEffects ) != 'function' ) InitEffects = new Function();
+	InitEffects('a1','');
+	InitEffects('a19','');
+	InitEffects('a90','');
+	InitEffects('a91','');
+	InitEffects('a2','');
+	InitEffects('a92','');
+	InitEffects('a3','');
+	InitEffects('a93','');
+	InitEffects('a4','');
+	InitEffects('a5','');
+	InitEffects('a84','');
+	InitEffects('A83','');
+	InitEffects('a85','');
+	InitEffects('a86','');
+	InitEffects('a87','');
+	InitEffects('a88','');
+	InitEffects('a89','');
+//]]></script>
+</body>
+</html>

@@ -1,0 +1,81 @@
+
+<!doctype HTML public "-//W3C//DTD HTML 4.0 Frameset//EN">
+<html>
+<head>
+<meta http-equiv="Content-Type" content="text/html; charset=windows-1252">
+ <meta name="generator" content="Adobe RoboHelp 9">
+<title>Chain edges options</title>
+<link rel="StyleSheet" href="../RhinoHelp.css" type="text/css">
+<style type="text/css">
+<!--
+body { background-color:#eeeeee; }
+-->
+</style>
+<style title="hcp" type="text/css">
+<!--
+a.hcp1 { position:relative; }
+img.hcp2 { border:none; }
+span.hcp3 { font-weight:bold; }
+-->
+</style>
+</head>
+
+<body>
+<script src="../ehlpdhtm.js" type="text/javascript" language="JavaScript1.2"></script>
+<p class="Command-Title"><a href="Chain_Edges_Options.htm" id="a6" target="_top" class="hcp1"><img onmouseover="this.src = '../openinnewwindow.png'" onmouseout="this.src = '../openinnewwindow_gray.png'" src="../OpenInNewWindow_Gray.png" alt="" title="Open topic in full window." border="0"></a>Chain&nbsp;edges&nbsp;options</p>
+<p class="Procedure-Head">To chain select objects</p>
+<p class="List-Step"><img src="../number-1.png" alt="" border="0" class="hcp2">Inside a command that accepts 
+ chain selection (such as Join), type <span class="hcp3">chain</span>.</p>
+<p class="List-Step"><img src="../number-2.png" alt="" border="0" class="hcp2"><a href="javascript:void(0);" id="a20" style="position: relative;" onmouseover="if (parseInt(navigator.appVersion) >= 4 &amp;&amp; typeof(BSPSPopupOnMouseOver) == 'function') BSPSPopupOnMouseOver(event);" class="BSSCPopup" onclick="BSSCPopup('../Popup_Actions/Select_objects.htm');return false;">Select</a> 
+ first chain segment.</p>
+<p class="Option-Head">Options</p>
+<p class="Option-Title">AutoChain</p>
+<p class="Option-Description">Selecting a curve or surface edge automatically 
+ selects all curve segments connected with the level of <a href="Continuity_Descriptions.htm" target="_self" id="a1" class="hcp1">continuity</a> 
+ set by the <span class="hcp3">ChainContinuity</span> option.</p>
+<p class="Option-Title">ChainContinuity</p>
+<p class="Option-Description">Controls the level of <a href="Continuity_Descriptions.htm" target="_self" id="a5" class="hcp1">continuity</a> 
+ required between segments to be selected with the <span class="hcp3">AutoChain</span> 
+ option.</p>
+<p class="Option-Title-2">&#160;</p>
+<p class="Option-Title">Direction</p>
+<p class="Option-Title-2">Forward</p>
+<p class="Option-Description-2">Selects curves in the positive curve <a href="../Commands/Dir.htm#NormalDirection" id="A2" class="hcp1">direction</a>.</p>
+<p class="Option-Title-2">Backward</p>
+<p class="Option-Description-2">Selects curves in the negative curve <a href="../Commands/Dir.htm#NormalDirection" id="A3" class="hcp1">direction</a>.</p>
+<p class="Option-Title-2">Both</p>
+<p class="Option-Description-2">Selects curves in both the positive and 
+ negative curve <a href="../Commands/Dir.htm#NormalDirection" id="A4" class="hcp1">direction</a>.</p>
+<p class="Option-Title">GapTolerance</p>
+<p class="Option-Description">If the gap between two edges/curves is less 
+ than this value, the chain selection will ignore the gap and will select 
+ the next segment.</p>
+<p class="Option-Description"><img src="../image/Topic_Illustrations/GapTolerance-001.png" alt="" border="0" class="hcp2"></p>
+<p class="Option-Title">AngleTolerance</p>
+<p class="Option-Description">When <span class="hcp3">Continuity</span> 
+ is set to <span class="hcp3">Tangency</span>, if the angle 
+ between two edges/curves is less than this value, the chain selection 
+ will consider the criteria for continuity met and will select the next 
+ segment.</p>
+<p class="Option-Description"><img src="../image/Topic_Illustrations/AngleTolerance-001.png" alt="" border="0" class="hcp2"></p>
+<p class="Option-Title">Undo</p>
+<p class="Option-Description">Undo last segment selection.</p>
+<p class="Option-Title">Next</p>
+<p class="Option-Description">Select next segment.</p>
+<p class="Option-Title">All</p>
+<p class="Option-Description">Select all segments.</p>
+<p class="Option-Description">&#160;</p>
+
+
+<script type="text/javascript" language="JavaScript1.2">//<![CDATA[
+	if( typeof( InitEffects ) != 'function' ) InitEffects = new Function();
+	InitEffects('A2','');
+	InitEffects('A3','');
+	InitEffects('a1','');
+	InitEffects('A4','');
+	InitEffects('a5','');
+	InitEffects('a6','');
+	InitEffects('a20','');
+//]]></script>
+</body>
+</html>

@@ -1,0 +1,112 @@
+
+<!doctype HTML public "-//W3C//DTD HTML 4.0 Frameset//EN">
+<html>
+<head>
+<meta http-equiv="Content-Type" content="text/html; charset=windows-1252">
+ <meta name="generator" content="Adobe RoboHelp 9">
+<title>TweenSurfaces</title>
+<link rel="StyleSheet" href="../RhinoHelp.css" type="text/css">
+<link rel="StyleSheet" href="../jquery-ui-1.8.19.custom.css" type="text/css">
+<style title="hcp" type="text/css">
+<!--
+img.hcp1 { border:none; }
+a.hcp2 { position:relative; }
+td.hcp3 { border-top:Solid 1px #c0c0c0;
+vertical-align:top;
+padding-bottom:9px; }
+-->
+</style>
+</head>
+<body>
+<script src="../ehlpdhtm.js" type="text/javascript" language="JavaScript1.2">
+</script><script type="text/javascript" language="JavaScript1.2" src="../RmaMedia.js">
+</script><script type="text/javascript" src="../jquery-1.7.1.min.js" language="JavaScript1.2">
+</script><script type="text/javascript" src="../jquery-ui-1.8.19.custom.min.js" language="JavaScript1.2">
+</script><script type="text/javascript" language="JavaScript1.2">
+//<![CDATA[
+$(document).ready((function() { $("#accordion" ).accordion({collapsible:true, active: false, icons: { "header": "ui-icon-circle-plus", "headerSelected": "ui-icon-circle-minus" }}); }));
+//]]>
+</script>
+<table class="CommandTopStyle" style="left: 0px; top: 16px;" cellspacing="0" width="100%">
+<col style="width: 33.333%;">
+<col style="width: 33.333%;">
+<col style="width: 33.333%;">
+<tr>
+<td bgcolor="#E6E6E6">
+<p class="CommandTop"><img src="../image/Command_Icons/TweenSurfaces.png" alt="" border="0" class="hcp1">TweenSurfaces</p>
+</td>
+<td bgcolor="#E6E6E6">
+<p class="CommandTop"><a href="javascript:void(0);" style="position: relative;" id="a11" onmouseover="if (parseInt(navigator.appVersion) >= 4 &amp;&amp; typeof(BSPSPopupOnMouseOver) == 'function') BSPSPopupOnMouseOver(event);" class="BSSCPopup" onclick="BSSCPopup('../Popup_MoreInformation/HistoryInfo-001.htm');return false;"><img onmouseover="this.src = '../historyinfo.png'" onmouseout="this.src = '../historyinfo_gray.png'" src="../image/icons/historyinfo_gray.png" alt="" title="This command can use History." border="0"></a></p>
+</td>
+<td bgcolor="#E6E6E6">
+<p>&#160;</p>
+</td>
+</tr>
+</table>
+<div id="accordion">
+<h3><a href="#" id="a19" class="hcp2">Where can I find this command?</a></h3>
+<table class="TableNormal" style="margin-left: 0px; left: 0px; top: 0px; height: 130px; margin-right: 0pt; margin-top: 0pt;" cellspacing="0px" width="100%" bgcolor="#E6E6E6">
+<col style="width: 33.333%;">
+<col style="width: 33.333%;">
+<col style="width: 33.333%;">
+<tr>
+<td style="border-top: Solid 1px #c0c0c0; vertical-align: top;">
+<p class="InfoHead-5"><img src="../image/Command_Icons/TweenSurfaces.png" alt="" border="0" class="hcp1">Toolbars</p>
+<div>
+
+<p class="Menu-Descriptions"><a href="javascript:void(0);" id="a1" style="position: relative;" onmouseover="if (parseInt(navigator.appVersion) >= 4 &amp;&amp; typeof(BSPSPopupOnMouseOver) == 'function') BSPSPopupOnMouseOver(event);" class="BSSCPopup" onclick="BSSCPopup('../Popup_MoreInformation/New_in_V5_toolbar.htm');return false;">New 
+ in V5.</a></p>
+
+
+</div></td>
+<td class="hcp3">
+<p class="InfoHead-5"><img src="../image/icons/MenuIcon.png" alt="" border="0" class="hcp1">Menus</p>
+<p class="Menu-Descriptions"><a href="javascript:void(0);" style="position: relative;" id="a3" onmouseover="if (parseInt(navigator.appVersion) >= 4 &amp;&amp; typeof(BSPSPopupOnMouseOver) == 'function') BSPSPopupOnMouseOver(event);" class="BSSCPopup" onclick="BSSCPopup('../MenuMap/Surface_menu.htm');return false;">Surface</a></p>
+<p class="Menu-Descriptions-2">Tween Surfaces</p>
+</td>
+<td class="hcp3">
+<p class="InfoHead-5"><img src="../ctrlplus.png" alt="" border="0" class="hcp1">Shortcut</p>
+</td>
+</tr>
+</table>
+</div>
+<p class="Dialog-Box-Title">TweenSurfaces command</p>
+<p>Creates intermediate surfaces between two input surfaces.</p>
+<p><img src="../image/Topic_Illustrations/TweenSurfaces-001.png" alt="" border="0" class="hcp1"></p>
+<p class="Procedure-Head" id="p5">Steps</p>
+<p class="List-Step"><img src="../number-1.png" alt="" border="0" class="hcp1"><a href="javascript:void(0);" style="position: relative;" id="a25" onmouseover="if (parseInt(navigator.appVersion) >= 4 &amp;&amp; typeof(BSPSPopupOnMouseOver) == 'function') BSPSPopupOnMouseOver(event);" class="BSSCPopup" onclick="BSSCPopup('../Popup_Actions/Select_objects.htm');return false;">Select</a> the first surface.</p>
+<p class="List-Step"><img src="../number-2.png" alt="" border="0" class="hcp1">Select the second surface.</p>
+<p class="Option-Description-2">Click the corner points to flip the u- and v- or swap the u- and v-directions.</p>
+<p class="Option-Description-2"><img src="../image/Topic_Illustrations/TweenSurfaces-002.png" alt="" border="0" class="hcp1"></p>
+<p class="Option-Head">Options</p>
+<p class="Option-Title">NumberOfSurfaces</p>
+<p class="Option-Description">Specifies the number of surfaces to create between the two input surfaces.</p>
+<p class="Option-Title">MatchMethod</p>
+<p class="Option-Description">Specifies the method for refining the output surfaces.</p>
+<p class="Option-Title-2">None</p>
+<p class="Option-Description-2">No refinement of the output surfaces is done. Control points of resulting surfaces are generated by connecting corresponding control points. Any extra control points are connected to the last control points of the surface with the smaller number of control points.</p>
+<p class="Option-Title-2">Refit</p>
+<p class="Option-Description-2">Refits the output surfaces like using the <a href="FitSrf.htm" id="a2" class="hcp2"><b>FitSrf</b></a> command. The resulting surfaces are usually more complex than input unless input surfaces are compatible.</p>
+<p class="Option-Title-2">SamplePoints</p>
+<p class="Option-Description-2">Input surfaces are divided to the specified number of points (on curve), corresponding points define new points that output surfaces go through.</p>
+<p class="Option-Title-3">SampleNumber</p>
+<p class="Option-Description-3">The number of sample points to use.</p>
+<h2>See Also</h2>
+<div>
+
+<p><a href="javascript:void(0);" id="a26" onmouseover="if (parseInt(navigator.appVersion) >= 4 &amp;&amp; typeof(BSPSPopupOnMouseOver) == 'function') BSPSPopupOnMouseOver(event);" class="BSSCPopup" onclick="BSSCPopup('../SeeAlso/SAK_SurfaceTools.htm');return false;">Edit
+ surfaces.</a></p>
+
+</div>
+
+<script type="text/javascript" language="JavaScript1.2">//<![CDATA[
+	if( typeof( InitEffects ) != 'function' ) InitEffects = new Function();
+	InitEffects('a19','');
+	InitEffects('a1','');
+	InitEffects('a2','');
+	InitEffects('a3','');
+	InitEffects('a11','');
+	InitEffects('a25','');
+//]]></script>
+</body>
+</html>

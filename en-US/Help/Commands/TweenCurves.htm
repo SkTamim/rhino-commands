@@ -1,0 +1,129 @@
+
+<!doctype HTML public "-//W3C//DTD HTML 4.0 Frameset//EN">
+<html>
+<head>
+<meta http-equiv="Content-Type" content="text/html; charset=windows-1252">
+ <meta name="generator" content="Adobe RoboHelp 9">
+<title>TweenCurves</title>
+<link rel="StyleSheet" href="../RhinoHelp.css" type="text/css">
+<link rel="StyleSheet" href="../jquery-ui-1.8.19.custom.css" type="text/css">
+<style title="hcp" type="text/css">
+<!--
+img.hcp1 { border:none; }
+a.hcp2 { position:relative; }
+td.hcp3 { border-top:Solid 1px #c0c0c0;
+vertical-align:top;
+padding-bottom:9px; }
+-->
+</style>
+</head>
+<body>
+<script src="../ehlpdhtm.js" type="text/javascript" language="JavaScript1.2">
+</script><script type="text/javascript" language="JavaScript1.2" src="../RmaMedia.js">
+</script><script type="text/javascript" src="../jquery-1.7.1.min.js" language="JavaScript1.2">
+</script><script type="text/javascript" src="../jquery-ui-1.8.19.custom.min.js" language="JavaScript1.2">
+</script><script type="text/javascript" language="JavaScript1.2">
+//<![CDATA[
+$(document).ready((function() { $("#accordion" ).accordion({collapsible:true, active: false, icons: { "header": "ui-icon-circle-plus", "headerSelected": "ui-icon-circle-minus" }}); }));
+//]]>
+</script>
+<table class="CommandTopStyle" style="left: 0px; top: 16px;" cellspacing="0" width="100%">
+<col style="width: 33.333%;">
+<col style="width: 33.333%;">
+<col style="width: 33.333%;">
+<tr>
+<td bgcolor="#E6E6E6">
+<p class="CommandTop"><img src="../image/Command_Icons/TweenCurves.png" alt="" border="0" class="hcp1">TweenCurves</p>
+</td>
+<td bgcolor="#E6E6E6">
+<p class="CommandTop"><a href="javascript:void(0);" style="position: relative;" id="a11" onmouseover="if (parseInt(navigator.appVersion) >= 4 &amp;&amp; typeof(BSPSPopupOnMouseOver) == 'function') BSPSPopupOnMouseOver(event);" class="BSSCPopup" onclick="BSSCPopup('../Popup_MoreInformation/HistoryInfo-001.htm');return false;"><img onmouseover="this.src = '../historyinfo.png'" onmouseout="this.src = '../historyinfo_gray.png'" src="../image/icons/historyinfo_gray.png" alt="" title="This command can use History." border="0"></a></p>
+</td>
+<td bgcolor="#E6E6E6">
+<p>&#160;</p>
+</td>
+</tr>
+</table>
+<div id="accordion">
+<h3><a href="#" id="a19" class="hcp2">Where can I find this command?</a></h3>
+<table class="TableNormal" style="margin-left: 0px; left: 0px; top: 0px; height: 130px; margin-right: 0pt; margin-top: 0pt;" cellspacing="0px" width="100%" bgcolor="#E6E6E6">
+<col style="width: 33.333%;">
+<col style="width: 33.333%;">
+<col style="width: 33.333%;">
+<tr>
+<td style="border-top: Solid 1px #c0c0c0; vertical-align: top;">
+<p class="InfoHead-5"><img src="../image/Command_Icons/TweenCurves.png" alt="" border="0" class="hcp1">Toolbars</p>
+<p class="Menu-Descriptions"><a href="javascript:void(0);" style="position: relative;" id="a2" onmouseover="if (parseInt(navigator.appVersion) >= 4 &amp;&amp; typeof(BSPSPopupOnMouseOver) == 'function') BSPSPopupOnMouseOver(event);" class="BSSCPopup" onclick="BSSCPopup('../ToolbarMap/Curve_Tools_Toolbar.htm');return false;">Curve Tools</a></p>
+</td>
+<td class="hcp3">
+<p class="InfoHead-5"><img src="../image/icons/MenuIcon.png" alt="" border="0" class="hcp1">Menus</p>
+<p class="Menu-Descriptions"><a href="../MenuMap/Curve_menu.htm" id="a1" class="hcp2">Curve menu</a></p>
+<p class="Menu-Descriptions-2">Tween Curves</p>
+</td>
+<td class="hcp3">
+<p class="InfoHead-5"><img src="../ctrlplus.png" alt="" border="0" class="hcp1">Shortcut</p>
+</td>
+</tr>
+</table>
+</div>
+<p class="Dialog-Box-Title">TweenCurves command</p>
+<p>Creates curves between two open or closed input curves.</p>
+<p><img src="../image/Topic_Illustrations/TweenCurves-001.png" alt="" border="0" class="hcp1"><img src="../image/Topic_Illustrations/TweenCurves-002.png" alt="" border="0" class="hcp1"></p>
+<p class="Procedure-Head" id="p5">Steps</p>
+<p class="List-Step"><img src="../number-1.png" alt="" border="0" class="hcp1"><a href="javascript:void(0);" style="position: relative;" id="a25" onmouseover="if (parseInt(navigator.appVersion) >= 4 &amp;&amp; typeof(BSPSPopupOnMouseOver) == 'function') BSPSPopupOnMouseOver(event);" class="BSSCPopup" onclick="BSSCPopup('../Popup_Actions/Select_objects.htm');return false;">Select</a> the first curve.</p>
+<p class="List-Step"><img src="../number-2.png" alt="" border="0" class="hcp1">Select the second curve.</p>
+<p class="Option-Description-2">Adjust the curve seams or direction if necessary.</p>
+<p class="Option-Head">Options</p>
+<p class="Option-Title">Number</p>
+<p class="Option-Description">Specifies the number of curves to create between the two input curves.</p>
+<p class="Option-Title">MatchMethod</p>
+<p class="Option-Description">Specifies the method for refining the output curves.</p>
+<p class="Option-Title-2">None</p>
+<p class="Option-Description-2">Uses the control points of the curves for matching. So the first control point of first curve is matched to first control point of the second curve.</p>
+<p class="Option-Title-2">Refit</p>
+<p class="Option-Description-2">Refits the output curves like using the <a href="FitCrv.htm" id="A4" class="hcp2"><b>FitCrv</b></a> command. &#160;Both the input curve and the output curve will have the same structure. The resulting curves are usually more complex than input unless input curves are compatible.</p>
+<p class="Option-Title-2">SamplePoints</p>
+<p class="Option-Description-2">Input curves are divided to the specified number of points on the curve, corresponding points define new points that output curves go through.</p>
+<p class="Option-Description-2">If you are making one tween curve, the command essentially does the following:</p>
+<p class="Option-Description-2">Divides the two curves into an equal number of points, finds the midpoint between the corresponding points on the curves. and interpolates the tween curve through those points.</p>
+<p class="Option-Title-3">SampleNumber</p>
+<p class="Option-Description-3">The number of sample points to use.</p>
+<h2>See Also</h2>
+<div>
+
+<p class="Command-Title"><a href="Rebuild.htm" target="_top" id="A26" class="hcp2">Rebuild</a></p>
+<p class="Command-Description">Reconstruct curves, surfaces, and extrusion
+ objects to a specified degree and control point number.</p>
+
+
+</div><div>
+
+<p class="Command-Title"><a href="FitCrv.htm" target="_top" id="A27" class="hcp2">FitCrv</a>
+ </p>
+<p class="Command-Description">Reduce the number of curve control points.</p>
+
+</div><div>
+
+<p class="Command-Title"><img src="../star-gold16.png" alt="" border="0" class="hcp1"><a href="TweenSurfaces.htm" target="_top" id="a28" class="hcp2">TweenSurfaces</a></p>
+<p class="Command-Description">Create intermediate surfaces between two
+ input surfaces.</p>
+
+</div><div>
+
+<p><a href="javascript:void(0);" id="a29" style="position: relative; " onmouseover="if (parseInt(navigator.appVersion) >= 4 &amp;&amp; typeof(BSPSPopupOnMouseOver) == 'function') BSPSPopupOnMouseOver(event);" class="BSSCPopup" onclick="BSSCPopup('../SeeAlso/SAK_CurveFromObject.htm');return false;">Create curves from other objects.</a></p>
+
+
+</div>
+
+<script type="text/javascript" language="JavaScript1.2">//<![CDATA[
+	if( typeof( InitEffects ) != 'function' ) InitEffects = new Function();
+	InitEffects('A26','');
+	InitEffects('a29','');
+	InitEffects('a1','');
+	InitEffects('a19','');
+	InitEffects('A4','');
+	InitEffects('a2','');
+	InitEffects('a11','');
+	InitEffects('a25','');
+//]]></script>
+</body>
+</html>

@@ -1,0 +1,150 @@
+
+<!doctype HTML public "-//W3C//DTD HTML 4.0 Frameset//EN">
+<html>
+<head>
+<meta http-equiv="Content-Type" content="text/html; charset=windows-1252">
+<meta name="MS-HAID" content="DocumentProperties">
+ <meta name="generator" content="Adobe RoboHelp 9">
+<title>Render Details Document Properties</title>
+<link rel="StyleSheet" href="../RhinoHelp.css" type="text/css">
+<link rel="StyleSheet" href="../jquery-ui-1.8.19.custom.css" type="text/css">
+<style title="hcp" type="text/css">
+<!--
+img.hcp1 { border:none; }
+td.hcp2 { border-top:Solid 1px #c0c0c0;
+vertical-align:top;
+padding-bottom:9px; }
+-->
+</style>
+</head>
+
+<body><a name="642b3b9347ca42c9b00b820c00c373fa=1"></a>
+<script src="../ehlpdhtm.js" type="text/javascript" language="JavaScript1.2"></script>
+<script type="text/javascript" language="JavaScript1.2" src="../RmaMedia.js"></script>
+<script type="text/javascript" src="../jquery-1.7.1.min.js" language="JavaScript1.2"></script>
+<script type="text/javascript" src="../jquery-ui-1.8.19.custom.min.js" language="JavaScript1.2"></script>
+<script type="text/javascript" language="JavaScript1.2">$(document).ready((function() { $("#accordion" ).accordion({collapsible:true, active: false, icons: { "header": "ui-icon-circle-plus", "headerSelected": "ui-icon-circle-minus" }}); }));</script>
+<table class="CommandTopStyle" style="left: 0px; top: 16px;" cellspacing="0" 
+		 width="100%">
+	<col style="width: 95.0%;">
+	<col style="width: 5.0%;">
+	<tr>
+		<td bgcolor="#E6E6E6"><p class="CommandTop"><img src="../image/Command_Icons/Document%20properties....png" alt="" border="0" class="hcp1">Render Details Document Properties</p></td>
+		<td bgcolor="#E6E6E6"><p style="text-align: right;">&#160;</p></td>
+	</tr>
+</table>
+<div id="accordion">
+	<h3><a 
+	 href="#" id="a12" style="position: relative;">Where 
+	 can I find this command?</a></h3>
+	<table class="TableNormal" style="margin-left: 0px; left: 0px; top: 0px; 
+			 height: 130px; margin-right: 0pt; margin-top: 0pt;" cellspacing="0px" width="100%" bgcolor="#E6E6E6">
+		<col style="width: 33.333%;">
+		<col style="width: 33.333%;">
+		<col style="width: 33.333%;">
+		<tr>
+			<td style="border-top: Solid 1px #c0c0c0; vertical-align: top;"><p 
+				 class="InfoHead-5"><img src="../image/Command_Icons/Document%20properties....png" alt="" border="0" class="hcp1">Toolbars</p>
+			<p class="Menu-Descriptions" style="position: relative;"><a href="javascript:void(0);" id="a13" style="position: relative;" onmouseover="if (parseInt(navigator.appVersion) >= 4 &amp;&amp; typeof(BSPSPopupOnMouseOver) == 'function') BSPSPopupOnMouseOver(event);" class="BSSCPopup" onclick="BSSCPopup('../ToolbarMap/File_Toolbar.htm');return false;">File</a></p>
+			<p class="Menu-Descriptions" style="position: relative;"><a href="javascript:void(0);" id="a14" style="position: relative;" onmouseover="if (parseInt(navigator.appVersion) >= 4 &amp;&amp; typeof(BSPSPopupOnMouseOver) == 'function') BSPSPopupOnMouseOver(event);" class="BSSCPopup" onclick="BSSCPopup('../ToolbarMap/Properties_Toolbar.htm');return false;">Properties</a></p>
+			<p class="Menu-Descriptions" style="position: relative;"><a href="javascript:void(0);" id="a15" style="position: relative;" onmouseover="if (parseInt(navigator.appVersion) >= 4 &amp;&amp; typeof(BSPSPopupOnMouseOver) == 'function') BSPSPopupOnMouseOver(event);" class="BSSCPopup" onclick="BSSCPopup('../ToolbarMap/Standard_Toolbar.htm');return false;">Standard</a></p></td>
+			<td class="hcp2"><p class="InfoHead-5"><img src="../image/icons/MenuIcon.png" alt="" border="0" class="hcp1">Menus</p>
+			<p class="Menu-Descriptions"><a href="javascript:void(0);" id="a16" style="position: relative;" onmouseover="if (parseInt(navigator.appVersion) >= 4 &amp;&amp; typeof(BSPSPopupOnMouseOver) == 'function') BSPSPopupOnMouseOver(event);" class="BSSCPopup" onclick="BSSCPopup('../MenuMap/File_menu.htm');return false;">File</a></p>
+			<p class="Menu-Descriptions-2">Properties</p></td>
+			<td class="hcp2"><p class="InfoHead-5"><img src="../ctrlplus.png" alt="" border="0" class="hcp1">Shortcut</p></td>
+		</tr>
+	</table>
+</div>
+<p class="Dialog-Box-Title">Rhino Render<img src="../image/icons/DialogListPlus.png" alt="" border="0" class="hcp1">Render Details</p>
+<p class="Option-Head">Render acceleration grids</p>
+<p class="Option-Description">Controls the size/number of the grid cells 
+ used for eye ray and shadow ray speed. Building the grid takes some time, 
+ and storing the grid takes memory, lots of memory if the scene is big, 
+ so sometimes it may be better to turn off the grid, or change the grid 
+ parameters. The eye ray is the primary ray shot from the camera into the 
+ scene. To increase calculation speed of the intersections between the 
+ eye ray and geometry, the render plug-in divides the render viewport into 
+ smaller rectangular regions, builds a list of polygons in each of these 
+ regions (grid cell), and sorts the polygons by the distance to the camera. 
+ To render the scene, the ray only needs to be intersected with the polygons 
+ within the cell the ray is in, starting from the closest one. When an 
+ intersection is found, some of the polygons within the cell can be skipped 
+ based on their depth.</p>
+<p class="Option-Title">Screen grid, cell size: ___ pixels</p>
+<p class="Option-Description">The width and height of each grid cell in 
+ pixels.</p>
+<p class="Option-Description">The smaller the grid cell size, the more 
+ memory it takes and the more memory it takes to build, but the faster 
+ the final render.</p>
+<p class="Option-Title">Spotlight shadow grid, size</p>
+<p class="Option-Description">The shadow ray is the ray shot from the scene 
+ towards each light when the intersection between the eye ray and the scene 
+ is found. Usually the lions share of the render time is spent tracing 
+ the shadow rays.</p>
+<p class="Option-Description">To increase calculation speed for the spotlight 
+ shadow rays, the render plug-in divides the spotlight cone into rectangular 
+ regions, and again builds a sorted list of the objects within each region. 
+ This speed increase only applies to spotlights, because they are very 
+ similar to the viewports, the light location is like the camera location, 
+ and the light cone defines the viewport.</p>
+<p class="Option-Description">The spotlight grid is defined in number of 
+ grid cells instead of pixels, because there is no pixel size associated 
+ with lights.</p>
+<p class="Option-Head"><a name="self-shadowing_prevent"></a>Preventing 
+ self-shadowing</p>
+<p class="Option-Title">Ray offset</p>
+<p class="Option-Description">Prevents self-shadowing artifacts. When the 
+ intersection between the eye ray and the scene is found, the intersection 
+ point is moved (offset) towards each light before calculating the shadow 
+ ray. The reason is there's always some numerical fuzz in calculating the 
+ intersections, and if the point is not offset, the shadow ray might hit 
+ the very same polygon again, putting shadows in wrong places. You can 
+ see the self shadowing artifacts if you set the setting to zero, and then 
+ render the scene.</p>
+<p class="Option-Head">Object &amp; polygon bounding volume hierarchy</p>
+<p class="Option-Description">The BSP tree is another way to increase rendering 
+ speed. Instead of testing each polygon one-by-one, the objects and polygons 
+ are divided into a tree-like hierarchy based on the location in space. 
+ The render plug-in builds multiple trees, one that contains the whole 
+ object bounding boxes, and one per object that contains the polygons for 
+ that object. The BSP tree again takes some time to build and takes some 
+ memory. The bigger the depth and the smaller the node size, the more memory 
+ it takes and the longer it takes to build.</p>
+<p class="Option-Title">Max tree depth</p>
+<p class="Option-Description">Controls how many times the scene can be 
+ subdivided when building the tree.</p>
+<p class="Option-Title">Target node size ___ objects/polygons</p>
+<p class="Option-Description">Defines the optimal size for each node that 
+ contains the objects or polygons.</p>
+<p class="Option-Head"><a name="transparency_bounces"></a>Transparency</p>
+<p class="Option-Title">Max bounces</p>
+<p class="Option-Description">The transparency bounces setting controls 
+ how many times rays that hit transparent objects are traced: 12 means 
+ a stack of 12 transparent sheets will render properly, but the 13th sheet 
+ will render opaque. The limit is 15 to keep the render times reasonable.</p>
+<p class="Option-Head">Reflectivity</p>
+<p class="Option-Title">Max bounces</p>
+<p class="Option-Description">The reflectivity bounces setting controls 
+ how many times rays that hit reflective objects are traced. The limit 
+ is 15 to keep the render times reasonable.</p>
+<h2 class="Option-Description">See Also</h2>
+<div>
+
+<p><a href="javascript:void(0);" id="a1" style="position: relative; " onmouseover="if (parseInt(navigator.appVersion) >= 4 &amp;&amp; typeof(BSPSPopupOnMouseOver) == 'function') BSPSPopupOnMouseOver(event);" class="BSSCPopup" onclick="BSSCPopup('../SeeAlso/SAK_DocumentProperties.htm');return false;">Manage document properties.</a></p>
+
+
+</div>
+<p>&#160;</p>
+
+
+<script type="text/javascript" language="JavaScript1.2">//<![CDATA[
+	if( typeof( InitEffects ) != 'function' ) InitEffects = new Function();
+	InitEffects('a16','');
+	InitEffects('a1','');
+	InitEffects('a12','');
+	InitEffects('a13','');
+	InitEffects('a14','');
+	InitEffects('a15','');
+//]]></script>
+</body>
+</html>

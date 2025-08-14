@@ -1,0 +1,172 @@
+
+<!doctype HTML public "-//W3C//DTD HTML 4.0 Frameset//EN">
+<html>
+<head>
+<meta http-equiv="Content-Type" content="text/html; charset=windows-1252">
+<meta name="MS-HAID" content="Utilities">
+ <meta name="generator" content="Adobe RoboHelp 9">
+<title>ApplyWatermark</title>
+<link rel="StyleSheet" href="../RhinoHelp.css" type="text/css">
+<link rel="StyleSheet" href="../jquery-ui-1.8.19.custom.css" type="text/css">
+<style title="hcp" type="text/css">
+<!--
+a.hcp1 { position:relative; }
+td.hcp2 { border-top:Solid 1px #c0c0c0;
+vertical-align:top; }
+img.hcp3 { border:none; }
+td.hcp4 { border-top:Solid 1px #c0c0c0;
+vertical-align:top;
+padding-bottom:9px; }
+span.hcp5 { font-weight:bold; }
+-->
+</style>
+</head>
+<body>
+<script src="../ehlpdhtm.js" type="text/javascript" language="JavaScript1.2">
+</script><script type="text/javascript" language="JavaScript1.2" src="../RmaMedia.js">
+</script><script type="text/javascript" src="../jquery-1.7.1.min.js" language="JavaScript1.2">
+</script><script type="text/javascript" src="../jquery-ui-1.8.19.custom.min.js" language="JavaScript1.2">
+</script><script type="text/javascript" language="JavaScript1.2">
+//<![CDATA[
+$(document).ready((function() { $("#accordion1" ).accordion({collapsible:true, active: false, icons: { "header": "ui-icon-circle-plus", "headerSelected": "ui-icon-circle-minus" }}); }));
+//]]>
+</script>
+<table class="CommandTopStyle" style="left: 0px; top: 16px;" cellspacing="0" width="100%">
+<col style="width: 95%;">
+<col style="width: 5%;">
+<tr>
+<td bgcolor="#E6E6E6">
+<p class="CommandTop">ApplyWatermark</p>
+</td>
+<td bgcolor="#E6E6E6">
+<p style="text-align: right;">&#160;</p>
+</td>
+</tr>
+</table>
+<div id="accordion1">
+<h3><a href="#" id="a19" class="hcp1">Where can I find this command?</a></h3>
+<table class="TableNormal" style="margin-left: 0px; left: 0px; top: 0px; height: 130px; margin-right: 0pt; margin-top: 0pt;" cellspacing="0px" width="100%" bgcolor="#E6E6E6">
+<col style="width: 33.333%;">
+<col style="width: 33.333%;">
+<col style="width: 33.333%;">
+<tr>
+<td class="hcp2">
+<p class="InfoHead-5"><img src="../_a_blank.png" alt="" border="0" class="hcp3">Toolbars</p>
+<div>
+
+<p class="Menu-Descriptions" style="position: relative;"><a href="javascript:void(0);" id="a1" style="position: relative; " onmouseover="if (parseInt(navigator.appVersion) >= 4 &amp;&amp; typeof(BSPSPopupOnMouseOver) == 'function') BSPSPopupOnMouseOver(event);" class="BSSCPopup" onclick="BSSCPopup('../Popup_MoreInformation/ToolbarWhatToDo.htm');return false;">Not&#160;on&#160;toolbars.</a></p>
+
+
+</div>
+<p class="Menu-Descriptions" style="position: relative;">&#160;</p>
+</td>
+<td class="hcp4">
+<p class="InfoHead-5"><img src="../image/icons/MenuIcon.png" alt="" border="0" class="hcp3">Menus</p>
+<div>
+
+<p class="Menu-Descriptions" style="position: relative;"><a href="javascript:void(0);" id="a20" style="position: relative; " onmouseover="if (parseInt(navigator.appVersion) >= 4 &amp;&amp; typeof(BSPSPopupOnMouseOver) == 'function') BSPSPopupOnMouseOver(event);" class="BSSCPopup" onclick="BSSCPopup('../Popup_MoreInformation/MenuWhatToDo.htm');return false;">Not&#160;on&#160;menus.</a></p>
+
+
+</div>
+<p class="Menu-Descriptions">&#160;</p>
+</td>
+<td class="hcp4">
+<p class="InfoHead-5"><img src="../ctrlplus.png" alt="" border="0" class="hcp3">Shortcut</p>
+</td>
+</tr>
+</table>
+</div>
+<p class="Dialog-Box-Title">ApplyWatermark command</p>
+<p>Embeds invisible watermarks in complex Rhino models.</p>
+<p>The <span class="hcp5">ApplyWatermark</span> command prompts for a <span style="font-style: italic;">watermark pass phrase</span>, and uses the watermark pass phrase to create a watermark. Rhino does not save watermark pass phrases, and there is no way to recover lost or forgotten watermark pass phrases. Treat watermark pass phrases the same way you treat important and secure passwords.</p>
+<p>How can you use watermarking to your advantage? If you are sharing a valuable model with an outside entity, watermark every object in the model before you share it. If you later find a part of your model someplace it should not be, load it into Rhino and see if it has your watermark. If so, then you can start asking questions.</p>
+<p style="font-style: italic;">See <a href="ApplyWatermark.htm#Disclaimer" style="font-style: italic; position: relative;" id="a5">Disclaimer</a> below.</p>
+<p class="Procedure-Head">Steps</p>
+<p class="List-Step"><img src="../number-1.png" alt="" border="0" class="hcp3">Enter a pass phrase.</p>
+<p class="List-Step"><img src="../number-2.png" alt="" border="0" class="hcp3">Make a record of this number outside the Rhino model.</p>
+<p class="List-Step"><img src="../number-3.png" alt="" border="0" class="hcp3">Select curves, surfaces, and polysurfaces to mark.</p>
+<p class="Option-Description-2"><span class="hcp5">Note:</span> Rhino can apply a watermark to very complex curves, surfaces, and polysurfaces. Simple geometric objects like lines, planes, and cylinders cannot accept a watermark.</p>
+<p class="Option-Head">Command-line option</p>
+<p class="Option-Title">UsePreviousWatermark</p>
+<p class="Option-Description">Applies the same watermark previously used in the same Rhino session. For security reasons, Rhino does not display the previously used pass phrase. When you end a Rhino session, all information needed to use the watermark is destroyed.</p>
+<script type="text/javascript" language="JavaScript1.2">
+//<![CDATA[
+$(document).ready((function() { $("#accordion2" ).accordion({collapsible:true, active: false, icons: { "header": "ui-icon-circle-plus", "headerSelected": "ui-icon-circle-minus" }}); }));
+//]]>
+</script>
+<table class="CommandSubStyle" cellspacing="0" width="100%">
+<col style="width: 95%;">
+<col style="width: 5%;">
+<tr>
+<td><a name="FindWatermark642b3b9347ca42c9b00b820c00c373fa=1"></a><a name="FindWatermark" id="FindWatermark"></a> FindWatermark</td>
+<td>
+<p style="text-align: right; position: relative;">&#160;</p>
+</td>
+</tr>
+</table>
+<div id="accordion2">
+<h3><a href="#" id="a8" class="hcp1">Where can I find this command?</a></h3>
+<table class="TableNormal" style="margin-left: 0px; left: 0px; top: 0px; height: 130px; margin-right: 0pt; margin-top: 0pt;" cellspacing="0px" width="100%" bgcolor="#E6E6E6">
+<col style="width: 33.333%;">
+<col style="width: 33.333%;">
+<col style="width: 33.333%;">
+<tr>
+<td class="hcp2">
+<p class="InfoHead-5"><img src="../_a_blank.png" alt="" border="0" class="hcp3">Toolbars</p>
+<div>
+
+<p class="Menu-Descriptions" style="position: relative;"><a href="javascript:void(0);" id="a21" style="position: relative; " onmouseover="if (parseInt(navigator.appVersion) >= 4 &amp;&amp; typeof(BSPSPopupOnMouseOver) == 'function') BSPSPopupOnMouseOver(event);" class="BSSCPopup" onclick="BSSCPopup('../Popup_MoreInformation/ToolbarWhatToDo.htm');return false;">Not&#160;on&#160;toolbars.</a></p>
+
+
+</div>
+<p class="Menu-Descriptions" style="position: relative;">&#160;</p>
+</td>
+<td class="hcp4">
+<p class="InfoHead-5"><img src="../image/icons/MenuIcon.png" alt="" border="0" class="hcp3">Menus</p>
+<div>
+
+<p class="Menu-Descriptions" style="position: relative;"><a href="javascript:void(0);" id="a22" style="position: relative; " onmouseover="if (parseInt(navigator.appVersion) >= 4 &amp;&amp; typeof(BSPSPopupOnMouseOver) == 'function') BSPSPopupOnMouseOver(event);" class="BSSCPopup" onclick="BSSCPopup('../Popup_MoreInformation/MenuWhatToDo.htm');return false;">Not&#160;on&#160;menus.</a></p>
+
+
+</div></td>
+<td class="hcp4">
+<p class="InfoHead-5"><img src="../ctrlplus.png" alt="" border="0" class="hcp3">Shortcut</p>
+</td>
+</tr>
+</table>
+</div>
+<p class="Dialog-Box-Title">FindWatermark command</p>
+<p>Searches a model for specified watermarks.</p>
+<p>Prompts for a watermark pass phrase, and &#160;finds all of the objects in the model that have a watermark created from that pass phrase.</p>
+<p class="Procedure-Head">Steps</p>
+<p class="List-Step"><img src="../number_onestep.gif" alt="" border="0" class="hcp3">Enter a watermark pass phrase.</p>
+<p class="Option-Head">Command-line option</p>
+<p class="Option-Title">UsePreviousWatermark</p>
+<p class="Option-Description">Uses the same watermark previously used in the same Rhino session. For security reasons, Rhino does not display the previously used pass phrase. When you end a Rhino session, all information needed to use the watermark is destroyed.</p>
+<p class="CommandSub"><a name="Disclaimer" id="Disclaimer"></a>Disclaimer</p>
+<p><a href="http://www.en.na.mcneel.com/" target="_blank" id="a2" class="hcp1">Robert McNeel &amp; Associates</a> provides the watermarking tools "as is," without express or implied warranty. All implied warranties of fitness for any particular purpose and of merchantability are hereby disclaimed.</p>
+<p><a href="http://www.en.na.mcneel.com/" target="_blank" id="a3" class="hcp1">Robert McNeel &amp; Associates</a> will not disclose any more details about watermarking.</p>
+<h2>See Also</h2>
+<div>
+
+<p><a href="javascript:void(0);" id="a23" onmouseover="if (parseInt(navigator.appVersion) >= 4 &amp;&amp; typeof(BSPSPopupOnMouseOver) == 'function') BSPSPopupOnMouseOver(event);" class="BSSCPopup" onclick="BSSCPopup('../SeeAlso/SAK_Utilities.htm');return false;">Utility
+ functions.</a></p>
+
+</div>
+<p>&#160;</p>
+
+
+<script type="text/javascript" language="JavaScript1.2">//<![CDATA[
+	if( typeof( InitEffects ) != 'function' ) InitEffects = new Function();
+	InitEffects('a19','');
+	InitEffects('a1','');
+	InitEffects('a2','');
+	InitEffects('a3','');
+	InitEffects('a5','');
+	InitEffects('a8','');
+	InitEffects('a20','');
+	InitEffects('a21','');
+	InitEffects('a22','');
+//]]></script>
+</body>
+</html>

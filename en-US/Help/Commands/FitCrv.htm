@@ -1,0 +1,127 @@
+
+<!doctype HTML public "-//W3C//DTD HTML 4.0 Frameset//EN">
+<html>
+<head>
+<meta http-equiv="Content-Type" content="text/html; charset=windows-1252">
+<meta http-equiv="Content-Language" content="en-US">
+ <meta name="generator" content="Adobe RoboHelp 9">
+<title>FitCrv</title>
+<link rel="StyleSheet" href="../RhinoHelp.css" type="text/css">
+<link rel="StyleSheet" href="../jquery-ui-1.8.19.custom.css" type="text/css">
+<style title="hcp" type="text/css">
+<!--
+img.hcp1 { border:none; }
+a.hcp2 { position:relative; }
+td.hcp3 { border-top:Solid 1px #c0c0c0;
+vertical-align:top;
+padding-bottom:9px; }
+span.hcp4 { font-style:italic; }
+span.hcp5 { font-weight:bold; }
+-->
+</style>
+</head>
+<body><a name="642b3b9347ca42c9b00b820c00c373fa=1"></a>
+<script src="../ehlpdhtm.js" type="text/javascript" language="JavaScript1.2">
+</script><script type="text/javascript" language="JavaScript1.2" src="../RmaMedia.js">
+</script><script type="text/javascript" src="../jquery-1.7.1.min.js" language="JavaScript1.2">
+</script><script type="text/javascript" src="../jquery-ui-1.8.19.custom.min.js" language="JavaScript1.2">
+</script><script type="text/javascript" language="JavaScript1.2">
+//<![CDATA[
+$(document).ready((function() { $("#accordion" ).accordion({collapsible:true, active: false, icons: { "header": "ui-icon-circle-plus", "headerSelected": "ui-icon-circle-minus" }}); }));
+//]]>
+</script>
+<table class="CommandTopStyle" style="left: 0px; top: 16px;" cellspacing="0" width="100%">
+<col style="width: 95%;">
+<col style="width: 5%;">
+<tr>
+<td bgcolor="#E6E6E6">
+<p class="CommandTop"><img src="../image/Command_Icons/Refit%20curve.png" alt="" border="0" class="hcp1">FitCrv</p>
+</td>
+<td bgcolor="#E6E6E6">
+<p style="text-align: right;">&#160;</p>
+</td>
+</tr>
+</table>
+<div id="accordion">
+<h3><a href="#" id="a19" class="hcp2">Where can I find this command?</a></h3>
+<table class="TableNormal" style="margin-left: 0px; left: 0px; top: 0px; height: 130px; margin-right: 0pt; margin-top: 0pt;" cellspacing="0px" width="100%" bgcolor="#E6E6E6">
+<col style="width: 33.333%;">
+<col style="width: 33.333%;">
+<col style="width: 33.333%;">
+<tr>
+<td style="border-top: Solid 1px #c0c0c0; vertical-align: top;">
+<p class="InfoHead-5"><img src="../image/Command_Icons/Refit%20curve.png" alt="" border="0" class="hcp1">Toolbars</p>
+<p class="Menu-Descriptions"><a href="javascript:void(0);" style="position: relative;" id="a1" onmouseover="if (parseInt(navigator.appVersion) >= 4 &amp;&amp; typeof(BSPSPopupOnMouseOver) == 'function') BSPSPopupOnMouseOver(event);" class="BSSCPopup" onclick="BSSCPopup('../ToolbarMap/Curve_Tools_Toolbar.htm');return false;">Curve Tools</a></p>
+</td>
+<td class="hcp3">
+<p class="InfoHead-5"><img src="../image/icons/MenuIcon.png" alt="" border="0" class="hcp1">Menus</p>
+<p class="Menu-Descriptions"><a href="javascript:void(0);" style="position: relative;" id="a2" onmouseover="if (parseInt(navigator.appVersion) >= 4 &amp;&amp; typeof(BSPSPopupOnMouseOver) == 'function') BSPSPopupOnMouseOver(event);" class="BSSCPopup" onclick="BSSCPopup('../MenuMap/Curve_menu.htm');return false;">Curve</a></p>
+<p class="Menu-Descriptions-2">Curve&#160;Edit&#160;Tools<img src="../menuarrow.gif" alt="" border="0"></p>
+<p class="Menu-Descriptions-3">Refit&#160;to&#160;Tolerance</p>
+</td>
+<td class="hcp3">
+<p class="InfoHead-5"><img src="../ctrlplus.png" alt="" border="0" class="hcp1">Shortcut</p>
+</td>
+</tr>
+</table>
+</div>
+<p class="Dialog-Box-Title">FitCrv command</p>
+<p>Makes a non-rational NURBS curve of a specified degree &#160;that matches the input curve to within the specified tolerance. The parameterization is chosen so that the <a href="Domain.htm" id="a3" class="hcp2">domain</a> is approximately from 0 to the curve's length and for a parameter t in the domain, the length of the subcurve from 0 to <span class="hcp4">t</span> is approximately equal to <span class="hcp4">t</span>. <a href="javascript:void(0);" style="position: relative;" id="a4" onmouseover="if (parseInt(navigator.appVersion) >= 4 &amp;&amp; typeof(BSPSPopupOnMouseOver) == 'function') BSPSPopupOnMouseOver(event);" class="BSSCPopup" onclick="BSSCPopup('../Popup_MoreInformation/Knot.htm');return false;">Knot</a> spacing is based on the <a href="Curvature.htm" id="a5" class="hcp2">curvature</a> of the input curve, so knots are closer together in areas of higher curvature.</p>
+<p>The resulting curve may have fewer control points than the input, or it may have more points if the input is simple. Generally, use this command to fit very dense or complex curves to a simpler structure.</p>
+<p class="Procedure-Head">Steps</p>
+<p class="List-Step"><img src="../number-1.png" alt="" border="0" class="hcp1"><a href="javascript:void(0);" style="position: relative;" id="a52" onmouseover="if (parseInt(navigator.appVersion) >= 4 &amp;&amp; typeof(BSPSPopupOnMouseOver) == 'function') BSPSPopupOnMouseOver(event);" class="BSSCPopup" onclick="BSSCPopup('../Popup_Actions/Select_objects.htm');return false;">Select</a> curves.</p>
+<p class="List-Step"><img src="../number-2.png" alt="" border="0" class="hcp1">Type a new tolerance value or press <a href="javascript:void(0);" style="position: relative;" id="a693" onmouseover="if (parseInt(navigator.appVersion) >= 4 &amp;&amp; typeof(BSPSPopupOnMouseOver) == 'function') BSPSPopupOnMouseOver(event);" class="BSSCPopup" onclick="BSSCPopup('../Popup_Actions/Enter_key.htm');return false;">Enter</a>.</p>
+<p class="Option-Description-2">You can also pick two points to set the tolerance.</p>
+<p class="List-Step"><img src="../number-3.png" alt="" border="0" class="hcp1">Type <span class="hcp5">0</span> (zero) to use the current <a href="../DocumentProperties/Units.htm#AbsoluteTolerance" id="A50" class="hcp2">absolute tolerance</a>.</p>
+<p class="Option-Head">Notes</p>
+<p class="List-Step"><img src="../round_bullet.gif" alt="" border="0">When the input to the <span class="hcp5">FitCrv</span> command is a polyline, the <span class="hcp5">FitCrv</span> command treats the polyline vertices as a list of points, and it tries to compute a curve that goes near the points but has a reasonable number of control points. The <span class="hcp5">FitCrv</span> command is meant for polylines with many closely spaced points.</p>
+<p class="List-Step"><img src="../round_bullet.gif" alt="" border="0">When the input to the <span class="hcp5">FitCrv</span> command is a control points wiggly curve with many control points, the <span class="hcp5">FitCrv</span> command tries to compute a curve that has the same general shape but fewer control points.</p>
+<p class="Option-Head">Options</p>
+<div>
+<p class="Option-Title">DeleteInput</p>
+<p class="Option-Description">Deletes the original geometry from the file.</p>
+</div><div>
+
+<p class="Option-Title">Degree</p>
+<p class="Option-Description">Specifies the <a href="ChangeDegree.htm#Degree" id="A694" class="hcp2">degree</a>
+ of the curve (or surface).</p>
+<p class="Option-Description">When drawing a high-degree curve, the output
+ curve will not be the degree you request unless there is at least one
+ more <a href="javascript:void(0);" id="a22" style="position: relative;" onmouseover="if (parseInt(navigator.appVersion) >= 4 &amp;&amp; typeof(BSPSPopupOnMouseOver) == 'function') BSPSPopupOnMouseOver(event);" class="BSSCPopup" onclick="BSSCPopup('PointsOn.htm');return false;">control point</a> than the degree.</p>
+
+</div><div>
+<p class="Option-Title">OutputLayer</p>
+<p class="Option-Description">Specifies the layer for the results of the 
+ command.</p>
+<p class="Option-Title-2">Current</p>
+<p class="Option-Description-2">Places the results on the current layer.</p>
+<p class="Option-Title-2">Input</p>
+<p class="Option-Description-2">Places the results on the same layer as 
+ the input curve.</p>
+<p class="Option-Title-2">TargetObject</p>
+<p class="Option-Description-2">Places the results on the same layer as 
+ the target surface.</p>
+</div>
+<h2>See Also</h2>
+<div>
+
+<p><a href="javascript:void(0);" id="a695" style="position: relative; " onmouseover="if (parseInt(navigator.appVersion) >= 4 &amp;&amp; typeof(BSPSPopupOnMouseOver) == 'function') BSPSPopupOnMouseOver(event);" class="BSSCPopup" onclick="BSSCPopup('../SeeAlso/SAK_CurveTools.htm');return false;">Edit curves.</a></p>
+
+
+</div>
+
+<script type="text/javascript" language="JavaScript1.2">//<![CDATA[
+	if( typeof( InitEffects ) != 'function' ) InitEffects = new Function();
+	InitEffects('a693','');
+	InitEffects('a1','');
+	InitEffects('a19','');
+	InitEffects('a2','');
+	InitEffects('a695','');
+	InitEffects('a3','');
+	InitEffects('a4','');
+	InitEffects('a5','');
+	InitEffects('A50','');
+	InitEffects('a52','');
+//]]></script>
+</body>
+</html>

@@ -1,0 +1,114 @@
+
+<!doctype HTML public "-//W3C//DTD HTML 4.0 Frameset//EN">
+<html>
+<head>
+<meta http-equiv="Content-Type" content="text/html; charset=windows-1252">
+<meta http-equiv="Content-Language" content="en-US">
+<meta name="MS-HAID" content="ObjectDiagnosis">
+ <meta name="generator" content="Adobe RoboHelp 9">
+<title>PointDeviation</title>
+<link rel="StyleSheet" href="../RhinoHelp.css" type="text/css">
+<link rel="StyleSheet" href="../jquery-ui-1.8.19.custom.css" type="text/css">
+<style title="hcp" type="text/css">
+<!--
+img.hcp1 { border:none; }
+a.hcp2 { position:relative; }
+td.hcp3 { border-top:Solid 1px #c0c0c0;
+vertical-align:top;
+padding-bottom:9px; }
+span.hcp4 { font-weight:bold; }
+-->
+</style>
+</head>
+<body>
+<script src="../ehlpdhtm.js" type="text/javascript" language="JavaScript1.2">
+</script><script type="text/javascript" language="JavaScript1.2" src="../RmaMedia.js">
+</script><script type="text/javascript" src="../jquery-1.7.1.min.js" language="JavaScript1.2">
+</script><script type="text/javascript" src="../jquery-ui-1.8.19.custom.min.js" language="JavaScript1.2">
+</script><script type="text/javascript" language="JavaScript1.2">
+//<![CDATA[
+$(document).ready((function() { $("#accordion" ).accordion({collapsible:true, active: false, icons: { "header": "ui-icon-circle-plus", "headerSelected": "ui-icon-circle-minus" }}); }));
+//]]>
+</script>
+<table class="CommandTopStyle" style="left: 0px; top: 16px;" cellspacing="0" width="100%">
+<col style="width: 95%;">
+<col style="width: 5%;">
+<tr>
+<td bgcolor="#E6E6E6">
+<p class="CommandTop"><img src="../image/Command_Icons/Point%20set%20deviation.png" alt="" border="0" class="hcp1">PointDeviation</p>
+</td>
+<td bgcolor="#E6E6E6">
+<p style="text-align: right;">&#160;</p>
+</td>
+</tr>
+</table>
+<div id="accordion">
+<h3><a href="#" id="a19" class="hcp2">Where can I find this command?</a></h3>
+<table class="TableNormal" style="margin-left: 0px; left: 0px; top: 0px; height: 130px; margin-right: 0pt; margin-top: 0pt;" cellspacing="0px" width="100%" bgcolor="#E6E6E6">
+<col style="width: 33.333%;">
+<col style="width: 33.333%;">
+<col style="width: 33.333%;">
+<tr>
+<td style="border-top: Solid 1px #c0c0c0; vertical-align: top;">
+<p class="InfoHead-5"><img src="../image/Command_Icons/Point%20set%20deviation.png" alt="" border="0" class="hcp1">Toolbars</p>
+<p class="Menu-Descriptions"><a href="javascript:void(0);" style="position: relative;" id="a3" onmouseover="if (parseInt(navigator.appVersion) >= 4 &amp;&amp; typeof(BSPSPopupOnMouseOver) == 'function') BSPSPopupOnMouseOver(event);" class="BSSCPopup" onclick="BSSCPopup('../ToolbarMap/Surface_Analysis_Toolbar.htm');return false;">Surface Analysis</a></p>
+</td>
+<td class="hcp3">
+<p class="InfoHead-5"><img src="../image/icons/MenuIcon.png" alt="" border="0" class="hcp1">Menus</p>
+<p class="Menu-Descriptions"><a href="javascript:void(0);" style="position: relative;" id="a2" onmouseover="if (parseInt(navigator.appVersion) >= 4 &amp;&amp; typeof(BSPSPopupOnMouseOver) == 'function') BSPSPopupOnMouseOver(event);" class="BSSCPopup" onclick="BSSCPopup('../MenuMap/Analyze_menu.htm');return false;">Analyze</a></p>
+<p class="Menu-Descriptions-2">Surface<img src="../menuarrow.gif" alt="" border="0"></p>
+<p class="Menu-Descriptions-3">Point Set Deviation</p>
+</td>
+<td class="hcp3">
+<p class="InfoHead-5"><img src="../ctrlplus.png" alt="" border="0" class="hcp1">Shortcut</p>
+</td>
+</tr>
+</table>
+</div>
+<p class="Dialog-Box-Title">PointDeviation command</p>
+<p>Reports the distance between selected points, control points, or mesh vertices and a surface.</p>
+<p class="Procedure-Head">Steps</p>
+<p class="List-Step"><img src="../number-1.png" alt="" border="0" class="hcp1"><a href="../Popup_Actions/Select_objects.htm" id="a8" class="hcp2">Select</a> the objects from which to measure, and press <a href="javascript:void(0);" style="position: relative;" id="a90" onmouseover="if (parseInt(navigator.appVersion) >= 4 &amp;&amp; typeof(BSPSPopupOnMouseOver) == 'function') BSPSPopupOnMouseOver(event);" class="BSSCPopup" onclick="BSSCPopup('../Popup_Actions/Enter_key.htm');return false;">Enter</a>.</p>
+<p class="List-Step"><img src="../number-2.png" alt="" border="0" class="hcp1">In the <span class="hcp4">Point / Surface Deviation</span> dialog box you can change the color of the selected point objects and mark them with indicator lines.</p>
+<p class="Dialog-Box-Title">Point / Surface Deviation Options</p>
+<p class="Option-Head">Options</p>
+<p class="Option-Title">Proximity angle</p>
+<p class="Option-Description">Points qualify for display if the hair line is this close to the normal direction on either the curve or the surface. Default is 1 degree. No points disqualify at 180.</p>
+<p class="Option-Title">Hair scale</p>
+<p class="Option-Description">The hair is exaggerated by this factor from the actual distance to the curve or surface. Default is 10.</p>
+<p class="Option-Title"><img src="../checkbox.png" alt="" border="0" class="hcp1">Display hair</p>
+<p class="Option-Description">Display the hair line for each qualifying point.</p>
+<p class="Option-Title"><img src="../checkbox.png" alt="" border="0" class="hcp1">Make hair permanent</p>
+<p class="Option-Description">Create a line object when the command terminates. Line objects are created on layers with names "Point Test <span style="font-style: italic;">&lt;color&gt;</span>".</p>
+<p class="Option-Head">Statistics</p>
+<p class="Option-Title">Point count</p>
+<p class="Option-Title">Mean distance</p>
+<p class="Option-Title">Median distance</p>
+<p class="Option-Title">Standard deviation</p>
+<p class="Option-Title">Ignore</p>
+<p class="Option-Description">Points beyond this distance are ignored.</p>
+<p class="Option-Title">Bad point</p>
+<p class="Option-Description">Points beyond this distance are colored red or ignored.</p>
+<p class="Option-Title">Good point</p>
+<p class="Option-Description">Points closer than this distance are colored blue.</p>
+<p class="Option-Title">On surface</p>
+<p class="Option-Description">Points on the surface are colored blue.</p>
+<p class="Option-Title"><span class="buttontext">Apply</span></p>
+<p class="Option-Description">After changing settings in the dialog box, click <span class="hcp4">Apply</span> to recalculate the display.</p>
+<h2>See Also</h2>
+<div>
+
+<p><a href="javascript:void(0);" id="a1" onmouseover="if (parseInt(navigator.appVersion) >= 4 &amp;&amp; typeof(BSPSPopupOnMouseOver) == 'function') BSPSPopupOnMouseOver(event);" class="BSSCPopup" onclick="BSSCPopup('../SeeAlso/SAK_ObjectDiagnostics.htm');return false;">Analyze objects.</a></p>
+
+</div>
+
+<script type="text/javascript" language="JavaScript1.2">//<![CDATA[
+	if( typeof( InitEffects ) != 'function' ) InitEffects = new Function();
+	InitEffects('a90','');
+	InitEffects('a19','');
+	InitEffects('a2','');
+	InitEffects('a3','');
+	InitEffects('a8','');
+//]]></script>
+</body>
+</html>

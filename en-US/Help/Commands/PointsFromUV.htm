@@ -1,0 +1,114 @@
+
+<!doctype HTML public "-//W3C//DTD HTML 4.0 Frameset//EN">
+<html>
+<head>
+<meta http-equiv="Content-Type" content="text/html; charset=windows-1252">
+<meta http-equiv="Content-Language" content="en-US">
+<meta name="MS-HAID" content="Point">
+ <meta name="generator" content="Adobe RoboHelp 9">
+<title>PointsFromUV</title>
+<link rel="StyleSheet" href="../RhinoHelp.css" type="text/css">
+<link rel="StyleSheet" href="../jquery-ui-1.8.19.custom.css" type="text/css">
+<style title="hcp" type="text/css">
+<!--
+img.hcp1 { border:none; }
+a.hcp2 { position:relative; }
+td.hcp3 { border-top:Solid 1px #c0c0c0;
+vertical-align:top;
+padding-bottom:9px; }
+-->
+</style>
+</head>
+<body>
+<script src="../ehlpdhtm.js" type="text/javascript" language="JavaScript1.2">
+</script><script type="text/javascript" language="JavaScript1.2" src="../RmaMedia.js">
+</script><script type="text/javascript" src="../jquery-1.7.1.min.js" language="JavaScript1.2">
+</script><script type="text/javascript" src="../jquery-ui-1.8.19.custom.min.js" language="JavaScript1.2">
+</script><script type="text/javascript" language="JavaScript1.2">
+//<![CDATA[
+$(document).ready((function() { $("#accordion" ).accordion({collapsible:true, active: false, icons: { "header": "ui-icon-circle-plus", "headerSelected": "ui-icon-circle-minus" }}); }));
+//]]>
+</script>
+<table class="CommandTopStyle" style="left: 0px; top: 16px;" cellspacing="0" width="100%">
+<col style="width: 95%;">
+<col style="width: 5%;">
+<tr>
+<td bgcolor="#E6E6E6">
+<p class="CommandTop"><img src="../image/Command_Icons/Point%20from%20UV%20coordinates.png" alt="" border="0" class="hcp1">PointsFromUV</p>
+</td>
+<td bgcolor="#E6E6E6">
+<p style="text-align: right;">&#160;</p>
+</td>
+</tr>
+</table>
+<div id="accordion">
+<h3><a href="#" id="a19" class="hcp2">Where can I find this command?</a></h3>
+<table class="TableNormal" style="margin-left: 0px; left: 0px; top: 0px; height: 130px; margin-right: 0pt; margin-top: 0pt;" cellspacing="0px" width="100%" bgcolor="#E6E6E6">
+<col style="width: 33.333%;">
+<col style="width: 33.333%;">
+<col style="width: 33.333%;">
+<tr>
+<td style="border-top: Solid 1px #c0c0c0; vertical-align: top;">
+<p class="InfoHead-5"><img src="../image/Command_Icons/Point%20from%20UV%20coordinates.png" alt="" border="0" class="hcp1">Toolbars</p>
+<p class="Menu-Descriptions"><a href="javascript:void(0);" style="position: relative;" id="a3" onmouseover="if (parseInt(navigator.appVersion) >= 4 &amp;&amp; typeof(BSPSPopupOnMouseOver) == 'function') BSPSPopupOnMouseOver(event);" class="BSSCPopup" onclick="BSSCPopup('../ToolbarMap/Surface_Analysis_Toolbar.htm');return false;">Surface Analysis</a></p>
+</td>
+<td class="hcp3">
+<p class="InfoHead-5"><img src="../image/icons/MenuIcon.png" alt="" border="0" class="hcp1">Menus</p>
+<p class="Menu-Descriptions"><a href="javascript:void(0);" style="position: relative;" id="a2" onmouseover="if (parseInt(navigator.appVersion) >= 4 &amp;&amp; typeof(BSPSPopupOnMouseOver) == 'function') BSPSPopupOnMouseOver(event);" class="BSSCPopup" onclick="BSSCPopup('../MenuMap/Analyze_menu.htm');return false;">Analyze</a></p>
+<p class="Menu-Descriptions-2">Surface<img src="../menuarrow.gif" alt="" border="0"></p>
+<p class="Menu-Descriptions-3">Point from UV Coordinates</p>
+</td>
+<td class="hcp3">
+<p class="InfoHead-5"><img src="../ctrlplus.png" alt="" border="0" class="hcp1">Shortcut</p>
+</td>
+</tr>
+</table>
+</div>
+<p class="Dialog-Box-Title">PointsFromUV command</p>
+<p>Create point objects at specified surface u- and v-coordinates.</p>
+<p class="Procedure-Head">Steps</p>
+<p class="List-Step"><img src="../number-1.png" alt="" border="0" class="hcp1"><a href="javascript:void(0);" style="position: relative;" id="a76" onmouseover="if (parseInt(navigator.appVersion) >= 4 &amp;&amp; typeof(BSPSPopupOnMouseOver) == 'function') BSPSPopupOnMouseOver(event);" class="BSSCPopup" onclick="BSSCPopup('../Popup_Actions/Select_objects.htm');return false;">Select</a> a surface.</p>
+<p class="List-Step"><img src="../number-2.png" alt="" border="0" class="hcp1">Type a u-value within the displayed <a href="Domain.htm" id="a77" class="hcp2">domain</a>.</p>
+<p class="List-Step"><img src="../number-3.png" alt="" border="0" class="hcp1">Type a v-value within the displayed domain, and press <a href="javascript:void(0);" style="position: relative;" id="a80" onmouseover="if (parseInt(navigator.appVersion) >= 4 &amp;&amp; typeof(BSPSPopupOnMouseOver) == 'function') BSPSPopupOnMouseOver(event);" class="BSSCPopup" onclick="BSSCPopup('../Popup_Actions/Enter_key.htm');return false;">Enter</a>.</p>
+<p class="Option-Description-2"><span style="font-weight: bold;">Note:</span> When you select a <a href="javascript:void(0);" style="position: relative;" id="A55" onmouseover="if (parseInt(navigator.appVersion) >= 4 &amp;&amp; typeof(BSPSPopupOnMouseOver) == 'function') BSPSPopupOnMouseOver(event);" class="BSSCPopup" onclick="BSSCPopup('../Popup_MoreInformation/Polysurface.htm');return false;">polysurface</a>, Rhino calculates the result for the component surface at the location you pick. If the surface is trimmed, Rhino uses the untrimmed surface.</p>
+<p class="Option-Head">Options</p>
+<div>
+<p class="Option-Title">CreatePoint</p>
+<p class="Option-Description">Creates a point object on the surface.</p>
+</div><div>
+
+<p class="Option-Title">Normalized</p>
+<p class="Option-Title-2">Yes</p>
+<p class="Option-Description-2">The u- and v-parameter ranges are scaled 
+ so that the output values are between zero and one (rather than using 
+ the real parameter value).</p>
+<p class="Option-Description-2">This is useful when you want to know the 
+ percentage along parameter space of the point you pick without having 
+ to calculate it based on the domain of the surface.</p>
+<p class="Option-Title-2">No</p>
+<p class="Option-Description-2">The unscaled u- and v-parameter values 
+ are given. See also <a href="Domain.htm" target="_top" id="A1" class="hcp2">Domain</a>.</p>
+
+
+</div>
+<h2>See Also</h2>
+<div>
+
+<p><a href="javascript:void(0);" id="a81" onmouseover="if (parseInt(navigator.appVersion) >= 4 &amp;&amp; typeof(BSPSPopupOnMouseOver) == 'function') BSPSPopupOnMouseOver(event);" class="BSSCPopup" onclick="BSSCPopup('../SeeAlso/SAK_Point.htm');return false;">Draw
+ point objects.</a></p>
+
+</div>
+
+<script type="text/javascript" language="JavaScript1.2">//<![CDATA[
+	if( typeof( InitEffects ) != 'function' ) InitEffects = new Function();
+	InitEffects('A1','');
+	InitEffects('a19','');
+	InitEffects('a80','');
+	InitEffects('a2','');
+	InitEffects('a3','');
+	InitEffects('a76','');
+	InitEffects('a77','');
+	InitEffects('A55','');
+//]]></script>
+</body>
+</html>

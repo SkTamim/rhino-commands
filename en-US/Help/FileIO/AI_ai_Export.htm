@@ -1,0 +1,120 @@
+
+<!doctype HTML public "-//W3C//DTD HTML 4.0 Frameset//EN">
+<html>
+<head>
+<meta http-equiv="Content-Type" content="text/html; charset=windows-1252">
+ <meta name="generator" content="Adobe RoboHelp 9">
+<title>Adobe Illustrator (.ai) Export</title>
+<link rel="StyleSheet" href="../RhinoHelp.css" type="text/css">
+<style title="hcp" type="text/css">
+<!--
+img.hcp1 { border:none; }
+span.hcp2 { font-weight:bold; }
+a.hcp3 { position:relative; }
+-->
+</style>
+</head>
+
+<body>
+<script src="../ehlpdhtm.js" type="text/javascript" language="JavaScript1.2"></script>
+<table class="CommandTopStyle" style="left: 0px; top: 16px;" cellspacing="0" 
+		 width="100%">
+	<col style="width: 95%;">
+	<col style="width: 5%;">
+	<tr>
+		<td bgcolor="#E6E6E6"><p class="CommandTop">Adobe Illustrator (.ai) Export</p></td>
+		<td bgcolor="#E6E6E6"><p style="text-align: right;">&#160;</p></td>
+	</tr>
+</table>
+<div>
+
+<p class="Procedure-Head">To save as or export a Rhino model</p>
+<p class="List-Step"><img src="../number-1.png" alt="" border="0" class="hcp1">From the <span class="hcp2">File</span>
+ menu, click <span class="hcp2"><a href="../Commands/Export.htm" target="_top" id="a4" class="hcp3">Export
+ Selected</a></span> or <span class="hcp2"><a href="../Commands/SaveAs.htm" target="_top" id="a5" class="hcp3">Save
+ As</a></span>.</p>
+<p class="List-Step"><img src="../number-2.png" alt="" border="0" class="hcp1">In the dialog box, the <span class="hcp2">Files of type</span> list displays the
+ currently supported file types for export.</p>
+<p class="List-Step"><img src="../number-3.png" alt="" border="0" class="hcp1">In the <span class="hcp2">Files
+ of type</span> box, select the supported file type.</p>
+<p class="List-Step"><img src="../number-4.png" alt="" border="0" class="hcp1">In the <span class="hcp2">File
+ name</span> box, select or type a file name.</p>
+<p class="List-Step"><img src="../number-5.png" alt="" border="0" class="hcp1">Specify what is to be saved.</p>
+<p class="Option-Description-2"><a href="../Commands/Save.htm#SaveSmall" target="_top" id="a1" class="hcp3">Save Small</a></p>
+<p class="Option-Description-2"><a href="../Commands/Save.htm#Save_geometry_only" target="_top" id="a8" class="hcp3">Save
+ geometry only</a></p>
+<p class="List-Step"><img src="../number-6.png" alt="" border="0" class="hcp1">If the export can be configured,
+ click the <span class="hcp2">Options</span> button to specify
+ export settings.</p>
+<p class="List-Step"><img src="../number-7.png" alt="" border="0" class="hcp1">If the file type creates only
+ mesh objects, in the <a href="../Information/Polygon_Mesh_Simple_Options.htm" target="_top" id="a3" class="hcp3">Polygon Mesh
+ Objects</a> dialog box, specify the mesh settings.</p>
+
+
+</div>
+<p class="Dialog-Box-Title">AI Export Options</p>
+<p class="Option-Head">Scale</p>
+<p class="Option-Description">You cannot preserve the scale and units from 
+ a perspective viewport.</p>
+<p class="Option-Title">Snapshot of current view</p>
+<p class="Option-Description">Rhino exports the curves as a 2-D snapshot 
+ from the active viewport.</p>
+<p class="Option-Title">Preserve model scale</p>
+<p class="Option-Description">Sets the scale factor and units you want 
+ to use.</p>
+<p class="Option-Head">Options</p>
+<p class="Option-Title">Export viewport boundary</p>
+<p class="Option-Description">Exports a rectangle that corresponds to the 
+ current viewport boundary. It is useful for registering curves to renderings 
+ or screen captures taken in the same view.</p>
+<div>
+
+<p class="Option-Title"><img src="../checkbox.png" alt="" border="0" class="hcp1">Always use these settings.
+ Do not show this dialog again.</p>
+<p class="Option-Description">Saves the current settings and turns off
+ the dialog display.</p>
+<p class="Procedure-Head-2">To turn the message back on</p>
+<p class="List-Step-2"><img src="../number_onestep.gif" alt="" border="0" class="hcp1">Click the <a href="../Commands/Save.htm#SaveOptions" target="_top" id="a9" class="hcp3">Options</a>
+ button in the <a href="../Commands/Save.htm" target="_top" id="a10" class="hcp3">Save</a>
+ dialog box.</p>
+
+
+</div>
+<p class="Option-Head">Notes</p>
+<p class="List-Step"><img src="../round_bullet.gif" alt="" border="0">Before 
+ exporting, position the objects in the active viewport the way you want 
+ them to fit the page in the illustration program.</p>
+<p class="List-Step"><img src="../round_bullet.gif" alt="" border="0">Rhino 
+ exports text and dimensions to AI files.</p>
+<p class="List-Step"><img src="../round_bullet.gif" alt="" border="0">Rhino 
+ exports <a href="http://www.rhino3d.com/nurbs" id="a7" target="_blank" class="hcp3">NURBS</a> geometry and polygon 
+ meshes as wireframe curves.</p>
+<p class="List-Step"><img src="../round_bullet.gif" alt="" border="0">Curves 
+ have fewer control points than the original because the Adobe Illustrator 
+ file format only supports non-rational cubic Bézier curves. Rational curves 
+ or curves higher than degree 3 are approximated with a cubic Bézier.</p>
+<p class="List-Step"><img src="../round_bullet.gif" alt="" border="0">If 
+ you draw curves using the free-form curve tools degree 3 or lower and 
+ export them from the top view, they won't get refit and will look exactly 
+ the same in Adobe Illustrator.</p>
+<p class="List-Step"><img src="../round_bullet.gif" alt="" border="0">Hatches 
+ export into AI as closed paths with standard solid fills.</p>
+<h2>See Also</h2>
+<p><a href="http://en.wikipedia.org/wiki/Adobe_Illustrator_Artwork" target="_blank" id="a2" class="hcp3">Wikipedia: Adobe Illustrator 
+ Artwork</a></p>
+
+
+<script type="text/javascript" language="JavaScript1.2">//<![CDATA[
+	if( typeof( InitEffects ) != 'function' ) InitEffects = new Function();
+	InitEffects('a1','');
+	InitEffects('a2','');
+	InitEffects('a3','');
+	InitEffects('a4','');
+	InitEffects('a5','');
+	InitEffects('a7','');
+	InitEffects('a8','');
+	InitEffects('a10','');
+	InitEffects('a9','');
+//]]></script>
+</body>
+</html>

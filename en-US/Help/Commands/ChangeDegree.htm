@@ -1,0 +1,168 @@
+
+<!doctype HTML public "-//W3C//DTD HTML 4.0 Frameset//EN">
+<html>
+<head>
+<meta http-equiv="Content-Type" content="text/html; charset=windows-1252">
+<meta http-equiv="Content-Language" content="en-US">
+ <meta name="generator" content="Adobe RoboHelp 9">
+<title>ChangeDegree</title>
+<link rel="StyleSheet" href="../RhinoHelp.css" type="text/css">
+<link rel="StyleSheet" href="../jquery-ui-1.8.19.custom.css" type="text/css">
+<style title="hcp" type="text/css">
+<!--
+a.hcp1 { position:relative; }
+img.hcp2 { border:none; }
+td.hcp3 { border-top:Solid 1px #c0c0c0;
+vertical-align:top;
+padding-bottom:9px; }
+span.hcp4 { font-weight:bold; }
+span.hcp5 { font-style:italic; }
+span.hcp6 { vertical-align:Super; }
+-->
+</style>
+</head>
+
+<body><a name="642b3b9347ca42c9b00b820c00c373fa=2"></a><a name="642b3b9347ca42c9b00b820c00c373fa=1"></a>
+<script src="../ehlpdhtm.js" type="text/javascript" language="JavaScript1.2"></script>
+<script type="text/javascript" language="JavaScript1.2" src="../RmaMedia.js"></script>
+<script type="text/javascript" src="../jquery-1.7.1.min.js" language="JavaScript1.2"></script>
+<script type="text/javascript" src="../jquery-ui-1.8.19.custom.min.js" language="JavaScript1.2"></script>
+<script type="text/javascript" language="JavaScript1.2">$(document).ready((function() { $("#accordion" ).accordion({collapsible:true, active: false, icons: { "header": "ui-icon-circle-plus", "headerSelected": "ui-icon-circle-minus" }}); }));</script>
+<table class="CommandTopStyle" style="left: 0px; top: 16px;" cellspacing="0" 
+		 width="100%" bgcolor="#E6E6E6">
+	<col style="width: 100%;">
+	<tr>
+		<td><p class="CommandTop">ChangeDegree</p></td>
+	</tr>
+</table>
+<div id="accordion">
+	<h3><a href="#" id="a19" class="hcp1">Where can I find 
+	 this command?</a></h3>
+	<table class="TableNormal" style="margin-left: 0px; left: 0px; top: 0px; 
+			 height: 130px; margin-right: 0pt; margin-top: 0pt;" cellspacing="0px" width="100%" bgcolor="#E6E6E6">
+		<col style="width: 33.333%;">
+		<col style="width: 33.333%;">
+		<col style="width: 33.333%;">
+		<tr>
+			<td style="border-top: Solid 1px #c0c0c0; vertical-align: top;"><p 
+				 class="InfoHead-5"><img src="../image/icons/MultipleToolbars.png" title="Multiple toolbars." alt="Multiple toolbars." border="0" class="hcp2">Toolbars</p>
+			<p class="Menu-Descriptions"><img src="../image/Command_Icons/Change%20degree.png" alt="" border="0" class="hcp2"><a href="javascript:void(0);" id="a5" style="position: relative;" onmouseover="if (parseInt(navigator.appVersion) >= 4 &amp;&amp; typeof(BSPSPopupOnMouseOver) == 'function') BSPSPopupOnMouseOver(event);" class="BSSCPopup" onclick="BSSCPopup('../ToolbarMap/Curve_Tools_Toolbar.htm');return false;">Curve&#160;Tools</a></p>
+			<p class="Menu-Descriptions" style="position: relative;"><img src="../image/Command_Icons/Change%20surface%20degree.png" alt="" border="0" class="hcp2"><a href="javascript:void(0);" id="a4" style="position: relative;" onmouseover="if (parseInt(navigator.appVersion) >= 4 &amp;&amp; typeof(BSPSPopupOnMouseOver) == 'function') BSPSPopupOnMouseOver(event);" class="BSSCPopup" onclick="BSSCPopup('../ToolbarMap/Surface_Tools_Toolbar.htm');return false;">Surfaces</a></p></td>
+			<td class="hcp3"><p class="InfoHead-5"><img src="../image/icons/MenuIcon.png" alt="" border="0" class="hcp2">Menus</p>
+			<p class="Menu-Descriptions"><a href="javascript:void(0);" id="a10" style="position: relative;" onmouseover="if (parseInt(navigator.appVersion) >= 4 &amp;&amp; typeof(BSPSPopupOnMouseOver) == 'function') BSPSPopupOnMouseOver(event);" class="BSSCPopup" onclick="BSSCPopup('../MenuMap/Edit_menu.htm');return false;">Edit</a></p>
+			<p class="Menu-Descriptions-2">Change&#160;Degree</p></td>
+			<td class="hcp3"><p class="InfoHead-5"><img src="../ctrlplus.png" alt="" border="0" class="hcp2">Shortcut</p></td>
+		</tr>
+	</table>
+</div>
+<p class="Dialog-Box-Title">ChangeDegree 
+ command</p>
+<p>Changes the <a href="ChangeDegree.htm#Degree" id="a14" class="hcp1">degree</a> 
+ of a curve or surface.</p>
+<p class="Procedure-Head">Steps</p>
+<p class="List-Step"><img src="../number-1.png" alt="" border="0" class="hcp2"><a href="javascript:void(0);" id="a20" style="position: relative;" onmouseover="if (parseInt(navigator.appVersion) >= 4 &amp;&amp; typeof(BSPSPopupOnMouseOver) == 'function') BSPSPopupOnMouseOver(event);" class="BSSCPopup" onclick="BSSCPopup('../Popup_Actions/Select_objects.htm');return false;">Select</a> 
+ the objects.</p>
+<p class="List-Step"><img src="../number-2.png" alt="" border="0" class="hcp2">Type a degree value.</p>
+<p class="Option-Description-2">For surfaces type values in the <a href="Dir.htm#UVDirections" id="A13" class="hcp1">u- and v-directions</a>.</p>
+<p class="Option-Head">Option</p>
+<p class="Option-Title">Deformable</p>
+<p class="Option-Description">If <span class="hcp4">Yes</span>, 
+ and the degree of the curve/surface is different from the requested <a href="ChangeDegree.htm#Degree" id="A6" class="hcp1">degree</a>, 
+ the new curve/surface has simple interior knots.</p>
+<p class="Option-Description">If <span class="hcp4">No</span>, 
+ and the degree of the curve/surface is LESS than the requested degree, 
+ the new curve/surface will have exactly the same geometry and parameterization 
+ as the original, but it will have knots of multiplicity = old multiplicity 
+ + new degree - old degree.</p>
+<p class="Option-Description">If the degree of the curve/surface is GREATER 
+ than the requested degree, then the new curve/surface will be an approximation 
+ of the original with simple knots.</p>
+<p class="Option-Head">Notes</p>
+<p class="List-Step"><img src="../round_bullet.gif" alt="" border="0">The 
+ <span class="hcp4">ChangeDegree</span> command changes the 
+ <a href="ChangeDegree.htm#Degree" id="A7" class="hcp1">degree</a> 
+ of the polynomial Rhino uses to create the curve. It keeps the <a href="javascript:void(0);" id="a11" style="position: relative;" onmouseover="if (parseInt(navigator.appVersion) >= 4 &amp;&amp; typeof(BSPSPopupOnMouseOver) == 'function') BSPSPopupOnMouseOver(event);" class="BSSCPopup" onclick="BSSCPopup('../Popup_MoreInformation/Knot.htm');return false;">knot</a> structure of the curves 
+ the same, but it adds or subtracts <a href="PointsOn.htm" id="a8" class="hcp1">control 
+ points</a> between each knot span.</p>
+<p class="List-Step"><img src="../round_bullet.gif" alt="" border="0">Often 
+ it is better to use <span class="hcp4"><a href="InsertKnot.htm" id="A1" class="hcp1">InsertKnot</a></span> 
+ and <span class="hcp4"><a href="InsertKnot.htm#RemoveKnot" id="A2" class="hcp1">RemoveKnot</a></span> 
+ instead of <span class="hcp4">ChangeDegree</span>, because 
+ you can add/remove control points more locally.</p>
+<p class="List-Step"><img src="../round_bullet.gif" alt="" border="0">If 
+ you want the surface to have the same geometry, but more control points 
+ for editing, then try increasing the degree to 5 with the <span class="hcp4">Deformable</span> 
+ option set to <span class="hcp5">No</span>. In this case, 
+ you may want to consider using the <span class="hcp4"><a href="InsertKnot.htm" id="A3" class="hcp1">InsertKnot</a></span> 
+ command, which will add control points but leave the degree unchanged.</p>
+<p class="List-Step"><img src="../round_bullet.gif" alt="" border="0">If 
+ you are going to export your geometry to another application, make every 
+ attempt to keep the degree of your surfaces low. In particular, many mechanical 
+ CAD systems cannot import surfaces that have degrees greater than 3.</p>
+<p class="List-Step"><img src="../round_bullet.gif" alt="" border="0">The 
+ number of control points you add or subtract depends on the degree; the 
+ higher the degree, the greater the number of control points.</p>
+<p class="List-Step"><img src="../round_bullet.gif" alt="" border="0">If 
+ you raise the degree of a surface, it will no longer be periodic. Use 
+ <span class="hcp4"><a href="MakePeriodic.htm" id="A25" class="hcp1">MakePeriodic</a></span> 
+ to restore the periodicity of the surface.</p>
+<p class="List-Step"><img src="../round_bullet.gif" alt="" border="0">Objects 
+ with higher degrees take longer to display and use more memory.</p>
+<p class="CommandSub"><a name="Degree"></a>Degree</p>
+<p>A polynomial is a function like y = 3x<span class="hcp6">3</span> 
+ -2x +1. &#160;The &quot;degree&quot; of the polynomial is the largest 
+ power of the variable. For example, the degree of 3x<span class="hcp6">3</span> 
+ -2x +1 is 3; the degree of -x<span class="hcp6">5</span> 
+ +x<span class="hcp6">2</span> is 5, and so on. <a href="http://www.rhino3d.com/nurbs" target="_blank" id="a12" class="hcp1">NURBS</a> functions 
+ are rational polynomials and the degree of the NURBS is the degree of 
+ the polynomial. From a NURBS modeling point of view, the (degree –1) is 
+ the maximum number of &quot;bends&quot; you can get in each span.</p>
+<p>For example:</p>
+<p>A line has degree 1. It has zero &quot;bends.&quot;</p>
+<p><span class="hcp5"><img src="../image/Topic_Illustrations/Degree1-001.png" alt="" border="0" class="hcp2"><br>
+</span><span class="hcp5">Degree 1: line.</span></p>
+<p>A parabola, hyperbola, arc, and circle (conic section curves) have degree 
+ 2. They have one bend.</p>
+<p><span class="hcp5"><img src="../image/Topic_Illustrations/Degree2-001.png" alt="" border="0" class="hcp2"><br>
+</span><span class="hcp5">Degree 2: parabola, arc, circle.</span></p>
+<p>A cubic Bézier has degree 3. If you arrange its control points in a 
+ zigzag shape, you can get two bends.</p>
+<p><span class="hcp5"><img src="../image/Topic_Illustrations/Degree3-001.png" alt="" border="0" class="hcp2"><br>
+</span><span class="hcp5">Degree 3 curve.</span></p>
+<h2>See Also</h2>
+<div>
+
+<p><a href="javascript:void(0);" id="a26" style="position: relative; " onmouseover="if (parseInt(navigator.appVersion) >= 4 &amp;&amp; typeof(BSPSPopupOnMouseOver) == 'function') BSPSPopupOnMouseOver(event);" class="BSSCPopup" onclick="BSSCPopup('../SeeAlso/SAK_CurveTools.htm');return false;">Edit curves.</a></p>
+
+
+</div>
+<div>
+
+<p><a href="javascript:void(0);" id="a27" onmouseover="if (parseInt(navigator.appVersion) >= 4 &amp;&amp; typeof(BSPSPopupOnMouseOver) == 'function') BSPSPopupOnMouseOver(event);" class="BSSCPopup" onclick="BSSCPopup('../SeeAlso/SAK_SurfaceTools.htm');return false;">Edit
+ surfaces.</a></p>
+
+</div>
+
+
+<script type="text/javascript" language="JavaScript1.2">//<![CDATA[
+	if( typeof( InitEffects ) != 'function' ) InitEffects = new Function();
+	InitEffects('A25','');
+	InitEffects('A1','');
+	InitEffects('A2','');
+	InitEffects('A3','');
+	InitEffects('a19','');
+	InitEffects('A6','');
+	InitEffects('a4','');
+	InitEffects('A7','');
+	InitEffects('a5','');
+	InitEffects('a8','');
+	InitEffects('a20','');
+	InitEffects('a10','');
+	InitEffects('a11','');
+	InitEffects('a12','');
+	InitEffects('a14','');
+	InitEffects('A13','');
+	InitEffects('a26','');
+//]]></script>
+</body>
+</html>

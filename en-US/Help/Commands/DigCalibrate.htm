@@ -1,0 +1,125 @@
+
+<!doctype HTML public "-//W3C//DTD HTML 4.0 Frameset//EN">
+<html>
+<head>
+<meta http-equiv="Content-Type" content="text/html; charset=windows-1252">
+<meta http-equiv="Content-Language" content="en-US">
+ <meta name="generator" content="Adobe RoboHelp 9">
+<title>DigCalibrate</title>
+<link rel="StyleSheet" href="../RhinoHelp.css" type="text/css">
+<link rel="StyleSheet" href="../jquery-ui-1.8.19.custom.css" type="text/css">
+<style title="hcp" type="text/css">
+<!--
+img.hcp1 { border:none; }
+a.hcp2 { position:relative; }
+td.hcp3 { border-top:Solid 1px #c0c0c0;
+vertical-align:top;
+padding-bottom:9px; }
+span.hcp4 { font-weight:bold; }
+-->
+</style>
+</head>
+<body><a name="642b3b9347ca42c9b00b820c00c373fa=1"></a>
+<script src="../ehlpdhtm.js" type="text/javascript" language="JavaScript1.2">
+</script><script type="text/javascript" language="JavaScript1.2" src="../RmaMedia.js">
+</script><script type="text/javascript" src="../jquery-1.7.1.min.js" language="JavaScript1.2">
+</script><script type="text/javascript" src="../jquery-ui-1.8.19.custom.min.js" language="JavaScript1.2">
+</script><script type="text/javascript" language="JavaScript1.2">
+//<![CDATA[
+$(document).ready((function() { $("#accordion" ).accordion({collapsible:true, active: false, icons: { "header": "ui-icon-circle-plus", "headerSelected": "ui-icon-circle-minus" }}); }));
+//]]>
+</script>
+<table class="CommandTopStyle" style="left: 0px; top: 16px;" cellspacing="0" width="100%">
+<col style="width: 95%;">
+<col style="width: 5%;">
+<tr>
+<td bgcolor="#E6E6E6">
+<p class="CommandTop"><img src="../image/Command_Icons/Calibrate%20digitizer.png" alt="" border="0" class="hcp1">DigCalibrate</p>
+</td>
+<td bgcolor="#E6E6E6">
+<p style="text-align: right;">&#160;</p>
+</td>
+</tr>
+</table>
+<div id="accordion">
+<h3><a href="#" id="a19" class="hcp2">Where can I find this command?</a></h3>
+<table class="TableNormal" style="margin-left: 0px; left: 0px; top: 0px; height: 130px; margin-right: 0pt; margin-top: 0pt;" cellspacing="0px" width="100%" bgcolor="#E6E6E6">
+<col style="width: 33.333%;">
+<col style="width: 33.333%;">
+<col style="width: 33.333%;">
+<tr>
+<td style="border-top: Solid 1px #c0c0c0; vertical-align: top;">
+<p class="InfoHead-5"><img src="../image/Command_Icons/Calibrate%20digitizer.png" alt="" border="0" class="hcp1">Toolbars</p>
+<p class="Menu-Descriptions"><a href="javascript:void(0);" style="position: relative;" id="a4" onmouseover="if (parseInt(navigator.appVersion) >= 4 &amp;&amp; typeof(BSPSPopupOnMouseOver) == 'function') BSPSPopupOnMouseOver(event);" class="BSSCPopup" onclick="BSSCPopup('../ToolbarMap/3-D_Digitizing_Toolbar.htm');return false;">3-D_Digitizing</a></p>
+</td>
+<td class="hcp3">
+<p class="InfoHead-5"><img src="../image/icons/MenuIcon.png" alt="" border="0" class="hcp1">Menus</p>
+<p class="Menu-Descriptions"><a href="javascript:void(0);" style="position: relative;" id="a2" onmouseover="if (parseInt(navigator.appVersion) >= 4 &amp;&amp; typeof(BSPSPopupOnMouseOver) == 'function') BSPSPopupOnMouseOver(event);" class="BSSCPopup" onclick="BSSCPopup('../MenuMap/Tools_menu.htm');return false;">Tools</a></p>
+<p class="Menu-Descriptions-2">3-D Digitizer<img src="../menuarrow.gif" alt="" border="0" class="hcp1"></p>
+<p class="Menu-Descriptions-3">Calibrate</p>
+</td>
+<td class="hcp3">
+<p class="InfoHead-5"><img src="../ctrlplus.png" alt="" border="0" class="hcp1">Shortcut</p>
+</td>
+</tr>
+</table>
+</div>
+<p class="Dialog-Box-Title">DigCalibrate command</p>
+<p>Calibrates a 3-D digitizer.</p>
+<p class="Procedure-Head">Steps</p>
+<p class="List-Step"><img src="../number-1.png" alt="" border="0" class="hcp1">Pick an origin on or near your physical model that will be the origin of the digitizer coordinate system.</p>
+<p class="List-Step"><img src="../number-2.png" alt="" border="0" class="hcp1">Pick an x-axis on or near your physical model that is on the x-axis of the digitizer coordinate system.</p>
+<p class="List-Step"><img src="../number-3.png" alt="" border="0" class="hcp1">Pick a y-axis on or near your physical model that is on the y- axis of the digitizer coordinate system.</p>
+<p class="Option-Description-2">Rhino will automatically make the y-axis orthogonal to the x-axis in the plane of the three points you pick, so the y-axis point in the digitizer coordinate system need not be orthogonal to the x-axis.</p>
+<p class="List-Step"><img src="../number-4.png" alt="" border="0" class="hcp1">Pick an origin point in Rhino that corresponds to the origin of the digitizer coordinate system.</p>
+<p class="List-Step"><img src="../number-5.png" alt="" border="0" class="hcp1">Press <a href="javascript:void(0);" style="position: relative;" id="a2247" onmouseover="if (parseInt(navigator.appVersion) >= 4 &amp;&amp; typeof(BSPSPopupOnMouseOver) == 'function') BSPSPopupOnMouseOver(event);" class="BSSCPopup" onclick="BSSCPopup('../Popup_Actions/Enter_key.htm');return false;">Enter</a> if you want the origin of the digitizer coordinate system to correspond to the world coordinate system in Rhino.</p>
+<p class="List-Step"><img src="../number-6.png" alt="" border="0" class="hcp1">Pick an x-axis in Rhino that corresponds to the x-axis of the digitizer coordinate system.</p>
+<p class="List-Step"><img src="../number-7.png" alt="" border="0" class="hcp1">Pick a y-axis in Rhino that corresponds to the y-axis of the digitizer coordinate system.</p>
+<p class="Option-Title">A Method for Repeatable Calibration</p>
+<p class="Option-Description">It is often necessary to recalibrate the digitizer so that Rhino is in synch with the real world. Sometimes the digitizer gets bumped, or the object moves slightly, or you needed to close Rhino in the middle of the digitizing session. Whatever the reason, it is useful to set up reference points to allow recalibration of the digitizer.</p>
+<p class="Procedure-Head-2">Overview</p>
+<p class="List-Step"><img src="../number-1.png" alt="" border="0" class="hcp1">Clamp the arm and the object to digitize to the table.</p>
+<p class="List-Step"><img src="../number-2.png" alt="" border="0" class="hcp1">Calibrate the digitizer to properly orient the real object inside Rhino.</p>
+<p class="List-Step"><img src="../number-3.png" alt="" border="0" class="hcp1">Mark three reference points on the real object that will be used to recalibrate the digitizer.</p>
+<p class="List-Step"><img src="../number-4.png" alt="" border="0" class="hcp1">Digitize the three reference points in Rhino.</p>
+<p class="Option-Description-2">Whenever you need to recalibrate the digitizer, use the three reference points on the real object and the three corresponding points in Rhino.</p>
+<p class="Procedure-Head-2">The first calibration</p>
+<p class="List-Step"><img src="../number-1.png" alt="" border="0" class="hcp1">Use the arm to pick an origin on the table.</p>
+<p class="List-Step"><img src="../number-2.png" alt="" border="0" class="hcp1">Use the arm to pick an x-axis on the table.</p>
+<p class="List-Step"><img src="../number-3.png" alt="" border="0" class="hcp1">Use the arm to pick a y-axis on the table.</p>
+<p class="List-Step"><img src="../number-4.png" alt="" border="0" class="hcp1">Press <a href="javascript:void(0);" style="position: relative;" id="a2248" onmouseover="if (parseInt(navigator.appVersion) >= 4 &amp;&amp; typeof(BSPSPopupOnMouseOver) == 'function') BSPSPopupOnMouseOver(event);" class="BSSCPopup" onclick="BSSCPopup('../Popup_Actions/Enter_key.htm');return false;">Enter</a> to map the origin to the world coordinate system.</p>
+<p class="Procedure-Head-2">Create reference points</p>
+<p class="List-Step"><img src="../number-1.png" alt="" border="0" class="hcp1">Mark three points on the real object with a permanent pen.</p>
+<p class="List-Step"><img src="../number-2.png" alt="" border="0" class="hcp1">Label each point <span class="hcp4">O</span>, <span class="hcp4">X</span>, and <span class="hcp4">Y</span> for the origin, x-, and y-axes.</p>
+<p class="List-Step"><img src="../number-3.png" alt="" border="0" class="hcp1">Start the <span class="hcp4"><a href="Polyline.htm" id="A37" class="hcp2">Polyline</a></span> command.</p>
+<p class="List-Step"><img src="../number-4.png" alt="" border="0" class="hcp1">Draw a polyline from <span class="hcp4">X</span> to <span class="hcp4">O</span> to <span class="hcp4">Y</span>. This is the reference polyline. It may be useful to move this polyline to a layer called "reference points" for later use.</p>
+<p class="List-Step"><img src="../number-5.png" alt="" border="0" class="hcp1">Use the <span class="hcp4"><a href="Dot.htm" id="A7" class="hcp2">Dot</a></span> command to label the endpoints and vertex of the polyline <span class="hcp4">X</span>, <span class="hcp4">Y</span>, and <span class="hcp4">O</span>.</p>
+<p class="Option-Description-2">If the digitizer or object moves, or you need to close and restart Rhino, you will need to recalibrate the digitizer so the new data lines up with the existing data.</p>
+<p class="Procedure-Head-2">Recalibrate the digitizer</p>
+<p class="Option-Description"><img src="../number-1.png" alt="" border="0" class="hcp1">Use the arm to pick origin point <span class="hcp4">O</span> on the real object.</p>
+<p class="Option-Description"><img src="../number-2.png" alt="" border="0" class="hcp1">Use the arm to pick x-axis point <span class="hcp4">X</span> on the real object.</p>
+<p class="Option-Description"><img src="../number-3.png" alt="" border="0" class="hcp1">Use the arm to pick y-axis point <span class="hcp4">Y</span> on the real object.</p>
+<p class="Option-Description"><img src="../number-4.png" alt="" border="0" class="hcp1">In Rhino, snap to the vertex of the reference polyline labeled <span class="hcp4">O</span> to map origin.</p>
+<p class="Option-Description"><img src="../number-5.png" alt="" border="0" class="hcp1">In Rhino, snap to the endpoint of the reference polyline labeled <span class="hcp4">X</span> to choose the x-axis.</p>
+<p class="Option-Description"><img src="../number-6.png" alt="" border="0" class="hcp1">In Rhino, snap to the endpoint of the reference polyline labeled <span class="hcp4">Y</span> to choose the y-axis.</p>
+<h2>See Also</h2>
+<div>
+
+<p><a href="javascript:void(0);" id="a1" style="position: relative; " onmouseover="if (parseInt(navigator.appVersion) >= 4 &amp;&amp; typeof(BSPSPopupOnMouseOver) == 'function') BSPSPopupOnMouseOver(event);" class="BSSCPopup" onclick="BSSCPopup('../SeeAlso/SAK_3DDigitizing.htm');return false;">Use a digitizing arm.</a></p>
+
+
+</div>
+
+<script type="text/javascript" language="JavaScript1.2">//<![CDATA[
+	if( typeof( InitEffects ) != 'function' ) InitEffects = new Function();
+	InitEffects('A37','');
+	InitEffects('a19','');
+	InitEffects('a1','');
+	InitEffects('a2','');
+	InitEffects('a4','');
+	InitEffects('A7','');
+	InitEffects('a2247','');
+	InitEffects('a2248','');
+//]]></script>
+</body>
+</html>

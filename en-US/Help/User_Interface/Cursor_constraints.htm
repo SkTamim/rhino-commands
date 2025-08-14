@@ -1,0 +1,392 @@
+
+<!doctype HTML public "-//W3C//DTD HTML 4.0 Frameset//EN">
+<html>
+<head>
+<meta http-equiv="Content-Type" content="text/html; charset=windows-1252">
+<meta name="MS-HAID" content="ModelingAids">
+ <meta name="generator" content="Adobe RoboHelp 9">
+<title>Cursor constraints</title>
+<link rel="StyleSheet" href="../RhinoHelp.css" type="text/css">
+<style title="hcp" type="text/css">
+<!--
+img.hcp1 { border:none; }
+a.hcp2 { position:relative; }
+span.hcp3 { font-weight:bold; }
+span.hcp4 { font-style:italic; }
+-->
+</style>
+</head>
+
+<body>
+<script src="../ehlpdhtm.js" type="text/javascript" language="JavaScript1.2"></script>
+<script type="text/javascript" language="JavaScript1.2" src="../RmaMedia.js"></script>
+<p class="CommandTop">Cursor constraints</p>
+<p>Make the mouse cursor go where you want it to go. </p>
+<p>Normally, dragging the mouse moves the cursor on the construction plane 
+ in the active viewport. Simply move the cursor to another viewport to 
+ change the construction plane.</p>
+<p>You can also restrict the cursor movement in the following ways:</p>
+<p class="List-Step"><img src="../round_bullet.gif" alt="" border="0" class="hcp1"><a href="Cursor_constraints.htm#Coordinate_entry" target="_top" id="a1" class="hcp2">To 
+ a specified coordinate point</a></p>
+<p class="List-Step"><img src="../round_bullet.gif" alt="" border="0" class="hcp1"><a href="Cursor_constraints.htm#Angle" target="_top" id="a2" class="hcp2">Angle</a></p>
+<p class="List-Step"><img src="../round_bullet.gif" alt="" border="0" class="hcp1"><a href="Cursor_constraints.htm#Distance_constraint" target="_top" id="a3" class="hcp2">Distance</a></p>
+<p class="List-Step"><img src="../round_bullet.gif" alt="" border="0" class="hcp1"><a href="Cursor_constraints.htm#Elevator_mode" target="_top" id="a19" class="hcp2">Vertical</a></p>
+<p class="List-Step"><img src="../round_bullet.gif" alt="" border="0" class="hcp1"><a href="Cursor_constraints.htm#Relative_Coordinates" target="_top" id="a23" class="hcp2">To 
+ a coordinate point relative to the current location</a></p>
+<p class="List-Step"><img src="../round_bullet.gif" alt="" border="0" class="hcp1"><a href="Cursor_constraints.htm#DirectionLock" target="_top" id="a38" class="hcp2">In 
+ a specified direction based on the cursor location</a></p>
+<p class="List-Step"><img src="../round_bullet.gif" alt="" border="0" class="hcp1"><a href="Cursor_constraints.htm#Point_filters" target="_top" id="a39" class="hcp2">To 
+ the x, y, or z-coordinate of specified location</a></p>
+<p class="CommandSub"><a name="Coordinate_entry"></a><a name="Construction_Plane_coordinates"></a>Coordinate 
+ entry</p>
+<p>Places the cursor at a specified x-, y-, and z-location. </p>
+<p>When Rhino prompts you for a point, if you type x and y Cartesian coordinates, 
+ the point will lie on the construction plane of the current viewport.</p>
+<p class="Procedure-Head">2-D construction plane coordinates</p>
+<p class="List-Step"><img src="../number_onestep.gif" alt="" border="0">At 
+ a prompt, type the coordinate in the format <span class="hcp3">x,y</span> 
+ where <span class="hcp3">x</span> is the x-coordinate and 
+ <span class="hcp3">y</span> is the y-coordinate of the point.</p>
+<p class="Option-Description-2"><img src="../image/Topic_Illustrations/Coordinates-001.png" alt="" border="0"><br>
+<span class="hcp4">A line from 1,1 to 4,2.</span></p>
+<p class="Procedure-Head">3-D construction plane coordinates</p>
+<p class="List-Step"><img src="../number_onestep.gif" alt="" border="0">At 
+ a prompt, type the coordinate in the format <span class="hcp3">x</span>,<span class="hcp3">y</span>,<span class="hcp3">z</span> 
+ where <span class="hcp3">x</span> is the x-coordinate, <span class="hcp3">y</span> is the y-coordinate, and <span class="hcp3">z</span> is the z-coordinate of the point.</p>
+<p class="Option-Description-2">There are no spaces between the coordinate 
+ values.</p>
+<p class="List-Step"><img src="../number_onestep.gif" alt="" border="0">To 
+ place a point 3 units in the x-direction, 4 units in the y-direction, 
+ and 10 units in the z-direction from the construction plane origin, type 
+ <span class="hcp3">3,4,10</span> at the prompt.</p>
+<p class="Option-Description-2"><b style="font-weight: bold;">Note</b> 
+ If you enter only x- and y-coordinates, the point will lie on the construction 
+ plane.</p>
+<p class="CommandSub"><a name="World_Coordinates"></a>World Coordinates</p>
+<p>Rhino contains one world coordinate system. The world coordinate system 
+ cannot be changed. When Rhino prompts you for a point, you can type coordinates 
+ in the world coordinate system. </p>
+<p>The arrow icon in the lower left corner of each viewport displays the 
+ direction of the world x-, y-, and z-axes. The arrows move to show the 
+ orientation of the world axes when you rotate a view.</p>
+<img src="../image/Topic_Illustrations/WorldAxesIcon.png" alt="" border="0" class="hcp1"> 
+<p class="Procedure-Head">2-D world coordinates</p>
+<p class="List-Step"><img src="../number_onestep.gif" alt="" border="0">At 
+ a prompt, type the coordinate in the format <span class="hcp3">wx,y</span>.</p>
+<p class="Procedure-Head">3-D world coordinates</p>
+<p class="List-Step"><img src="../number_onestep.gif" alt="" border="0">At 
+ a prompt, type the coordinate in the format <span class="hcp3">wx</span>,<span class="hcp3">y</span>,<span class="hcp3">z</span></p>
+<p class="List-Step"><img src="../number_onestep.gif" alt="" border="0">To 
+ place a point 3 units in the world x-direction, 4 units in the world y-direction, 
+ and 10 units in the world z-direction from the world origin, type <span class="hcp3">w3,4,10</span> at the prompt.</p>
+<p class="Option-Head">Note</p>
+<p class="List-Step"><span class="hcp3"><img src="../round_bullet.gif" alt="" border="0" class="hcp1">W0</span> 
+ is a shortcut for <span class="hcp3">w0,0,0</span>.</p>
+<p class="List-Step"><span class="hcp3"><img src="../round_bullet.gif" alt="" border="0" class="hcp1"></span>There 
+ are no spaces between the coordinate values.</p>
+<p class="CommandSub"><a name="Angle"></a>Angle constraint</p>
+<p>Locks the next point will be placed at a specified angle relative to 
+ the last point.</p>
+<p class="Procedure-Head">To constrain to an angle</p>
+<p class="List-Step"><img src="../number_onestep.gif" alt="" border="0" class="hcp1">Type an angle at the command 
+ prompt in the format <span class="hcp3">&lt;</span><span 
+	 style="font-weight: bold; font-style: italic;">angle</span> and press 
+ <a href="javascript:void(0);" target="_top" id="a1994" style="position: relative;" onmouseover="if (parseInt(navigator.appVersion) >= 4 &amp;&amp; typeof(BSPSPopupOnMouseOver) == 'function') BSPSPopupOnMouseOver(event);" class="BSSCPopup" onclick="BSSCPopup('../Popup_Actions/Enter_key.htm');return false;">Enter</a>.</p>
+<p class="Option-Description-2">The cursor moves along a line at the specified 
+ angle.</p>
+<p class="Option-Description-2">The angle constraint can also be used for 
+ finalizing the pick in <a href="Cursor_constraints.htm#Elevator_mode" target="_top" id="A35" class="hcp2">elevator 
+ mode</a>.</p>
+<p class="Procedure-Head">Example</p>
+<p class="List-Step"><img src="../number-1.png" alt="" border="0" class="hcp1">Start the <span class="hcp3">Line</span> 
+ command and place the first line point.</p>
+<p class="List-Step"><img src="../number-2.png" alt="" border="0" class="hcp1">At the <span class="hcp3">End 
+ of line…</span> prompt, type <span class="hcp3">&lt;60</span>.</p>
+<p class="Option-Description-2">The line is restricted to 60-degree angle 
+ from the last point.</p>
+<p class="Option-Description-2"><script type="text/javascript" language="javascript">//<![CDATA[
+RhEmbedFlash("AngleConstraint.swf",200,200);
+//]]></script><br>
+<span class="hcp4">Start line (1), no constraint (2), angle 
+ constraint (3).</span></p>
+<p class="List-Step"><img src="../number-3.png" alt="" border="0" class="hcp1">Click to place the point, or, 
+ type a distance and press <a href="javascript:void(0);" target="_top" id="a21" style="position: relative;" onmouseover="if (parseInt(navigator.appVersion) >= 4 &amp;&amp; typeof(BSPSPopupOnMouseOver) == 'function') BSPSPopupOnMouseOver(event);" class="BSSCPopup" onclick="BSSCPopup('../Popup_Actions/Enter_key.htm');return false;">Enter</a>.</p>
+<p class="CommandSub"><a name="Distance_constraint"></a>Distance constraint</p>
+<p>Locks the next point will be placed at a specified distance from the 
+ last point.</p>
+<p class="Procedure-Head">To constrain to a distance</p>
+<p class="List-Step"><img src="../number_onestep.gif" alt="" border="0" class="hcp1">Type a number at the command 
+ prompt and press <a href="javascript:void(0);" target="_top" id="a1996" style="position: relative;" onmouseover="if (parseInt(navigator.appVersion) >= 4 &amp;&amp; typeof(BSPSPopupOnMouseOver) == 'function') BSPSPopupOnMouseOver(event);" class="BSSCPopup" onclick="BSSCPopup('../Popup_Actions/Enter_key.htm');return false;">Enter</a>.</p>
+<p class="Option-Description-2">The <a href="javascript:void(0);" target="_top" id="a1997" style="position: relative;" onmouseover="if (parseInt(navigator.appVersion) >= 4 &amp;&amp; typeof(BSPSPopupOnMouseOver) == 'function') BSPSPopupOnMouseOver(event);" class="BSSCPopup" onclick="BSSCPopup('../Popup_MoreInformation/Cursor_tracking_line.htm');return false;">marker</a> 
+ moves around the last point at the specified distance.</p>
+<p class="Procedure-Head">Example</p>
+<p class="List-Step"><img src="../number-1.png" alt="" border="0" class="hcp1">Start the <span class="hcp3">Line</span> 
+ command and place the first line point.</p>
+<p class="List-Step"><img src="../number-2.png" alt="" border="0" class="hcp1">At the <span class="hcp3">End 
+ of line</span> prompt, type <span class="hcp3">10</span>.</p>
+<p class="Option-Description-2">The line endpoint moves around the last 
+ point 10 units away.</p>
+<p class="Option-Description-2"><script type="text/javascript" language="javascript">//<![CDATA[
+RhEmbedFlash("DistanceConstraint.swf",200,200);
+//]]></script></p>
+<p class="List-Step"><img src="../number-3.png" alt="" border="0" class="hcp1">Click to place the point, or, 
+ type an angle and press <a href="javascript:void(0);" target="_top" id="a25" style="position: relative;" onmouseover="if (parseInt(navigator.appVersion) >= 4 &amp;&amp; typeof(BSPSPopupOnMouseOver) == 'function') BSPSPopupOnMouseOver(event);" class="BSSCPopup" onclick="BSSCPopup('../Popup_Actions/Enter_key.htm');return false;">Enter</a>.</p>
+<p class="CommandSub"><a name="Relative_Coordinates"></a>Relative coordinates</p>
+<p>Rhino remembers the last point used, so you can enter the next point 
+ relative to it. Relative coordinates are useful for entering a list of 
+ points where the relative locations instead of absolute locations of the 
+ points are known. Use relative coordinates to locate points according 
+ to their relationship to the previous active point.</p>
+<p class="Procedure-Head">Relative coordinates</p>
+<p class="List-Step"><img src="../number_onestep.gif" alt="" border="0">At 
+ a prompt, type the coordinates in the format <span class="hcp3">rx</span>,<span class="hcp3">y</span> where <span class="hcp3">r</span> 
+ signifies that the coordinate is relative to the previous point.</p>
+<p class="Procedure-Head">For example</p>
+<p class="List-Step"><img src="../number-1.png" alt="" border="0" class="hcp1">Start the <span class="hcp3">Line</span> 
+ command.</p>
+<p class="List-Step"><img src="../number-2.png" alt="" border="0" class="hcp1">At the <span class="hcp3">Start 
+ of line…</span> prompt, click to place the first end of the line.</p>
+<p class="List-Step"><img src="../number-3.png" alt="" border="0" class="hcp1">At the <span class="hcp3">End 
+ of line…</span> prompt, type <span class="hcp3">r2,3</span>, 
+ and press <span class="hcp3">Enter</span> or the <span class="WD_keynames">Spacebar</span>.</p>
+<p class="Option-Description-2">The line is drawn to a point 2 units in 
+ the x-direction and 3 units in the y-direction from the last point.</p>
+<p class="Option-Description-2"><img src="../image/Topic_Illustrations/Coordinates-004.png" alt="" border="0"></p>
+<p class="CommandSub"><a name="Distance_and_angle_constraint_used_together"></a>Distance 
+ and angle constraint used together</p>
+<p>When using both distance and angle, use the <span class="hcp3">@</span> 
+ symbol or type <span class="hcp3">r</span> to set the distance 
+ relative to the last point.</p>
+<p class="List-Step"><img src="../number-1.png" alt="" border="0" class="hcp1">Start the <span class="hcp3">Line</span> 
+ command and place the first line point.</p>
+<p class="List-Step"><img src="../number-2.png" alt="" border="0" class="hcp1">At the <b>End of line…</b> prompt, 
+ type <b>@5&lt;45</b> or <b>r5&lt;45</b>.</p>
+<p class="Option-Description-2">The line is drawn <b>5</b> units from the 
+ last point at the angle <b>45</b> degrees from the first point.</p>
+<p class="Option-Description-2"><script type="text/javascript" language="javascript">//<![CDATA[
+RhEmbedFlash("AngleAndDistance.swf",200,200);
+//]]></script><br>
+<span class="hcp4">No constraint (1), distance constraint 
+ (2), no angle constraint (3), distance and angle constraint (4).</span></p>
+<p class="CommandSub"><a name="DirectionLock"></a>Direction lock (Tab key)</p>
+<p>Press the <a href="javascript:void(0);" target="_top" id="a29" style="position: relative;" onmouseover="if (parseInt(navigator.appVersion) >= 4 &amp;&amp; typeof(BSPSPopupOnMouseOver) == 'function') BSPSPopupOnMouseOver(event);" class="BSSCPopup" onclick="BSSCPopup('../Popup_Actions/Tab_key.htm');return false;">Tab key</a> to lock 
+ the cursor's direction of travel.</p>
+<p><script type="text/javascript" language="javascript">//<![CDATA[
+RhEmbedFlash("TabConstraint.swf",200,200);
+//]]></script></p>
+<p class="Procedure-Head">Example</p>
+<p class="List-Step"><img src="../number-1.png" alt="" border="0" class="hcp1">Start the <span class="hcp3">Line</span> 
+ command and place the first line point.</p>
+<p class="Option-Description-2">Use an <a href="javascript:void(0);" target="_top" id="a18" style="position: relative;" onmouseover="if (parseInt(navigator.appVersion) >= 4 &amp;&amp; typeof(BSPSPopupOnMouseOver) == 'function') BSPSPopupOnMouseOver(event);" class="BSSCPopup" onclick="BSSCPopup('../Popup_MoreInformation/Object_snaps.htm');return false;">object 
+ snap</a> to locate a specific location on another object.</p>
+<p class="List-Step"><img src="../number-2.png" alt="" border="0" class="hcp1">Press the <a href="javascript:void(0);" target="_top" id="a24" style="position: relative;" onmouseover="if (parseInt(navigator.appVersion) >= 4 &amp;&amp; typeof(BSPSPopupOnMouseOver) == 'function') BSPSPopupOnMouseOver(event);" class="BSSCPopup" onclick="BSSCPopup('../Popup_Actions/Tab_key.htm');return false;">Tab 
+ key</a>.</p>
+<p class="Option-Description-2">The <a href="javascript:void(0);" target="_top" id="a1991" style="position: relative;" onmouseover="if (parseInt(navigator.appVersion) >= 4 &amp;&amp; typeof(BSPSPopupOnMouseOver) == 'function') BSPSPopupOnMouseOver(event);" class="BSSCPopup" onclick="BSSCPopup('../Popup_MoreInformation/Cursor_tracking_line.htm');return false;">marker</a> 
+ is now constrained along the line between the first point and the point 
+ where the <a href="javascript:void(0);" target="_top" id="a1992" style="position: relative;" onmouseover="if (parseInt(navigator.appVersion) >= 4 &amp;&amp; typeof(BSPSPopupOnMouseOver) == 'function') BSPSPopupOnMouseOver(event);" class="BSSCPopup" onclick="BSSCPopup('../Popup_MoreInformation/Cursor_tracking_line.htm');return false;">marker</a>, was 
+ when you pressed the Tab key.</p>
+<p class="Option-Description-2">If <a href="../Commands/Snap.htm" target="_top" id="A4" class="hcp2">grid 
+ snap</a> is on and <a href="Cursor_constraints.htm" target="_top" id="a20" class="hcp2">ortho</a> 
+ is activated, the Tab direction lock snaps to grid lines.</p>
+<p class="List-Step"><img src="../number-3.png" alt="" border="0" class="hcp1">If <a href="../Commands/Snap.htm" target="_top" id="A5" class="hcp2">grid 
+ snap</a> is on and <a href="Cursor_constraints.htm" target="_top" id="a22" class="hcp2">ortho</a> 
+ is not activated, the TAB direction lock snaps to the snap points.</p>
+<p class="Option-Head">Notes</p>
+<p class="List-Step"><img src="../round_bullet.gif" alt="" border="0">Use 
+ direction lock constraint when you want the line to pass through the end 
+ of a curve and then go beyond it. Turn on end object snap. When you move 
+ the cursor close to the end of the curve, the <a href="javascript:void(0);" target="_top" id="a1993" style="position: relative;" onmouseover="if (parseInt(navigator.appVersion) >= 4 &amp;&amp; typeof(BSPSPopupOnMouseOver) == 'function') BSPSPopupOnMouseOver(event);" class="BSSCPopup" onclick="BSSCPopup('../Popup_MoreInformation/Cursor_tracking_line.htm');return false;">marker</a> 
+ snaps to the curve end. Press the <a href="javascript:void(0);" target="_top" id="a31" style="position: relative;" onmouseover="if (parseInt(navigator.appVersion) >= 4 &amp;&amp; typeof(BSPSPopupOnMouseOver) == 'function') BSPSPopupOnMouseOver(event);" class="BSSCPopup" onclick="BSSCPopup('../Popup_Actions/Tab_key.htm');return false;">Tab 
+ key</a> and then move the mouse beyond the curve end and pick. The line 
+ will pass through the end of the curve.</p>
+<p class="List-Step"><img src="../round_bullet.gif" alt="" border="0">Use 
+ direction lock constraint combined with the distance constraint to draw 
+ a curve of a specified length and then constrain the angle with the <a href="javascript:void(0);" target="_top" id="a30" style="position: relative;" onmouseover="if (parseInt(navigator.appVersion) >= 4 &amp;&amp; typeof(BSPSPopupOnMouseOver) == 'function') BSPSPopupOnMouseOver(event);" class="BSSCPopup" onclick="BSSCPopup('../Popup_Actions/Tab_key.htm');return false;">Tab key</a>.</p>
+<p class="CommandSub"><a name="Elevator_mode"></a>Elevator mode</p>
+<p>Specify a point that is a given distance above or below a point on the 
+ construction plane.</p>
+<p class="Option-Description"><span class="hcp3"><img src="../image/Keys_Mice/ctrlkey.png" alt="" title="Ctrl key" border="0" class="hcp1"></span><img src="../image/Keys_Mice/Plus.png" alt="" border="0" class="hcp1"><img src="../image/Keys_Mice/TinyLeftMouseButton.png" title="Left mouse click" alt="" border="0" class="hcp1"></p>
+<p><script type="text/javascript" language="javascript">//<![CDATA[
+RhEmbedFlash("ElevatorMode.swf",200,200);
+//]]></script></p>
+<p class="Procedure-Head">Draw a curve using elevator mode</p>
+<p class="List-Step"><img src="../number-1.png" alt="" border="0" class="hcp1">Start the <span class="hcp3">Curve</span> 
+ command and place the first point.</p>
+<p class="List-Step"><img src="../number-2.png" alt="" border="0" class="hcp1">At the <span class="hcp3">Next 
+ point of curve...</span> prompt, pick another location in the perspective 
+ viewport.</p>
+<p class="List-Step"><img src="../number-3.png" alt="" border="0" class="hcp1">At the <span class="hcp3">Next 
+ point...</span> prompt, hold the <a href="javascript:void(0);" target="_top" id="a7" style="position: relative;" onmouseover="if (parseInt(navigator.appVersion) >= 4 &amp;&amp; typeof(BSPSPopupOnMouseOver) == 'function') BSPSPopupOnMouseOver(event);" class="BSSCPopup" onclick="BSSCPopup('../Popup_Actions/Ctrl_Key.htm');return false;">Ctrl 
+ key</a> and pick a point in the perspective viewport.</p>
+<p class="List-Step"><img src="../number-4.png" alt="" border="0" class="hcp1">Drag the mouse in the perspective 
+ viewport.</p>
+<p class="Option-Description-2">A tracking line displays, indicating that 
+ the <a href="javascript:void(0);" target="_top" id="a1987" style="position: relative;" onmouseover="if (parseInt(navigator.appVersion) >= 4 &amp;&amp; typeof(BSPSPopupOnMouseOver) == 'function') BSPSPopupOnMouseOver(event);" class="BSSCPopup" onclick="BSSCPopup('../Popup_MoreInformation/Cursor_tracking_line.htm');return false;">marker</a> is constrained 
+ to move perpendicular to the construction plane. Click the <a href="javascript:void(0);" target="_top" id="a8" style="position: relative;" onmouseover="if (parseInt(navigator.appVersion) >= 4 &amp;&amp; typeof(BSPSPopupOnMouseOver) == 'function') BSPSPopupOnMouseOver(event);" class="BSSCPopup" onclick="BSSCPopup('../Popup_Actions/Mouse_buttons.htm');return false;">left mouse button</a> to select 
+ the point. Notice the location of the <a href="javascript:void(0);" target="_top" id="a1988" style="position: relative;" onmouseover="if (parseInt(navigator.appVersion) >= 4 &amp;&amp; typeof(BSPSPopupOnMouseOver) == 'function') BSPSPopupOnMouseOver(event);" class="BSSCPopup" onclick="BSSCPopup('../Popup_MoreInformation/Cursor_tracking_line.htm');return false;">marker</a> 
+ in the other views.</p>
+<p class="Procedure-Head">Drag objects perpendicular to the construction 
+ plane using elevator mode</p>
+<p class="List-Step"><img src="../number-1.png" alt="" border="0" class="hcp1">Select the objects to move.</p>
+<p class="List-Step"><img src="../number-2.png" alt="" border="0" class="hcp1">Hold the <a href="javascript:void(0);" target="_top" id="a9" style="position: relative;" onmouseover="if (parseInt(navigator.appVersion) >= 4 &amp;&amp; typeof(BSPSPopupOnMouseOver) == 'function') BSPSPopupOnMouseOver(event);" class="BSSCPopup" onclick="BSSCPopup('../Popup_Actions/Ctrl_Key.htm');return false;">Ctrl</a> 
+ key and click and drag with the <a href="javascript:void(0);" target="_top" id="a10" style="position: relative;" onmouseover="if (parseInt(navigator.appVersion) >= 4 &amp;&amp; typeof(BSPSPopupOnMouseOver) == 'function') BSPSPopupOnMouseOver(event);" class="BSSCPopup" onclick="BSSCPopup('../Popup_Actions/Mouse_buttons.htm');return false;">left 
+ mouse button</a> on the selection set.</p>
+<p class="Option-Description-2">A tracking line will connect the point 
+ you picked to the <a href="javascript:void(0);" target="_top" id="a1989" style="position: relative;" onmouseover="if (parseInt(navigator.appVersion) >= 4 &amp;&amp; typeof(BSPSPopupOnMouseOver) == 'function') BSPSPopupOnMouseOver(event);" class="BSSCPopup" onclick="BSSCPopup('../Popup_MoreInformation/Cursor_tracking_line.htm');return false;">marker</a>, 
+ indicating the new location of the selection set.</p>
+<p class="Option-Description-2"><script type="text/javascript" language="javascript">//<![CDATA[
+RhEmbedFlash("ElevatorModeMove.swf",200,200);
+//]]></script></p>
+<p class="List-Step"><img src="../number-3.png" alt="" border="0" class="hcp1">Release the <a href="javascript:void(0);" target="_top" id="a11" style="position: relative;" onmouseover="if (parseInt(navigator.appVersion) >= 4 &amp;&amp; typeof(BSPSPopupOnMouseOver) == 'function') BSPSPopupOnMouseOver(event);" class="BSSCPopup" onclick="BSSCPopup('../Popup_Actions/Mouse_buttons.htm');return false;">left 
+ mouse button</a> to place the objects.</p>
+<p class="Procedure-Head">Turn off elevator mode if you have started elevator 
+ mode in error</p>
+<p class="List-Step"><img src="../number-1.png" alt="" border="0" class="hcp1">After starting elevator mode, 
+ hold the <a href="../Popup_Actions/Ctrl_Key.htm" target="_top" id="A33" class="hcp2">Ctrl 
+ key</a> and click the <a href="javascript:void(0);" target="_top" id="a32" style="position: relative;" onmouseover="if (parseInt(navigator.appVersion) >= 4 &amp;&amp; typeof(BSPSPopupOnMouseOver) == 'function') BSPSPopupOnMouseOver(event);" class="BSSCPopup" onclick="BSSCPopup('../Popup_Actions/Mouse_buttons.htm');return false;">left 
+ mouse button</a> again.</p>
+<p class="List-Step"><img src="../number-2.png" alt="" border="0" class="hcp1">Continue with picking locations.</p>
+<p class="Option-Description-2">You can start elevator mode in another 
+ location.</p>
+<p class="Procedure-Head">Example with angle and elevator mode</p>
+<p class="List-Step"><img src="../number-1.png" alt="" border="0" class="hcp1">Start the <span class="hcp3">Line</span> 
+ command and place the first line point.</p>
+<p class="List-Step"><img src="../number-2.png" alt="" border="0" class="hcp1">At the <span class="hcp3">End 
+ of line…</span> prompt, move the mouse to the location where the line 
+ should end, activate <a href="Cursor_constraints.htm#Elevator_mode" target="_top" id="A36" class="hcp2">elevator</a> (press 
+ the <a href="../Popup_Actions/Ctrl_Key.htm" target="_top" id="A37" class="hcp2">Ctrl 
+ key</a>), and &#160;type <span class="hcp3">&lt;30</span>.</p>
+<p class="Option-Description-2">A line is drawn at 30 degree angle to the 
+ construction plane, ending on the elevator line.</p>
+<p class="Dialog-Box-Title">Other ways to use elevator mode</p>
+<p class="Procedure-Head">Multiple elevator</p>
+<p class="List-Step"><img src="../number-1.png" alt="" border="0" class="hcp1">Press the <a href="javascript:void(0);" target="_top" id="a12" style="position: relative;" onmouseover="if (parseInt(navigator.appVersion) >= 4 &amp;&amp; typeof(BSPSPopupOnMouseOver) == 'function') BSPSPopupOnMouseOver(event);" class="BSSCPopup" onclick="BSSCPopup('../Popup_Actions/Ctrl_Key.htm');return false;">Ctrl 
+ key</a> and click to start elevator mode.</p>
+<p class="List-Step"><img src="../number-2.png" alt="" border="0" class="hcp1">Change viewports, release the 
+ <a href="javascript:void(0);" target="_top" id="a14" style="position: relative;" onmouseover="if (parseInt(navigator.appVersion) >= 4 &amp;&amp; typeof(BSPSPopupOnMouseOver) == 'function') BSPSPopupOnMouseOver(event);" class="BSSCPopup" onclick="BSSCPopup('../Popup_Actions/Ctrl_Key.htm');return false;">Ctrl key</a>, and click again.</p>
+<p class="Option-Description-2">A new elevator mode starts relative to 
+ the new construction plane.</p>
+<p class="Procedure-Head">Canceling elevator</p>
+<p class="List-Step"><img src="../number-1.png" alt="" border="0" class="hcp1">Press the <a href="javascript:void(0);" target="_top" id="a15" style="position: relative;" onmouseover="if (parseInt(navigator.appVersion) >= 4 &amp;&amp; typeof(BSPSPopupOnMouseOver) == 'function') BSPSPopupOnMouseOver(event);" class="BSSCPopup" onclick="BSSCPopup('../Popup_Actions/Ctrl_Key.htm');return false;">Ctrl 
+ key</a> and click to start elevator mode.</p>
+<p class="List-Step"><img src="../number-2.png" alt="" border="0" class="hcp1">Release the <a href="javascript:void(0);" target="_top" id="a16" style="position: relative;" onmouseover="if (parseInt(navigator.appVersion) >= 4 &amp;&amp; typeof(BSPSPopupOnMouseOver) == 'function') BSPSPopupOnMouseOver(event);" class="BSSCPopup" onclick="BSSCPopup('../Popup_Actions/Ctrl_Key.htm');return false;">Ctrl 
+ key</a>, then press the <a href="javascript:void(0);" target="_top" id="a17" style="position: relative;" onmouseover="if (parseInt(navigator.appVersion) >= 4 &amp;&amp; typeof(BSPSPopupOnMouseOver) == 'function') BSPSPopupOnMouseOver(event);" class="BSSCPopup" onclick="BSSCPopup('../Popup_Actions/Ctrl_Key.htm');return false;">Ctrl 
+ key</a> and click.</p>
+<h3>Elevator from direction lock</h3>
+<p>Elevator mode can also be activated from <a href="Cursor_constraints.htm#DirectionLock" target="_top" id="A6" class="hcp2">direction 
+ lock</a>, but only if the point can be truly 3-D.</p>
+<p class="Option-Head">Notes</p>
+<p class="List-Step"><img src="../round_bullet.gif" alt="" border="0">Type 
+ a number at the command prompt to specify the elevation of the point. 
+ Positive numbers are above the construction plane, negative numbers are 
+ below.</p>
+<p class="List-Step"><img src="../round_bullet.gif" alt="" border="0">Specifying 
+ 3-D points using 2-D input devices (the mouse and monitor) is aided with 
+ construction planes. Anything drawn in Rhino by simply picking points 
+ is always drawn on the construction plane of the current viewport.</p>
+<p class="CommandSub"><a name="Point_filters"></a>Point filters</p>
+<p>Point filters extract individual x-, y-, and z-coordinate values from 
+ different points to create a new, composite point.</p>
+<p>You can use point filters to pick one coordinate value at a time while 
+ temporarily ignoring other coordinate values. If you use point filters 
+ with object snaps, they extract coordinate values from an existing object 
+ so you can locate another point.</p>
+<p>After you specify the first value, you are prompted for the remaining 
+ values.</p>
+<p>Point filters only work when 3-D input is allowed, and you cannot start 
+ with one point filter and then apply another one.</p>
+<p class="Procedure-Head">Example</p>
+<p>To place a point at the x-coordinate of the right end of a line and 
+ the y-coordinate of the left end of a line.</p>
+<p class="List-Step"><img src="../number-1.png" alt="" border="0" class="hcp1">Start the <span class="hcp3"><a href="../Commands/Point.htm" target="_top" id="a26" class="hcp2">Point</a></span> 
+ command.</p>
+<p class="List-Step"><img src="../number-2.png" alt="" border="0" class="hcp1">At the <span class="hcp3">Location 
+ of point object</span> prompt, type <span class="hcp3">.x</span>.</p>
+<p class="List-Step"><img src="../number-3.png" alt="" border="0" class="hcp1">At the <span class="hcp3">X 
+ coordinate of</span> prompt, with the <span class="hcp3"><a href="Object_Snaps.htm#Osnap_End" target="_top" id="a27" class="hcp2">End</a></span> 
+ object snap activated, pick the right end point of the line.</p>
+<p class="Option-Description-2">This sets the x-coordinate of the point 
+ to the right end of the curve.</p>
+<p class="List-Step"><span class="hcp3"><img src="../number-4.png" alt="" border="0" class="hcp1"></span>At 
+ the next <span class="hcp3">Location of point object</span> 
+ prompt, type <span class="hcp3">.y</span>.</p>
+<p class="List-Step"><img src="../number-5.png" alt="" border="0" class="hcp1">At the <span class="hcp3">Y 
+ coordinate of</span> prompt with the <span class="hcp3"><a href="Object_Snaps.htm#Osnap_End" target="_top" id="a28" class="hcp2">End</a></span> 
+ object snap activated, pick the left endpoint of the line.</p>
+<p class="Option-Description-2">This sets the y-coordinate of the point 
+ to the left end of the curve.</p>
+<p class="List-Step"><img src="../number-6.png" alt="" border="0" class="hcp1">At the <span class="hcp3">Location 
+ of point object</span> prompt, pick to place the point.</p>
+<p class="Option-Description-2">If you specified an x-value, the coordinate 
+ of the new point matches the x-value of the first point and the y,z-value 
+ of the second point.</p>
+<p class="Option-Description-2"><script type="text/javascript" language="javascript">//<![CDATA[
+RhEmbedFlash("PointFilter.swf",200,200);
+//]]></script></p>
+<p class="Option-Title-2">The following filters are possible:</p>
+<p class="Option-Description-3">.x</p>
+<p class="Option-Description-3">.y</p>
+<p class="Option-Description-3">.z</p>
+<p class="Option-Description-3">.xy (.yx)</p>
+<p class="Option-Description-3">.xz (.zx)</p>
+<p class="Option-Description-3">.yz (.zy)</p>
+<p class="Option-Description-3">.wx</p>
+<p class="Option-Description-3">.wy</p>
+<p class="Option-Description-3">.wz</p>
+<p class="Option-Description-3">.wxy (.wyx)</p>
+<p class="Option-Description-3">.wxz (.wzx)</p>
+<p class="Option-Description-3">.wyz (.wzy)</p>
+
+
+<script type="text/javascript" language="JavaScript1.2">//<![CDATA[
+	if( typeof( InitEffects ) != 'function' ) InitEffects = new Function();
+	InitEffects('a27','');
+	InitEffects('a16','');
+	InitEffects('A36','');
+	InitEffects('a1996','');
+	InitEffects('a38','');
+	InitEffects('a28','');
+	InitEffects('a17','');
+	InitEffects('A37','');
+	InitEffects('a1997','');
+	InitEffects('a39','');
+	InitEffects('a1987','');
+	InitEffects('a18','');
+	InitEffects('a29','');
+	InitEffects('a1988','');
+	InitEffects('a19','');
+	InitEffects('a1','');
+	InitEffects('a1989','');
+	InitEffects('A4','');
+	InitEffects('a2','');
+	InitEffects('A5','');
+	InitEffects('a3','');
+	InitEffects('A6','');
+	InitEffects('a7','');
+	InitEffects('a30','');
+	InitEffects('a8','');
+	InitEffects('a31','');
+	InitEffects('a20','');
+	InitEffects('a32','');
+	InitEffects('a10','');
+	InitEffects('a9','');
+	InitEffects('a21','');
+	InitEffects('a11','');
+	InitEffects('a22','');
+	InitEffects('a1991','');
+	InitEffects('a12','');
+	InitEffects('a1992','');
+	InitEffects('a23','');
+	InitEffects('a13','');
+	InitEffects('A33','');
+	InitEffects('a1993','');
+	InitEffects('a24','');
+	InitEffects('a14','');
+	InitEffects('a25','');
+	InitEffects('a1994','');
+	InitEffects('a26','');
+	InitEffects('a15','');
+	InitEffects('A35','');
+//]]></script>
+</body>
+</html>

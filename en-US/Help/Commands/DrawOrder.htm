@@ -1,0 +1,299 @@
+
+<!doctype HTML public "-//W3C//DTD HTML 4.0 Frameset//EN">
+<html>
+<head>
+<meta http-equiv="Content-Type" content="text/html; charset=windows-1252">
+<meta http-equiv="Content-Language" content="en-US">
+<meta name="MS-HAID" content="Drafting">
+ <meta name="generator" content="Adobe RoboHelp 9">
+<title>Draw Order</title>
+<link rel="StyleSheet" href="../RhinoHelp.css" type="text/css">
+<link rel="StyleSheet" href="../jquery-ui-1.8.19.custom.css" type="text/css">
+<style title="hcp" type="text/css">
+<!--
+img.hcp1 { border:none; }
+span.hcp2 { font-weight:bold; }
+a.hcp3 { position:relative; }
+p.hcp4 { text-align:right;
+position:relative; }
+td.hcp5 { border-top:Solid 1px #c0c0c0;
+vertical-align:top; }
+td.hcp6 { border-top:Solid 1px #c0c0c0;
+vertical-align:top;
+padding-bottom:9px; }
+p.hcp7 { text-align:right;
+color:#0000ff;
+position:relative;
+text-decoration:underline; }
+-->
+</style>
+</head>
+<body><a name="642b3b9347ca42c9b00b820c00c373fa=5"></a>
+<script src="../ehlpdhtm.js" type="text/javascript" language="JavaScript1.2">
+</script><script type="text/javascript" language="JavaScript1.2" src="../RmaMedia.js">
+</script><script type="text/javascript" src="../jquery-1.7.1.min.js" language="JavaScript1.2">
+</script><script type="text/javascript" src="../jquery-ui-1.8.19.custom.min.js" language="JavaScript1.2">
+</script><script type="text/javascript" language="JavaScript1.2">
+//<![CDATA[
+$(document).ready((function() { $("#accordion1" ).accordion({collapsible:true, active: false, icons: { "header": "ui-icon-circle-plus", "headerSelected": "ui-icon-circle-minus" }}); }));
+//]]>
+</script>
+<table class="CommandTopStyle" style="left: 0px; top: 16px;" cellspacing="0" width="100%">
+<col style="width: 95%;">
+<col style="width: 5%;">
+<tr>
+<td bgcolor="#E6E6E6">
+<p class="CommandTop"><img src="../image/Command_Icons/Draw%20Order(Blank).png" alt="" border="0" class="hcp1">Draw Order</p>
+</td>
+<td bgcolor="#E6E6E6">
+<p style="text-align: right;">&#160;</p>
+</td>
+</tr>
+</table>
+<p>Draw order defines how coincidental or overlapping objects are displayed.</p>
+<p>Currently it supports hatches, curves, points, annotation (all forms of text other than dots), and details.</p>
+<p class="Option-Head">Notes</p>
+<p class="List-Step"><img src="../number_onestep.gif" alt="" border="0" class="hcp1">Objects within blocks maintain and display the draw order set before the block was created. When two blocks overlap, the one moved to display above the other will mask the block below.</p>
+<p class="List-Step"><img src="../number_onestep.gif" alt="" border="0" class="hcp1">Selected objects draw on top.</p>
+<p class="List-Step"><img src="../number_onestep.gif" alt="" border="0" class="hcp1">New objects are not given a draw order by default.</p>
+<p class="List-Step"><img src="../number_onestep.gif" alt="" border="0" class="hcp1">Surfaces and meshes are not supported for draw order calculations; however, supported objects can be brought forward to display in front of a <span class="hcp2"><a href="PictureFrame.htm" id="a7" class="hcp3">PictureFrame</a></span> object.</p>
+<p class="List-Step"><img src="../number_onestep.gif" alt="" border="0" class="hcp1">A set of objects in both the layout space and in the model viewport cannot be controlled with draw order. &#160;Draw order is restricted to modifying the display of objects in the same space.</p>
+<p class="Option-Description-2">In the illustrations, the objects are displayed in <span class="hcp2"><a href="../Options/View/Display_Mode_Options.htm#Ghosted" id="a10" class="hcp3">GhostedViewport</a></span> mode. The gray surface is on the same plane as the red hatch and the blue hatch. The surface appears to be blended with the hatches.</p>
+<p class="Option-Description-2"><img src="../image/Topic_Illustrations/DrawOrder-004.png" alt="" border="0" class="hcp1"><br>
+<span style="font-style: italic;">Default draw order.</span></p>
+<table class="CommandSubStyle" cellspacing="0" width="100%">
+<col style="width: 95%;">
+<col style="width: 5%;">
+<tr>
+<td><a name="BringForward" id="BringForward"></a> <img src="../image/Command_Icons/Bring%20Forward.png" alt="" border="0" class="hcp1">BringForward</td>
+<td>
+<p class="hcp4">&#160;</p>
+</td>
+</tr>
+</table>
+<div id="accordion1">
+<h3><a href="#" id="a19" class="hcp3">Where can I find this command?</a></h3>
+<table class="TableNormal" style="margin-left: 0px; left: 0px; top: 0px; height: 130px; margin-right: 0pt; margin-top: 0pt;" cellspacing="0px" width="100%" bgcolor="#E6E6E6">
+<col style="width: 33.333%;">
+<col style="width: 33.333%;">
+<col style="width: 33.333%;">
+<tr>
+<td class="hcp5">
+<p class="InfoHead-5"><img src="../image/Command_Icons/Bring%20Forward.png" alt="" border="0" class="hcp1">Toolbars</p>
+<p class="Menu-Descriptions" style="position: relative;"><a href="javascript:void(0);" style="position: relative;" id="a1" onmouseover="if (parseInt(navigator.appVersion) >= 4 &amp;&amp; typeof(BSPSPopupOnMouseOver) == 'function') BSPSPopupOnMouseOver(event);" class="BSSCPopup" onclick="BSSCPopup('../ToolbarMap/Draw_order_toolbar.htm');return false;">Draw Order</a></p>
+</td>
+<td class="hcp6">
+<p class="InfoHead-5"><img src="../image/icons/MenuIcon.png" alt="" border="0" class="hcp1">Menus</p>
+<p class="Menu-Descriptions" style="position: relative;"><a href="javascript:void(0);" style="position: relative;" id="a12" onmouseover="if (parseInt(navigator.appVersion) >= 4 &amp;&amp; typeof(BSPSPopupOnMouseOver) == 'function') BSPSPopupOnMouseOver(event);" class="BSSCPopup" onclick="BSSCPopup('../MenuMap/Edit_menu.htm');return false;">Edit</a></p>
+<p class="Menu-Descriptions-2">Arrange<img src="../menuarrow.gif" alt="" border="0" class="hcp1"></p>
+<p class="Menu-Descriptions-3">Bring Forward</p>
+</td>
+<td class="hcp6">
+<p class="InfoHead-5"><img src="../ctrlplus.png" alt="" border="0" class="hcp1">Shortcut</p>
+</td>
+</tr>
+</table>
+</div>
+<p class="Dialog-Box-Title">BringForward command</p>
+<p>Selected objects are moved to display in front of other objects.</p>
+<p>In the illustration, <span class="hcp2">BringForward</span> was applied to the red hatch.</p>
+<p>The red hatch draws on top of the blue hatch and the gray surface.</p>
+<p><img src="../image/Topic_Illustrations/DrawOrder-002.png" alt="" border="0" class="hcp1"></p>
+<table class="CommandSubStyle" cellspacing="0" width="100%">
+<col style="width: 95%;">
+<col style="width: 5%;">
+<tr>
+<td><a name="BringToFront642b3b9347ca42c9b00b820c00c373fa=1"></a><a name="BringToFront" id="BringToFront"></a> <img src="../image/Command_Icons/Bring%20to%20Front.png" alt="" border="0" class="hcp1">BringToFront</td>
+<td>
+<p class="hcp4">&#160;</p>
+</td>
+</tr>
+</table>
+<script type="text/javascript" language="JavaScript1.2">
+//<![CDATA[
+$(document).ready((function() { $("#accordion2" ).accordion({collapsible:true, active: false, icons: { "header": "ui-icon-circle-plus", "headerSelected": "ui-icon-circle-minus" }}); }));
+//]]>
+</script>
+<div id="accordion2">
+<h3><a href="#" id="a2" class="hcp3">Where can I find this command?</a></h3>
+<table class="TableNormal" style="margin-left: 0px; left: 0px; top: 0px; height: 130px; margin-right: 0pt; margin-top: 0pt;" cellspacing="0px" width="100%" bgcolor="#E6E6E6">
+<col style="width: 33.333%;">
+<col style="width: 33.333%;">
+<col style="width: 33.333%;">
+<tr>
+<td class="hcp5">
+<p class="InfoHead-5"><img src="../image/Command_Icons/Bring%20to%20Front.png" alt="" border="0" class="hcp1">Toolbars</p>
+<p class="Menu-Descriptions" style="position: relative;"><a href="javascript:void(0);" style="position: relative;" id="a9" onmouseover="if (parseInt(navigator.appVersion) >= 4 &amp;&amp; typeof(BSPSPopupOnMouseOver) == 'function') BSPSPopupOnMouseOver(event);" class="BSSCPopup" onclick="BSSCPopup('../ToolbarMap/Draw_order_toolbar.htm');return false;">Draw Order</a></p>
+</td>
+<td class="hcp6">
+<p class="InfoHead-5"><img src="../image/icons/MenuIcon.png" alt="" border="0" class="hcp1">Menus</p>
+<p class="Menu-Descriptions" style="position: relative;"><a href="javascript:void(0);" style="position: relative;" id="a13" onmouseover="if (parseInt(navigator.appVersion) >= 4 &amp;&amp; typeof(BSPSPopupOnMouseOver) == 'function') BSPSPopupOnMouseOver(event);" class="BSSCPopup" onclick="BSSCPopup('../MenuMap/Edit_menu.htm');return false;">Edit</a></p>
+<p class="Menu-Descriptions-2">Arrange<img src="../menuarrow.gif" alt="" border="0" class="hcp1"></p>
+<p class="Menu-Descriptions-3">Bring to Front</p>
+</td>
+<td class="hcp6">
+<p class="InfoHead-5"><img src="../ctrlplus.png" alt="" border="0" class="hcp1">Shortcut</p>
+</td>
+</tr>
+</table>
+</div>
+<p class="Dialog-Box-Title">BringToFront command</p>
+<p>Selected objects are moved to the front of the object display order.</p>
+<p>In the illustration, <span class="hcp2">BringToFront</span> was applied to the blue hatch.</p>
+<p><img src="../image/Topic_Illustrations/DrawOrder-001.png" alt="" border="0" class="hcp1"></p>
+<table class="CommandSubStyle" cellspacing="0" width="100%">
+<col style="width: 95%;">
+<col style="width: 5%;">
+<tr>
+<td><a name="SendBackward642b3b9347ca42c9b00b820c00c373fa=3"></a><a name="SendBackward" id="SendBackward"></a> <img src="../image/Command_Icons/Send%20backward.png" alt="" border="0" class="hcp1">SendBackward</td>
+<td>
+<p class="hcp4">&#160;</p>
+</td>
+</tr>
+</table>
+<script type="text/javascript" language="JavaScript1.2">
+//<![CDATA[
+$(document).ready((function() { $("#accordion3" ).accordion({collapsible:true, active: false, icons: { "header": "ui-icon-circle-plus", "headerSelected": "ui-icon-circle-minus" }}); }));
+//]]>
+</script>
+<div id="accordion3">
+<h3><a href="#" id="a3" class="hcp3">Where can I find this command?</a></h3>
+<table class="TableNormal" style="margin-left: 0px; left: 0px; top: 0px; height: 130px; margin-right: 0pt; margin-top: 0pt;" cellspacing="0px" width="100%" bgcolor="#E6E6E6">
+<col style="width: 33.333%;">
+<col style="width: 33.333%;">
+<col style="width: 33.333%;">
+<tr>
+<td class="hcp5">
+<p class="InfoHead-5"><img src="../image/Command_Icons/Send%20backward.png" alt="" border="0" class="hcp1">Toolbars</p>
+<p class="Menu-Descriptions" style="position: relative;"><a href="javascript:void(0);" style="position: relative;" id="a4" onmouseover="if (parseInt(navigator.appVersion) >= 4 &amp;&amp; typeof(BSPSPopupOnMouseOver) == 'function') BSPSPopupOnMouseOver(event);" class="BSSCPopup" onclick="BSSCPopup('../ToolbarMap/Draw_order_toolbar.htm');return false;">Draw Order</a></p>
+</td>
+<td class="hcp6">
+<p class="InfoHead-5"><img src="../image/icons/MenuIcon.png" alt="" border="0" class="hcp1">Menus</p>
+<p class="Menu-Descriptions" style="position: relative;"><a href="javascript:void(0);" style="position: relative;" id="a14" onmouseover="if (parseInt(navigator.appVersion) >= 4 &amp;&amp; typeof(BSPSPopupOnMouseOver) == 'function') BSPSPopupOnMouseOver(event);" class="BSSCPopup" onclick="BSSCPopup('../MenuMap/Edit_menu.htm');return false;">Edit</a></p>
+<p class="Menu-Descriptions-2">Arrange<img src="../menuarrow.gif" alt="" border="0" class="hcp1"></p>
+<p class="Menu-Descriptions-3">Send Backward</p>
+</td>
+<td class="hcp6">
+<p class="InfoHead-5"><img src="../ctrlplus.png" alt="" border="0" class="hcp1">Shortcut</p>
+</td>
+</tr>
+</table>
+</div>
+<p class="Dialog-Box-Title">SendBackward command</p>
+<p>Selected objects are moved to display behind the selected reference object.</p>
+<p>In the illustration, <span class="hcp2">SendBackward</span> was applied to both the the blue and red hatches.</p>
+<p>The surface draws on top of the two hatches.</p>
+<p><img src="../image/Topic_Illustrations/DrawOrder-003.png" alt="" border="0" class="hcp1"></p>
+<table class="CommandSubStyle" cellspacing="0" width="100%">
+<col style="width: 95%;">
+<col style="width: 5%;">
+<tr>
+<td><img src="../image/Command_Icons/Send%20to%20back.png" alt="" border="0" class="hcp1">SendToBack<a name="SendToBack642b3b9347ca42c9b00b820c00c373fa=4"></a><a name="SendToBack" id="SendToBack"></a></td>
+<td>
+<p class="hcp7">&#160;</p>
+</td>
+</tr>
+</table>
+<script type="text/javascript" language="JavaScript1.2">
+//<![CDATA[
+$(document).ready((function() { $("#accordion4" ).accordion({collapsible:true, active: false, icons: { "header": "ui-icon-circle-plus", "headerSelected": "ui-icon-circle-minus" }}); }));
+//]]>
+</script>
+<div id="accordion4">
+<h3><a href="#" id="a5" class="hcp3">Where can I find this command?</a></h3>
+<table class="TableNormal" style="margin-left: 0px; left: 0px; top: 0px; height: 130px; margin-right: 0pt; margin-top: 0pt;" cellspacing="0px" width="100%" bgcolor="#E6E6E6">
+<col style="width: 33.333%;">
+<col style="width: 33.333%;">
+<col style="width: 33.333%;">
+<tr>
+<td class="hcp5">
+<p class="InfoHead-5"><img src="../image/Command_Icons/Send%20to%20back.png" alt="" border="0" class="hcp1">Toolbars</p>
+<p class="Menu-Descriptions" style="position: relative;"><a href="javascript:void(0);" style="position: relative;" id="a8" onmouseover="if (parseInt(navigator.appVersion) >= 4 &amp;&amp; typeof(BSPSPopupOnMouseOver) == 'function') BSPSPopupOnMouseOver(event);" class="BSSCPopup" onclick="BSSCPopup('../ToolbarMap/Draw_order_toolbar.htm');return false;">Draw Order</a></p>
+</td>
+<td class="hcp6">
+<p class="InfoHead-5"><img src="../image/icons/MenuIcon.png" alt="" border="0" class="hcp1">Menus</p>
+<p class="Menu-Descriptions" style="position: relative;"><a href="javascript:void(0);" style="position: relative;" id="a15" onmouseover="if (parseInt(navigator.appVersion) >= 4 &amp;&amp; typeof(BSPSPopupOnMouseOver) == 'function') BSPSPopupOnMouseOver(event);" class="BSSCPopup" onclick="BSSCPopup('../MenuMap/Edit_menu.htm');return false;">Edit</a></p>
+<p class="Menu-Descriptions-2">Arrange<img src="../menuarrow.gif" alt="" border="0" class="hcp1"></p>
+<p class="Menu-Descriptions-3">Send to Back</p>
+</td>
+<td class="hcp6">
+<p class="InfoHead-5"><img src="../ctrlplus.png" alt="" border="0" class="hcp1">Shortcut</p>
+</td>
+</tr>
+</table>
+</div>
+<p class="Dialog-Box-Title">SendToBack command</p>
+<p>Moves the selected objects to the back of the object display order.</p>
+<table class="CommandSubStyle" cellspacing="0" width="100%">
+<col style="width: 95%;">
+<col style="width: 5%;">
+<tr>
+<td><a name="ClearDrawOrder642b3b9347ca42c9b00b820c00c373fa=2"></a><a name="ClearDrawOrder" id="ClearDrawOrder"></a> <img src="../image/Command_Icons/Clear%20draw%20order.png" alt="" border="0" class="hcp1">ClearDrawOrder</td>
+<td>
+<p class="hcp7">&#160;</p>
+</td>
+</tr>
+</table>
+<script type="text/javascript" language="JavaScript1.2">
+//<![CDATA[
+$(document).ready((function() { $("#accordion5" ).accordion({collapsible:true, active: false, icons: { "header": "ui-icon-circle-plus", "headerSelected": "ui-icon-circle-minus" }}); }));
+//]]>
+</script>
+<div id="accordion5">
+<h3><a href="#" id="a6" class="hcp3">Where can I find this command?</a></h3>
+<table class="TableNormal" style="margin-left: 0px; left: 0px; top: 0px; height: 130px; margin-right: 0pt; margin-top: 0pt;" cellspacing="0px" width="100%" bgcolor="#E6E6E6">
+<col style="width: 33.333%;">
+<col style="width: 33.333%;">
+<col style="width: 33.333%;">
+<tr>
+<td class="hcp5">
+<p class="InfoHead-5"><img src="../image/Command_Icons/Clear%20draw%20order.png" alt="" border="0" class="hcp1">Toolbars</p>
+<p class="Menu-Descriptions" style="position: relative;"><a href="javascript:void(0);" style="position: relative;" id="a11" onmouseover="if (parseInt(navigator.appVersion) >= 4 &amp;&amp; typeof(BSPSPopupOnMouseOver) == 'function') BSPSPopupOnMouseOver(event);" class="BSSCPopup" onclick="BSSCPopup('../ToolbarMap/Draw_order_toolbar.htm');return false;">Draw Order</a></p>
+</td>
+<td class="hcp6">
+<p class="InfoHead-5"><img src="../image/icons/MenuIcon.png" alt="" border="0" class="hcp1">Menus</p>
+<p class="Menu-Descriptions" style="position: relative;"><a href="javascript:void(0);" style="position: relative;" id="a16" onmouseover="if (parseInt(navigator.appVersion) >= 4 &amp;&amp; typeof(BSPSPopupOnMouseOver) == 'function') BSPSPopupOnMouseOver(event);" class="BSSCPopup" onclick="BSSCPopup('../MenuMap/Edit_menu.htm');return false;">Edit</a></p>
+<p class="Menu-Descriptions-2">Arrange<img src="../menuarrow.gif" alt="" border="0" class="hcp1"></p>
+<p class="Menu-Descriptions-3">Clear Draw Order</p>
+</td>
+<td class="hcp6">
+<p class="InfoHead-5"><img src="../ctrlplus.png" alt="" border="0" class="hcp1">Shortcut</p>
+</td>
+</tr>
+</table>
+</div>
+<p class="Dialog-Box-Title">ClearDrawOrder command</p>
+<p>Removes the draw order tag from selected objects. The objects now draw in their original order.</p>
+<h2>See Also</h2>
+<div>
+
+<p><a href="javascript:void(0);" id="a20" style="position: relative; " onmouseover="if (parseInt(navigator.appVersion) >= 4 &amp;&amp; typeof(BSPSPopupOnMouseOver) == 'function') BSPSPopupOnMouseOver(event);" class="BSSCPopup" onclick="BSSCPopup('../SeeAlso/SAK_Drafting.htm');return false;">Use drafting tools.</a></p>
+
+
+</div>
+<p>&#160;</p>
+
+
+<script type="text/javascript" language="JavaScript1.2">//<![CDATA[
+	if( typeof( InitEffects ) != 'function' ) InitEffects = new Function();
+	InitEffects('a16','');
+	InitEffects('a1','');
+	InitEffects('a19','');
+	InitEffects('a2','');
+	InitEffects('a3','');
+	InitEffects('a4','');
+	InitEffects('a5','');
+	InitEffects('a6','');
+	InitEffects('a7','');
+	InitEffects('a8','');
+	InitEffects('a20','');
+	InitEffects('a9','');
+	InitEffects('a10','');
+	InitEffects('a11','');
+	InitEffects('a12','');
+	InitEffects('a13','');
+	InitEffects('a14','');
+	InitEffects('a15','');
+//]]></script>
+</body>
+</html>

@@ -1,0 +1,129 @@
+
+<!doctype HTML public "-//W3C//DTD HTML 4.0 Frameset//EN">
+<html>
+<head>
+<meta http-equiv="Content-Type" content="text/html; charset=windows-1252">
+<meta http-equiv="Content-Language" content="en-US">
+<meta name="MS-HAID" content="CurveTools">
+<meta name="MS-HAID" content="SurfaceTools">
+ <meta name="generator" content="Adobe RoboHelp 9">
+<title>Smooth</title>
+<link rel="StyleSheet" href="../RhinoHelp.css" type="text/css">
+<link rel="StyleSheet" href="../jquery-ui-1.8.19.custom.css" type="text/css">
+<style title="hcp" type="text/css">
+<!--
+img.hcp1 { border:none; }
+a.hcp2 { position:relative; }
+td.hcp3 { border-top:Solid 1px #c0c0c0;
+vertical-align:top;
+padding-bottom:9px; }
+span.hcp4 { font-weight:bold; }
+-->
+</style>
+</head>
+<body>
+<script src="../ehlpdhtm.js" type="text/javascript" language="JavaScript1.2">
+</script><script type="text/javascript" language="JavaScript1.2" src="../RmaMedia.js">
+</script><script type="text/javascript" src="../jquery-1.7.1.min.js" language="JavaScript1.2">
+</script><script type="text/javascript" src="../jquery-ui-1.8.19.custom.min.js" language="JavaScript1.2">
+</script><script type="text/javascript" language="JavaScript1.2">
+//<![CDATA[
+$(document).ready((function() { $("#accordion" ).accordion({collapsible:true, active: false, icons: { "header": "ui-icon-circle-plus", "headerSelected": "ui-icon-circle-minus" }}); }));
+//]]>
+</script>
+<table class="CommandTopStyle" style="left: 0px; top: 16px;" cellspacing="0" width="100%">
+<col style="width: 95%;">
+<col style="width: 5%;">
+<tr>
+<td bgcolor="#E6E6E6">
+<p class="CommandTop"><img src="../image/Command_Icons/Smooth.png" alt="" border="0" class="hcp1">Smooth</p>
+</td>
+<td bgcolor="#E6E6E6">
+<p style="text-align: right;">&#160;</p>
+</td>
+</tr>
+</table>
+<div id="accordion">
+<h3><a href="#" id="a19" class="hcp2">Where can I find this command?</a></h3>
+<table class="TableNormal" style="margin-left: 0px; left: 0px; top: 0px; height: 130px; margin-right: 0pt; margin-top: 0pt;" cellspacing="0px" width="100%" bgcolor="#E6E6E6">
+<col style="width: 33.333%;">
+<col style="width: 33.333%;">
+<col style="width: 33.333%;">
+<tr>
+<td style="border-top: Solid 1px #c0c0c0; vertical-align: top;">
+<p class="InfoHead-5"><img src="../image/Command_Icons/Smooth.png" alt="" border="0" class="hcp1">Toolbars</p>
+<p class="Menu-Descriptions"><a href="javascript:void(0);" style="position: relative;" id="a3" onmouseover="if (parseInt(navigator.appVersion) >= 4 &amp;&amp; typeof(BSPSPopupOnMouseOver) == 'function') BSPSPopupOnMouseOver(event);" class="BSSCPopup" onclick="BSSCPopup('../ToolbarMap/Geometry_Fix_Toolbar.htm');return false;">Geometry Fix</a></p>
+<p class="Menu-Descriptions"><a href="javascript:void(0);" style="position: relative;" id="a4" onmouseover="if (parseInt(navigator.appVersion) >= 4 &amp;&amp; typeof(BSPSPopupOnMouseOver) == 'function') BSPSPopupOnMouseOver(event);" class="BSSCPopup" onclick="BSSCPopup('../ToolbarMap/Transform_Toolbar.htm');return false;">Transform</a></p>
+</td>
+<td class="hcp3">
+<p class="InfoHead-5"><img src="../image/icons/MenuIcon.png" alt="" border="0" class="hcp1">Menus</p>
+<p class="Menu-Descriptions"><a href="javascript:void(0);" style="position: relative;" id="a2" onmouseover="if (parseInt(navigator.appVersion) >= 4 &amp;&amp; typeof(BSPSPopupOnMouseOver) == 'function') BSPSPopupOnMouseOver(event);" class="BSSCPopup" onclick="BSSCPopup('../MenuMap/Transform_menu.htm');return false;">Transform</a></p>
+<p class="Menu-Descriptions-2">Smooth</p>
+</td>
+<td class="hcp3">
+<p class="InfoHead-5"><img src="../ctrlplus.png" alt="" border="0" class="hcp1">Shortcut</p>
+</td>
+</tr>
+</table>
+</div>
+<p class="Dialog-Box-Title">Smooth command</p>
+<p>Averages the positions of curve and surface control points and mesh vertices in a specified region.</p>
+<p><span style="font-style: italic;"><img src="../image/Topic_Illustrations/smooth-001.png" alt="" border="0"></span></p>
+<p>The <span class="hcp4">Smooth</span> command evens out the spacing of selected control points in small increments. This command is useful for removing unwanted detail, and for removing loops in curves and surfaces.</p>
+<p>On mesh objects use the <span class="hcp4"><a href="Weld.htm" id="a95" class="hcp2">Weld</a></span> command &#160;before smoothing in order to prevent the mesh from pulling apart.</p>
+<p class="Procedure-Head">Steps</p>
+<p class="List-Step"><img src="../number_onestep.gif" alt="" border="0" class="hcp1"><a href="javascript:void(0);" style="position: relative;" id="a96" onmouseover="if (parseInt(navigator.appVersion) >= 4 &amp;&amp; typeof(BSPSPopupOnMouseOver) == 'function') BSPSPopupOnMouseOver(event);" class="BSSCPopup" onclick="BSSCPopup('../Popup_Actions/Select_objects.htm');return false;">Select</a> curves, meshes, or surfaces to smooth and press <a href="javascript:void(0);" style="position: relative;" id="a2376" onmouseover="if (parseInt(navigator.appVersion) >= 4 &amp;&amp; typeof(BSPSPopupOnMouseOver) == 'function') BSPSPopupOnMouseOver(event);" class="BSSCPopup" onclick="BSSCPopup('../Popup_Actions/Enter_key.htm');return false;">Enter</a>.</p>
+<p class="Option-Description-2">The selected entities will appear to melt, losing detail due to the averaging of the positions of the control points.</p>
+<p class="Procedure-Head">To smooth part of a curve or surface</p>
+<p class="List-Step"><img src="../number-1.png" alt="" border="0" class="hcp1"><a href="javascript:void(0);" style="position: relative;" id="a97" onmouseover="if (parseInt(navigator.appVersion) >= 4 &amp;&amp; typeof(BSPSPopupOnMouseOver) == 'function') BSPSPopupOnMouseOver(event);" class="BSSCPopup" onclick="BSSCPopup('../Popup_Actions/Select_objects.htm');return false;">Select</a> a curve or surface to smooth.</p>
+<p class="List-Step"><img src="../number-2.png" alt="" border="0" class="hcp1">Use the <span class="hcp4"><a href="PointsOn.htm" id="a98" class="hcp2">PointsOn</a></span> command to turn on the object's control points.</p>
+<p class="List-Step"><img src="../number-3.png" alt="" border="0" class="hcp1">Select the control points in the region of the curve or surface to smooth.</p>
+<p class="List-Step"><img src="../number-4.png" alt="" border="0" class="hcp1">Start the <span class="hcp4">Smooth</span> command.</p>
+<p class="List-Step"><img src="../number-5.png" alt="" border="0" class="hcp1">Click the checkboxes for the coordinate directions and adjust the <span class="hcp4">Smooth factor</span>.</p>
+<p class="Option-Description-2"><span class="hcp4">Note</span>: To set one check and clear the others, <a href="javascript:void(0);" style="position: relative;" id="a12" onmouseover="if (parseInt(navigator.appVersion) >= 4 &amp;&amp; typeof(BSPSPopupOnMouseOver) == 'function') BSPSPopupOnMouseOver(event);" class="BSSCPopup" onclick="BSSCPopup('../Popup_Actions/Mouse_buttons.htm');return false;">right-click</a> the checkbox.</p>
+<p class="Option-Description-2">The selected control points will move slightly, smoothing the curve or surface.</p>
+<p class="Dialog-Box-Title">Smooth Options</p>
+<p class="Option-Title">Smooth X/Smooth Y/Smooth Z</p>
+<p class="Option-Description">Smooths only in the specified x-, y-, or z-direction.</p>
+<p class="Option-Title">Fix Boundaries</p>
+<p class="Option-Description">Prevents edges and endpoints from being included.</p>
+<p class="Option-Description"><span class="hcp4">Meshes</span>: Vertices along naked edges will not be modified.</p>
+<p class="Option-Description"><span class="hcp4">Curves</span>: End control points will not be modified.</p>
+<p class="Option-Description"><span class="hcp4">Surfaces</span>: The control points along the boundaries of the surface will not be modified. The edges and trims of trimmed surfaces will be modified if they do not coincide with the surface boundary.</p>
+<p class="Option-Head-2"><span class="hcp4">Notes</span></p>
+<p class="List-Step-2"><img src="../round_bullet.gif" alt="" border="0" class="hcp1">If all of the object control points are selected, Rhino perceives this as the whole object being selected.</p>
+<p class="List-Step-2"><img src="../round_bullet.gif" alt="" border="0" class="hcp1"><span class="hcp4">Fix Boundaries</span> may cause u<span lang="EN-US" xml:lang="EN-US">ndesirable seams or singularities in</span> c<span lang="EN-US" xml:lang="EN-US">losed curves and surfaces.</span></p>
+<p class="Option-Title">World coordinates/CPlane coordinates</p>
+<p class="Option-Description">Use <a href="../User_Interface/Unit_systems.htm#World_coordinates" id="A103" class="hcp2">world</a> or <a href="../User_Interface/Unit_systems.htm#Construction_plane_coordinates" id="A104" class="hcp2">construction plane</a> coordinates to determine the direction.</p>
+<p class="Option-Title">Smooth factor</p>
+<p class="Option-Title-2">0 to 1</p>
+<p class="Option-Description-2">The curve control point toward the average.</p>
+<p class="Option-Title-2">Greater than 1</p>
+<p class="Option-Description-2">The curve control point moves past the average.</p>
+<p class="Option-Title-2">Negative</p>
+<p class="Option-Description-2">The curve control point moves away from the average (roughing).</p>
+<h2>See Also</h2>
+<div>
+
+<p><a href="javascript:void(0);" id="a1" onmouseover="if (parseInt(navigator.appVersion) >= 4 &amp;&amp; typeof(BSPSPopupOnMouseOver) == 'function') BSPSPopupOnMouseOver(event);" class="BSSCPopup" onclick="BSSCPopup('../SeeAlso/SAK_SurfaceTools.htm');return false;">Edit
+ surfaces.</a></p>
+
+</div>
+
+<script type="text/javascript" language="JavaScript1.2">//<![CDATA[
+	if( typeof( InitEffects ) != 'function' ) InitEffects = new Function();
+	InitEffects('a19','');
+	InitEffects('A103','');
+	InitEffects('a2','');
+	InitEffects('A104','');
+	InitEffects('a3','');
+	InitEffects('a4','');
+	InitEffects('a95','');
+	InitEffects('a96','');
+	InitEffects('a97','');
+	InitEffects('a98','');
+	InitEffects('a2376','');
+	InitEffects('a12','');
+//]]></script>
+</body>
+</html>

@@ -1,0 +1,197 @@
+
+<!doctype HTML public "-//W3C//DTD HTML 4.0 Frameset//EN">
+<html>
+<head>
+<meta http-equiv="Content-Type" content="text/html; charset=windows-1252">
+<meta http-equiv="Content-Language" content="en-US">
+<meta name="MS-HAID" content="Extrude">
+<meta name="MS-HAID" content="Solid">
+<meta name="MS-HAID" content="Surface">
+ <meta name="generator" content="Adobe RoboHelp 9">
+<title>ExtrudeCrvTapered</title>
+<link rel="StyleSheet" href="../RhinoHelp.css" type="text/css">
+<link rel="StyleSheet" href="../jquery-ui-1.8.19.custom.css" type="text/css">
+<style title="hcp" type="text/css">
+<!--
+img.hcp1 { border:none; }
+a.hcp2 { position:relative; }
+td.hcp3 { border-top:Solid 1px #c0c0c0;
+vertical-align:top;
+padding-bottom:9px; }
+span.hcp4 { font-weight:bold; }
+-->
+</style>
+</head>
+<body><a name="642b3b9347ca42c9b00b820c00c373fa=1"></a>
+<script src="../ehlpdhtm.js" type="text/javascript" language="JavaScript1.2">
+</script><script type="text/javascript" language="JavaScript1.2" src="../RmaMedia.js">
+</script><script type="text/javascript" src="../jquery-1.7.1.min.js" language="JavaScript1.2">
+</script><script type="text/javascript" src="../jquery-ui-1.8.19.custom.min.js" language="JavaScript1.2">
+</script><script type="text/javascript" language="JavaScript1.2">
+//<![CDATA[
+$(document).ready((function() { $("#accordion" ).accordion({collapsible:true, active: false, icons: { "header": "ui-icon-circle-plus", "headerSelected": "ui-icon-circle-minus" }}); }));
+//]]>
+</script>
+<table class="CommandTopStyle" style="left: 0px; top: 16px;" cellspacing="0" width="100%">
+<col style="width: 33.333%;">
+<col style="width: 33.333%;">
+<col style="width: 33.333%;">
+<tr>
+<td bgcolor="#E6E6E6">
+<p class="CommandTop"><img src="../image/Command_Icons/Extrude%20curve%20tapered%20.png" alt="" border="0" class="hcp1">ExtrudeCrvTapered</p>
+</td>
+<td bgcolor="#E6E6E6">
+<p class="CommandTop"><a href="javascript:void(0);" style="position: relative;" id="a1" onmouseover="if (parseInt(navigator.appVersion) >= 4 &amp;&amp; typeof(BSPSPopupOnMouseOver) == 'function') BSPSPopupOnMouseOver(event);" class="BSSCPopup" onclick="BSSCPopup('../Popup_MoreInformation/HistoryInfo-001.htm');return false;"><img onmouseover="this.src = '../historyinfo.png'" onmouseout="this.src = '../historyinfo_gray.png'" src="../image/icons/historyinfo_gray.png" alt="" border="0"></a><a href="javascript:void(0);" style="position: relative;" id="a14" onmouseover="if (parseInt(navigator.appVersion) >= 4 &amp;&amp; typeof(BSPSPopupOnMouseOver) == 'function') BSPSPopupOnMouseOver(event);" class="BSSCPopup" onclick="BSSCPopup('../Popup_MoreInformation/CreaseSplittingInfo.htm');return false;"><img onmouseover="this.src = '../creasesplittingicon.png'" onmouseout="this.src = '../creasesplittingicon_gray.png'" src="../creasesplittingicon_gray.png" alt="" title="This command is affected by crease splitting." border="0"></a></p>
+</td>
+<td bgcolor="#E6E6E6">
+<p>&#160;</p>
+</td>
+</tr>
+</table>
+<div id="accordion">
+<h3><a href="#" id="a19" class="hcp2">Where can I find this command?</a></h3>
+<table class="TableNormal" style="margin-left: 0px; left: 0px; top: 0px; height: 130px; margin-right: 0pt; margin-top: 0pt;" cellspacing="0px" width="100%" bgcolor="#E6E6E6">
+<col style="width: 33.333%;">
+<col style="width: 33.333%;">
+<col style="width: 33.333%;">
+<tr>
+<td style="border-top: Solid 1px #c0c0c0; vertical-align: top;">
+<p class="InfoHead-5"><img src="../image/Command_Icons/Extrude%20curve%20tapered%20.png" alt="" border="0" class="hcp1">Toolbars</p>
+<p class="Menu-Descriptions"><a href="javascript:void(0);" style="position: relative;" id="a3" onmouseover="if (parseInt(navigator.appVersion) >= 4 &amp;&amp; typeof(BSPSPopupOnMouseOver) == 'function') BSPSPopupOnMouseOver(event);" class="BSSCPopup" onclick="BSSCPopup('../ToolbarMap/Extrude_Toolbar.htm');return false;">Extrude</a></p>
+<p class="Menu-Descriptions"><a href="javascript:void(0);" style="position: relative;" id="a4" onmouseover="if (parseInt(navigator.appVersion) >= 4 &amp;&amp; typeof(BSPSPopupOnMouseOver) == 'function') BSPSPopupOnMouseOver(event);" class="BSSCPopup" onclick="BSSCPopup('../ToolbarMap/Extrude_Solid_Toolbar.htm');return false;">Extrude&#160;Solid</a></p>
+<p class="Menu-Descriptions"><a href="javascript:void(0);" style="position: relative;" id="a5" onmouseover="if (parseInt(navigator.appVersion) >= 4 &amp;&amp; typeof(BSPSPopupOnMouseOver) == 'function') BSPSPopupOnMouseOver(event);" class="BSSCPopup" onclick="BSSCPopup('../ToolbarMap/Surface_Creation_Toolbar.htm');return false;">Surface&#160;Creation</a></p>
+<p class="Menu-Descriptions"><a href="javascript:void(0);" style="position: relative;" id="a6" onmouseover="if (parseInt(navigator.appVersion) >= 4 &amp;&amp; typeof(BSPSPopupOnMouseOver) == 'function') BSPSPopupOnMouseOver(event);" class="BSSCPopup" onclick="BSSCPopup('../ToolbarMap/Surface_Sidebar_toolbar.htm');return false;">Surface&#160;Sidebar</a></p>
+</td>
+<td class="hcp3">
+<p class="InfoHead-5"><img src="../image/icons/MenuIcon.png" alt="" border="0" class="hcp1">Menus</p>
+<p class="Menu-Descriptions"><a href="javascript:void(0);" style="position: relative;" id="a2" onmouseover="if (parseInt(navigator.appVersion) >= 4 &amp;&amp; typeof(BSPSPopupOnMouseOver) == 'function') BSPSPopupOnMouseOver(event);" class="BSSCPopup" onclick="BSSCPopup('../MenuMap/Solid_menu.htm');return false;">Solid</a></p>
+<p class="Menu-Descriptions-2">Extrude&#160;Curve<img src="../menuarrow.gif" alt="" border="0"></p>
+<p class="Menu-Descriptions-3">Tapered</p>
+</td>
+<td class="hcp3">
+<p class="InfoHead-5"><img src="../ctrlplus.png" alt="" border="0" class="hcp1">Shortcut</p>
+</td>
+</tr>
+</table>
+</div>
+<p class="Dialog-Box-Title">ExtrudeCrvTapered command</p>
+<p>Creates a surface by tracing the path of a curve in a straight line tapering in or out at a specified draft angle.</p>
+<p><script type="text/javascript" language="javascript">
+//<![CDATA[
+RhEmbedFlash("ExtrudeCrv_Tapered.swf",200,198);
+//]]>
+</script></p>
+<p class="Procedure-Head" id="p4">Steps</p>
+<p class="List-Step"><img src="../number-1.png" alt="" border="0" class="hcp1"><a href="javascript:void(0);" style="position: relative;" id="a27" onmouseover="if (parseInt(navigator.appVersion) >= 4 &amp;&amp; typeof(BSPSPopupOnMouseOver) == 'function') BSPSPopupOnMouseOver(event);" class="BSSCPopup" onclick="BSSCPopup('../Popup_Actions/Select_objects.htm');return false;">Select</a> a curve.</p>
+<p class="List-Step"><img src="../number-2.png" alt="" border="0" class="hcp1"><a href="javascript:void(0);" style="position: relative;" id="a8" onmouseover="if (parseInt(navigator.appVersion) >= 4 &amp;&amp; typeof(BSPSPopupOnMouseOver) == 'function') BSPSPopupOnMouseOver(event);" class="BSSCPopup" onclick="BSSCPopup('../Popup_Actions/Distance_pick_2pts.htm');return false;">Specify a distance</a>.</p>
+<div>
+
+<p class="Option-Head"><span class="hcp4">Notes:</span> </p>
+<p class="List-Step"><img src="../round_bullet.gif" alt="" border="0" class="hcp1">If the
+ curve is not planar, then it will be extruded in the z-direction of the
+ active viewport's construction plane. If the curve is planar, it will
+ be extruded in the normal direction of the plane of the curve. </p>
+<p class="List-Step"><img src="../round_bullet.gif" alt="" border="0" class="hcp1">Unlike
+ <span class="hcp4"><a href="Loft.htm" target="_top" id="a25" class="hcp2">Lofts</a></span>
+ and <span class="hcp4"><a href="Sweep1.htm" target="_top" id="a35" class="hcp2">Sweeps</a></span>,
+ the initial orientation of the profile curve or surface is maintained
+ through the extrusion.</p>
+<p class="List-Step"><img src="../round_bullet.gif" alt="" border="0" class="hcp1">If the
+ input is a non-planar polycurve or a planar polycurve where the extrusion
+ direction is not normal to the curve plane, the result will be a <a href="../Popup_MoreInformation/Polysurface.htm" target="_top" id="A36" class="hcp2">polysurface</a> rather than an
+ <a href="UseExtrusions.htm#Extrusion_objects_definition" target="_top" id="A37" class="hcp2">extrusion object</a>.</p>
+
+</div>
+<p class="Option-Head">Options</p>
+<div>
+<p class="Option-Title">SetBasePoint</p>
+<p class="Option-Description">Specify a location that serves as the first 
+ point when picking two points that set the extrusion distance.</p>
+</div><div>
+
+<p class="Option-Title">Direction</p>
+<p class="Option-Description">Two points establish the direction angle.</p>
+<p class="Procedure-Head-2">Steps</p>
+<p class="List-Step-2"><img src="../number-1.png" alt="" border="0" class="hcp1"><a href="../Popup_Actions/Pick_location.htm" target="_self" id="a38" class="hcp2">Pick</a>
+ a base point.</p>
+<p class="List-Step-2"><img src="../number-2.png" alt="" border="0" class="hcp1">Pick a second point that establishes
+ the direction angle.</p>
+
+</div><div>
+<p class="Option-Title">DraftAngle</p>
+<p class="Option-Description">Specify the <span style="font-style: italic;">draft 
+ angle</span> for the taper. </p>
+<p class="Option-Description">The draft angle depends on the construction 
+ plane orientation. When the surface is vertical/perpendicular to the construction 
+ plane, the draft angle is zero. When the surface is parallel to the construction 
+ plane, the draft angle is 90 degrees.</p>
+</div><div>
+<p class="Option-Title">Solid</p>
+<p class="Option-Description">If the profile curve is closed and planar, 
+ both ends of the extruded object are filled with planar surfaces and joined 
+ to make a closed polysurface.</p>
+</div><div>
+
+<p class="Option-Title">Corners</p>
+<p class="Option-Description">Specifies how corner <a href="javascript:void(0);" id="a39" style="position: relative; " onmouseover="if (parseInt(navigator.appVersion) >= 4 &amp;&amp; typeof(BSPSPopupOnMouseOver) == 'function') BSPSPopupOnMouseOver(event);" class="BSSCPopup" onclick="BSSCPopup('../Popup_MoreInformation/Continuity_Descriptions.htm');return false;">continuity</a>
+ is handled.</p>
+<p class="Option-Title-2">Sharp</p>
+<p class="Option-Description-2">The corners of the tapered surfaces will
+ extend to meet at sharp corners with position (G0) continuity.</p>
+<p class="Option-Title-2">Round</p>
+<p class="Option-Description-2">The corners of the tapered surfaces will
+ be filled with filleted segments with tangent (G1) continuity.</p>
+<p class="Option-Title-2">Smooth</p>
+<p class="Option-Description-2">The corners of the tapered surfaces will
+ be filled with blend segments with curvature (G2) continuity.</p>
+
+</div><div>
+<p class="Option-Title">DeleteInput</p>
+<p class="Option-Description">Deletes the original geometry from the file.</p>
+</div><div>
+<p class="Option-Title">FlipAngle</p>
+<p class="Option-Description">Toggles the draft angle direction.</p>
+</div><div>
+
+<p class="Option-Title">SplitAtTangents</p>
+<p class="Option-Description">Specifies whether resulting surfaces will 
+ be one surface or a polysurface when the input curves are joined tangent 
+ curves. Surfaces in the resulting polysurface object correspond to the 
+ tangent sub-curves in the input curves.</p>
+<p class="Option-Description" style="font-style: italic;"><img src="../image/Topic_Illustrations/ExtrudeSplitAtTangents_Yes.png" alt="" border="0" class="hcp1"><br>
+Original polycurve (left), SplitAtTangents=No (center), SplitAtTangents=Yes 
+ (right).</p>
+<p class="Option-Head-2"><span class="hcp4">Notes</span></p>
+<p class="List-Step-2"><img src="../round_bullet.gif" alt="" border="0" class="hcp1">When this option is used, 
+ the output will be a polysurface.</p>
+<p class="List-Step-2"><img src="../round_bullet.gif" alt="" border="0" class="hcp1">When <span class="hcp4"><a href="javascript:void(0);" id="a40" style="position: relative; " onmouseover="if (parseInt(navigator.appVersion) >= 4 &amp;&amp; typeof(BSPSPopupOnMouseOver) == 'function') BSPSPopupOnMouseOver(event);" class="BSSCPopup" onclick="BSSCPopup('../Popup_MoreInformation/ExtrudeInfo.htm');return false;">UseExtrusions</a></span> is on, 
+ this setting has no effect.</p>
+
+
+</div>
+<h2>See Also</h2>
+<div>
+
+<p><a href="javascript:void(0);" id="a41" style="position: relative; " onmouseover="if (parseInt(navigator.appVersion) >= 4 &amp;&amp; typeof(BSPSPopupOnMouseOver) == 'function') BSPSPopupOnMouseOver(event);" class="BSSCPopup" onclick="BSSCPopup('../SeeAlso/SAK_Extrude.htm');return false;">Extrude 
+ curves and surfaces.</a></p>
+
+
+</div>
+
+<script type="text/javascript" language="JavaScript1.2">//<![CDATA[
+	if( typeof( InitEffects ) != 'function' ) InitEffects = new Function();
+	InitEffects('a27','');
+	InitEffects('a19','');
+	InitEffects('a1','');
+	InitEffects('a2','');
+	InitEffects('a3','');
+	InitEffects('a4','');
+	InitEffects('a5','');
+	InitEffects('a6','');
+	InitEffects('a40','');
+	InitEffects('a41','');
+	InitEffects('a8','');
+	InitEffects('a14','');
+//]]></script>
+</body>
+</html>

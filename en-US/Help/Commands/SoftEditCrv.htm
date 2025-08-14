@@ -1,0 +1,144 @@
+
+<!doctype HTML public "-//W3C//DTD HTML 4.0 Frameset//EN">
+<html>
+<head>
+<meta http-equiv="Content-Type" content="text/html; charset=windows-1252">
+<meta http-equiv="Content-Language" content="en-US">
+<meta name="MS-HAID" content="CurveTools">
+ <meta name="generator" content="Adobe RoboHelp 9">
+<title>SoftEditCrv</title>
+<link rel="StyleSheet" href="../RhinoHelp.css" type="text/css">
+<link rel="StyleSheet" href="../jquery-ui-1.8.19.custom.css" type="text/css">
+<style title="hcp" type="text/css">
+<!--
+a.hcp1 { position:relative; }
+img.hcp2 { border:none; }
+td.hcp3 { border-top:Solid 1px #c0c0c0;
+vertical-align:top;
+padding-bottom:9px; }
+span.hcp4 { font-weight:bold; }
+-->
+</style>
+</head>
+<body>
+<script src="../ehlpdhtm.js" type="text/javascript" language="JavaScript1.2">
+</script><script type="text/javascript" language="JavaScript1.2" src="../RmaMedia.js">
+</script><script type="text/javascript" src="../jquery-1.7.1.min.js" language="JavaScript1.2">
+</script><script type="text/javascript" src="../jquery-ui-1.8.19.custom.min.js" language="JavaScript1.2">
+</script><script type="text/javascript" language="JavaScript1.2">
+//<![CDATA[
+$(document).ready((function() { $("#accordion" ).accordion({collapsible:true, active: false, icons: { "header": "ui-icon-circle-plus", "headerSelected": "ui-icon-circle-minus" }}); }));
+//]]>
+</script>
+<table class="CommandTopStyle" style="left: 0px; top: 16px;" cellspacing="0" width="100%">
+<col style="width: 19.412%;">
+<col style="width: 7.206%;">
+<col style="width: 73.382%;">
+<tr>
+<td bgcolor="#E6E6E6">
+<p class="CommandTop">SoftEditCrv</p>
+</td>
+<td bgcolor="#E6E6E6">
+<p style="text-align: right; position: relative;"><a href="javascript:void(0);" style="position: relative;" id="a21" onmouseover="if (parseInt(navigator.appVersion) >= 4 &amp;&amp; typeof(BSPSPopupOnMouseOver) == 'function') BSPSPopupOnMouseOver(event);" class="BSSCPopup" onclick="BSSCPopup('../Popup_MoreInformation/RememberCopyOptionsInfo-001.htm');return false;"><img onmouseover="this.src = '../remembercopyoptionsicon.png'" onmouseout="this.src = '../remembercopyoptionsicon_gray.png'" src="../remembercopyoptionsicon_gray.png" alt="" border="0"></a></p>
+</td>
+<td bgcolor="#E6E6E6">
+<p style="text-align: right;">&#160;</p>
+</td>
+</tr>
+</table>
+<div id="accordion">
+<h3><a href="#" id="a19" class="hcp1">Where can I find this command?</a></h3>
+<table class="TableNormal" style="margin-left: 0px; left: 0px; top: 0px; height: 130px; margin-right: 0pt; margin-top: 0pt;" cellspacing="0px" width="100%" bgcolor="#E6E6E6">
+<col style="width: 33.333%;">
+<col style="width: 33.333%;">
+<col style="width: 33.333%;">
+<tr>
+<td style="border-top: Solid 1px #c0c0c0; vertical-align: top;">
+<p class="InfoHead-5"><img src="../image/Command_Icons/Soft-edit%20curve.png" alt="" border="0" class="hcp2">Toolbars</p>
+<p class="Menu-Descriptions"><a href="javascript:void(0);" style="position: relative;" id="a5" onmouseover="if (parseInt(navigator.appVersion) >= 4 &amp;&amp; typeof(BSPSPopupOnMouseOver) == 'function') BSPSPopupOnMouseOver(event);" class="BSSCPopup" onclick="BSSCPopup('../ToolbarMap/Move_Toolbar.htm');return false;">Move</a></p>
+<p class="Menu-Descriptions"><a href="javascript:void(0);" style="position: relative;" id="a4" onmouseover="if (parseInt(navigator.appVersion) >= 4 &amp;&amp; typeof(BSPSPopupOnMouseOver) == 'function') BSPSPopupOnMouseOver(event);" class="BSSCPopup" onclick="BSSCPopup('../ToolbarMap/Transform_Toolbar.htm');return false;">Transform</a></p>
+</td>
+<td class="hcp3">
+<p class="InfoHead-5"><img src="../image/icons/MenuIcon.png" alt="" border="0" class="hcp2">Menus</p>
+<p class="Menu-Descriptions"><a href="javascript:void(0);" style="position: relative;" id="a1" onmouseover="if (parseInt(navigator.appVersion) >= 4 &amp;&amp; typeof(BSPSPopupOnMouseOver) == 'function') BSPSPopupOnMouseOver(event);" class="BSSCPopup" onclick="BSSCPopup('../MenuMap/Curve_menu.htm');return false;">Curve</a></p>
+<p class="Menu-Descriptions-2">Curve&#160;Edit&#160;Tools<img src="../menuarrow.gif" alt="" border="0"></p>
+<p class="Menu-Descriptions-3">Soft&#160;Edit</p>
+</td>
+<td class="hcp3">
+<p class="InfoHead-5"><img src="../ctrlplus.png" alt="" border="0" class="hcp2">Shortcut</p>
+</td>
+</tr>
+</table>
+</div>
+<p class="Dialog-Box-Title">SoftEditCrv command</p>
+<p>Moves the curve area surrounding a selected point smoothly relative to the distance from selected point.</p>
+<p><script type="text/javascript" language="javascript">
+//<![CDATA[
+RhEmbedFlash("SoftEditCrv.swf",200,200);
+//]]>
+</script></p>
+<p>Editing is done by moving the selected point. This location on the curve is moved, and the move is smoothly tapered off with increasing distance along the curve from this point.</p>
+<p>Use this command to fine-tune curves with many control points.</p>
+<p>The command takes over the moving of the control points so that the curve stays smooth. This is difficult on curves that are very dense. The falloff distance is adjustable, allowing the changes made to the curve to be more or less local.</p>
+<p class="Procedure-Head">Steps</p>
+<p class="List-Step"><img src="../number-1.png" alt="" border="0" class="hcp2"><a href="javascript:void(0);" style="position: relative;" id="a2" onmouseover="if (parseInt(navigator.appVersion) >= 4 &amp;&amp; typeof(BSPSPopupOnMouseOver) == 'function') BSPSPopupOnMouseOver(event);" class="BSSCPopup" onclick="BSSCPopup('../Popup_Actions/Select_objects.htm');return false;">Select</a> a curve.</p>
+<p class="List-Step"><img src="../number-2.png" alt="" border="0" class="hcp2"><a href="javascript:void(0);" style="position: relative;" id="a3" onmouseover="if (parseInt(navigator.appVersion) >= 4 &amp;&amp; typeof(BSPSPopupOnMouseOver) == 'function') BSPSPopupOnMouseOver(event);" class="BSSCPopup" onclick="BSSCPopup('../Popup_Actions/Pick_location.htm');return false;">Pick</a> a point on the curve.</p>
+<p class="List-Step"><img src="../number-3.png" alt="" border="0" class="hcp2">Pick a point to move to.</p>
+<p class="List-Step"><img src="../number-4.png" alt="" border="0" class="hcp2">Press <a href="javascript:void(0);" style="position: relative;" id="a11" onmouseover="if (parseInt(navigator.appVersion) >= 4 &amp;&amp; typeof(BSPSPopupOnMouseOver) == 'function') BSPSPopupOnMouseOver(event);" class="BSSCPopup" onclick="BSSCPopup('../Popup_Actions/Enter_key.htm');return false;">Enter</a> to end the command.</p>
+<p class="Option-Head">Notes</p>
+<p class="List-Step"><img src="../round_bullet.gif" alt="" border="0">The selection point snaps to the closest edit point.</p>
+<p class="List-Step"><img src="../round_bullet.gif" alt="" border="0">Corresponding control points of the curve/surface are moved.</p>
+<p class="Option-Head">Options</p>
+<p class="Option-Title">Distance</p>
+<p class="Option-Description">The distance, in model units, along the curve from the editing point over which the strength of the editing falls off smoothly.</p>
+<p class="Option-Description">Either enter a value or click on the curve to set the distance.</p>
+<p class="Option-Description"><script type="text/javascript" language="javascript">
+//<![CDATA[
+RhEmbedFlash("SoftEditCrv_Distance.swf",200,200);
+//]]>
+</script></p>
+<div>
+
+<p class="Option-Title"><img src="../image/Keys_Mice/CopyPlus.png" alt="" border="0" class="hcp2">Copy=Yes/No</p>
+<p class="Option-Description">Specifies whether or not the objects are
+ copied. A plus sign appears at the cursor when copy mode is on.</p>
+<p class="Option-Description">The <span class="hcp4"><a href="RememberCopyOptions.htm" target="_top" id="A22" class="hcp1">RememberCopyOptions</a></span>
+ command determines whether the selected option is used as the default.</p>
+
+
+</div>
+<p class="Option-Title">FixEnds</p>
+<p class="Option-Description">Keeps the position of the curve ends fixed.</p>
+<p class="Option-Description"><script type="text/javascript" language="javascript">
+//<![CDATA[
+RhEmbedFlash("SoftEditCrv_FixEnds.swf",200,200);
+//]]>
+</script></p>
+<p class="Option-Title-2">No</p>
+<p class="Option-Description-2">If the <span class="hcp4">Distance</span> setting is larger than the distance to one or both ends of the curve, the end of the curve will be allowed to move.</p>
+<p class="Option-Title-2">Yes</p>
+<p class="Option-Description-2">If the <span class="hcp4">Distance</span> setting is larger than the distance to one or both ends of the curve, the end of the curve will not be allowed to move.</p>
+<p class="Option-Description-2">All control points are moved as they would be according to the normal falloff except the end control points. This can lead to an abrupt change in the curve near the end on dense curves.</p>
+<h2>See Also</h2>
+<div>
+
+<p><a href="javascript:void(0);" id="a23" style="position: relative; " onmouseover="if (parseInt(navigator.appVersion) >= 4 &amp;&amp; typeof(BSPSPopupOnMouseOver) == 'function') BSPSPopupOnMouseOver(event);" class="BSSCPopup" onclick="BSSCPopup('../SeeAlso/SAK_CurveTools.htm');return false;">Edit curves.</a></p>
+
+
+</div>
+
+<script type="text/javascript" language="JavaScript1.2">//<![CDATA[
+	if( typeof( InitEffects ) != 'function' ) InitEffects = new Function();
+	InitEffects('a1','');
+	InitEffects('a19','');
+	InitEffects('a2','');
+	InitEffects('a3','');
+	InitEffects('a4','');
+	InitEffects('a5','');
+	InitEffects('a21','');
+	InitEffects('a11','');
+	InitEffects('a23','');
+	InitEffects('A22','');
+//]]></script>
+</body>
+</html>

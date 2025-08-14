@@ -1,0 +1,120 @@
+
+<!doctype HTML public "-//W3C//DTD HTML 4.0 Frameset//EN">
+<html>
+<head>
+<meta http-equiv="Content-Type" content="text/html; charset=windows-1252">
+<meta http-equiv="Content-Language" content="en-US">
+<meta name="MS-HAID" content="SurfaceTools">
+ <meta name="generator" content="Adobe RoboHelp 9">
+<title>FitSrf</title>
+<link rel="StyleSheet" href="../RhinoHelp.css" type="text/css">
+<link rel="StyleSheet" href="../jquery-ui-1.8.19.custom.css" type="text/css">
+<style title="hcp" type="text/css">
+<!--
+img.hcp1 { border:none; }
+a.hcp2 { position:relative; }
+td.hcp3 { border-top:Solid 1px #c0c0c0;
+vertical-align:top;
+padding-bottom:9px; }
+span.hcp4 { font-weight:bold; }
+-->
+</style>
+</head>
+<body>
+<script src="../ehlpdhtm.js" type="text/javascript" language="JavaScript1.2">
+</script><script type="text/javascript" language="JavaScript1.2" src="../RmaMedia.js">
+</script><script type="text/javascript" src="../jquery-1.7.1.min.js" language="JavaScript1.2">
+</script><script type="text/javascript" src="../jquery-ui-1.8.19.custom.min.js" language="JavaScript1.2">
+</script><script type="text/javascript" language="JavaScript1.2">
+//<![CDATA[
+$(document).ready((function() { $("#accordion" ).accordion({collapsible:true, active: false, icons: { "header": "ui-icon-circle-plus", "headerSelected": "ui-icon-circle-minus" }}); }));
+//]]>
+</script>
+<table class="CommandTopStyle" style="left: 0px; top: 16px;" cellspacing="0" width="100%">
+<col style="width: 95%;">
+<col style="width: 5%;">
+<tr>
+<td bgcolor="#E6E6E6">
+<p class="CommandTop"><img src="../image/Command_Icons/Refit%20surface%20to%20tolerance.png" alt="" border="0" class="hcp1">FitSrf</p>
+</td>
+<td bgcolor="#E6E6E6">
+<p style="text-align: right;">&#160;</p>
+</td>
+</tr>
+</table>
+<div id="accordion">
+<h3><a href="#" id="a19" class="hcp2">Where can I find this command?</a></h3>
+<table class="TableNormal" style="margin-left: 0px; left: 0px; top: 0px; height: 130px; margin-right: 0pt; margin-top: 0pt;" cellspacing="0px" width="100%" bgcolor="#E6E6E6">
+<col style="width: 33.333%;">
+<col style="width: 33.333%;">
+<col style="width: 33.333%;">
+<tr>
+<td style="border-top: Solid 1px #c0c0c0; vertical-align: top;">
+<p class="InfoHead-5"><img src="../image/Command_Icons/Refit%20surface%20to%20tolerance.png" alt="" border="0" class="hcp1">Toolbars</p>
+<p class="Menu-Descriptions"><a href="javascript:void(0);" style="position: relative;" id="a1" onmouseover="if (parseInt(navigator.appVersion) >= 4 &amp;&amp; typeof(BSPSPopupOnMouseOver) == 'function') BSPSPopupOnMouseOver(event);" class="BSSCPopup" onclick="BSSCPopup('../ToolbarMap/Surface_Tools_Toolbar.htm');return false;">Surface Tools</a></p>
+</td>
+<td class="hcp3">
+<p class="InfoHead-5"><img src="../image/icons/MenuIcon.png" alt="" border="0" class="hcp1">Menus</p>
+<p class="Menu-Descriptions"><a href="javascript:void(0);" style="position: relative;" id="a2" onmouseover="if (parseInt(navigator.appVersion) >= 4 &amp;&amp; typeof(BSPSPopupOnMouseOver) == 'function') BSPSPopupOnMouseOver(event);" class="BSSCPopup" onclick="BSSCPopup('../MenuMap/Surface_menu.htm');return false;">Surface</a></p>
+<p class="Menu-Descriptions-2">Surface&#160;Edit&#160;Tools<img src="../menuarrow.gif" alt="" border="0"></p>
+<p class="Menu-Descriptions-3">Refit&#160;to&#160;Tolerance</p>
+</td>
+<td class="hcp3">
+<p class="InfoHead-5"><img src="../ctrlplus.png" alt="" border="0" class="hcp1">Shortcut</p>
+</td>
+</tr>
+</table>
+</div>
+<p class="Dialog-Box-Title">FitSrf command</p>
+<p>Reduces the number of surface control points while maintaining the surface's same general shape.</p>
+<p class="Procedure-Head">Steps</p>
+<p class="List-Step"><img src="../number-1.png" alt="" border="0" class="hcp1"><a href="javascript:void(0);" style="position: relative;" id="a54" onmouseover="if (parseInt(navigator.appVersion) >= 4 &amp;&amp; typeof(BSPSPopupOnMouseOver) == 'function') BSPSPopupOnMouseOver(event);" class="BSSCPopup" onclick="BSSCPopup('../Popup_Actions/Select_objects.htm');return false;">Select</a> surfaces.</p>
+<p class="List-Step"><img src="../number-2.png" alt="" border="0" class="hcp1">Type a new <span class="hcp4">tolerance</span> value or press <a href="javascript:void(0);" style="position: relative;" id="a1933" onmouseover="if (parseInt(navigator.appVersion) >= 4 &amp;&amp; typeof(BSPSPopupOnMouseOver) == 'function') BSPSPopupOnMouseOver(event);" class="BSSCPopup" onclick="BSSCPopup('../Popup_Actions/Enter_key.htm');return false;">Enter</a> to accept the default.</p>
+<p class="List-Step"><img src="../number-3.png" alt="" border="0" class="hcp1">Type <span class="hcp4">0</span> (zero) to use the current <a href="../DocumentProperties/Units.htm#AbsoluteTolerance" id="A57" class="hcp2">absolute tolerance</a>.</p>
+<p class="Option-Head">Notes</p>
+<p class="List-Step"><img src="../round_bullet.gif" alt="" border="0">Use the <span class="hcp4">FitSrf</span> command for replacing surfaces with too many <a href="PointsOn.htm" id="a22" class="hcp2">control points</a>.</p>
+<p class="List-Step"><img src="../round_bullet.gif" alt="" border="0">When the input to the <span class="hcp4">FitSrf</span> command is a wiggly surface with lots of control points, the <span class="hcp4">FitSrf</span> command tries to compute a surface that has the same general shape but fewer control points.</p>
+<p class="Option-Head">Options</p>
+<div>
+<p class="Option-Title">DeleteInput</p>
+<p class="Option-Description">Deletes the original geometry from the file.</p>
+</div>
+<p class="Option-Title">ReTrim</p>
+<p class="Option-Description">Trims the new fit surface with the original trimming curves.</p>
+<p class="Option-Title">UDegree/VDegree</p>
+<p class="Option-Description">The <a href="ChangeDegree.htm#Degree" id="A3" class="hcp2">degree</a> of the surface in the <a href="Dir.htm#UVDirections" id="A25" class="hcp2">u -or v-direction</a>.</p>
+<div>
+<p class="Option-Title">OutputLayer</p>
+<p class="Option-Description">Specifies the layer for the results of the 
+ command.</p>
+<p class="Option-Title-2">Current</p>
+<p class="Option-Description-2">Places the results on the current layer.</p>
+<p class="Option-Title-2">Input</p>
+<p class="Option-Description-2">Places the results on the same layer as 
+ the input curve.</p>
+<p class="Option-Title-2">TargetObject</p>
+<p class="Option-Description-2">Places the results on the same layer as 
+ the target surface.</p>
+</div>
+<h2>See Also</h2>
+<div>
+
+<p><a href="javascript:void(0);" id="a1934" onmouseover="if (parseInt(navigator.appVersion) >= 4 &amp;&amp; typeof(BSPSPopupOnMouseOver) == 'function') BSPSPopupOnMouseOver(event);" class="BSSCPopup" onclick="BSSCPopup('../SeeAlso/SAK_SurfaceTools.htm');return false;">Edit
+ surfaces.</a></p>
+
+</div>
+
+<script type="text/javascript" language="JavaScript1.2">//<![CDATA[
+	if( typeof( InitEffects ) != 'function' ) InitEffects = new Function();
+	InitEffects('A25','');
+	InitEffects('A3','');
+	InitEffects('a1933','');
+	InitEffects('a1','');
+	InitEffects('a19','');
+	InitEffects('a2','');
+	InitEffects('a54','');
+	InitEffects('a22','');
+	InitEffects('A57','');
+//]]></script>
+</body>
+</html>

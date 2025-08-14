@@ -1,0 +1,112 @@
+
+<!doctype HTML public "-//W3C//DTD HTML 4.0 Frameset//EN">
+<html>
+<head>
+<meta http-equiv="Content-Type" content="text/html; charset=windows-1252">
+<meta http-equiv="Content-Language" content="en-US">
+ <meta name="generator" content="Adobe RoboHelp 9">
+<title>BoundingBox</title>
+<link rel="StyleSheet" href="../RhinoHelp.css" type="text/css">
+<link rel="StyleSheet" href="../jquery-ui-1.8.19.custom.css" type="text/css">
+<style title="hcp" type="text/css">
+<!--
+img.hcp1 { border:none; }
+a.hcp2 { position:relative; }
+td.hcp3 { border-top:Solid 1px #c0c0c0;
+vertical-align:top;
+padding-bottom:9px; }
+-->
+</style>
+</head>
+<body>
+<script src="../ehlpdhtm.js" type="text/javascript" language="JavaScript1.2">
+</script><script type="text/javascript" language="JavaScript1.2" src="../RmaMedia.js">
+</script><script type="text/javascript" src="../jquery-1.7.1.min.js" language="JavaScript1.2">
+</script><script type="text/javascript" src="../jquery-ui-1.8.19.custom.min.js" language="JavaScript1.2">
+</script><script type="text/javascript" language="JavaScript1.2">
+//<![CDATA[
+$(document).ready((function() { $("#accordion" ).accordion({collapsible:true, active: false, icons: { "header": "ui-icon-circle-plus", "headerSelected": "ui-icon-circle-minus" }}); }));
+//]]>
+</script>
+<table class="CommandTopStyle" style="left: 0px; top: 16px;" cellspacing="0" width="100%">
+<col style="width: 95%;">
+<col style="width: 5%;">
+<tr>
+<td bgcolor="#E6E6E6">
+<p class="CommandTop"><img src="../image/Command_Icons/Bounding%20box.png" alt="" border="0" class="hcp1">BoundingBox</p>
+</td>
+<td bgcolor="#E6E6E6">
+<p style="text-align: right;">&#160;</p>
+</td>
+</tr>
+</table>
+<div id="accordion">
+<h3><a href="#" id="a19" class="hcp2">Where can I find this command?</a></h3>
+<table class="TableNormal" style="margin-left: 0px; left: 0px; top: 0px; height: 130px; margin-right: 0pt; margin-top: 0pt;" cellspacing="0px" width="100%" bgcolor="#E6E6E6">
+<col style="width: 33.333%;">
+<col style="width: 33.333%;">
+<col style="width: 33.333%;">
+<tr>
+<td style="border-top: Solid 1px #c0c0c0; vertical-align: top;">
+<p class="InfoHead-5"><img src="../image/Command_Icons/Bounding%20box.png" alt="" border="0" class="hcp1">Toolbars</p>
+<p class="Menu-Descriptions"><a href="javascript:void(0);" style="position: relative;" id="a6" onmouseover="if (parseInt(navigator.appVersion) >= 4 &amp;&amp; typeof(BSPSPopupOnMouseOver) == 'function') BSPSPopupOnMouseOver(event);" class="BSSCPopup" onclick="BSSCPopup('../ToolbarMap/Box_Toolbar.htm');return false;">Box</a></p>
+</td>
+<td class="hcp3">
+<p class="InfoHead-5"><img src="../image/icons/MenuIcon.png" alt="" border="0" class="hcp1">Menus</p>
+<p class="Menu-Descriptions"><a href="javascript:void(0);" style="position: relative;" id="a1" onmouseover="if (parseInt(navigator.appVersion) >= 4 &amp;&amp; typeof(BSPSPopupOnMouseOver) == 'function') BSPSPopupOnMouseOver(event);" class="BSSCPopup" onclick="BSSCPopup('../MenuMap/Analyze_menu.htm');return false;">Analyze</a></p>
+<p class="Menu-Descriptions-2">Bounding Box</p>
+</td>
+<td class="hcp3">
+<p class="InfoHead-5"><img src="../ctrlplus.png" alt="" border="0" class="hcp1">Shortcut</p>
+</td>
+</tr>
+</table>
+</div>
+<p class="Dialog-Box-Title">BoundingBox command</p>
+<p>Creates a rectilinear box object (polyline or <a href="javascript:void(0);" style="position: relative;" id="A55" onmouseover="if (parseInt(navigator.appVersion) >= 4 &amp;&amp; typeof(BSPSPopupOnMouseOver) == 'function') BSPSPopupOnMouseOver(event);" class="BSSCPopup" onclick="BSSCPopup('../Popup_MoreInformation/Polysurface.htm');return false;">polysurface</a>) that encloses selected objects.</p>
+<p class="Procedure-Head">Steps</p>
+<p class="List-Step"><img src="../number_onestep.gif" alt="" border="0" class="hcp1"><a href="javascript:void(0);" style="position: relative;" id="a7" onmouseover="if (parseInt(navigator.appVersion) >= 4 &amp;&amp; typeof(BSPSPopupOnMouseOver) == 'function') BSPSPopupOnMouseOver(event);" class="BSSCPopup" onclick="BSSCPopup('../Popup_Actions/Select_objects.htm');return false;">Select</a> the objects.</p>
+<p class="Option-Description-2">If the objects are contained in a plane parallel to a coordinate system plane, the bounding box is a rectangular polyline.</p>
+<p class="Option-Description-2"><img src="../image/Topic_Illustrations/BoundingBox-003.png" alt="" border="0" class="hcp1"><img src="../image/Topic_Illustrations/BoundingBox-004.png" alt="" border="0" class="hcp1"></p>
+<p class="Option-Description-2">Otherwise, a <a href="javascript:void(0);" style="position: relative;" id="a2" onmouseover="if (parseInt(navigator.appVersion) >= 4 &amp;&amp; typeof(BSPSPopupOnMouseOver) == 'function') BSPSPopupOnMouseOver(event);" class="BSSCPopup" onclick="BSSCPopup('../Popup_MoreInformation/Polysurface.htm');return false;">polysurfaces</a> box is created.</p>
+<p class="Option-Description-2"><img src="../image/Topic_Illustrations/BoundingBox-001.png" alt="" border="0" class="hcp1"><img src="../image/Topic_Illustrations/BoundingBox-002.png" alt="" border="0" class="hcp1"></p>
+<p class="Option-Description-2">The extreme corners of the bounding box object are reported at the command line in the chosen coordinate system.</p>
+<p class="Option-Head">Options</p>
+<p class="Option-Title">CoordinateSystem</p>
+<p class="Option-Title-2">CPlane</p>
+<p class="Option-Description-2">Bases the object creation on construction plane coordinates.</p>
+<p class="Option-Title-2">World</p>
+<p class="Option-Description-2">Bases the object creation on world coordinates.</p>
+<p class="Option-Title">Output</p>
+<p class="Option-Description">For three-dimensional objects, specifies the results.</p>
+<p class="Option-Title-2">Solids</p>
+<p class="Option-Description-2">Creates a solid <a href="Box.htm" id="A3" class="hcp2">box</a>.</p>
+<p class="Option-Title-2">Meshes</p>
+<p class="Option-Description-2">Creates a <a href="MeshBox.htm" id="A4" class="hcp2">mesh box</a>.</p>
+<p class="Option-Title-2">Curves</p>
+<p class="Option-Description-2">Creates six <a href="Group.htm" id="A5" class="hcp2">grouped</a> rectangles.</p>
+<p class="Option-Title-2">None</p>
+<p class="Option-Description-2">Reports the dimensions of the bounding box at the command line.</p>
+<h2>See Also</h2>
+<div>
+
+<p><a href="javascript:void(0);" id="a56" onmouseover="if (parseInt(navigator.appVersion) >= 4 &amp;&amp; typeof(BSPSPopupOnMouseOver) == 'function') BSPSPopupOnMouseOver(event);" class="BSSCPopup" onclick="BSSCPopup('../SeeAlso/SAK_ObjectDiagnostics.htm');return false;">Analyze objects.</a></p>
+
+</div>
+<p>&#160;</p>
+
+
+<script type="text/javascript" language="JavaScript1.2">//<![CDATA[
+	if( typeof( InitEffects ) != 'function' ) InitEffects = new Function();
+	InitEffects('A3','');
+	InitEffects('a1','');
+	InitEffects('a19','');
+	InitEffects('A4','');
+	InitEffects('a2','');
+	InitEffects('A5','');
+	InitEffects('a6','');
+	InitEffects('a7','');
+	InitEffects('A55','');
+//]]></script>
+</body>
+</html>

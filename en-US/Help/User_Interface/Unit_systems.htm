@@ -1,0 +1,157 @@
+
+<!doctype HTML public "-//W3C//DTD HTML 4.0 Frameset//EN">
+<html>
+<head>
+<meta http-equiv="Content-Type" content="text/html; charset=windows-1252">
+ <meta name="generator" content="Adobe RoboHelp 9">
+<title>Unit systems</title>
+<link rel="StyleSheet" href="../RhinoHelp.css" type="text/css">
+<style title="hcp" type="text/css">
+<!--
+span.hcp1 { font-weight:bold; }
+img.hcp2 { border:none; }
+a.hcp3 { position:relative; }
+-->
+</style>
+</head>
+
+<body><a name="642b3b9347ca42c9b00b820c00c373fa=1"></a>
+<script src="../ehlpdhtm.js" type="text/javascript" language="JavaScript1.2"></script>
+<script type="text/javascript" language="JavaScript1.2" src="../RmaMedia.js"></script>
+<p class="CommandTop">Entering Numbers</p>
+<p>Using numbers in Rhino for distance, angle, and coordinate entry.</p>
+<p>There are many ways to enter points, numbers, and angles in Rhino.</p>
+<p><span class="hcp1">Note:</span> <span style="font-weight: bold; 
+														 font-style: italic;">No 
+ spaces</span> are permitted in a number, angle, or coordinate point.</p>
+<p class="Option-Head">Basic numbers</p>
+<p class="Option-Title">Whole numbers</p>
+<p class="Option-Description">123</p>
+<p class="Option-Title">Decimal numbers</p>
+<p class="Option-Description">+123.456</p>
+<p class="Option-Description">0.456</p>
+<p class="Option-Description">.456</p>
+<p class="Option-Title">Scientific notation</p>
+<p class="Option-Description">-1.23456e10</p>
+<p class="Option-Description">1.23456E10</p>
+<p class="Option-Title">Fractions</p>
+<p class="Option-Description">5/16</p>
+<p class="Option-Description">1-3/4 (1.75)</p>
+<p><span class="hcp1">Note:</span> You can specify units 
+ when typing lengths and point coordinates. Rhino will automatically convert 
+ the number you type into the model's units. For example, if your model 
+ units are meters and you type 27cm, Rhino automatically converts your 
+ number to 0.27.</p>
+<p class="Option-Title">Example</p>
+<p class="Option-Description">1.235millimeters</p>
+<p class="Option-Description">-1.234cm</p>
+<p class="Option-Description">+16'5&quot; (16 feet 5 inches)</p>
+<p class="Option-Description">1'2-3/4&quot; (1 foot 2.75 inches)</p>
+<p class="CommandSub"><a name="Coordinate_entry"></a>X,Y,Z-coordinates</p>
+<p>For an introduction to coordinate systems, see: <a href="http://www.mathopenref.com/coordintro.html" 
+														 target="_top"  id="a5" style="position: relative; 
+														 font-style: italic;">http://www.mathopenref.com/coordintro.html</a>.</p>
+<p>When prompted for a point, you can click the mouse in a viewport to 
+ define the point coordinates or you can or type the coordinates in several 
+ ways:</p>
+<p>You can type x and y coordinates or x, y and z coordinates to place 
+ points. With the <span class="hcp1">w</span> prefix you 
+ can type world coordinates, with <span class="hcp1">r</span> 
+ prefix relative coordinates, and with <span class="hcp1">wr</span> 
+ prefix world relative coordinates.</p>
+<p class="Option-Head"><a name="Construction_plane_coordinates"></a>Construction 
+ plane coordinates</p>
+<p class="Option-Title">x,y,z</p>
+<p class="Option-Description">3,4,5</p>
+<p class="Option-Description">2,-11 (2,-11,0) When you omit the z coordinate, 
+ it is automatically set to 0.</p>
+<p class="Option-Description"><span class="hcp1">Note:</span> 
+ If you type only x- and y-coordinates, the point will lie on the construction 
+ plane of the active view.</p>
+<p class="Option-Title"><a name="Polar_coordinates"></a>Polar (radius&lt;rotation 
+ angle)</p>
+<p class="Option-Description">17&lt;45</p>
+<p class="Option-Title">Polar (radius&lt;rotation angle,z)</p>
+<p class="Option-Description">17&lt;45,8</p>
+<p class="Option-Title"><a name="Spherical_coordinates"></a>Spherical (radius&lt;rotation 
+ angle&lt;z-elevation angle)</p>
+<p class="Option-Description">5&lt;30&lt;45</p>
+<p class="Option-Title">Spherical (x,y&lt;elevation angle)</p>
+<p class="Option-Description">5,6&lt;15</p>
+<p class="Option-Title"><a name="Surveyor_units"></a>Surveyor (distance&lt;N/Sangle 
+ E/W)</p>
+<p class="Option-Description">11&lt;N30d22'54.43&quot;W</p>
+<p class="Procedure-Head">To use construction plane coordinates</p>
+<p class="List-Step"><img src="../number_onestep.gif" alt="" border="0" class="hcp2">At a prompt for a point, type 
+ coordinates in the format <span class="hcp1">x,y,z</span> 
+ and press <a href="javascript:void(0);" target="_top" id="a1975" style="position: relative;" onmouseover="if (parseInt(navigator.appVersion) >= 4 &amp;&amp; typeof(BSPSPopupOnMouseOver) == 'function') BSPSPopupOnMouseOver(event);" class="BSSCPopup" onclick="BSSCPopup('../Popup_Actions/Enter_key.htm');return false;">Enter</a>.</p>
+<p class="Procedure-Head">Example</p>
+<p class="List-Step"><img src="../number-1.png" alt="" border="0" class="hcp2">Start the <span class="hcp1"><a href="../Commands/Line.htm" target="_top" id="a1" class="hcp3">Line</a></span> 
+ command and place the first line point at <span class="hcp1">0,0</span>.</p>
+<p class="Option-Description-2">This starts the line at the construction 
+ plane origin.</p>
+<p class="List-Step"><img src="../number-2.png" alt="" border="0" class="hcp2">At the <span class="hcp1">End 
+ of line...</span> prompt, type <span class="hcp1">12,6,10</span> 
+ and press <a href="javascript:void(0);" target="_top" id="a1977" style="position: relative;" onmouseover="if (parseInt(navigator.appVersion) >= 4 &amp;&amp; typeof(BSPSPopupOnMouseOver) == 'function') BSPSPopupOnMouseOver(event);" class="BSSCPopup" onclick="BSSCPopup('../Popup_Actions/Enter_key.htm');return false;">Enter</a>.</p>
+<p class="Option-Description-2">The line is drawn from the construction 
+ plane origin to a point 12,6,10 in the construction plane coordinates.</p>
+<p class="Option-Head"><a name="World_coordinates"></a>World coordinates</p>
+<p class="Option-Description">Type <span class="hcp1">w</span> 
+ in front of the coordinates, to use the world coordinate system; otherwise 
+ the construction plane coordinates of the active view are used.</p>
+<p class="Option-Title">World x,y,x</p>
+<p class="Option-Description">w9,3,4</p>
+<p class="Option-Title">World polar</p>
+<p class="Option-Description">w78&lt;32</p>
+<p class="Procedure-Head">To use world coordinates</p>
+<p class="List-Step"><img src="../number_onestep.gif" alt="" border="0" class="hcp2">At the command prompt, type coordinates 
+ in the format <span class="hcp1">wx,y,z</span> and press 
+ <a href="javascript:void(0);" target="_top" id="a1978" style="position: relative;" onmouseover="if (parseInt(navigator.appVersion) >= 4 &amp;&amp; typeof(BSPSPopupOnMouseOver) == 'function') BSPSPopupOnMouseOver(event);" class="BSSCPopup" onclick="BSSCPopup('../Popup_Actions/Enter_key.htm');return false;">Enter</a>.</p>
+<p class="Procedure-Head">Example</p>
+<p class="List-Step"><img src="../number-1.png" alt="" border="0" class="hcp2">Start the <span class="hcp1"><a href="../Commands/Line.htm" target="_top" id="a2" class="hcp3">Line</a></span> 
+ command and place the first line point at <span class="hcp1">w0,0,0</span> 
+ and press <a href="javascript:void(0);" target="_top" id="a1979" style="position: relative;" onmouseover="if (parseInt(navigator.appVersion) >= 4 &amp;&amp; typeof(BSPSPopupOnMouseOver) == 'function') BSPSPopupOnMouseOver(event);" class="BSSCPopup" onclick="BSSCPopup('../Popup_Actions/Enter_key.htm');return false;">Enter</a>.</p>
+<p class="Option-Description-2">This starts the line at the world coordinate 
+ origin.</p>
+<p class="List-Step"><img src="../number-2.png" alt="" border="0" class="hcp2">At the <span class="hcp1">End 
+ of line...</span> prompt, type <span class="hcp1">w12,6,10</span> 
+ and press <a href="javascript:void(0);" target="_top" id="a1980" style="position: relative;" onmouseover="if (parseInt(navigator.appVersion) >= 4 &amp;&amp; typeof(BSPSPopupOnMouseOver) == 'function') BSPSPopupOnMouseOver(event);" class="BSSCPopup" onclick="BSSCPopup('../Popup_Actions/Enter_key.htm');return false;">Enter</a>.</p>
+<p class="Option-Description-2">The line is drawn from the world origin 
+ to a point 12,6,10 in the world coordinates.</p>
+<p class="Option-Head"><a name="Relative_construction_plane_and_world_coordinates"></a>Relative 
+ coordinates</p>
+<p>In commands like <span class="hcp1"><a href="../Commands/Line.htm" target="_top" id="A3" class="hcp3">Line</a></span> 
+ and <span class="hcp1"><a href="../Commands/Polyline.htm" target="_top" id="A4" class="hcp3">Polyline</a></span>, 
+ you can specify relative points.</p>
+<p class="Option-Title">Construction plane</p>
+<p class="Option-Description">@3,4 (Move 3 units in the x-direction and 
+ 4 units in the y-direction from the previous point.)</p>
+<p class="Option-Description">r3,4</p>
+<p class="Option-Description">R3,4</p>
+<p class="Option-Description">@5&lt;30 (Relative points work with any point 
+ format.)</p>
+<p class="Option-Title">World</p>
+<p class="Option-Description">@w11&lt;N30d22'54.43&quot;W</p>
+<p class="Option-Title"><a name="Relative_polar_coordinates"></a>Relative 
+ polar construction plane</p>
+<p class="Option-Description">r4&lt;45</p>
+<p class="Option-Description">@4&lt;45</p>
+<p class="Option-Title">Relative polar world</p>
+<p class="Option-Description">rw4&lt;45</p>
+
+
+<script type="text/javascript" language="JavaScript1.2">//<![CDATA[
+	if( typeof( InitEffects ) != 'function' ) InitEffects = new Function();
+	InitEffects('a1975','');
+	InitEffects('A3','');
+	InitEffects('a1977','');
+	InitEffects('a1','');
+	InitEffects('A4','');
+	InitEffects('a2','');
+	InitEffects('a1978','');
+	InitEffects('a1979','');
+	InitEffects('a5','');
+	InitEffects('a1980','');
+//]]></script>
+</body>
+</html>

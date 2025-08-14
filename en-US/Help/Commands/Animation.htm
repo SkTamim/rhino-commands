@@ -1,0 +1,587 @@
+
+<!doctype HTML public "-//W3C//DTD HTML 4.0 Frameset//EN">
+<html>
+<head>
+<meta http-equiv="Content-Type" content="text/html; charset=windows-1252">
+<meta http-equiv="Content-Language" content="en-US">
+<meta name="MS-HAID" content="Animation">
+ <meta name="generator" content="Adobe RoboHelp 9">
+<title>Animation</title>
+<link rel="StyleSheet" href="../RhinoHelp.css" type="text/css">
+<link rel="StyleSheet" href="../jquery-ui-1.8.19.custom.css" type="text/css">
+<style title="hcp" type="text/css">
+<!--
+img.hcp1 { border:none; }
+p.hcp2 { text-align:right; }
+a.hcp3 { position:relative; }
+span.hcp4 { font-weight:bold; }
+div.hcp5 { margin-left:16px; }
+p.hcp6 { text-align:right;
+position:relative; }
+td.hcp7 { border-top:Solid 1px #c0c0c0;
+vertical-align:top; }
+td.hcp8 { border-top:Solid 1px #c0c0c0;
+vertical-align:top;
+padding-bottom:9px; }
+a.hcp9 { position:relative;
+font-weight:bold; }
+-->
+</style>
+</head>
+<body><a name="642b3b9347ca42c9b00b820c00c373fa=12"></a>
+<script src="../ehlpdhtm.js" type="text/javascript" language="JavaScript1.2">
+</script><script type="text/javascript" language="JavaScript1.2" src="../RmaMedia.js">
+</script><script type="text/javascript" src="../jquery-1.7.1.min.js" language="JavaScript1.2">
+</script><script type="text/javascript" src="../jquery-ui-1.8.19.custom.min.js" language="JavaScript1.2">
+</script><script type="text/javascript" language="JavaScript1.2">
+//<![CDATA[
+$(document).ready((function() { $("#accordion1" ).accordion({collapsible:true, active: false, icons: { "header": "ui-icon-circle-plus", "headerSelected": "ui-icon-circle-minus" }}); }));
+//]]>
+</script>
+<table class="CommandTopStyle" style="left: 0px; top: 16px;" cellspacing="0" width="100%">
+<col style="width: 95%;">
+<col style="width: 5%;">
+<tr>
+<td bgcolor="#E6E6E6">
+<p class="CommandTop"><img src="../image/Command_Icons/Cascade%20animation%20setup%20-%20Blank.png" alt="" border="0" class="hcp1">Animation</p>
+</td>
+<td bgcolor="#E6E6E6">
+<p class="hcp2">&#160;</p>
+</td>
+</tr>
+</table>
+<p>The animation toolbar provides tools for creating animated views in Rhino. Choose among the <a href="../Options/View/Display_Mode_Options.htm" id="A2" class="hcp3">viewport display</a> and <a href="Render.htm" id="A10" class="hcp3">render</a> modes to display the animation images.</p>
+<p class="Procedure-Head">To set up an animation</p>
+<p class="List-Step"><img src="../number-1.png" alt="" border="0">In the <span class="hcp4">Animation</span> toolbar, click the <span class="hcp4">Setup animation</span> button, and click the button for the animation type.</p>
+<p class="List-Step"><img src="../number-2.png" alt="" border="0">After setting up the animation, <a href="#PlayAnimation" id="A28" class="hcp3">preview</a> or <a href="#RecordAnimation" id="A57" class="hcp3">record</a> it.</p>
+<p class="Option-Head-2">Options</p>
+<p class="Option-Title-2">Set up one day sun study</p>
+<div class="hcp5">
+
+<p class="Command-Title"><a href="Animation.htm#SetOneDaySunAnimation" target="_top" id="a58" class="hcp3">SetOneDaySunAnimation</a></p>
+<p class="Command-Description">Animate sun movement through a specified
+ calendar day.</p>
+
+</div>
+<p class="Option-Title-2">Set up seasonal sun study</p>
+<div class="hcp5">
+
+<p class="Command-Title"><a href="Animation.htm#SetSeasonalSunAnimation" target="_top" id="a59" class="hcp3">SetSeasonalSunAnimation</a></p>
+<p class="Command-Description">Animate sun movement through a specified
+ week, month, or year.</p>
+
+</div>
+<p class="Option-Title-2">Set up fly-through animation</p>
+<div class="hcp5">
+
+<p class="Command-Title"><a href="Animation.htm#SetFlythroughAnimation" target="_top" id="a60" class="hcp3">SetFlythroughAnimation</a></p>
+<p class="Command-Description">Animate the camera and target movement along
+ a path curve.</p>
+
+</div>
+<p class="Option-Title-2">Set up path animation</p>
+<div class="hcp5">
+
+<p class="Command-Title"><a href="Animation.htm#SetPathAnimation" target="_top" id="a61" class="hcp3">SetPathAnimation</a></p>
+<p class="Command-Description">Animate the camera and target movement along
+ separate path curves.</p>
+
+</div>
+<p class="Option-Title-2">Set up 360 degree turntable animation</p>
+<div class="hcp5"><p class="Command-Title"><a href="Turntable.htm" target="_top" id="A62" class="hcp3">Turntable</a></p>
+<p class="Command-Description">Rotate a view around the target.</p></div>
+<p class="InfoHead-3">Limitations</p>
+<p>Rhino provides limited tools for creating animations of your models. These animation tools move only the camera and the sun. Rhino includes no tools for animating objects.</p>
+<p>Rendering the frames creates a series of still images. These still images can be combined into an animation file.</p>
+<p>Rhino does not include tools for compiling the frames into animation files, but many third-party products specialize in this process.</p>
+<table class="CommandSubStyle" cellspacing="0" width="100%">
+<col style="width: 95%;">
+<col style="width: 5%;">
+<tr>
+<td><a name="SetTurntableAnimation642b3b9347ca42c9b00b820c00c373fa=6"></a><a name="SetTurntableAnimation" id="SetTurntableAnimation"></a> <img src="../image/Command_Icons/Set%20up%20360%20degree%20turntable%20animation.png" alt="" border="0" class="hcp1">SetTurntableAnimation</td>
+<td>
+<p class="hcp6">&#160;</p>
+</td>
+</tr>
+</table>
+<script type="text/javascript" language="JavaScript1.2">
+//<![CDATA[
+$(document).ready((function() { $("#accordion2" ).accordion({collapsible:true, active: false, icons: { "header": "ui-icon-circle-plus", "headerSelected": "ui-icon-circle-minus" }}); }));
+//]]>
+</script>
+<div id="accordion1">
+<h3><a href="#" id="a19" class="hcp3">Where can I find this command?</a></h3>
+<table class="TableNormal" style="margin-left: 0px; left: 0px; top: 0px; height: 130px; margin-right: 0pt; margin-top: 0pt;" cellspacing="0px" width="100%" bgcolor="#E6E6E6">
+<col style="width: 33.333%;">
+<col style="width: 33.333%;">
+<col style="width: 33.333%;">
+<tr>
+<td class="hcp7">
+<p class="InfoHead-5"><img src="../image/Command_Icons/Set%20up%20360%20degree%20turntable%20animation.png" alt="" border="0" class="hcp1">Toolbars</p>
+<p class="Menu-Descriptions"><a href="javascript:void(0);" style="position: relative;" id="a30" onmouseover="if (parseInt(navigator.appVersion) >= 4 &amp;&amp; typeof(BSPSPopupOnMouseOver) == 'function') BSPSPopupOnMouseOver(event);" class="BSSCPopup" onclick="BSSCPopup('../ToolbarMap/Animation_Setup_Toolbar.htm');return false;">Animation&#160;Setup</a></p>
+</td>
+<td class="hcp8">
+<p class="InfoHead-5"><img src="../image/icons/MenuIcon.png" alt="" border="0" class="hcp1">Menus</p>
+<div>
+
+<p class="Menu-Descriptions" style="position: relative;"><a href="javascript:void(0);" id="a63" style="position: relative; " onmouseover="if (parseInt(navigator.appVersion) >= 4 &amp;&amp; typeof(BSPSPopupOnMouseOver) == 'function') BSPSPopupOnMouseOver(event);" class="BSSCPopup" onclick="BSSCPopup('../Popup_MoreInformation/MenuWhatToDo.htm');return false;">Not&#160;on&#160;menus.</a></p>
+
+
+</div></td>
+<td class="hcp8">
+<p class="InfoHead-5"><img src="../ctrlplus.png" alt="" border="0" class="hcp1">Shortcut</p>
+</td>
+</tr>
+</table>
+</div>
+<p class="Dialog-Box-Title">SetTurntableAnimation command</p>
+<p>Animate the camera rotation once around the current target point.</p>
+<p>Rotates the view once around the current target point. To get an idea of what the animation will look like, click in the Perspective viewport and press and hold the left- or right-arrow keys.</p>
+<p><script type="text/javascript" language="javascript">
+//<![CDATA[
+RhEmbedFlash("TurntableAnimation.swf",200,200);
+//]]>
+</script></p>
+<p class="Procedure-Head">Before setting up a turntable animation</p>
+<p class="List-Step"><img src="../number_onestep.gif" alt="" border="0" class="hcp1">Use the <a href="ViewportProperties.htm#CameraTargetLocation" id="A6" class="hcp9">ViewportProperties</a> or <a href="Camera.htm" id="a24" class="hcp9">Camera</a> command to position the camera and target.</p>
+<p class="Option-Head">Turntable animation options</p>
+<p class="Option-Title">Direction</p>
+<p class="Option-Title-2">AntiClockwise</p>
+<p class="Option-Title-2">Clockwise</p>
+<p class="Option-Head"><a name="Animation_options" id="Animation_options"></a>Animation options</p>
+<p class="Option-Title">Number of frames</p>
+<p class="Option-Description">Specify the number of frames for the animation.</p>
+<p class="Option-Title">File type</p>
+<p class="Option-Description">Supported types: jpg, bmp, png, tga.</p>
+<p class="Option-Title">Capture method</p>
+<p class="Option-Description">Select from <a href="Render.htm" id="a15" class="hcp3">RenderFull</a> using the current renderer or any <a href="../Options/View/Display_Mode_Options.htm" id="a18" class="hcp3">viewport display style.</a></p>
+<p class="Option-Title">Viewport</p>
+<p class="Option-Description">Select from viewports in the model.</p>
+<p class="Option-Title">Animation name</p>
+<p class="Option-Description">Specify a name for the animation.</p>
+<table class="CommandSubStyle" cellspacing="0" width="100%">
+<col style="width: 95%;">
+<col style="width: 5%;">
+<tr>
+<td><a name="SetPathAnimation642b3b9347ca42c9b00b820c00c373fa=4"></a><a name="SetPathAnimation" id="SetPathAnimation"></a> <img src="../image/Command_Icons/Set%20up%20path%20animation.png" alt="" border="0" class="hcp1">SetPathAnimation</td>
+<td>
+<p class="hcp6">&#160;</p>
+</td>
+</tr>
+</table>
+<div id="accordion2">
+<h3><a href="#" id="a7" class="hcp3">Where can I find this command?</a></h3>
+<table class="TableNormal" style="margin-left: 0px; left: 0px; top: 0px; height: 130px; margin-right: 0pt; margin-top: 0pt;" cellspacing="0px" width="100%" bgcolor="#E6E6E6">
+<col style="width: 33.333%;">
+<col style="width: 33.333%;">
+<col style="width: 33.333%;">
+<tr>
+<td class="hcp7">
+<p class="InfoHead-5"><img src="../image/Command_Icons/Set%20up%20path%20animation.png" alt="" border="0" class="hcp1">Toolbars</p>
+<p class="Menu-Descriptions"><a href="javascript:void(0);" style="position: relative;" id="a31" onmouseover="if (parseInt(navigator.appVersion) >= 4 &amp;&amp; typeof(BSPSPopupOnMouseOver) == 'function') BSPSPopupOnMouseOver(event);" class="BSSCPopup" onclick="BSSCPopup('../ToolbarMap/Animation_Setup_Toolbar.htm');return false;">Animation&#160;Setup</a></p>
+</td>
+<td class="hcp8">
+<p class="InfoHead-5"><img src="../image/icons/MenuIcon.png" alt="" border="0" class="hcp1">Menus</p>
+<div>
+
+<p class="Menu-Descriptions" style="position: relative;"><a href="javascript:void(0);" id="a64" style="position: relative; " onmouseover="if (parseInt(navigator.appVersion) >= 4 &amp;&amp; typeof(BSPSPopupOnMouseOver) == 'function') BSPSPopupOnMouseOver(event);" class="BSSCPopup" onclick="BSSCPopup('../Popup_MoreInformation/MenuWhatToDo.htm');return false;">Not&#160;on&#160;menus.</a></p>
+
+
+</div></td>
+<td class="hcp8">
+<p class="InfoHead-5"><img src="../ctrlplus.png" alt="" border="0" class="hcp1">Shortcut</p>
+</td>
+</tr>
+</table>
+</div>
+<p class="Dialog-Box-Title">SetPathAnimation command</p>
+<p>Animate the camera or target movement.</p>
+<p>Moves the camera, target, or both. The three results you can get are: moving camera fixed target, moving target with fixed camera, or moving camera with moving target.</p>
+<p class="Procedure-Head">Before setting up a path animation</p>
+<p class="List-Step"><img src="../number_onestep.gif" alt="" border="0" class="hcp1">Create the path <a href="Curve.htm" id="A4" class="hcp3">curves</a> for the camera and target.</p>
+<p class="Option-Description-2">The direction of the curve will be used for the travel direction of the camera and target. Use the <a href="Dir.htm" id="a33" class="hcp3"><b>Dir</b></a> command to view or change the direction.</p>
+<p class="Option-Head">Options</p>
+<p class="Option-Title">For a moving camera with fixed target:</p>
+<p class="List-Step"><img src="../number_onestep.gif" alt="" border="0" class="hcp1">Draw a <a href="../SeeAlso/SAK_Curve.htm" id="A34" class="hcp3">curve</a> for the camera path, and create a <a href="Point.htm" id="A39" class="hcp3">point object</a> for the target path.</p>
+<p class="Option-Title">For a moving target with a fixed camera:</p>
+<p class="List-Step"><img src="../number_onestep.gif" alt="" border="0" class="hcp1">Draw a curve for the target path and create a point object for the camera path.</p>
+<p class="Option-Title">For a moving camera and a moving target:</p>
+<p class="List-Step"><img src="../number_onestep.gif" alt="" border="0" class="hcp1">Draw curves for both the camera and target paths.</p>
+<p class="Procedure-Head">Path animation setup</p>
+<p class="List-Step"><img src="../number-1.png" alt="" border="0"><a href="javascript:void(0);" style="position: relative;" id="a5" onmouseover="if (parseInt(navigator.appVersion) >= 4 &amp;&amp; typeof(BSPSPopupOnMouseOver) == 'function') BSPSPopupOnMouseOver(event);" class="BSSCPopup" onclick="BSSCPopup('../Popup_Actions/Select_objects.htm');return false;">Select</a> the camera path object.</p>
+<p class="List-Step"><img src="../number-2.png" alt="" border="0">Select the target path object.</p>
+<p class="Option-Head" style="position: relative;"><a href="Animation.htm#Animation_options" id="a3" class="hcp3">Animation options</a></p>
+<table class="CommandSubStyle" cellspacing="0" width="100%">
+<col style="width: 95%;">
+<col style="width: 5%;">
+<tr>
+<td><a name="SetFlythroughAnimation642b3b9347ca42c9b00b820c00c373fa=2"></a><a name="SetFlythroughAnimation" id="SetFlythroughAnimation"></a> <img src="../image/Command_Icons/Set%20up%20%20fly-through%20animation.png" alt="" border="0" class="hcp1">SetFlythroughAnimation</td>
+<td>
+<p class="hcp6">&#160;</p>
+</td>
+</tr>
+</table>
+<script type="text/javascript" language="JavaScript1.2">
+//<![CDATA[
+$(document).ready((function() { $("#accordion3" ).accordion({collapsible:true, active: false, icons: { "header": "ui-icon-circle-plus", "headerSelected": "ui-icon-circle-minus" }}); }));
+//]]>
+</script>
+<div id="accordion3">
+<h3><a href="#" id="a36" class="hcp3">Where can I find this command?</a></h3>
+<table class="TableNormal" style="margin-left: 0px; left: 0px; top: 0px; height: 130px; margin-right: 0pt; margin-top: 0pt;" cellspacing="0px" width="100%" bgcolor="#E6E6E6">
+<col style="width: 33.333%;">
+<col style="width: 33.333%;">
+<col style="width: 33.333%;">
+<tr>
+<td class="hcp7">
+<p class="InfoHead-5"><img src="../image/Command_Icons/Set%20up%20%20fly-through%20animation.png" alt="" border="0" class="hcp1">Toolbars</p>
+<p class="Menu-Descriptions"><a href="javascript:void(0);" style="position: relative;" id="a16" onmouseover="if (parseInt(navigator.appVersion) >= 4 &amp;&amp; typeof(BSPSPopupOnMouseOver) == 'function') BSPSPopupOnMouseOver(event);" class="BSSCPopup" onclick="BSSCPopup('../ToolbarMap/Animation_Setup_Toolbar.htm');return false;">Animation&#160;Setup</a></p>
+</td>
+<td class="hcp8">
+<p class="InfoHead-5"><img src="../image/icons/MenuIcon.png" alt="" border="0" class="hcp1">Menus</p>
+<div>
+
+<p class="Menu-Descriptions" style="position: relative;"><a href="javascript:void(0);" id="a65" style="position: relative; " onmouseover="if (parseInt(navigator.appVersion) >= 4 &amp;&amp; typeof(BSPSPopupOnMouseOver) == 'function') BSPSPopupOnMouseOver(event);" class="BSSCPopup" onclick="BSSCPopup('../Popup_MoreInformation/MenuWhatToDo.htm');return false;">Not&#160;on&#160;menus.</a></p>
+
+
+</div></td>
+<td class="hcp8">
+<p class="InfoHead-5"><img src="../ctrlplus.png" alt="" border="0" class="hcp1">Shortcut</p>
+</td>
+</tr>
+</table>
+</div>
+<p class="Dialog-Box-Title">SetFlythroughAnimation command</p>
+<p>Animate the camera and target movement.</p>
+<p>Looks ahead as the camera moves along the path.</p>
+<p class="Procedure-Head">Before setting up a fly-through animation</p>
+<p class="List-Step"><img src="../number_onestep.gif" alt="" border="0" class="hcp1">Create the path <a href="Curve.htm" id="A44" class="hcp3">curve</a> for the camera and target.</p>
+<p class="Option-Description-2">The direction of the curve will be used for the travel direction of the camera and target. Use the <a href="Dir.htm" id="A20" class="hcp3">Dir</a> command to view or change the direction.</p>
+<p class="Procedure-Head">Fly-through animation setup</p>
+<p class="List-Step"><img src="../number_onestep.gif" alt="" border="0" class="hcp1"><a href="javascript:void(0);" style="position: relative;" id="a1" onmouseover="if (parseInt(navigator.appVersion) >= 4 &amp;&amp; typeof(BSPSPopupOnMouseOver) == 'function') BSPSPopupOnMouseOver(event);" class="BSSCPopup" onclick="BSSCPopup('../Popup_Actions/Select_objects.htm');return false;">Select</a> the path curve.</p>
+<p class="Option-Head" style="position: relative;"><a href="Animation.htm#Animation_options" id="a8" class="hcp3">Animation options</a></p>
+<table class="CommandSubStyle" cellspacing="0" width="100%">
+<col style="width: 95%;">
+<col style="width: 5%;">
+<tr>
+<td><a name="SetOneDaySunAnimation642b3b9347ca42c9b00b820c00c373fa=3"></a><a name="SetOneDaySunAnimation" id="SetOneDaySunAnimation"></a> <img src="../image/Command_Icons/Set%20up%20one-day%20sun%20study.png" alt="" border="0" class="hcp1">SetOneDaySunAnimation</td>
+<td>
+<p class="hcp2">&#160;</p>
+</td>
+</tr>
+</table>
+<script type="text/javascript" language="JavaScript1.2">
+//<![CDATA[
+$(document).ready((function() { $("#accordion4" ).accordion({collapsible:true, active: false, icons: { "header": "ui-icon-circle-plus", "headerSelected": "ui-icon-circle-minus" }}); }));
+//]]>
+</script>
+<div id="accordion4">
+<h3><a href="#" id="a38" class="hcp3">Where can I find this command?</a></h3>
+<table class="TableNormal" style="margin-left: 0px; left: 0px; top: 0px; height: 130px; margin-right: 0pt; margin-top: 0pt;" cellspacing="0px" width="100%" bgcolor="#E6E6E6">
+<col style="width: 33.333%;">
+<col style="width: 33.333%;">
+<col style="width: 33.333%;">
+<tr>
+<td class="hcp7">
+<p class="InfoHead-5"><img src="../image/Command_Icons/Set%20up%20one-day%20sun%20study.png" alt="" border="0" class="hcp1">Toolbars</p>
+<p class="Menu-Descriptions"><a href="javascript:void(0);" style="position: relative;" id="a9" onmouseover="if (parseInt(navigator.appVersion) >= 4 &amp;&amp; typeof(BSPSPopupOnMouseOver) == 'function') BSPSPopupOnMouseOver(event);" class="BSSCPopup" onclick="BSSCPopup('../ToolbarMap/Animation_Setup_Toolbar.htm');return false;">Animation&#160;Setup</a></p>
+</td>
+<td class="hcp8">
+<p class="InfoHead-5"><img src="../image/icons/MenuIcon.png" alt="" border="0" class="hcp1">Menus</p>
+<div>
+
+<p class="Menu-Descriptions" style="position: relative;"><a href="javascript:void(0);" id="a66" style="position: relative; " onmouseover="if (parseInt(navigator.appVersion) >= 4 &amp;&amp; typeof(BSPSPopupOnMouseOver) == 'function') BSPSPopupOnMouseOver(event);" class="BSSCPopup" onclick="BSSCPopup('../Popup_MoreInformation/MenuWhatToDo.htm');return false;">Not&#160;on&#160;menus.</a></p>
+
+
+</div></td>
+<td class="hcp8">
+<p class="InfoHead-5"><img src="../ctrlplus.png" alt="" border="0" class="hcp1">Shortcut</p>
+</td>
+</tr>
+</table>
+</div>
+<p class="Dialog-Box-Title">SetOneDaySunAnimation command</p>
+<p>Animate sun movement through a specified calendar day.</p>
+<p>A daily sun study moves the sun across the sky to show how the shadows change on a given day.</p>
+<p><span class="hcp4">Note</span>: Daylight savings time is automatically taken into account.</p>
+<p>This animation type is useful if you need to see where shadows are going to fall based on the location of the sun. Architects, civil engineers, and city planners use these studies to determine if new construction will block sunlight from existing structures and green spaces.</p>
+<p>Sun study animations do not move the camera or target locations. Instead, they animate the sun. You cannot combine sun study animations with other animation types.</p>
+<p class="Dialog-Box-Title">One Day Sun Animation Options</p>
+<p class="Option-Title">Latitude (-90 to 90)</p>
+<p class="Option-Description">Specifies the model's latitude location.</p>
+<p class="Option-Title">Longitude (-180 to 180)</p>
+<p class="Option-Description">Specifies the model's longitude location.</p>
+<p class="Option-Title">North angle (clockwise from y-axis)</p>
+<p class="Option-Description">Specifies the model's north direction.</p>
+<p class="Option-Title">Date</p>
+<p class="Option-Description">Specifies the date.</p>
+<p class="Option-Title-2"><img src="../image/icons/CalendarDrop.png" alt="" border="0" class="hcp1">Calendar</p>
+<p class="Option-Description-2">Click to select a date from calendar</p>
+<p class="Option-Title">Start time</p>
+<p class="List-Step">Specifies the start time.</p>
+<p class="Option-Title">End time</p>
+<p class="Option-Description">Specifies the end time.</p>
+<p class="Option-Title">Minutes between frames</p>
+<p class="Option-Description">Specifies time interval.</p>
+<p class="Option-Title">File type</p>
+<p class="Option-Description">Select supported file type.</p>
+<p class="Option-Title">Capture method</p>
+<p class="Option-Description">Select from <a href="Render.htm" id="a11" class="hcp3">RenderFull</a> using the current renderer or any <a href="../Options/View/Display_Mode_Options.htm" id="a12" class="hcp3">viewport display style.</a></p>
+<p class="Option-Title">Viewport</p>
+<p class="Option-Description">Select viewport name.</p>
+<p class="Option-Title">Animation name</p>
+<p class="Option-Description">The name for the animation file set.</p>
+<table class="CommandSubStyle" cellspacing="0" width="100%">
+<col style="width: 95%;">
+<col style="width: 5%;">
+<tr>
+<td><a name="SetSeasonalSunAnimation642b3b9347ca42c9b00b820c00c373fa=5"></a><a name="SetSeasonalSunAnimation" id="SetSeasonalSunAnimation"></a> <img src="../image/Command_Icons/Set%20up%20one-day%20sun%20study.png" alt="" border="0" class="hcp1">SetSeasonalSunAnimation</td>
+<td>
+<p class="hcp6">&#160;</p>
+</td>
+</tr>
+</table>
+<script type="text/javascript" language="JavaScript1.2">
+//<![CDATA[
+$(document).ready((function() { $("#accordion5" ).accordion({collapsible:true, active: false, icons: { "header": "ui-icon-circle-plus", "headerSelected": "ui-icon-circle-minus" }}); }));
+//]]>
+</script>
+<div id="accordion5">
+<h3><a href="#" id="a41" class="hcp3">Where can I find this command?</a></h3>
+<table class="TableNormal" style="margin-left: 0px; left: 0px; top: 0px; height: 130px; margin-right: 0pt; margin-top: 0pt;" cellspacing="0px" width="100%" bgcolor="#E6E6E6">
+<col style="width: 33.333%;">
+<col style="width: 33.333%;">
+<col style="width: 33.333%;">
+<tr>
+<td class="hcp7">
+<p class="InfoHead-5"><img src="../image/Command_Icons/Set%20up%20one-day%20sun%20study.png" alt="" border="0" class="hcp1"><img src="../_rightbuttononly.png" alt="" border="0" class="hcp1">Toolbars</p>
+<p class="Menu-Descriptions"><a href="javascript:void(0);" style="position: relative;" id="a17" onmouseover="if (parseInt(navigator.appVersion) >= 4 &amp;&amp; typeof(BSPSPopupOnMouseOver) == 'function') BSPSPopupOnMouseOver(event);" class="BSSCPopup" onclick="BSSCPopup('../ToolbarMap/Animation_Setup_Toolbar.htm');return false;">Animation&#160;Setup</a></p>
+</td>
+<td class="hcp8">
+<p class="InfoHead-5"><img src="../image/icons/MenuIcon.png" alt="" border="0" class="hcp1">Menus</p>
+<div>
+
+<p class="Menu-Descriptions" style="position: relative;"><a href="javascript:void(0);" id="a67" style="position: relative; " onmouseover="if (parseInt(navigator.appVersion) >= 4 &amp;&amp; typeof(BSPSPopupOnMouseOver) == 'function') BSPSPopupOnMouseOver(event);" class="BSSCPopup" onclick="BSSCPopup('../Popup_MoreInformation/MenuWhatToDo.htm');return false;">Not&#160;on&#160;menus.</a></p>
+
+
+</div></td>
+<td class="hcp8">
+<p class="InfoHead-5"><img src="../ctrlplus.png" alt="" border="0" class="hcp1">Shortcut</p>
+</td>
+</tr>
+</table>
+</div>
+<p class="Dialog-Box-Title">SetSeasonalSunAnimation command</p>
+<p>Animate sun movement through a specified week, month, or year.</p>
+<p>Shows shadows at the same time of day.</p>
+<p>This animation type is useful if you need to see where shadows are going to fall based on the location of the sun. Architects, civil engineers, and city planners use these studies to determine if new construction will block sunlight from existing structures and green spaces.</p>
+<p>Sun study animations do not move the camera or target locations. Instead, they animate the sun. You cannot combine sun study animations with other animation types.</p>
+<p class="Dialog-Box-Title">Seasonal Sun Animation Options</p>
+<p class="Option-Title">Latitude (-90 to 90)</p>
+<p class="Option-Description">Specifies the model's latitude location.</p>
+<p class="Option-Title">Longitude (-180 to 180)</p>
+<p class="Option-Description">Specifies the model's longitude location.</p>
+<p class="Option-Title">North angle<br>
+(clockwise from y-axis)</p>
+<p class="Option-Description">Specifies the model's north direction.</p>
+<p class="Option-Title">Start date</p>
+<p class="Option-Description">Specifies the start date.</p>
+<p class="Option-Title-2"><img src="../image/icons/CalendarDrop.png" alt="" border="0" class="hcp1">Calendar</p>
+<p class="Option-Description-2">Click to select a date from calendar</p>
+<p class="Option-Title">End date</p>
+<p class="List-Step">Specifies the end date.</p>
+<p class="Option-Title-2"><img src="../image/icons/CalendarDrop.png" alt="" border="0" class="hcp1">Calendar</p>
+<p class="Option-Description-2">Click to select a date from calendar</p>
+<p class="Option-Title">Time</p>
+<p class="Option-Description">Specifies the time of day.</p>
+<p class="Option-Title">File type</p>
+<p class="Option-Description">Select supported file type.</p>
+<p class="Option-Title">Capture method</p>
+<p class="Option-Description">Select from <a href="Render.htm" id="a13" class="hcp3">RenderFull</a> using the current renderer or any <a href="../Options/View/Display_Mode_Options.htm" id="a14" class="hcp3">viewport display style.</a></p>
+<p class="Option-Title">Days between frames</p>
+<p class="Option-Description">Specifies time interval.</p>
+<p class="Option-Title">Viewport</p>
+<p class="Option-Description">Select viewport name.</p>
+<p class="Option-Title">Animation name</p>
+<p class="Option-Description">The name for the animation file set.</p>
+<table class="CommandSubStyle" cellspacing="0" width="100%">
+<col style="width: 95%;">
+<col style="width: 5%;">
+<tr>
+<td><a name="PlayAnimation" id="PlayAnimation"></a> <img src="../image/Command_Icons/Animation%20Preview.png" alt="" border="0" class="hcp1">PlayAnimation</td>
+<td>
+<p class="hcp6">&#160;</p>
+</td>
+</tr>
+</table>
+<script type="text/javascript" language="JavaScript1.2">
+//<![CDATA[
+$(document).ready((function() { $("#accordion6" ).accordion({collapsible:true, active: false, icons: { "header": "ui-icon-circle-plus", "headerSelected": "ui-icon-circle-minus" }}); }));
+//]]>
+</script>
+<div id="accordion6">
+<h3><a href="#" id="a43" class="hcp3">Where can I find this command?</a></h3>
+<table class="TableNormal" style="margin-left: 0px; left: 0px; top: 0px; height: 130px; margin-right: 0pt; margin-top: 0pt;" cellspacing="0px" width="100%" bgcolor="#E6E6E6">
+<col style="width: 33.333%;">
+<col style="width: 33.333%;">
+<col style="width: 33.333%;">
+<tr>
+<td class="hcp7">
+<p class="InfoHead-5"><img src="../image/Command_Icons/Animation%20Preview.png" alt="" border="0" class="hcp1">Toolbars</p>
+<p class="Menu-Descriptions"><a href="javascript:void(0);" style="position: relative;" id="a27" onmouseover="if (parseInt(navigator.appVersion) >= 4 &amp;&amp; typeof(BSPSPopupOnMouseOver) == 'function') BSPSPopupOnMouseOver(event);" class="BSSCPopup" onclick="BSSCPopup('../ToolbarMap/Animation_Toolbar.htm');return false;">Animation</a></p>
+<p class="Menu-Descriptions"><a href="javascript:void(0);" style="position: relative;" id="a40" onmouseover="if (parseInt(navigator.appVersion) >= 4 &amp;&amp; typeof(BSPSPopupOnMouseOver) == 'function') BSPSPopupOnMouseOver(event);" class="BSSCPopup" onclick="BSSCPopup('../ToolbarMap/Animation_Preview_Toolbar.htm');return false;">Animation&#160;Preview</a></p>
+<p class="Menu-Descriptions" style="position: relative;"><a href="javascript:void(0);" style="position: relative;" id="a47" onmouseover="if (parseInt(navigator.appVersion) >= 4 &amp;&amp; typeof(BSPSPopupOnMouseOver) == 'function') BSPSPopupOnMouseOver(event);" class="BSSCPopup" onclick="BSSCPopup('../ToolbarMap/Render_Tools_Toolbar.htm');return false;">Rende</a><a href="javascript:void(0);" style="position: relative;" id="a21" onmouseover="if (parseInt(navigator.appVersion) >= 4 &amp;&amp; typeof(BSPSPopupOnMouseOver) == 'function') BSPSPopupOnMouseOver(event);" class="BSSCPopup" onclick="BSSCPopup('../ToolbarMap/Render_Tools_Toolbar.htm');return false;">r Tools</a></p>
+</td>
+<td class="hcp8">
+<p class="InfoHead-5"><img src="../image/icons/MenuIcon.png" alt="" border="0" class="hcp1">Menus</p>
+<div>
+
+<p class="Menu-Descriptions" style="position: relative;"><a href="javascript:void(0);" id="a68" style="position: relative; " onmouseover="if (parseInt(navigator.appVersion) >= 4 &amp;&amp; typeof(BSPSPopupOnMouseOver) == 'function') BSPSPopupOnMouseOver(event);" class="BSSCPopup" onclick="BSSCPopup('../Popup_MoreInformation/MenuWhatToDo.htm');return false;">Not&#160;on&#160;menus.</a></p>
+
+
+</div></td>
+<td class="hcp8">
+<p class="InfoHead-5"><img src="../ctrlplus.png" alt="" border="0" class="hcp1">Shortcut</p>
+</td>
+</tr>
+</table>
+</div>
+<p class="Dialog-Box-Title">PlayAnimation</p>
+<p>Play an animation or animation preview.</p>
+<p>View the animation sequence in wireframe view.</p>
+<p>The preview toolbar lets you view the animation sequence in wireframe. It is much faster than rendering or shading each of the frames.</p>
+<p class="Procedure-Head">To preview the animation in the viewport</p>
+<p class="List-Step"><img src="../number_onestep.gif" alt="" border="0" class="hcp1">In the <span class="hcp4">Animation Preview</span> toolbar, click the <span class="hcp4">Preview animation</span> button.</p>
+<p class="Option-Description-2">The viewport will change showing a preview of the animation. You cannot adjust the speed of the preview playback.</p>
+<p class="Option-Description-2">Press the <a href="javascript:void(0);" style="position: relative;" id="a32" onmouseover="if (parseInt(navigator.appVersion) >= 4 &amp;&amp; typeof(BSPSPopupOnMouseOver) == 'function') BSPSPopupOnMouseOver(event);" class="BSSCPopup" onclick="BSSCPopup('../Popup_Actions/Esc_key.htm');return false;">Esc key</a> to stop.</p>
+<p class="Option-Head-2">Animation Preview Toolbar</p>
+<p class="Option-Title-2"><img src="../image/Command_Icons/Animation%20Preview.png" alt="" border="0" class="hcp1">PlayAnimation</p>
+<p class="Menu-Descriptions-2">Play the animation preview.</p>
+<p class="Option-Title-2"><img src="../image/Command_Icons/Animation%20Preview%20first%20frame.png" alt="" border="0" class="hcp1">ViewFirstFrame<a name="ViewFirstFrame642b3b9347ca42c9b00b820c00c373fa=7"></a><a name="ViewFirstFrame" id="ViewFirstFrame"></a></p>
+<p class="Menu-Descriptions-2">Go to the first animation frame</p>
+<p class="Option-Title-2"><img src="../image/Command_Icons/Animation%20Preview%20frame%20number.png" alt="" border="0" class="hcp1">ViewFrameNumber<a name="ViewFrameNumber642b3b9347ca42c9b00b820c00c373fa=8"></a><a name="ViewFrameNumber" id="ViewFrameNumber"></a></p>
+<p class="Menu-Descriptions-2">Go to the specified animation frame number.</p>
+<p class="Option-Title-2"><img src="../image/Command_Icons/AnimationPreview%20last%20frame.png" alt="" border="0" class="hcp1">ViewLastFrame<a name="ViewLastFrame642b3b9347ca42c9b00b820c00c373fa=9"></a><a name="ViewLastFrame" id="ViewLastFrame"></a></p>
+<p class="Menu-Descriptions-2">Go to the last animation frame.</p>
+<p class="Option-Title-2"><img src="../image/Command_Icons/Animation%20Preview%20next%20frame.png" alt="" border="0" class="hcp1">ViewNextFrame<a name="ViewNextFrame642b3b9347ca42c9b00b820c00c373fa=10"></a><a name="ViewNextFrame" id="ViewNextFrame"></a></p>
+<p class="Menu-Descriptions-2">Go to the next animation frame.</p>
+<p class="Option-Title-2"><img src="../image/Command_Icons/Animation%20Preview%20previous%20frame.png" alt="" border="0" class="hcp1">ViewPreviousFrame<a name="ViewPreviousFrame642b3b9347ca42c9b00b820c00c373fa=11"></a><a name="ViewPreviousFrame" id="ViewPreviousFrame"></a></p>
+<p class="Menu-Descriptions-2">Go to the previous animation frame.</p>
+<table class="CommandSubStyle" cellspacing="0" width="100%">
+<col style="width: 95%;">
+<col style="width: 5%;">
+<tr>
+<td><a name="RecordAnimation642b3b9347ca42c9b00b820c00c373fa=1"></a><a name="RecordAnimation" id="RecordAnimation"></a> <img src="../image/Command_Icons/Record%20animation.png" alt="" border="0" class="hcp1">RecordAnimation</td>
+<td>
+<p class="hcp6">&#160;</p>
+</td>
+</tr>
+</table>
+<script type="text/javascript" language="JavaScript1.2">
+//<![CDATA[
+$(document).ready((function() { $("#accordion7" ).accordion({collapsible:true, active: false, icons: { "header": "ui-icon-circle-plus", "headerSelected": "ui-icon-circle-minus" }}); }));
+//]]>
+</script>
+<div id="accordion7">
+<h3><a href="#" id="a45" class="hcp3">Where can I find this command?</a></h3>
+<table class="TableNormal" style="margin-left: 0px; left: 0px; top: 0px; height: 130px; margin-right: 0pt; margin-top: 0pt;" cellspacing="0px" width="100%" bgcolor="#E6E6E6">
+<col style="width: 33.333%;">
+<col style="width: 33.333%;">
+<col style="width: 33.333%;">
+<tr>
+<td class="hcp7">
+<p class="InfoHead-5"><img src="../image/Command_Icons/Record%20animation.png" alt="" border="0" class="hcp1">Toolbars</p>
+<p class="Menu-Descriptions"><a href="javascript:void(0);" style="position: relative;" id="a42" onmouseover="if (parseInt(navigator.appVersion) >= 4 &amp;&amp; typeof(BSPSPopupOnMouseOver) == 'function') BSPSPopupOnMouseOver(event);" class="BSSCPopup" onclick="BSSCPopup('../ToolbarMap/Animation_Toolbar.htm');return false;">Animation</a></p>
+<p class="Menu-Descriptions"><a href="javascript:void(0);" style="position: relative;" id="a49" onmouseover="if (parseInt(navigator.appVersion) >= 4 &amp;&amp; typeof(BSPSPopupOnMouseOver) == 'function') BSPSPopupOnMouseOver(event);" class="BSSCPopup" onclick="BSSCPopup('../ToolbarMap/Render_Tools_Toolbar.htm');return false;">Render</a></p>
+</td>
+<td class="hcp8">
+<p class="InfoHead-5"><img src="../image/icons/MenuIcon.png" alt="" border="0" class="hcp1">Menus</p>
+<div>
+
+<p class="Menu-Descriptions" style="position: relative;"><a href="javascript:void(0);" id="a69" style="position: relative; " onmouseover="if (parseInt(navigator.appVersion) >= 4 &amp;&amp; typeof(BSPSPopupOnMouseOver) == 'function') BSPSPopupOnMouseOver(event);" class="BSSCPopup" onclick="BSSCPopup('../Popup_MoreInformation/MenuWhatToDo.htm');return false;">Not&#160;on&#160;menus.</a></p>
+
+
+</div></td>
+<td class="hcp8">
+<p class="InfoHead-5"><img src="../ctrlplus.png" alt="" border="0" class="hcp1">Shortcut</p>
+</td>
+</tr>
+</table>
+</div>
+<p class="Dialog-Box-Title">RecordAnimation command</p>
+<p>Render and save animation frames.</p>
+<p>Renders and saves each frame to the specified folder. When all the frames are rendered, a preview of the animation will be displayed in your web browser.</p>
+<p class="Procedure-Head">To record the animation frames</p>
+<p class="List-Step"><img src="../number_onestep.gif" alt="" border="0" class="hcp1">In the <span class="hcp4">Animation</span> toolbar, click the <span class="hcp4">Record animation</span> button.</p>
+<p class="Option-Description-2">Press the <a href="../Popup_Actions/Enter_key.htm" id="a37" class="hcp3">Enter key</a> to start recording. Press the <a href="javascript:void(0);" style="position: relative;" id="a35" onmouseover="if (parseInt(navigator.appVersion) >= 4 &amp;&amp; typeof(BSPSPopupOnMouseOver) == 'function') BSPSPopupOnMouseOver(event);" class="BSSCPopup" onclick="BSSCPopup('../Popup_Actions/Esc_key.htm');return false;">Esc key</a> to stop.</p>
+<p class="Option-Head">Command-Line Options</p>
+<p class="Option-Title">TargetFolder</p>
+<p class="Option-Description">Specifies the folder for saving the animation frames.</p>
+<p class="Option-Title">RunAnimation</p>
+<p class="Option-Description">Runs the animation when it is complete in an HTML page.</p>
+<h2>See Also</h2>
+<div>
+
+<p><a href="javascript:void(0);" id="a70" style="position: relative; " onmouseover="if (parseInt(navigator.appVersion) >= 4 &amp;&amp; typeof(BSPSPopupOnMouseOver) == 'function') BSPSPopupOnMouseOver(event);" class="BSSCPopup" onclick="BSSCPopup('../SeeAlso/SAK_Animation.htm');return false;">Animate views.</a></p>
+
+
+</div>
+<p style="position: relative;">&#160;</p>
+
+
+<script type="text/javascript" language="JavaScript1.2">//<![CDATA[
+	if( typeof( InitEffects ) != 'function' ) InitEffects = new Function();
+	InitEffects('a49','');
+	InitEffects('a27','');
+	InitEffects('a38','');
+	InitEffects('a16','');
+	InitEffects('a17','');
+	InitEffects('a18','');
+	InitEffects('A2','');
+	InitEffects('a1','');
+	InitEffects('A39','');
+	InitEffects('a19','');
+	InitEffects('A28','');
+	InitEffects('A4','');
+	InitEffects('a3','');
+	InitEffects('a70','');
+	InitEffects('A6','');
+	InitEffects('a5','');
+	InitEffects('a40','');
+	InitEffects('a41','');
+	InitEffects('a7','');
+	InitEffects('a30','');
+	InitEffects('a63','');
+	InitEffects('a42','');
+	InitEffects('a8','');
+	InitEffects('a31','');
+	InitEffects('a64','');
+	InitEffects('a32','');
+	InitEffects('a21','');
+	InitEffects('a43','');
+	InitEffects('a9','');
+	InitEffects('a65','');
+	InitEffects('a11','');
+	InitEffects('A20','');
+	InitEffects('a33','');
+	InitEffects('a66','');
+	InitEffects('a45','');
+	InitEffects('a12','');
+	InitEffects('A10','');
+	InitEffects('a67','');
+	InitEffects('a35','');
+	InitEffects('a13','');
+	InitEffects('A44','');
+	InitEffects('a24','');
+	InitEffects('a68','');
+	InitEffects('a47','');
+	InitEffects('a14','');
+	InitEffects('a36','');
+	InitEffects('A34','');
+	InitEffects('a69','');
+	InitEffects('a37','');
+	InitEffects('a15','');
+	InitEffects('A57','');
+//]]></script>
+</body>
+</html>

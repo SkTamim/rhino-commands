@@ -1,0 +1,141 @@
+
+<!doctype HTML public "-//W3C//DTD HTML 4.0 Frameset//EN">
+<html>
+<head>
+<meta http-equiv="Content-Type" content="text/html; charset=windows-1252">
+<meta http-equiv="Content-Language" content="en-US">
+<meta name="MS-HAID" content="Drafting">
+<meta name="MS-HAID" content="CurveFromObject">
+ <meta name="generator" content="Adobe RoboHelp 9">
+<title>Make2D</title>
+<link rel="StyleSheet" href="../RhinoHelp.css" type="text/css">
+<link rel="StyleSheet" href="../jquery-ui-1.8.19.custom.css" type="text/css">
+<style title="hcp" type="text/css">
+<!--
+img.hcp1 { border:none; }
+a.hcp2 { position:relative; }
+td.hcp3 { border-top:Solid 1px #c0c0c0;
+vertical-align:top;
+padding-bottom:9px; }
+span.hcp4 { font-weight:bold; }
+-->
+</style>
+</head>
+<body><a name="642b3b9347ca42c9b00b820c00c373fa=1"></a>
+<script src="../ehlpdhtm.js" type="text/javascript" language="JavaScript1.2">
+</script><script type="text/javascript" language="JavaScript1.2" src="../RmaMedia.js">
+</script><script type="text/javascript" src="../jquery-1.7.1.min.js" language="JavaScript1.2">
+</script><script type="text/javascript" src="../jquery-ui-1.8.19.custom.min.js" language="JavaScript1.2">
+</script><script type="text/javascript" language="JavaScript1.2">
+//<![CDATA[
+$(document).ready((function() { $("#accordion" ).accordion({collapsible:true, active: false, icons: { "header": "ui-icon-circle-plus", "headerSelected": "ui-icon-circle-minus" }}); }));
+//]]>
+</script>
+<table class="CommandTopStyle" style="left: 0px; top: 16px;" cellspacing="0" width="100%">
+<col style="width: 95%;">
+<col style="width: 5%;">
+<tr>
+<td bgcolor="#E6E6E6">
+<p class="CommandTop"><img src="../image/Command_Icons/Make%202-D%20drawing.png" alt="" border="0" class="hcp1">Make2D</p>
+</td>
+<td bgcolor="#E6E6E6">
+<p style="text-align: right;">&#160;</p>
+</td>
+</tr>
+</table>
+<div id="accordion">
+<h3><a href="#" id="a19" class="hcp2">Where can I find this command?</a></h3>
+<table class="TableNormal" style="margin-left: 0px; left: 0px; top: 0px; height: 130px; margin-right: 0pt; margin-top: 0pt;" cellspacing="0px" width="100%" bgcolor="#E6E6E6">
+<col style="width: 33.333%;">
+<col style="width: 33.333%;">
+<col style="width: 33.333%;">
+<tr>
+<td style="border-top: Solid 1px #c0c0c0; vertical-align: top;">
+<p class="InfoHead-5"><img src="../image/Command_Icons/Make%202-D%20drawing.png" alt="" border="0" class="hcp1">Toolbars</p>
+<p class="Menu-Descriptions"><a href="javascript:void(0);" style="position: relative;" id="a3" onmouseover="if (parseInt(navigator.appVersion) >= 4 &amp;&amp; typeof(BSPSPopupOnMouseOver) == 'function') BSPSPopupOnMouseOver(event);" class="BSSCPopup" onclick="BSSCPopup('../ToolbarMap/Curve_From_Object_Toolbar.htm');return false;">Curve From Object</a></p>
+<p class="Menu-Descriptions"><a href="javascript:void(0);" style="position: relative;" id="a4" onmouseover="if (parseInt(navigator.appVersion) >= 4 &amp;&amp; typeof(BSPSPopupOnMouseOver) == 'function') BSPSPopupOnMouseOver(event);" class="BSSCPopup" onclick="BSSCPopup('../ToolbarMap/Drafting_Toolbar.htm');return false;">Drafting</a></p>
+<p class="Menu-Descriptions"><a href="javascript:void(0);" style="position: relative;" id="a5" onmouseover="if (parseInt(navigator.appVersion) >= 4 &amp;&amp; typeof(BSPSPopupOnMouseOver) == 'function') BSPSPopupOnMouseOver(event);" class="BSSCPopup" onclick="BSSCPopup('../ToolbarMap/Dimension_Toolbar.htm');return false;">Dimension</a></p>
+</td>
+<td class="hcp3">
+<p class="InfoHead-5"><img src="../image/icons/MenuIcon.png" alt="" border="0" class="hcp1">Menus</p>
+<p class="Menu-Descriptions"><a href="javascript:void(0);" style="position: relative;" id="a2" onmouseover="if (parseInt(navigator.appVersion) >= 4 &amp;&amp; typeof(BSPSPopupOnMouseOver) == 'function') BSPSPopupOnMouseOver(event);" class="BSSCPopup" onclick="BSSCPopup('../MenuMap/Dimension_menu.htm');return false;">Dimension</a></p>
+<p class="Menu-Descriptions-2">Make 2-D Drawing</p>
+</td>
+<td class="hcp3">
+<p class="InfoHead-5"><img src="../ctrlplus.png" alt="" border="0" class="hcp1">Shortcut</p>
+</td>
+</tr>
+</table>
+</div>
+<p class="Dialog-Box-Title">Make2D command</p>
+<p>Projects geometry to the construction plane to make a 2-D drawing.</p>
+<p><img src="../image/Topic_Illustrations/make2d-001.png" alt="" border="0"></p>
+<p class="Procedure-Head">Steps</p>
+<p class="List-Step"><img src="../number-1.png" alt="" border="0" class="hcp1"><a href="javascript:void(0);" style="position: relative;" id="a20" onmouseover="if (parseInt(navigator.appVersion) >= 4 &amp;&amp; typeof(BSPSPopupOnMouseOver) == 'function') BSPSPopupOnMouseOver(event);" class="BSSCPopup" onclick="BSSCPopup('../Popup_Actions/Select_objects.htm');return false;">Select</a> the objects.</p>
+<p class="List-Step"><img src="../number-2.png" alt="" border="0" class="hcp1">Specify the layout and object visibility options.</p>
+<p class="Option-Description-2"><span class="hcp4">Note</span>: The <span class="hcp4">Make2D</span> command creates curves from the selected NURBS objects as silhouettes relative to the default construction planes. The silhouette curves are projected flat and then placed on the world x,y-plane.</p>
+<p class="Dialog-Box-Title">2-D Drawing Options</p>
+<p class="Option-Head">Drawing layout</p>
+<p class="Option-Title"><img src="../radiobutton.png" alt="" border="0" class="hcp1">Current View</p>
+<p class="Option-Description">Creates the 2-D drawing from only the currently active view.</p>
+<p class="Option-Title"><img src="../radiobutton.png" alt="" border="0" class="hcp1">Current CPlane</p>
+<p class="Option-Description">Creates the 2-D drawing from the plan view of the active viewport and the results are placed on that viewport's construction plane.</p>
+<p class="Option-Title"><img src="../radiobutton.png" alt="" border="0" class="hcp1">4-View (USA)</p>
+<p class="Option-Description"><img src="../image/Topic_Illustrations/make2d-002.png" alt="" border="0"></p>
+<p class="Option-Description">Creates four views with US (third angle) layout, using world-coordinate orthographic projections (not view or construction plane directions of current viewports).</p>
+<p class="Option-Title"><img src="../radiobutton.png" alt="" border="0" class="hcp1">4-View (Europe)</p>
+<p class="Option-Description"><img src="../image/Topic_Illustrations/make2d-003.png" alt="" border="0"></p>
+<p class="Option-Description">Creates four views with European (first angle) layout, using world-coordinate orthographic projections (not view or construction plane directions of current viewports).</p>
+<p class="Option-Head">Options</p>
+<p class="Option-Title"><img src="../checkbox.png" alt="" border="0" class="hcp1">Show tangent edges</p>
+<p class="Option-Description">Draws tangent edges of polysurfaces.</p>
+<p class="Option-Title"><img src="../checkbox.png" alt="" border="0" class="hcp1">Show hidden lines</p>
+<p class="Option-Description">Draws hidden lines on the Hidden layers specified.</p>
+<p class="Option-Title"><img src="../checkbox.png" alt="" border="0" class="hcp1">Show viewport rectangle</p>
+<p class="Option-Description">Draws a rectangle representing the viewport edge. This applies only to perspective views.</p>
+<p class="Option-Title"><img src="../checkbox.png" alt="" border="0" class="hcp1">Maintain source layers</p>
+<p class="Option-Description">The output is placed on a layer with the same name as the input geometry.</p>
+<p class="Option-Description">Otherwise, the output is placed on layers organized as sub-layers under the layers specified.</p>
+<p class="Option-Head">Layers for Make2D objects</p>
+<p class="Option-Title">Visible lines</p>
+<p class="Option-Description">Select a layer name for visible lines or type a new layer name.</p>
+<p class="Option-Title">Visible tangents</p>
+<p class="Option-Description">Select a layer name for visible tangent edges or type a new layer name.</p>
+<p class="Option-Title">Visible clipping planes</p>
+<p class="Option-Description">Select a layer name for visible clipping plane intersections or type a new layer name.</p>
+<p class="Option-Title">Hidden lines</p>
+<p class="Option-Description">Select a layer name for hidden lines or type a new layer name.</p>
+<p class="Option-Title">Hidden tangents</p>
+<p class="Option-Description">Select a layer name for hidden tangent edges or type a new layer name.</p>
+<p class="Option-Title">Hidden clipping planes</p>
+<p class="Option-Description">Select a layer name for hidden clipping plane intersections or type a new layer name.</p>
+<p class="Option-Title">Annotations</p>
+<p class="Option-Description">Select a layer name for dimensions or type a new layer name.</p>
+<p class="Option-Title"><span class="buttontext">Restore Defaults</span></p>
+<p class="Option-Description">Resets layer names to default names.</p>
+<p class="Option-Head">Notes</p>
+<p class="List-Step"><img src="../round_bullet.gif" alt="" border="0">This command does not create 2 D drawings from mesh objects.</p>
+<p class="List-Step"><img src="../round_bullet.gif" alt="" border="0">If two surfaces pass through each other, the <span class="hcp4">Make2D</span> command will not create the intersection line where the surfaces pass though. Use the <span class="hcp4"><a href="Intersect.htm" id="a6" class="hcp2">Intersect</a></span> command to generate this curve and include it in the objects you want to make into a 2-D drawing.</p>
+<p class="List-Step"><img src="../round_bullet.gif" alt="" border="0">If silhouettes are nearly overlapping another curve in the view, they may not appear on the correct layer.</p>
+<p class="List-Step"><img src="../round_bullet.gif" alt="" border="0">While a single surface cylinder seam will not display, the two linear seams of a cylinder made out of two semi-cylinders will both display. There is no way to avoid this.</p>
+<h2>See Also</h2>
+<div>
+
+<p><a href="javascript:void(0);" id="a1" style="position: relative; " onmouseover="if (parseInt(navigator.appVersion) >= 4 &amp;&amp; typeof(BSPSPopupOnMouseOver) == 'function') BSPSPopupOnMouseOver(event);" class="BSSCPopup" onclick="BSSCPopup('../SeeAlso/SAK_Drafting.htm');return false;">Use drafting tools.</a></p>
+
+
+</div>
+
+<script type="text/javascript" language="JavaScript1.2">//<![CDATA[
+	if( typeof( InitEffects ) != 'function' ) InitEffects = new Function();
+	InitEffects('a19','');
+	InitEffects('a1','');
+	InitEffects('a2','');
+	InitEffects('a3','');
+	InitEffects('a4','');
+	InitEffects('a5','');
+	InitEffects('a6','');
+	InitEffects('a20','');
+//]]></script>
+</body>
+</html>

@@ -1,0 +1,158 @@
+
+<!doctype HTML public "-//W3C//DTD HTML 4.0 Frameset//EN">
+<html>
+<head>
+<meta http-equiv="Content-Type" content="text/html; charset=windows-1252">
+ <meta name="generator" content="Adobe RoboHelp 9">
+<title>Text fields</title>
+<link rel="StyleSheet" href="../RhinoHelp.css" type="text/css">
+<style title="hcp" type="text/css">
+<!--
+span.hcp1 { font-weight:bold; }
+-->
+</style>
+</head>
+
+<body>
+<p class="CommandTop">Text fields</p>
+<p>Text fields are a feature for text and leaders. Text fields are formulas 
+ that are evaluated while Rhino is running and the result is displayed 
+ in the text. All text fields are in the syntax of %&lt;<span style="font-style: italic;">field 
+ and options</span>&gt;%. When a formula cannot be evaluated an error string 
+ of #### is displayed.</p>
+<p><img src="../image/Topic_Illustrations/TextField-001.png" alt="" style="border: none;" border="0"></p>
+<p class="Option-Title">Area</p>
+<p class="Option-Description">Area of a closed curve, hatch, surface, or 
+ mesh.</p>
+<p class="Option-Title-2">Syntax:</p>
+<p class="Option-Description-2"><span class="code">%&lt;area(&quot;id&quot;)&gt;%</span></p>
+<p class="Option-Description-2"><span class="hcp1">id</span> 
+ is the <span class="hcp1">guid</span> of an existing object 
+ in the document.</p>
+<p class="Option-Title">BlockInstanceCount</p>
+<p class="Option-Description">Displays the number of blocks of the specified 
+ name.</p>
+<p class="Option-Title-2">Syntax:</p>
+<p class="Option-Description-2"><span class="code">%&lt;blockinstancecount(&quot;apple&quot;)&gt;%</span></p>
+<p class="Option-Description-2">displays the number of blocks named &quot;apple&quot; 
+ in the model.</p>
+<p class="Option-Title">CurveLength</p>
+<p class="Option-Description">Length of a curve.</p>
+<p class="Option-Title-2">Syntax:</p>
+<p class="Option-Description-2"><span class="code">%&lt;curvelength(&quot;id&quot;)&gt;%</span></p>
+<p class="Option-Description-2"><span class="hcp1">id</span> 
+ is the <span class="hcp1">guid</span> of an existing curve 
+ in the document.</p>
+<p class="Option-Title">Date</p>
+<p class="Option-Description">Current date.</p>
+<p class="Option-Title-2">Syntax:</p>
+<p class="Option-Description-2"><span class="code">%&lt;date&gt;%</span></p>
+<p class="Option-Description-2"><span class="code">%&lt;date(&quot;format&quot;)&gt;%</span></p>
+<p class="Option-Head-2">Text string examples</p>
+<p class="Option-Description-2">The date format can be any of the following 
+ strings:</p>
+<p class="Option-Description-3"><span class="code">%&lt;date(&quot;d&quot;)&gt;%</span> 
+ = 08/17/2000</p>
+<p class="Option-Description-3"><span class="code">%&lt;date(&quot;D&quot;)&gt;%</span>&#160;= 
+ Thursday, August 17, 2000</p>
+<p class="Option-Description-3"><span class="code">%&lt;date(&quot;f&quot;)&gt;%</span> 
+ = Thursday, August 17, 2000 16:32</p>
+<p class="Option-Description-3"><span class="code">%&lt;date(&quot;F&quot;)&gt;%</span> 
+ = Thursday, August 17, 2000 16:32:32</p>
+<p class="Option-Description-3"><span class="code">%&lt;date(&quot;g&quot;)&gt;%</span> 
+ = 08/17/2000 16:32</p>
+<p class="Option-Description-3"><span class="code">%&lt;date(&quot;G&quot;)&gt;%</span> 
+ = 08/17/2000 16:32:32</p>
+<p class="Option-Description-3"><span class="code">%&lt;date(&quot;m&quot;)&gt;%</span> 
+ = August 17</p>
+<p class="Option-Description-3"><span class="code">%&lt;date(&quot;r&quot;)&gt;%</span> 
+ = Thu, 17 Aug 2000 23:32:32 GMT</p>
+<p class="Option-Description-3"><span class="code">%&lt;date(&quot;s&quot;)&gt;%</span> 
+ = 2000-08-17T16:32:32</p>
+<p class="Option-Description-3"><span class="code">%&lt;date(&quot;t&quot;)&gt;%</span> 
+ = 16:32</p>
+<p class="Option-Description-3"><span class="code">%&lt;date(&quot;T&quot;)&gt;%</span> 
+ = 16:32:32</p>
+<p class="Option-Description-3"><span class="code">%&lt;date(&quot;dddd, 
+ MMMM dd yyyy&quot;)&gt;%</span> = Thursday, August 17 2000</p>
+<p class="Option-Description-3"><span class="code">%&lt;date(&quot;ddd, 
+ MMM d 'yy&quot;)&gt;%</span> = Thu, Aug 17 '00</p>
+<p class="Option-Description-3"><span class="code">%&lt;date(&quot;dddd, 
+ MMMM dd&quot;)&gt;%</span> = Thursday, August 17</p>
+<p class="Option-Description-3"><span class="code">%&lt;date(&quot;M/yy&quot;)&gt;%</span> 
+ = 8/00</p>
+<p class="Option-Description-3"><span class="code">%&lt;date(&quot;dd-MM-yy&quot;)&gt;%</span> 
+ = 17-08-00</p>
+<p class="Option-Title"><span class="hcp1">DateModified</span></p>
+<p class="Option-Description">Date this file was last saved.</p>
+<p class="Option-Title-2">Syntax:</p>
+<p class="Option-Description-2">Same as date.</p>
+<p class="Option-Title">DocumentText</p>
+<p class="Option-Description">Document text from the document.</p>
+<p class="Option-Title-2">Syntax:</p>
+<p class="Option-Description-2"><span class="code">%&lt;documenttext(&quot;key&quot;)&gt;%</span></p>
+<p class="Option-Description-2"><span class="hcp1">key</span> 
+ is the key for the DocumentText value to retrieve.</p>
+<p class="Option-Title">FileName</p>
+<p class="Option-Description">Path to the file.</p>
+<p class="Option-Title-2">Syntax:</p>
+<p class="Option-Description-2"><span class="code">%&lt;filename&gt;%</span></p>
+<p class="Option-Description-2"><span class="code">%&lt;filename&gt;% - 
+ creates the full path to the model</span></p>
+<p class="Option-Description-2"><span class="code">%&lt;filename(&quot;0&quot;)&gt;% 
+ - creates the full path to the model</span></p>
+<p class="Option-Description-2"><span class="code">%&lt;filename(&quot;1&quot;)&gt;% 
+ - short filename (includes file extension)</span></p>
+<p class="Option-Description-2"><span class="code">%&lt;filename(&quot;2&quot;)&gt;% 
+ - full path to model without file extension</span></p>
+<p class="Option-Description-2"><span class="code">%&lt;filename(&quot;3&quot;)&gt;% 
+ - short filename without extension</span></p>
+<p class="Option-Description-2">The number parameter is a mask to turn 
+ on certain features:</p>
+<p class="Option-Description-3"><span class="code">1 = short file name</span></p>
+<p class="Option-Description-3"><span class="code">2 = no extension</span></p>
+<p class="Option-Description-3"><span class="code">1+2 = 3 = short filename 
+ + no extension</span></p>
+<p class="Option-Title">ModelUnits</p>
+<p class="Option-Description">Active model units.</p>
+<p class="Option-Title-2">Syntax:</p>
+<p class="Option-Description-2"><span class="code">%&lt;modelunits&gt;%</span></p>
+<p class="Option-Title">Notes</p>
+<p class="Option-Description">Contents of the Notes.</p>
+<p class="Option-Title-2">Syntax:</p>
+<p class="Option-Description-2"><span class="code">%&lt;notes&gt;%</span></p>
+<p class="Option-Title">NumPages</p>
+<p class="Option-Description">Number of layout pages in the document.</p>
+<p class="Option-Title-2">Syntax:</p>
+<p class="Option-Description-2"><span class="code">%&lt;numpages&gt;%</span></p>
+<p class="Option-Title">ObjectName</p>
+<p class="Option-Description">Displays the object or block name if there 
+ is one.</p>
+<p class="Option-Title-2">Syntax:</p>
+<p class="Option-Description-2"><span style="font-family: Arial, Tahoma, Verdana, sans-serif; 
+										 font-size: 13px; line-height: 18.140625px; 
+										 orphans: auto; widows: auto; -webkit-text-stroke-width: 0px; 
+										 background-color: #f0f0f0; display: inline	 ! important ; 
+										 float: none;">%&lt;objectname(&quot;id&quot;)&gt;%</span> 
+ </p>
+<p class="Option-Title">PageName</p>
+<p class="Option-Description">Current layout name.</p>
+<p class="Option-Title-2">Syntax:</p>
+<p class="Option-Description-2"><span class="code">%&lt;pagename&gt;%</span></p>
+<p class="Option-Title">PageNumber</p>
+<p class="Option-Description">Current layout number.</p>
+<p class="Option-Title-2">Syntax:</p>
+<p class="Option-Description-2"><span class="code">%&lt;pagenumber&gt;%</span></p>
+<p class="Option-Title">UserText</p>
+<p class="Option-Description">Usertext for a given object / key combination. 
+ &#160;</p>
+<p class="Option-Title-2">Syntax:</p>
+<p class="Option-Description-2"><span class="code">%&lt;usertext(&quot;id&quot;,&quot;key&quot;)&gt;%</span></p>
+<p class="Option-Description-2"><span class="hcp1">id</span> 
+ is the <span class="hcp1">guid</span> of an existing object 
+ in the document.</p>
+<p class="Option-Description-2"><span class="hcp1">key</span> 
+ if the key of the UserText for the value to retrieve.</p>
+<p class="Option-Description-2">&#160;</p>
+</body>
+</html>

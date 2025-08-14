@@ -1,0 +1,151 @@
+
+<!doctype HTML public "-//W3C//DTD HTML 4.0 Frameset//EN">
+<html>
+<head>
+<meta http-equiv="Content-Type" content="text/html; charset=windows-1252">
+<meta http-equiv="Content-Language" content="en-US">
+<meta name="MS-HAID" content="ObjectDiagnosis">
+ <meta name="generator" content="Adobe RoboHelp 9">
+<title>DraftAngleAnalysis</title>
+<link rel="StyleSheet" href="../RhinoHelp.css" type="text/css">
+<link rel="StyleSheet" href="../jquery-ui-1.8.19.custom.css" type="text/css">
+<style title="hcp" type="text/css">
+<!--
+p.hcp1 { text-align:right; }
+a.hcp2 { position:relative; }
+td.hcp3 { border-top:Solid 1px #c0c0c0;
+vertical-align:top; }
+img.hcp4 { border:none; }
+td.hcp5 { border-top:Solid 1px #c0c0c0;
+vertical-align:top;
+padding-bottom:9px; }
+span.hcp6 { font-weight:bold; }
+-->
+</style>
+</head>
+<body>
+<script src="../ehlpdhtm.js" type="text/javascript" language="JavaScript1.2">
+</script><script type="text/javascript" language="JavaScript1.2" src="../RmaMedia.js">
+</script><script type="text/javascript" src="../jquery-1.7.1.min.js" language="JavaScript1.2">
+</script><script type="text/javascript" src="../jquery-ui-1.8.19.custom.min.js" language="JavaScript1.2">
+</script><script type="text/javascript" language="JavaScript1.2">
+//<![CDATA[
+$(document).ready((function() { $("#accordion1" ).accordion({collapsible:true, active: false, icons: { "header": "ui-icon-circle-plus", "headerSelected": "ui-icon-circle-minus" }}); }));
+//]]>
+</script>
+<table class="CommandTopStyle" style="left: 0px; top: 16px;" cellspacing="0" width="100%">
+<col style="width: 95%;">
+<col style="width: 5%;">
+<tr>
+<td bgcolor="#E6E6E6">
+<p class="CommandTop">DraftAngleAnalysis</p>
+</td>
+<td bgcolor="#E6E6E6">
+<p class="hcp1">&#160;</p>
+</td>
+</tr>
+</table>
+<div id="accordion1">
+<h3><a href="#" id="a19" class="hcp2">Where can I find this command?</a></h3>
+<table class="TableNormal" style="margin-left: 0px; left: 0px; top: 0px; height: 130px; margin-right: 0pt; margin-top: 0pt;" cellspacing="0px" width="100%" bgcolor="#E6E6E6">
+<col style="width: 33.333%;">
+<col style="width: 33.333%;">
+<col style="width: 33.333%;">
+<tr>
+<td class="hcp3">
+<p class="InfoHead-5"><img src="../image/Command_Icons/Draft%20angle%20analysis.png" alt="" border="0" class="hcp4">Toolbars</p>
+<p class="Menu-Descriptions"><a href="javascript:void(0);" style="position: relative;" id="a1" onmouseover="if (parseInt(navigator.appVersion) >= 4 &amp;&amp; typeof(BSPSPopupOnMouseOver) == 'function') BSPSPopupOnMouseOver(event);" class="BSSCPopup" onclick="BSSCPopup('../ToolbarMap/Surface_Analysis_Toolbar.htm');return false;">Surface&#160;Analysis</a></p>
+</td>
+<td class="hcp5">
+<p class="InfoHead-5"><img src="../image/icons/MenuIcon.png" alt="" border="0" class="hcp4">Menus</p>
+<p class="Menu-Descriptions"><a href="javascript:void(0);" style="position: relative;" id="a2" onmouseover="if (parseInt(navigator.appVersion) >= 4 &amp;&amp; typeof(BSPSPopupOnMouseOver) == 'function') BSPSPopupOnMouseOver(event);" class="BSSCPopup" onclick="BSSCPopup('../MenuMap/Analyze_menu.htm');return false;">Analyze</a></p>
+<p class="Menu-Descriptions-2">Surface<img src="../menuarrow.gif" alt="" border="0"></p>
+<p class="Menu-Descriptions-3">Draft&#160;Angle&#160;Analysis</p>
+</td>
+<td class="hcp5">
+<p class="InfoHead-5"><img src="../ctrlplus.png" alt="" border="0" class="hcp4">Shortcut</p>
+</td>
+</tr>
+</table>
+</div>
+<p class="Dialog-Box-Title">DraftAngleAnalysis command</p>
+<p>Visually evaluates surface draft-angle using false-color analysis.</p>
+<p>Draft angle is used to design injection-molded parts that must eject from molds.</p>
+<p><img src="../image/Topic_Illustrations/draftangleanalysis-001.png" alt="" border="0"></p>
+<p class="Procedure-Head">Steps</p>
+<p class="List-Step"><img src="../number-1.png" alt="" border="0" class="hcp4"><a href="javascript:void(0);" style="position: relative;" id="a45" onmouseover="if (parseInt(navigator.appVersion) >= 4 &amp;&amp; typeof(BSPSPopupOnMouseOver) == 'function') BSPSPopupOnMouseOver(event);" class="BSSCPopup" onclick="BSSCPopup('../Popup_Actions/Select_objects.htm');return false;">Select</a> objects.</p>
+<p class="List-Step"><img src="../number-2.png" alt="" border="0" class="hcp4">In the <span class="hcp6">Draft Angle</span> dialog box, set the angle for the color display.</p>
+<p class="Option-Description-2">The draft angle depends on the construction plane orientation. When the surface is vertical/perpendicular to the construction plane, the draft angle is zero. When the surface is parallel to the construction plane, the draft angle is 90 degrees.</p>
+<p class="List-Step"><img src="../number-3.png" alt="" border="0" class="hcp4">Adjust the density of the mesh if the level of detail is not fine enough.</p>
+<p class="Option-Head">Notes</p>
+<p class="List-Step"><img src="../round_bullet.gif" alt="" border="0">If you set the minimum and maximum angle to the same value, all portions of the surface that exceed the angle will be red.</p>
+<p class="Option-Description-2"><img src="../image/Topic_Illustrations/draftangleanalysis-002.png" alt="" border="0"></p>
+<p class="List-Step"><img src="../round_bullet.gif" alt="" border="0">The pull direction for <span class="hcp6">DraftAngleAnalysis</span> is the z-axis of the construction plane that is in the active viewport when the command starts.</p>
+<p class="List-Step"><img src="../round_bullet.gif" alt="" border="0">The normal direction of the surface is the same as the pull direction of the mold. You can check this with the <span class="hcp6"><a href="Dir.htm" id="a46" class="hcp2">Dir</a></span> command.</p>
+<p class="List-Step"><img src="../round_bullet.gif" alt="" border="0">Changing the construction plane before using <span class="hcp6">DraftAngleAnalysis</span> lets you define any direction as the pull direction.</p>
+<table class="CommandSubStyle" style="left: 0px; top: 16px;" cellspacing="0" width="100%">
+<col style="width: 95%;">
+<col style="width: 5%;">
+<tr>
+<td bgcolor="#E6E6E6">
+<p class="CommandTop"><a name="DraftAngleAnalysisOff642b3b9347ca42c9b00b820c00c373fa=1"></a><a name="DraftAngleAnalysisOff" id="DraftAngleAnalysisOff"></a>DraftAngleAnalysisOff</p>
+</td>
+<td bgcolor="#E6E6E6">
+<p class="hcp1">&#160;</p>
+</td>
+</tr>
+</table>
+<script type="text/javascript" language="JavaScript1.2">
+//<![CDATA[
+$(document).ready((function() { $("#accordion2" ).accordion({collapsible:true, active: false, icons: { "header": "ui-icon-circle-plus", "headerSelected": "ui-icon-circle-minus" }}); }));
+//]]>
+</script>
+<div id="accordion2">
+<h3><a href="#" id="a3" class="hcp2">Where can I find this command?</a></h3>
+<table class="TableNormal" style="margin-left: 0px; left: 0px; top: 0px; height: 130px; margin-right: 0pt; margin-top: 0pt;" cellspacing="0px" width="100%" bgcolor="#E6E6E6">
+<col style="width: 33.333%;">
+<col style="width: 33.333%;">
+<col style="width: 33.333%;">
+<tr>
+<td class="hcp3">
+<p class="InfoHead-5"><img src="../image/Command_Icons/Draft%20angle%20analysis.png" alt="" border="0" class="hcp4"><img src="../_rightbuttononly.png" alt="" border="0" class="hcp4">Toolbars</p>
+<p class="Menu-Descriptions"><a href="javascript:void(0);" style="position: relative;" id="a4" onmouseover="if (parseInt(navigator.appVersion) >= 4 &amp;&amp; typeof(BSPSPopupOnMouseOver) == 'function') BSPSPopupOnMouseOver(event);" class="BSSCPopup" onclick="BSSCPopup('../ToolbarMap/Surface_Analysis_Toolbar.htm');return false;">Surface&#160;Analysis</a></p>
+</td>
+<td class="hcp5">
+<p class="InfoHead-5"><img src="../image/icons/MenuIcon.png" alt="" border="0" class="hcp4">Menus</p>
+<div>
+
+<p class="Menu-Descriptions" style="position: relative;"><a href="javascript:void(0);" id="a47" style="position: relative; " onmouseover="if (parseInt(navigator.appVersion) >= 4 &amp;&amp; typeof(BSPSPopupOnMouseOver) == 'function') BSPSPopupOnMouseOver(event);" class="BSSCPopup" onclick="BSSCPopup('../Popup_MoreInformation/MenuWhatToDo.htm');return false;">Not&#160;on&#160;menus.</a></p>
+
+
+</div>
+<p class="Menu-Descriptions-2">Close the dialog box.</p>
+</td>
+<td class="hcp5">
+<p class="InfoHead-5"><img src="../ctrlplus.png" alt="" border="0" class="hcp4">Shortcut</p>
+</td>
+</tr>
+</table>
+</div>
+<p class="Dialog-Box-Title">DraftAngleAnalysisOff command</p>
+<p>Turns off draft angle analysis.</p>
+<h2>See Also</h2>
+<div>
+
+<p><a href="javascript:void(0);" id="a48" onmouseover="if (parseInt(navigator.appVersion) >= 4 &amp;&amp; typeof(BSPSPopupOnMouseOver) == 'function') BSPSPopupOnMouseOver(event);" class="BSSCPopup" onclick="BSSCPopup('../SeeAlso/SAK_ObjectDiagnostics.htm');return false;">Analyze objects.</a></p>
+
+</div>
+
+<script type="text/javascript" language="JavaScript1.2">//<![CDATA[
+	if( typeof( InitEffects ) != 'function' ) InitEffects = new Function();
+	InitEffects('a1','');
+	InitEffects('a19','');
+	InitEffects('a2','');
+	InitEffects('a3','');
+	InitEffects('a4','');
+	InitEffects('a45','');
+	InitEffects('a46','');
+	InitEffects('a47','');
+//]]></script>
+</body>
+</html>

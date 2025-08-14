@@ -1,0 +1,382 @@
+
+<!doctype HTML public "-//W3C//DTD HTML 4.0 Frameset//EN">
+<html>
+<head>
+<meta http-equiv="Content-Type" content="text/html; charset=windows-1252">
+<meta name="MS-HAID" content="MassProperties">
+ <meta name="generator" content="Adobe RoboHelp 9">
+<title>Mass Properties</title>
+<link rel="StyleSheet" href="../RhinoHelp.css" type="text/css">
+<style type="text/css">
+<!--
+body { background-color:#eeeeee; }
+-->
+</style>
+<style title="hcp" type="text/css">
+<!--
+img.hcp1 { border:none; }
+span.hcp2 { font-weight:bold; }
+a.hcp3 { position:relative; }
+span.hcp4 { font-style:italic; }
+-->
+</style>
+</head>
+
+<body><a name="642b3b9347ca42c9b00b820c00c373fa=1"></a>
+<script src="../ehlpdhtm.js" type="text/javascript" language="JavaScript1.2"></script>
+<script type="text/javascript" language="JavaScript1.2" src="../RmaMedia.js"></script>
+<p class="CommandTop"><a name="VolumeMassPropertiesClosedObjects"></a>Volume 
+ mass properties of closed/open objects</p>
+<p>The objects selected as part of the volume command must bound a volume. 
+ The simplest way to ensure this is to select solid objects (closed, manifold, 
+ and oriented with their normal direction pointing outward). However, there 
+ are cases where it is inconvenient to join objects into such a polysurface 
+ or mesh.</p>
+<p class="Option-Description-1">In these cases, volume mass properties 
+ can be computed from a collection of non-solid objects.</p>
+<p class="Option-Description-1">You are responsible for ensuring that:</p>
+<p class="List-Step-2"><img src="../round_bullet.gif" alt="" border="0" class="hcp1">The objects enclose a volume.</p>
+<p class="List-Step-2"><img src="../round_bullet.gif" alt="" border="0" class="hcp1">Each surface is on the boundary 
+ of the volume, not in its interior.</p>
+<p class="List-Step-2"><img src="../round_bullet.gif" alt="" border="0" class="hcp1">The surface or mesh normal points 
+ outward away from the volume.</p>
+<p class="Procedure-Head">Steps</p>
+<p class="List-Step"><img src="../number_onestep.gif" alt="" border="0" class="hcp1">Use the <span class="hcp2"><a href="../Commands/Dir.htm" id="a20" class="hcp3">Dir</a></span> 
+ command to check or modify the surface or mesh normal.</p>
+<p class="Option-Description-2"><img src="../image/Topic_Illustrations/Volume_Dir-001.png" alt="" border="0" class="hcp1"></p>
+<p class="Option-Description-2">Six rectangular surfaces or mesh faces 
+ with the correct orientation define the volume of the box.</p>
+<p class="Option-Description-2"><img src="../image/Topic_Illustrations/ValidOpenBrep-001.png" alt="" border="0" class="hcp1"></p>
+<p class="Option-Description-2"><img src="../image/Topic_Illustrations/ValidOpenMesh-001.png" alt="" border="0" class="hcp1"></p>
+<p class="Option-Description-2">Without the top of the box the volume mass 
+ properties commands will return a meaningless result.</p>
+<p class="Option-Description-2"><img src="../image/Topic_Illustrations/InvalidOpenBrep-001.png" alt="" border="0" class="hcp1"></p>
+<p class="Option-Description-2"><img src="../image/Topic_Illustrations/InvalidOpenMesh-001.png" alt="" border="0" class="hcp1"></p>
+<p class="CommandSub"><a name="VolumeMassPropertiesNonManifold"></a>Volume 
+ mass properties of non-manifold objects</p>
+<p>A polysurface or mesh for which every edge is shared by at most two 
+ faces is called a <span style="font-weight: bold; font-style: italic;">manifold</span>. 
+ The volume mass property commands assume that every face bounds the volume.</p>
+<p><img src="../image/Topic_Illustrations/NonManifoldBrep-001.png" alt="" border="0" class="hcp1"><br>
+<span class="hcp4">A non-manifold polysurface where every 
+ surface does not bound a volume. The volume mass properties commands will 
+ give a meaningless answer.</span></p>
+<p><img src="../image/Topic_Illustrations/ValidNonManifoldBrep-001.png" alt="" border="0" class="hcp1"></p>
+<p style="font-style: italic;">A non-manifold polysurface where every surface 
+ bounds a volume. The volume mass properties commands will return valid 
+ data.</p>
+<p class="CommandSub"><a name="VolumeMassPropertiesNonOriented"></a>Volume 
+ mass properties of non-oriented objects</p>
+<p>A polysurfaces or a mesh may have inconsistent orientations on the faces.</p>
+<p>Use the <span class="hcp2"><a href="../Commands/Dir.htm" id="a23" class="hcp3">Dir</a></span> 
+ command to display the face normals. A properly oriented solid will have 
+ outward pointing normals.</p>
+<p>This mesh has inconsistent normals.</p>
+<p><img src="../image/Topic_Illustrations/NonOrientedMesh-001.png" alt="" border="0" class="hcp1"></p>
+<p class="Procedure-Head">To change normals on some faces of a polysurface</p>
+<p class="List-Step"><img src="../number-1.png" alt="" border="0" class="hcp1">Use the <span class="hcp2"><a href="../Commands/Explode.htm" id="a24" class="hcp3">Explode</a></span> 
+ command or the <span class="hcp2"><a href="../Commands/ExtractSrf.htm" id="a25" class="hcp3">ExtractSrf</a></span> 
+ command to isolate the offending faces.</p>
+<p class="List-Step"><img src="../number-2.png" alt="" border="0" class="hcp1">Use the <span class="hcp2"><a href="../Commands/Dir.htm" id="a26" class="hcp3">Dir</a></span> 
+ command on individual faces to properly orient the normals.</p>
+<p class="List-Step"><img src="../number-3.png" alt="" border="0" class="hcp1">Use the <span class="hcp2"><a href="../Commands/Join.htm" id="a27" class="hcp3">Join</a></span> 
+ command to reconstruct the polysurface.</p>
+<p class="Procedure-Head">To change normals on non-oriented meshes</p>
+<p class="List-Step"><img src="../number_onestep.gif" alt="" border="0" class="hcp1">Use the <span class="hcp2"><a href="../Commands/UnifyMeshNormals.htm" id="a28" class="hcp3">UnifyMeshNormals</a></span> 
+ command.</p>
+<p class="Option-Description-2">The fixed mesh with consistent, outward 
+ pointing normals.</p>
+<p class="Option-Description-2"><img src="../image/Topic_Illustrations/NonOrientedMesh-004.png" alt="" border="0" class="hcp1"></p>
+<p class="CommandSub"><a name="mass_properties_calculation_details"></a>Mass 
+ properties calculation details</p>
+<p>Different disciplines and textbooks use different, and sometimes contradictory, 
+ nomenclature and notation when defining various moments. The information 
+ in the area or volume moments report can be used to compute any of these 
+ moments. In order to get the particular moment you need, you may have 
+ to combine several of the values from the moments report.</p>
+<p class="Option-Head">Example</p>
+<p>The area moments report for a constant <font style="font-style: italic;">z</font> 
+ plane with corners at 0,0,0 and 6,10,0 is shown below.</p>
+<p>Area = 60 (+/- 1e-008)</p>
+<p class="Option-Description-2">Area Centroid = 3,5,0 (+/- 1e-009,1e-009,0)</p>
+<p class="Option-Description-2">Area Moments:</p>
+<p class="Option-Description-2">First Moments<br>
+x: 180 (+/- 1e-007)<br>
+y: 300 (+/- 1e-007)<br>
+z: 0 (+/- 0)</p>
+<p class="Option-Description-2">Second Moments<br>
+xx: 720 (+/- 1e-007)<br>
+yy: 2000 (+/- 1e-006)<br>
+zz: 0 (+/- 0)</p>
+<p class="Option-Description-2">Product Moments<br>
+xy: 900 (+/- 1e-007)<br>
+yz: 0 (+/- 0)<br>
+zx: 0 (+/- 0)</p>
+<p class="Option-Description-2">Area Moments of Inertia about World Coordinate 
+ Axes<br>
+Ix: 2000 (+/- 1e-006)<br>
+Iy: 720 (+/- 1e-007)<br>
+Iz: 2720 (+/- 1e-006)</p>
+<p class="Option-Description-2">Area Radii of Gyration about World Coordinate 
+ Axes<br>
+Rx: 5.77350269 (+/- 1e-009)<br>
+Ry: 3.46410162 (+/- 1e-009)<br>
+Rz: 6.73300329 (+/- 1e-009)</p>
+<p class="Option-Description-2">Area Moments of Inertia about Centroid 
+ Coordinate Axes<br>
+Ix: 500 (+/- 1e-007)<br>
+Iy: 180 (+/- 1e-007)<br>
+Iz: 680 (+/- 1e-007)</p>
+<p class="Option-Description-2">Area Radii of Gyration about Centroid Coordinate 
+ Axes<br>
+Rx: 2.88675135 (+/- 1e-009)<br>
+Ry: 1.73205081 (+/- 1e-009)<br>
+Rz: 3.36650165 (+/- 1e-009)</p>
+<p>The numbers shown in parenthesis report the accuracy of the computation.</p>
+<p>Precise descriptions of the values in the area and volume moments report 
+ are given below.</p>
+<p class="Option-Head">First moments</p>
+<p>The area first moments have units of length<span class="superscript">3</span>. 
+ The volume first moments have units of length<span class="superscript">4</span>. 
+ When discussing area moments in the x-y plane, some disciplines and textbooks 
+ use the symbol M<span class="subscript">x</span>, to denote the value 
+ reported as &quot;First Moments y:&quot; while other disciplines and textbooks 
+ use the same symbol to denote the value reported as &quot;First Moments 
+ x:&quot;. A similar confusing situation involves the symbol M<span class="subscript">y</span>.</p>
+<p>In terms of integrals, the area first moments are defined by:</p>
+<p class="Option-Description-2">Area first moment x: value = integral of 
+ <span class="hcp4">x dA</span> over the area,</p>
+<p class="Option-Description-2">Area first moment y: value = integral of 
+ <span class="hcp4">y dA</span> over the area,</p>
+<p class="Option-Description-2">Area first moment z: value = integral of 
+ <span class="hcp4">z dA</span> over the area.</p>
+<p>Similarly, the volume first moments are defined by:</p>
+<p class="Option-Description-2">Volume first moment x: value = integral 
+ of <span class="hcp4">x dV</span> over the volume,</p>
+<p class="Option-Description-2">Volume first moment y: value = integral 
+ of <span class="hcp4">y dV</span> over the volume,</p>
+<p class="Option-Description-2">Volume first moment z: value = integral 
+ of <span class="hcp4">z dV</span> over the volume.</p>
+<p>For either an area or a volume, the relationship between the first moments, 
+ the area or volume, and the area centroid is:</p>
+<p class="Option-Description-2">Centroid x coordinate = (first moment x: 
+ value)<span class="hcp4">/M</span>,</p>
+<p class="Option-Description-2">Centroid y coordinate = (first moment y: 
+ value)<span class="hcp4">/M</span>,</p>
+<p class="Option-Description-2">Centroid z coordinate = (first moment z: 
+ value)<span class="hcp4">/M</span>,</p>
+<p>where <span class="hcp4">M</span> is the area or volume.</p>
+<p class="Option-Head">Second moments</p>
+<p>The area second moments have units of length<span class="superscript">4</span>. 
+ The volume second moments have units of length<span class="superscript">5</span>.</p>
+<p>In terms of integrals, the area second moments are defined by:</p>
+<p class="Option-Description-2">Area second moment xx: value = integral 
+ of <span class="hcp4">x<span class="superscript">2</span> 
+ dA</span> over the area,</p>
+<p class="Option-Description-2">Area second moment yy: value = integral 
+ of <span class="hcp4">y<span class="superscript">2</span> 
+ dA</span> over the area,</p>
+<p class="Option-Description-2">Area second moment zz: value = integral 
+ of <span class="hcp4">z<span class="superscript">2</span> 
+ dA</span> over the area.</p>
+<p>Similarly, volume second moments are defined by:</p>
+<p class="Option-Description-2">Volume second moment xx: value = integral 
+ of <span class="hcp4">x<span class="superscript">2</span> 
+ dV</span> over the volume,</p>
+<p class="Option-Description-2">Volume second moment yy: value = integral 
+ of <span class="hcp4">y<span class="superscript">2</span> 
+ dV</span> over the volume,</p>
+<p class="Option-Description-2">Volume second moment zz: value = integral 
+ of <span class="hcp4">z<span class="superscript">2</span> 
+ dV</span> over the volume.</p>
+<p class="Option-Head">Product moments</p>
+<p>The area product moments have units of length<span class="superscript">4</span>. 
+ The volume product moments have units of length<span class="superscript">5</span>.</p>
+<p>In terms of integrals, the area product moments are defined by:</p>
+<p class="Option-Description-2">Area product moment xy: value = integral 
+ of <span class="hcp4">xy dA</span> over the area,</p>
+<p class="Option-Description-2">Area product moment yz: value = integral 
+ of <span class="hcp4">yz dA</span> over the area,</p>
+<p class="Option-Description-2">Area product moment zx: value = integral 
+ of <span class="hcp4">zx dA</span> over the area.</p>
+<p>Similarly, volume product moments are defined by:</p>
+<p class="Option-Description-2">Volume product moment xy: value = integral 
+ of <span class="hcp4">xy dV</span> over the volume,</p>
+<p class="Option-Description-2">Volume product moment yz: value = integral 
+ of <span class="hcp4">yz dV</span> over the volume,</p>
+<p class="Option-Description-2">Volume product moment zx: value = integral 
+ of <span class="hcp4">zx dV</span> over the volume.</p>
+<p>For either an area or a volume, products of inertia are useful for computing 
+ moments of inertia about axes that are not parallel to a coordinate axis. 
+ In particular, an area moment of inertia about any axis can be expressed 
+ as a linear combination of the area, area first moments, area second moments, 
+ and area product moments.</p>
+<p class="Option-Head">Moments of inertia about world-coordinate axes</p>
+<p>The area moments of inertia have units of length<span class="superscript">4</span>. 
+ The volume moments of inertia have units of length<span class="superscript">5</span>. 
+ It is fairly standard to use the symbols <span class="hcp4">Ix</span>, 
+ <span class="hcp4">Iy</span>, and <span class="hcp4">Iz</span> 
+ to denote the area moments of inertia about the world <span class="hcp4">x-axis</span>, 
+ <span class="hcp4">y-axis</span>, and <span class="hcp4">z-axis</span>, 
+ respectively.</p>
+<p>In terms of integrals, the area moments of inertia about the world axes 
+ are defined by:</p>
+<p class="Option-Description-2"><span class="hcp4">I</span><span 
+	 class="subscript">x</span> <span class="hcp4">= integral 
+ of (y</span><span class="superscript">2</span> <span class="hcp4">+ 
+ z</span><span class="superscript">2</span><span class="hcp4">) 
+ dA</span> over the area,</p>
+<p class="Option-Description-2"><span class="hcp4">I</span><span 
+	 class="subscript">y</span> <span class="hcp4">= integral 
+ of (z</span><span class="superscript">2</span> <span class="hcp4">+ 
+ x</span><span class="superscript">2</span><span class="hcp4">) 
+ dA</span> over the area,</p>
+<p class="Option-Description-2"><span class="hcp4">I</span><span 
+	 class="subscript">z</span> <span class="hcp4">= integral 
+ of (x</span><span class="superscript">2</span> <span class="hcp4">+ 
+ y</span><span class="superscript">2</span><span class="hcp4">) 
+ dA</span> over the area.</p>
+<p>Volume moments of inertia are defined in a similar manner.</p>
+<p>For either an area or a volume, the moments of inertia about the world 
+ axes are defined in terms of second moments by:</p>
+<p class="Option-Description-2"><span class="hcp4">I<span 
+	 class="subscript">x</span></span> = second moment yy: value + second 
+ moment zz: value,</p>
+<p class="Option-Description-2"><span class="hcp4">I<span 
+	 class="subscript">y</span></span> = second moment zz: value + second 
+ moment xx: value,</p>
+<p class="Option-Description-2"><span class="hcp4">I<span 
+	 class="subscript">z</span></span> = second moment xx: value + second 
+ moment yy: value.</p>
+<p class="Option-Head">Radii of gyration about world-coordinate axes</p>
+<p>The radii of gyration have units of length. Engineering references and 
+ textbooks frequently use <span class="hcp4">R</span> or 
+ <span class="hcp4">k</span> to denote radii of gyration. 
+ The area radius of gyration about a 3-D axis is defined to be the square 
+ root of (area moment of inertia about the axis)/area.</p>
+<p>Similarly, the volume radius of gyration is defined as the square root 
+ of (volume moment of inertia about the axis)/volume.</p>
+<p>For either an area or a volume, radii of gyration about the world axes 
+ in the area moments report are computed as:</p>
+<p class="Option-Description-2"><span class="hcp4">R<span 
+	 class="subscript">x</span></span> = sqrt( I<span class="subscript">x</span> 
+ / M ),</p>
+<p class="Option-Description-2"><span class="hcp4">R<span 
+	 class="subscript">y</span></span> = sqrt( I<span class="subscript">y</span> 
+ / M ),</p>
+<p class="Option-Description-2"><span class="hcp4">R<span 
+	 class="subscript">z</span></span> = sqrt( I<span class="subscript">z</span> 
+ / M ),</p>
+<p>where <span class="hcp4">M</span> is the area or volume.</p>
+<p>Here the <span class="hcp4">I<span class="subscript">x</span></span>, 
+ <span class="hcp4">I<span class="subscript">y</span></span>, 
+ and <span class="variable">I<span class="subscript">z</span></span> are 
+ the area moments of inertia about the world axes.</p>
+<p class="Option-Head">Moments of inertia about centroid-coordinate axes</p>
+<p>The area moments of inertia about the centroid have units of length<span 
+	 class="superscript">4</span>. The volume moments of inertia about 
+ the centroid have units of length<span class="superscript">5</span>. It 
+ is also fairly standard to use the symbols <span class="hcp4">Ix</span>, 
+ <span class="hcp4">Iy</span>, and <span class="hcp4">Iz</span> 
+ to denote these area moments of inertia.</p>
+<p>In terms of integrals, the area moments of inertia about the object's 
+ area centroid are defined by:</p>
+<p class="Option-Description-2"><span class="hcp4">I<span 
+	 class="subscript">x</span></span> = integral of <span class="hcp4">((y-y<span 
+	 class="subscript">0</span>)<span class="superscript">2</span></span> 
+ +<span class="hcp4">( z-z<span class="subscript">0</span>)<span 
+	 class="superscript">2</span>) dA</span> over the area,</p>
+<p class="Option-Description-2"><span class="hcp4">I<span 
+	 class="subscript">y</span> = integral of ((z-z<span class="subscript">0</span>)<span 
+	 class="superscript">2</span></span> +<span class="hcp4">( 
+ x-x<span class="subscript">0</span>)<span class="superscript">2</span>) 
+ dA</span> over the area,</p>
+<p class="Option-Description-2"><span class="hcp4">I</span><span 
+	 class="subscript">z</span> = integral of <span class="hcp4">((x-x</span><span 
+	 class="subscript">0</span><span class="variable">)</span><span class="superscript">2</span> 
+ + <span class="variable">(y-y</span><span class="subscript">0</span><span 
+	 class="variable">)</span><span class="superscript">2</span><span class="hcp4">) 
+ dA</span> over the area,</p>
+<p>Here (<span class="hcp4">x<span class="subscript">0</span></span>&gt;, 
+ <span class="hcp4">y<span class="subscript">0</span></span>, 
+ <span class="variable">z<span class="subscript">0</span></span>) is the 
+ area centroid.</p>
+<p>Volume moments of inertia about the volume centroid are defined in a 
+ similar manner.</p>
+<p>The area (or volume) moments of inertia are expressed in terms second 
+ moments, first and volume):</p>
+<p class="Option-Description-2"><span class="hcp4">I<span 
+	 class="subscript">x</span></span> = second moment yy: value</p>
+<p class="Option-Description-3">+ second moment zz: value</p>
+<p class="Option-Description-3">- 2*<span class="hcp4">y</span><span 
+	 class="subscript" style="font-style: italic;">0</span>*(first moment 
+ y: value)</p>
+<p class="Option-Description-3">- 2*<span class="hcp4">z</span><span 
+	 class="subscript" style="font-style: italic;">0</span>*(first moment 
+ z: value)</p>
+<p class="Option-Description-3">+ (<span class="hcp4">y</span><span 
+	 class="subscript" style="font-style: italic;">0</span><span class="superscript" 
+	 style="font-style: italic;">2</span><span class="hcp4">+z</span><span 
+	 class="subscript" style="font-style: italic;">0</span><span class="superscript" 
+	 style="font-style: italic;">2</span>)*<span class="hcp4">M</span>,</p>
+<p class="Option-Description-2"><span class="hcp4">I<span 
+	 class="subscript">y</span></span> = second moment zz: value</p>
+<p class="Option-Description-3">+ second moment xx: value</p>
+<p class="Option-Description-3">- 2*<span class="hcp4">z</span><span 
+	 class="subscript" style="font-style: italic;">0</span>*(first moment 
+ z: value)</p>
+<p class="Option-Description-3">- 2*<span class="hcp4">x</span><span 
+	 class="subscript" style="font-style: italic;">0</span>*(first moment 
+ x: value)</p>
+<p class="Option-Description-3">+ (<span class="hcp4">z</span><span 
+	 class="subscript" style="font-style: italic;">0</span><span class="superscript" 
+	 style="font-style: italic;">2</span><span class="hcp4">+x</span><span 
+	 class="subscript" style="font-style: italic;">0</span><span class="superscript" 
+	 style="font-style: italic;">2</span>)*<span class="hcp4">M</span>,</p>
+<p class="Option-Description-2"><span class="hcp4">I<span 
+	 class="subscript">z</span></span> = second moment xx: value</p>
+<p class="Option-Description-3">+ second moment yy: value</p>
+<p class="Option-Description-3">- 2*<span class="hcp4">x</span><span 
+	 class="subscript" style="font-style: italic;">0</span>*(first moment 
+ x: value)</p>
+<p class="Option-Description-3">- 2*<span class="hcp4">y</span><span 
+	 class="subscript" style="font-style: italic;">0</span>*(first moment 
+ y: value)</p>
+<p class="Option-Description-3">+ (<span class="hcp4">x</span><span 
+	 class="subscript" style="font-style: italic;">0</span><span class="superscript" 
+	 style="font-style: italic;">2</span><span class="hcp4">+y</span><span 
+	 class="subscript" style="font-style: italic;">0</span><span class="superscript" 
+	 style="font-style: italic;">2</span>) *<span class="hcp4">M</span>,</p>
+<p>where <span class="hcp4">M</span> is the area or volume.</p>
+<p class="Option-Head">Radii of gyration about centroid-coordinate axes</p>
+<p>The radii of gyration about the centroid have units of length. For an 
+ area or a volume, the radii of gyration about the centroid in the moments 
+ report are computed as:</p>
+<p class="Option-Description-2"><span class="hcp4">R<span 
+	 class="subscript">x</span></span> = sqrt<span class="hcp4">( 
+ Ix / M )</span>,</p>
+<p class="Option-Description-2"><span class="hcp4">R<span 
+	 class="subscript">y</span></span> = sqrt<span class="hcp4">( 
+ Iy / M ),</span></p>
+<p class="Option-Description-2"><span class="hcp4">R<span 
+	 class="subscript">z</span></span> = sqrt<span class="hcp4">( 
+ Iz / M ),</span></p>
+<p>where <span class="hcp4">M</span> is the area or volume.</p>
+<p>Here the <span class="hcp4">I<span class="subscript">x</span></span>, 
+ <span class="hcp4">I<span class="subscript">y</span></span>, 
+ and <span class="variable">I<span class="subscript">z</span></span> are 
+ the area (or volume) moments of inertia about the area or volume centroid.</p>
+
+
+<script type="text/javascript" language="JavaScript1.2">//<![CDATA[
+	if( typeof( InitEffects ) != 'function' ) InitEffects = new Function();
+	InitEffects('a27','');
+	InitEffects('a28','');
+	InitEffects('a20','');
+	InitEffects('a23','');
+	InitEffects('a24','');
+	InitEffects('a25','');
+	InitEffects('a26','');
+//]]></script>
+</body>
+</html>

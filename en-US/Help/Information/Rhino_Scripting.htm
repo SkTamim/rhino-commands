@@ -1,0 +1,1287 @@
+
+<!doctype HTML public "-//W3C//DTD HTML 4.0 Frameset//EN">
+<html>
+<head>
+<meta http-equiv="Content-Type" content="text/html; charset=windows-1252">
+<meta name="MS-HAID" content="Scripting">
+ <meta name="generator" content="Adobe RoboHelp 9">
+<title>Command Macros and Scripting</title>
+<link rel="StyleSheet" href="../RhinoHelp.css" type="text/css">
+<link rel="StyleSheet" href="../jquery-ui-1.8.19.custom.css" type="text/css">
+<script type="text/javascript" src="../jquery-1.7.1.min.js" language="JavaScript1.2"></script>
+<script type="text/javascript" src="../jquery-ui-1.8.19.custom.min.js" language="JavaScript1.2"></script>
+<style title="hcp" type="text/css">
+<!--
+a.hcp1 { position:relative; }
+td.hcp2 { border-top:Solid 1px #c0c0c0;
+vertical-align:top; }
+img.hcp3 { border:none; }
+td.hcp4 { border-top:Solid 1px #c0c0c0;
+vertical-align:top;
+padding-bottom:9px; }
+tr.hcp5 { vertical-align:top; }
+td.hcp6 { border-bottom:Solid 1px #000000; }
+b.hcp7 { font-weight:bold; }
+table.hcp8 { vertical-align:top; }
+td.hcp9 { border-left:Solid 1px #e6e6e6;
+border-right:Solid 1px #e6e6e6;
+border-bottom:Solid 1px #e6e6e6;
+padding-right:5px;
+padding-left:0px; }
+td.hcp10 { border-right:Solid 1px #e6e6e6;
+border-bottom:Solid 1px #e6e6e6;
+padding-right:5px;
+padding-left:0px; }
+span.hcp11 { font-weight:bold; }
+td.hcp12 { padding-right:5px;
+padding-left:0px; }
+font.hcp13 { font-weight:bold; }
+a.hcp14 { position:relative;
+font-weight:bold; }
+p.hcp15 { position:relative;
+font-weight:bold; }
+-->
+</style>
+</head>
+
+<body><a name="642b3b9347ca42c9b00b820c00c373fa=22"></a>
+<script src="../ehlpdhtm.js" type="text/javascript" language="JavaScript1.2"></script>
+<script type="text/javascript" language="JavaScript1.2" src="../RmaMedia.js"></script>
+<p class="CommandTop">Command Macros and Scripting</p>
+<script type="text/javascript" language="JavaScript1.2">//<![CDATA[
+$(document).ready((function() { $("#accordion1" ).accordion({collapsible:true, active: false, icons: { "header": "ui-icon-circle-plus", "headerSelected": "ui-icon-circle-minus" }}); }));
+//]]></script>
+<div id="accordion1">
+	<h3><a href="#" id="a12" class="hcp1">Where can I find 
+	 these commands?</a></h3>
+	<table class="TableNormal" style="margin-left: 0px; left: 0px; top: 0px; 
+			 height: 130px; margin-right: 0pt; margin-top: 0pt;" cellspacing="0px" width="100%" bgcolor="#E6E6E6">
+		<col style="width: 33.333%;">
+		<col style="width: 33.333%;">
+		<col style="width: 33.333%;">
+		<tr>
+			<td class="hcp2"><p 
+				 class="InfoHead-5"><img src="../_a_blank.png" alt="" border="0" class="hcp3">Toolbars</p>
+			<div>
+
+<p class="Menu-Descriptions" style="position: relative;"><a href="javascript:void(0);" id="a1438" style="position: relative; " onmouseover="if (parseInt(navigator.appVersion) >= 4 &amp;&amp; typeof(BSPSPopupOnMouseOver) == 'function') BSPSPopupOnMouseOver(event);" class="BSSCPopup" onclick="BSSCPopup('../Popup_MoreInformation/ToolbarWhatToDo.htm');return false;">Not&#160;on&#160;toolbars.</a></p>
+
+
+</div></td>
+			<td class="hcp4"><p class="InfoHead-5"><img src="../image/icons/MenuIcon.png" alt="" border="0" class="hcp3">Menus</p>
+			<div>
+
+<p class="Menu-Descriptions" style="position: relative;"><a href="javascript:void(0);" id="a1439" style="position: relative; " onmouseover="if (parseInt(navigator.appVersion) >= 4 &amp;&amp; typeof(BSPSPopupOnMouseOver) == 'function') BSPSPopupOnMouseOver(event);" class="BSSCPopup" onclick="BSSCPopup('../Popup_MoreInformation/MenuWhatToDo.htm');return false;">Not&#160;on&#160;menus.</a></p>
+
+
+</div></td>
+			<td class="hcp4"><p class="InfoHead-5"><img src="../ctrlplus.png" alt="" border="0" class="hcp3">Shortcut</p></td>
+		</tr>
+	</table>
+</div>
+<p class="Dialog-Box-Title">Command Macros and Scripting</p>
+<p>All Rhino commands can be used in command macros. Command macros can 
+ be run by typing the command at the command prompt, from toolbar buttons, 
+ <a href="../Options/Keyboard.htm" id="a2" class="hcp1">shortcut 
+ keys</a>, <a href="../Options/Aliases.htm" id="a3" class="hcp1">command 
+ aliases</a>, from the <a href="Rhino_Scripting.htm#ReadCommandFile_command" id="a4" class="hcp1">ReadCommandFile</a> 
+ command, or using the <a href="../Commands/Paste.htm" id="a5" class="hcp1">Paste</a> 
+ command into Rhino's command stream.</p>
+<h3>Writing Command Macros</h3>
+<p>Write command macros just as you would type the command sequence at 
+ the command line. A space between characters or a new line act like pressing 
+ <a href="javascript:void(0);" id="a1431" style="position: relative;" onmouseover="if (parseInt(navigator.appVersion) >= 4 &amp;&amp; typeof(BSPSPopupOnMouseOver) == 'function') BSPSPopupOnMouseOver(event);" class="BSSCPopup" onclick="BSSCPopup('../Popup_Actions/Enter_key.htm');return false;">Enter</a> at the command line.</p>
+<p class="Option-Head">Special characters</p>
+<table cellspacing="0">
+	<col>
+	<col>
+	<tr class="hcp5">
+		<td class="hcp6"><p class="Option-Title">Character</p></td>
+		<td class="hcp6"><p class="Option-Title">Meaning 
+		 in macro</p></td>
+	</tr>
+	<tr class="hcp5">
+		<td><p class="Option-Description">*<br>
+		(asterisk)</p></td>
+		<td><p class="Table-Body"><a name="Repeat_asterisk" id="Repeat_asterisk"></a>Causes 
+		 the command to repeat automatically without pressing <a href="javascript:void(0);" id="a58" style="position: relative;" onmouseover="if (parseInt(navigator.appVersion) >= 4 &amp;&amp; typeof(BSPSPopupOnMouseOver) == 'function') BSPSPopupOnMouseOver(event);" class="BSSCPopup" onclick="BSSCPopup('../Popup_Actions/Enter_key.htm');return false;">Enter</a> to restart.</p></td>
+	</tr>
+	<tr class="hcp5">
+		<td><p class="Option-Description"><b class="hcp7">!</b><br>
+		(exclamation point)</p></td>
+		<td><p class="Table-Body"><a name="screamer_character" id="screamer_character"></a>Cancels 
+		 the previous command.</p>
+		<p class="Table-Body">An exclamation point (!) and a space in the 
+		 beginning of a macro cancels any previous command. At other locations, 
+		 it cancels the macro. If necessary, the exclamation point can 
+		 be used at the end of the macro.</p></td>
+	</tr>
+	<tr class="hcp5">
+		<td><p class="Option-Description"><b class="hcp7">_</b><br>
+		(underscore)</p></td>
+		<td><p class="Table-Body"><a name="underscore_character" id="underscore_character"></a>Runs 
+		 command as English command name.</p>
+		<p class="Table-Body">Rhino can be localized in many languages. 
+		 The non-English versions will have commands, prompts, command 
+		 options, dialog boxes, menus, etc., translated into their respective 
+		 languages. English commands will not work in these versions.</p>
+		<p class="Table-Body">For scripts written in English to work on 
+		 all computers (regardless of the language of Rhino), the scripts 
+		 need to force Rhino to interpret all commands as English command 
+		 names.</p>
+		<p class="Table-Body">For example: In the English version of Rhino, 
+		 the following macro works:</p>
+		<p class="Table-Body">Circle 3Point 0,0,0 1,1,0 0,3,0</p>
+		<p class="Table-Body">But in the French version of Rhino, this 
+		 won't work. Instead you need one of these macros:</p>
+		<p class="Table-Body">Cercle 3Point 0,0,0 1,1,0 0,3,0<br>
+		_Circle _3Point 0,0,0 1,1,0 0,3,0</p>
+		<p class="Table-Body">To make sure macros work worldwide, write 
+		 them in English and put _ in front of all command names and options.</p></td>
+	</tr>
+	<tr class="hcp5">
+		<td><p class="Option-Description"><b class="hcp7">-</b><br>
+		(hyphen)</p></td>
+		<td><p class="Table-Body"><a name="hyphen_character" id="hyphen_character"></a>Suppress 
+		 dialog box.</p>
+		<p class="Table-Body">All commands can be made into macros at the 
+		 command line (even commands that have dialog boxes by default). 
+		 To suppress the dialog box and use command-line options, prefix 
+		 the command name with a hyphen (-).</p></td>
+	</tr>
+	<tr class="hcp5">
+		<td><p class="Option-Description"><b class="hcp7">'</b><br>
+		(apostrophe)</p></td>
+		<td><p class="Table-Body"><a name="apostrophe_character" id="apostrophe_character"></a>The 
+		 next command is a nestable command.</p>
+		<p class="Table-Body">View and construction plane manipulation 
+		 and object snaps are nestable. Geometry creation commands are 
+		 not nestable.</p>
+		<p class="Table-Body"><a href="../User_Interface/Object_Snaps.htm" id="a6" class="hcp1">One-shot 
+		 object snaps</a> and sub-object picking filters are automatically 
+		 nestable and do not require an apostrophe.</p></td>
+	</tr>
+	<tr class="hcp5">
+		<td><p class="Option-Description"><b class="hcp7">\</b><br>
+		(backslash)</p></td>
+		<td><p class="Table-Body"><a name="backslash_character" id="backslash_character"></a>If 
+		 the first character in a toolbar macro is not &quot;!&quot; and 
+		 the last character is&quot; \&quot;, the script runs on the command 
+		 line without <b>Enter</b>, so more information can be added.</p>
+		<p class="Table-Body">This feature is useful for building a command 
+		 string out of parts like digits, decimal points, angles (such 
+		 as &quot;&lt;45&quot;) that are on buttons, making a &quot;numeric 
+		 keypad&quot; on the screen.</p></td>
+	</tr>
+	<tr class="hcp5">
+		<td><p class="Option-Description"><b class="hcp7">~</b><br>
+		(tilde)</p></td>
+		<td><p class="Table-Body"><a name="Tilde_character" id="Tilde_character"></a>Suppresses 
+		 command options for clutter free command feedback. The options 
+		 still work as usual.</p></td>
+	</tr>
+	<tr class="hcp5">
+		<td><p class="Option-Description"><b class="hcp7">;</b></p>
+		<p class="Option-Description"><b class="hcp7">(semicolon)</b></p></td>
+		<td><p class="Table-Body"><a name="semi-colon_character" id="semi-colon_character"></a>Comment.</p>
+		<p class="Table-Body">Lines beginning with a semicolon (;) are 
+		 not part of the macro, but let you document the macro or try alternative 
+		 input.</p>
+		<p class="Table-Body">For example:</p>
+		<p class="Table-Body">; This is a test macro<br>
+		_Circle 0,0,0 15<br>
+		_Line 0,0,0 pause ;15,0,0<br>
+		; Line 0,0,0 0,15,0<br>
+		_Line 0,0,0 -15,0,0</p></td>
+	</tr>
+</table>
+<p class="Option-Head">Examples</p>
+<p class="Option-Title">Draw a circle</p>
+<p class="Option-Description">This macro creates a circle centered at 5,5 
+ with a radius of 10:</p>
+<p class="Option-Description-2"><span class="code">! _-Circle 5,5 10</span></p>
+<p class="Option-Description">The spaces between the entries are the same 
+ places you would press <a href="javascript:void(0);" id="a1432" style="position: relative;" onmouseover="if (parseInt(navigator.appVersion) >= 4 &amp;&amp; typeof(BSPSPopupOnMouseOver) == 'function') BSPSPopupOnMouseOver(event);" class="BSSCPopup" onclick="BSSCPopup('../Popup_Actions/Enter_key.htm');return false;">Enter</a> 
+ when typing the command by hand.</p>
+<p class="Option-Title">Deselect objects and start the Move command</p>
+<p class="Option-Description">This macro starts the <a href="../Commands/Move.htm" id="a8" class="hcp1">Move</a> 
+ command, but makes sure no objects are selected before asking you to select 
+ objects to move:</p>
+<p class="Option-Description-2"><span class="code">! _SelNone _Move</span></p>
+<p class="Option-Title">Create a curve through points</p>
+<p class="Option-Description">This macro creates a set of three points, 
+ selects them all, and fits a polyline through the points:</p>
+<p class="Option-Description-2"><span class="code">! _SelAll _Points _Pause 
+ _Pause _Pause _Enter _Invert _CurveThroughPt _EnterEnd</span></p>
+<p class="Option-Description">How this script works:</p>
+<table cellspacing="0" class="hcp8">
+	<col>
+	<col>
+	<tr class="hcp5">
+		<td style="border: Solid 1px #e6e6e6; padding-right: 5px; padding-left: 0px;"><p 
+			 class="Table-Body"><b class="hcp7">! _SelAll</b></p></td>
+		<td style="border-top: Solid 1px #e6e6e6; border-right: Solid 1px #e6e6e6; 
+			 border-bottom: Solid 1px #e6e6e6; padding-right: 5px; padding-left: 0px;"><p 
+			 class="Table-Body">Cancels all previous commands and selects 
+		 all the objects currently in the model.</p></td>
+	</tr>
+	<tr class="hcp5">
+		<td class="hcp9"><p 
+			 class="Table-Body"><b class="hcp7">_Points</b></p></td>
+		<td class="hcp10"><p class="Table-Body">Runs 
+		 the <span class="hcp11"><a href="../Commands/Points.htm" id="A72" class="hcp1">Points</a></span> 
+		 command.</p></td>
+	</tr>
+	<tr class="hcp5">
+		<td class="hcp9"><p 
+			 class="Table-Body"><b class="hcp7">_Pause</b></p>
+		<p class="Table-Body"><b class="hcp7">_Pause</b></p>
+		<p class="Table-Body"><b class="hcp7">_Pause</b></p></td>
+		<td class="hcp10"><p class="Table-Body">Allows 
+		 picking three point locations.</p></td>
+	</tr>
+	<tr class="hcp5">
+		<td class="hcp9"><p 
+			 class="Table-Body"><b class="hcp7">_Enter</b></p></td>
+		<td class="hcp10"><p class="Table-Body">Simulates 
+		 pressing <a href="javascript:void(0);" id="a1433" style="position: relative;" onmouseover="if (parseInt(navigator.appVersion) >= 4 &amp;&amp; typeof(BSPSPopupOnMouseOver) == 'function') BSPSPopupOnMouseOver(event);" class="BSSCPopup" onclick="BSSCPopup('../Popup_Actions/Enter_key.htm');return false;">Enter</a>, 
+		 which stops the creation of point objects.</p></td>
+	</tr>
+	<tr class="hcp5">
+		<td class="hcp9"><p 
+			 class="Table-Body"><b class="hcp7">_Invert</b></p></td>
+		<td class="hcp10"><p class="Table-Body"><a href="../Commands/Selection_Commands.htm#Invert" id="A73" class="hcp1"><b>Inverts</b></a> 
+		 the selection. All visible objects in the scene were selected 
+		 at the beginning of the script, so after <span class="hcp11">Invert</span> 
+		 only the newly created point objects are selected.</p></td>
+	</tr>
+	<tr class="hcp5">
+		<td class="hcp9"><p 
+			 class="Table-Body"><b class="hcp7">_CurveThroughPt</b></p></td>
+		<td class="hcp10"><p class="Table-Body">Creates 
+		 a polyline through the point objects.</p></td>
+	</tr>
+	<tr class="hcp5">
+		<td class="hcp9"><p 
+			 class="Table-Body"><b class="hcp7">_EnterEnd</b></p></td>
+		<td class="hcp10"><p class="Table-Body">Completes 
+		 the command.</p></td>
+	</tr>
+</table>
+<p class="Option-Title">Bypass a dialog box</p>
+<p class="Option-Description">! -_Rebuild _Pause _Points=10 _Degree=3 _Enter</p>
+<p class="Option-Description">Select a curve, then run this macro. All 
+ options will be set by the macro.</p>
+<p class="Procedure-Head">To try these scripts</p>
+<p class="List-Step"><img src="../number-1.png" alt="" border="0" class="hcp3">Select the macro right from this 
+ Help topic.</p>
+<p class="List-Step"><img src="../number-2.png" alt="" border="0" class="hcp3">Press <a href="javascript:void(0);" id="a16" style="position: relative;" onmouseover="if (parseInt(navigator.appVersion) >= 4 &amp;&amp; typeof(BSPSPopupOnMouseOver) == 'function') BSPSPopupOnMouseOver(event);" class="BSSCPopup" onclick="BSSCPopup('../Popup_Actions/Ctrl_Key.htm');return false;">Ctrl</a> 
+ + C to copy it to the Clipboard.</p>
+<p class="List-Step"><img src="../number-3.png" alt="" border="0" class="hcp3">Click in the Rhino command prompt, 
+ and press <a href="javascript:void(0);" id="a17" style="position: relative;" onmouseover="if (parseInt(navigator.appVersion) >= 4 &amp;&amp; typeof(BSPSPopupOnMouseOver) == 'function') BSPSPopupOnMouseOver(event);" class="BSSCPopup" onclick="BSSCPopup('../Popup_Actions/Ctrl_Key.htm');return false;">Ctrl</a> + V to paste 
+ the macro.</p>
+<p class="InfoHead">Special scripting commands</p>
+<table cellspacing="0" class="hcp8">
+	<col>
+	<col>
+	<tr class="hcp5">
+		<td class="hcp12"><p class="Table-Body"><b class="hcp7">Pause</b></p></td>
+		<td class="hcp12"><p class="Table-Body">Stops 
+		 for user input in a macro.</p>
+		<p class="Table-Body">Example</p>
+		<p class="Table-Body">! _Circle _Pause 50</p>
+		<p class="Table-Body">This macro asks for a point and then draws 
+		 a circle with a 50 unit radius centered there.</p></td>
+	</tr>
+	<tr class="hcp5">
+		<td class="hcp12"><p class="Table-Body"><b class="hcp7">Enter</b></p></td>
+		<td class="hcp12"><p class="Table-Body">Simulates 
+		 pressing <b>Enter</b> inside a macro.</p>
+		<p class="Table-Body">This command does not repeat the previous 
+		 command like pressing the <a href="javascript:void(0);" id="a1434" style="position: relative;" onmouseover="if (parseInt(navigator.appVersion) >= 4 &amp;&amp; typeof(BSPSPopupOnMouseOver) == 'function') BSPSPopupOnMouseOver(event);" class="BSSCPopup" onclick="BSSCPopup('../Popup_Actions/Enter_key.htm');return false;">Enter</a> 
+		 key does.</p></td>
+	</tr>
+	<tr class="hcp5">
+		<td class="hcp12"><p class="Table-Body"><b class="hcp7">EnterEnd</b></p></td>
+		<td class="hcp12"><p class="Table-Body">Completes 
+		 the command.</p></td>
+	</tr>
+	<tr class="hcp5">
+		<td class="hcp12"><p class="Table-Body"><b class="hcp7">SetRedrawOff</b></p></td>
+		<td class="hcp12"><p class="Table-Body">Prevents 
+		 screen redraw, construction plane or camera changes during macros.</p></td>
+	</tr>
+	<tr class="hcp5">
+		<td class="hcp12"><p class="Table-Body"><b class="hcp7">SetRedrawOn</b></p></td>
+		<td class="hcp12"><p class="Table-Body">Turns 
+		 screen redraw back on after <span class="hcp11">SetRedrawOff</span>.</p></td>
+	</tr>
+	<tr class="hcp5">
+		<td class="hcp12"><p class="Table-Body"><b class="hcp7">NoEcho</b></p></td>
+		<td class="hcp12"><p class="Table-Body">Turns 
+		 off echoing of macro commands to the command history window.</p></td>
+	</tr>
+	<tr class="hcp5">
+		<td class="hcp12"><p class="Table-Body"><b class="hcp7">Echo</b></p></td>
+		<td class="hcp12"><p class="Table-Body">Turns 
+		 on echoing of macro commands to the command history window.</p></td>
+	</tr>
+</table>
+<p><span class="hcp11">Note</span>: If you do not know what 
+ to type in a macro, run the hyphenated version of the command. Highlight 
+ and copy the command sequence and paste it into your macro text as a starting 
+ point.</p>
+<p class="CommandSub"><img src="../image/Command_Icons/Open%20macro%20editor.png" alt="" border="0" class="hcp3">MacroEditor<a name="MacroEditor_command642b3b9347ca42c9b00b820c00c373fa=9"></a><a name="MacroEditor_command642b3b9347ca42c9b00b820c00c373fa=20"></a><a 
+	 name="MacroEditor_command" id="MacroEditor_command"></a></p>
+<script type="text/javascript" language="JavaScript1.2">//<![CDATA[
+$(document).ready((function() { $("#accordion2" ).accordion({collapsible:true, active: false, icons: { "header": "ui-icon-circle-plus", "headerSelected": "ui-icon-circle-minus" }}); }));
+//]]></script>
+<div id="accordion2">
+	<h3><a href="#" id="a19" class="hcp1">Where can I find 
+	 this command?</a></h3>
+	<table class="TableNormal" style="margin-left: 0px; left: 0px; top: 0px; 
+			 height: 130px; margin-right: 0pt; margin-top: 0pt;" cellspacing="0px" width="100%" bgcolor="#E6E6E6">
+		<col style="width: 33.333%;">
+		<col style="width: 33.333%;">
+		<col style="width: 33.333%;">
+		<tr>
+			<td class="hcp2"><p 
+				 class="InfoHead-5"><img src="../image/Command_Icons/Open%20macro%20editor.png" alt="" border="0" class="hcp3">Toolbars</p>
+			<p class="Menu-Descriptions"><a href="../ToolbarMap/Utilities_Toolbar.htm" id="a55" class="hcp1">Utilities</a></p></td>
+			<td class="hcp4"><p class="InfoHead-5"><img src="../image/icons/MenuIcon.png" alt="" border="0" class="hcp3">Menus</p>
+			<p class="Menu-Descriptions"><a href="javascript:void(0);" id="a49" style="position: relative;" onmouseover="if (parseInt(navigator.appVersion) >= 4 &amp;&amp; typeof(BSPSPopupOnMouseOver) == 'function') BSPSPopupOnMouseOver(event);" class="BSSCPopup" onclick="BSSCPopup('../MenuMap/Tools_menu.htm');return false;">Tools</a></p>
+			<p class="Menu-Descriptions-2">Commands<img src="../menuarrow.gif" alt="" border="0" class="hcp3"></p>
+			<p class="Menu-Descriptions-3">Macro&#160;Editor</p></td>
+			<td class="hcp4"><p class="InfoHead-5"><img src="../ctrlplus.png" alt="" border="0" class="hcp3">Shortcut</p></td>
+		</tr>
+	</table>
+</div>
+<p class="Dialog-Box-Title">MacroEditor command</p>
+<p>Opens an edit window for macro creation and testing.</p>
+<p class="Dialog-Box-Title">Macro Editor Panel</p>
+<p class="Option-Title"><span style="font-style: italic;"><a href="javascript:void(0);" id="a62" style="position: relative;" onmouseover="if (parseInt(navigator.appVersion) >= 4 &amp;&amp; typeof(BSPSPopupOnMouseOver) == 'function') BSPSPopupOnMouseOver(event);" class="BSSCPopup" onclick="BSSCPopup('../Popup_MoreInformation/Panel_Options.htm');return false;"><img src="../image/icons/PanelOptions.png" alt="" border="0" class="hcp3"></a></span><a href="javascript:void(0);" id="a64" style="position: relative;" onmouseover="if (parseInt(navigator.appVersion) >= 4 &amp;&amp; typeof(BSPSPopupOnMouseOver) == 'function') BSPSPopupOnMouseOver(event);" class="BSSCPopup" onclick="BSSCPopup('../Popup_MoreInformation/Panel_Options.htm');return false;">Options</a></p>
+<p class="Procedure-Head">Steps</p>
+<p class="List-Step"><img src="../number-1.png" alt="" border="0" class="hcp3">Type commands in the <font class="hcp13">Macro 
+ Editor</font> window.</p>
+<p class="List-Step"><img src="../number-2.png" alt="" border="0" class="hcp3">To test, click <font class="hcp13">Run</font>.</p>
+<p class="List-Step"><img src="../number-3.png" alt="" border="0" class="hcp3">To delete the macro, click <font class="hcp13">Delete</font>.</p>
+<p class="Option-Head">Notes</p>
+<p class="List-Step"><img src="../round_bullet.gif" alt="" border="0" class="hcp3">Selecting some text and clicking 
+ <font class="hcp13">Run</font> will run only that selected 
+ part of the macro.</p>
+<p class="List-Step"><img src="../round_bullet.gif" alt="" border="0" class="hcp3">There is a right click context 
+ menu for selecting all, copy, paste, delete, run etc.</p>
+<p class="CommandSub"><a name="ReadCommandFile_command642b3b9347ca42c9b00b820c00c373fa=12"></a><a name="ReadCommandFile_command642b3b9347ca42c9b00b820c00c373fa=21"></a><a name="ReadCommandFile_command" id="ReadCommandFile_command"></a><img src="../image/Command_Icons/Read%20command%20file....png" alt="" border="0" class="hcp3">ReadCommandFile</p>
+<script type="text/javascript" language="JavaScript1.2">//<![CDATA[
+$(document).ready((function() { $("#accordion3" ).accordion({collapsible:true, active: false, icons: { "header": "ui-icon-circle-plus", "headerSelected": "ui-icon-circle-minus" }}); }));
+//]]></script>
+<div id="accordion3">
+	<h3><a href="#" id="a9" class="hcp1">Where can I find 
+	 this command?</a></h3>
+	<table class="TableNormal" style="margin-left: 0px; left: 0px; top: 0px; 
+			 height: 130px; margin-right: 0pt; margin-top: 0pt;" cellspacing="0px" width="100%" bgcolor="#E6E6E6">
+		<col style="width: 33.333%;">
+		<col style="width: 33.333%;">
+		<col style="width: 33.333%;">
+		<tr>
+			<td class="hcp2"><p 
+				 class="InfoHead-5"><img src="../image/Command_Icons/Read%20command%20file....png" alt="" border="0" class="hcp3">Toolbars</p>
+			<p class="Menu-Descriptions" style="position: relative;"><a href="javascript:void(0);" id="a52" style="position: relative;" onmouseover="if (parseInt(navigator.appVersion) >= 4 &amp;&amp; typeof(BSPSPopupOnMouseOver) == 'function') BSPSPopupOnMouseOver(event);" class="BSSCPopup" onclick="BSSCPopup('../ToolbarMap/Tools_Toolbar.htm');return false;">Tools</a></p></td>
+			<td class="hcp4"><p class="InfoHead-5"><img src="../image/icons/MenuIcon.png" alt="" border="0" class="hcp3">Menus</p>
+			<p class="Menu-Descriptions"><a href="javascript:void(0);" id="a53" style="position: relative;" onmouseover="if (parseInt(navigator.appVersion) >= 4 &amp;&amp; typeof(BSPSPopupOnMouseOver) == 'function') BSPSPopupOnMouseOver(event);" class="BSSCPopup" onclick="BSSCPopup('../MenuMap/Tools_menu.htm');return false;">Tools</a></p>
+			<p class="Menu-Descriptions-2">Commands<img src="../menuarrow.gif" alt="" border="0" class="hcp3"></p>
+			<p class="Menu-Descriptions-3">Read&#160;from&#160;File</p></td>
+			<td class="hcp4"><p class="InfoHead-5"><img src="../ctrlplus.png" alt="" border="0" class="hcp3">Shortcut</p></td>
+		</tr>
+	</table>
+</div>
+<p class="Dialog-Box-Title">ReadCommandFiles command</p>
+<p>Reads and executes a command macro from a text file.</p>
+<p class="Procedure-Head">Steps</p>
+<p class="List-Step"><img src="../number_onestep.gif" alt="" border="0" class="hcp3">In the <b>Open Text File</b> 
+ dialog box, select the file to read.</p>
+<p class="Option-Description-2">The file contents are copied into the command 
+ line, and the lines of the command file are interpreted as if they were 
+ typed into the command line.</p>
+<p class="Option-Head">Notes</p>
+<p class="List-Step"><img src="../round_bullet.gif" alt="" border="0" class="hcp3">When building command files, 
+ use the <a href="Rhino_Scripting.htm#Enter_command" id="A10" class="hcp14">Enter</a> command, which is equivalent 
+ to pressing <a href="javascript:void(0);" id="a1" style="position: relative;" onmouseover="if (parseInt(navigator.appVersion) >= 4 &amp;&amp; typeof(BSPSPopupOnMouseOver) == 'function') BSPSPopupOnMouseOver(event);" class="BSSCPopup" onclick="BSSCPopup('../Popup_Actions/Enter_key.htm');return false;">Enter</a> to execute 
+ commands.</p>
+<p class="List-Step"><img src="../round_bullet.gif" alt="" border="0" class="hcp3">If you read in a particular file 
+ often, assign <span class="hcp11">ReadCommandFile</span> 
+ to a toolbar button along with a filename. For example:</p>
+<p class="List-Step-2"><span class="code">-readcommandfile myfile.txt</span></p>
+<p class="List-Step"><img src="../round_bullet.gif" alt="" border="0">If 
+ the file name has spaces, surround the text with quote marks. For example:</p>
+<p class="List-Step-2">-readcommandfile &quot;my file.txt&quot;</p>
+<p class="Option-Head">Example</p>
+<p>Make a text file like the following example that has commands for creating 
+ all your curves in it, and then create the curves all at once with <span class="hcp11">ReadCommandFile</span>.</p>
+<p class="Option-Description-2"><span class="code">! _interpcrv<br>
+23,5,0<br>
+23.2,5,0<br>
+23.7,5.2,1<br>
+_Enter<br>
+_interpcrv<br>
+26.1,4.9,1.1<br>
+26.8,4.9,1.0<br>
+27.1,4.8,0.9<br>
+_Enter</span></p>
+<p class="Option-Description-2"><span class="code">etc&amp;.</span></p>
+<p class="CommandSub"><a name="Echo_command" id="Echo_command"></a>Echo</p>
+<script type="text/javascript" language="JavaScript1.2">//<![CDATA[
+$(document).ready((function() { $("#accordion4" ).accordion({collapsible:true, active: false, icons: { "header": "ui-icon-circle-plus", "headerSelected": "ui-icon-circle-minus" }}); }));
+//]]></script>
+<div id="accordion4">
+	<h3><a href="#" id="a13" class="hcp1">Where can I find 
+	 this command?</a></h3>
+	<table class="TableNormal" style="margin-left: 0px; left: 0px; top: 0px; 
+			 height: 130px; margin-right: 0pt; margin-top: 0pt;" cellspacing="0px" width="100%" bgcolor="#E6E6E6">
+		<col style="width: 33.333%;">
+		<col style="width: 33.333%;">
+		<col style="width: 33.333%;">
+		<tr>
+			<td class="hcp2"><p 
+				 class="InfoHead-5"><img src="../_nobutton.png" alt="" border="0" class="hcp3">Toolbars</p>
+			<div>
+
+<p class="Menu-Descriptions" style="position: relative;"><a href="javascript:void(0);" id="a1440" style="position: relative; " onmouseover="if (parseInt(navigator.appVersion) >= 4 &amp;&amp; typeof(BSPSPopupOnMouseOver) == 'function') BSPSPopupOnMouseOver(event);" class="BSSCPopup" onclick="BSSCPopup('../Popup_MoreInformation/ToolbarWhatToDo.htm');return false;">Not&#160;on&#160;toolbars.</a></p>
+
+
+</div></td>
+			<td class="hcp4"><p class="InfoHead-5"><img src="../image/icons/MenuIcon.png" alt="" border="0" class="hcp3">Menus</p>
+			<div>
+
+<p class="Menu-Descriptions" style="position: relative;"><a href="javascript:void(0);" id="a1441" style="position: relative; " onmouseover="if (parseInt(navigator.appVersion) >= 4 &amp;&amp; typeof(BSPSPopupOnMouseOver) == 'function') BSPSPopupOnMouseOver(event);" class="BSSCPopup" onclick="BSSCPopup('../Popup_MoreInformation/MenuWhatToDo.htm');return false;">Not&#160;on&#160;menus.</a></p>
+
+
+</div></td>
+			<td class="hcp4"><p class="InfoHead-5"><img src="../ctrlplus.png" alt="" border="0" class="hcp3">Shortcut</p></td>
+		</tr>
+	</table>
+</div>
+<p class="Dialog-Box-Title">Echo command</p>
+<p>Turns on echoing of macro commands to the command history window.</p>
+<p>To turn echoing off, use the <span class="hcp11"><a href="#NoEcho_command" id="A60" class="hcp1">NoEcho</a></span> command.</p>
+<p class="CommandSub"><a name="NoEcho_command642b3b9347ca42c9b00b820c00c373fa=10"></a><a name="NoEcho_command" id="NoEcho_command"></a>NoEcho</p>
+<script type="text/javascript" language="JavaScript1.2">//<![CDATA[
+$(document).ready((function() { $("#accordion5" ).accordion({collapsible:true, active: false, icons: { "header": "ui-icon-circle-plus", "headerSelected": "ui-icon-circle-minus" }}); }));
+//]]></script>
+<div id="accordion5">
+	<h3><a href="#" id="a18" class="hcp1">Where can I find 
+	 this command?</a></h3>
+	<table class="TableNormal" style="margin-left: 0px; left: 0px; top: 0px; 
+			 height: 130px; margin-right: 0pt; margin-top: 0pt;" cellspacing="0px" width="100%" bgcolor="#E6E6E6">
+		<col style="width: 33.333%;">
+		<col style="width: 33.333%;">
+		<col style="width: 33.333%;">
+		<tr>
+			<td class="hcp2"><p 
+				 class="InfoHead-5"><img src="../_nobutton.png" alt="" border="0" class="hcp3">Toolbars</p>
+			<div>
+
+<p class="Menu-Descriptions" style="position: relative;"><a href="javascript:void(0);" id="a1442" style="position: relative; " onmouseover="if (parseInt(navigator.appVersion) >= 4 &amp;&amp; typeof(BSPSPopupOnMouseOver) == 'function') BSPSPopupOnMouseOver(event);" class="BSSCPopup" onclick="BSSCPopup('../Popup_MoreInformation/ToolbarWhatToDo.htm');return false;">Not&#160;on&#160;toolbars.</a></p>
+
+
+</div></td>
+			<td class="hcp4"><p class="InfoHead-5"><img src="../image/icons/MenuIcon.png" alt="" border="0" class="hcp3">Menus</p>
+			<div>
+
+<p class="Menu-Descriptions" style="position: relative;"><a href="javascript:void(0);" id="a1443" style="position: relative; " onmouseover="if (parseInt(navigator.appVersion) >= 4 &amp;&amp; typeof(BSPSPopupOnMouseOver) == 'function') BSPSPopupOnMouseOver(event);" class="BSSCPopup" onclick="BSSCPopup('../Popup_MoreInformation/MenuWhatToDo.htm');return false;">Not&#160;on&#160;menus.</a></p>
+
+
+</div></td>
+			<td class="hcp4"><p class="InfoHead-5"><img src="../ctrlplus.png" alt="" border="0" class="hcp3">Shortcut</p></td>
+		</tr>
+	</table>
+</div>
+<p class="Dialog-Box-Title">NoEcho command</p>
+<p>Turns off echoing of macro commands to the command history window.</p>
+<p>To turn echoing on use the <span class="hcp11"><a href="#Echo_command" id="A11" class="hcp1">Echo</a></span> command.</p>
+<p class="CommandSub"><a name="Enter_command642b3b9347ca42c9b00b820c00c373fa=3"></a><a name="Enter_command" id="Enter_command"></a>Enter</p>
+<script type="text/javascript" language="JavaScript1.2">//<![CDATA[
+$(document).ready((function() { $("#accordion6" ).accordion({collapsible:true, active: false, icons: { "header": "ui-icon-circle-plus", "headerSelected": "ui-icon-circle-minus" }}); }));
+//]]></script>
+<div id="accordion6">
+	<h3><a href="#" id="a21" class="hcp1">Where can I find 
+	 this command?</a></h3>
+	<table class="TableNormal" style="margin-left: 0px; left: 0px; top: 0px; 
+			 height: 130px; margin-right: 0pt; margin-top: 0pt;" cellspacing="0px" width="100%" bgcolor="#E6E6E6">
+		<col style="width: 33.333%;">
+		<col style="width: 33.333%;">
+		<col style="width: 33.333%;">
+		<tr>
+			<td class="hcp2"><p 
+				 class="InfoHead-5"><img src="../_nobutton.png" alt="" border="0" class="hcp3">Toolbars</p>
+			<div>
+
+<p class="Menu-Descriptions" style="position: relative;"><a href="javascript:void(0);" id="a1444" style="position: relative; " onmouseover="if (parseInt(navigator.appVersion) >= 4 &amp;&amp; typeof(BSPSPopupOnMouseOver) == 'function') BSPSPopupOnMouseOver(event);" class="BSSCPopup" onclick="BSSCPopup('../Popup_MoreInformation/ToolbarWhatToDo.htm');return false;">Not&#160;on&#160;toolbars.</a></p>
+
+
+</div></td>
+			<td class="hcp4"><p class="InfoHead-5"><img src="../image/icons/MenuIcon.png" alt="" border="0" class="hcp3">Menus</p>
+			<div>
+
+<p class="Menu-Descriptions" style="position: relative;"><a href="javascript:void(0);" id="a1445" style="position: relative; " onmouseover="if (parseInt(navigator.appVersion) >= 4 &amp;&amp; typeof(BSPSPopupOnMouseOver) == 'function') BSPSPopupOnMouseOver(event);" class="BSSCPopup" onclick="BSSCPopup('../Popup_MoreInformation/MenuWhatToDo.htm');return false;">Not&#160;on&#160;menus.</a></p>
+
+
+</div></td>
+			<td class="hcp4"><p class="InfoHead-5"><img src="../ctrlplus.png" alt="" border="0" class="hcp3">Shortcut</p></td>
+		</tr>
+	</table>
+</div>
+<p class="Dialog-Box-Title">Enter command</p>
+<p>Functions as pressing the <a href="javascript:void(0);" id="a25" style="position: relative;" onmouseover="if (parseInt(navigator.appVersion) >= 4 &amp;&amp; typeof(BSPSPopupOnMouseOver) == 'function') BSPSPopupOnMouseOver(event);" class="BSSCPopup" onclick="BSSCPopup('../Popup_Actions/Enter_key.htm');return false;">Enter</a> 
+ key for use in scripts or toolbar button programming.</p>
+<p class="Option-Head">Example</p>
+<p>This script sets a construction plane by three picked points:</p>
+<p class="Option-Description-2"><span class="code">'_CPlane _3Point</span></p>
+<p class="Option-Description-2"><span class="code">_Pause _Pause _Pause 
+ _Enter</span></p>
+<p><span class="hcp11">Note</span>: The <b>Enter</b> command 
+ does not repeat the previous command like pressing the <a href="javascript:void(0);" id="a1435" style="position: relative;" onmouseover="if (parseInt(navigator.appVersion) >= 4 &amp;&amp; typeof(BSPSPopupOnMouseOver) == 'function') BSPSPopupOnMouseOver(event);" class="BSSCPopup" onclick="BSSCPopup('../Popup_Actions/Enter_key.htm');return false;">Enter</a> 
+ key does.</p>
+<p class="CommandSub"><a name="EnterEnd_command642b3b9347ca42c9b00b820c00c373fa=4"></a><a name="EnterEnd_command" id="EnterEnd_command"></a>EnterEnd</p>
+<script type="text/javascript" language="JavaScript1.2">//<![CDATA[
+$(document).ready((function() { $("#accordion7" ).accordion({collapsible:true, active: false, icons: { "header": "ui-icon-circle-plus", "headerSelected": "ui-icon-circle-minus" }}); }));
+//]]></script>
+<div id="accordion7">
+	<h3><a href="#" id="a22" class="hcp1">Where can I find 
+	 this command?</a></h3>
+	<table class="TableNormal" style="margin-left: 0px; left: 0px; top: 0px; 
+			 height: 130px; margin-right: 0pt; margin-top: 0pt;" cellspacing="0px" width="100%" bgcolor="#E6E6E6">
+		<col style="width: 33.333%;">
+		<col style="width: 33.333%;">
+		<col style="width: 33.333%;">
+		<tr>
+			<td class="hcp2"><p 
+				 class="InfoHead-5"><img src="../_nobutton.png" alt="" border="0" class="hcp3">Toolbars</p>
+			<div>
+
+<p class="Menu-Descriptions" style="position: relative;"><a href="javascript:void(0);" id="a1446" style="position: relative; " onmouseover="if (parseInt(navigator.appVersion) >= 4 &amp;&amp; typeof(BSPSPopupOnMouseOver) == 'function') BSPSPopupOnMouseOver(event);" class="BSSCPopup" onclick="BSSCPopup('../Popup_MoreInformation/ToolbarWhatToDo.htm');return false;">Not&#160;on&#160;toolbars.</a></p>
+
+
+</div></td>
+			<td class="hcp4"><p class="InfoHead-5"><img src="../image/icons/MenuIcon.png" alt="" border="0" class="hcp3">Menus</p>
+			<div>
+
+<p class="Menu-Descriptions" style="position: relative;"><a href="javascript:void(0);" id="a1447" style="position: relative; " onmouseover="if (parseInt(navigator.appVersion) >= 4 &amp;&amp; typeof(BSPSPopupOnMouseOver) == 'function') BSPSPopupOnMouseOver(event);" class="BSSCPopup" onclick="BSSCPopup('../Popup_MoreInformation/MenuWhatToDo.htm');return false;">Not&#160;on&#160;menus.</a></p>
+
+
+</div></td>
+			<td class="hcp4"><p class="InfoHead-5"><img src="../ctrlplus.png" alt="" border="0" class="hcp3">Shortcut</p></td>
+		</tr>
+	</table>
+</div>
+<p class="Dialog-Box-Title">EnterEnd command</p>
+<p>Functions as pressing the <b>Enter</b> key to complete a command string 
+ for use in macros or toolbar button programming. <span class="hcp11">EnterEnd</span> 
+ is handy when a command is deep, in terms of command options such as Options 
+ or DocumentProperties, and you want to exit after one of these without 
+ counting how many Enters you need to get back to a blank command prompt. 
+ For example:</p>
+<p><span class="code">! _-DocumentProperties _Mesh _Custom _MaxEdgeSrf 
+ .01</span></p>
+<p>would require at least two or three enters to exit the command. With 
+ <span class="hcp11">EnterEnd</span>, the command exits as 
+ soon as you want it to.</p>
+<p class="Option-Head">Example</p>
+<p class="Option-Description-2"><span class="code">! _-DocumentProperties 
+ _Mesh _Custom _MaxEdgeSrf .01 _EnterEnd</span></p>
+<p class="CommandSub"><a name="Exit_command642b3b9347ca42c9b00b820c00c373fa=5"></a><a name="Exit_command" id="Exit_command"></a>Exit</p>
+<script type="text/javascript" language="JavaScript1.2">//<![CDATA[
+$(document).ready((function() { $("#accordion8" ).accordion({collapsible:true, active: false, icons: { "header": "ui-icon-circle-plus", "headerSelected": "ui-icon-circle-minus" }}); }));
+//]]></script>
+<div id="accordion8">
+	<h3><a href="#" id="a23" class="hcp1">Where can I find 
+	 this command?</a></h3>
+	<table class="TableNormal" style="margin-left: 0px; left: 0px; top: 0px; 
+			 height: 130px; margin-right: 0pt; margin-top: 0pt;" cellspacing="0px" width="100%" bgcolor="#E6E6E6">
+		<col style="width: 33.333%;">
+		<col style="width: 33.333%;">
+		<col style="width: 33.333%;">
+		<tr>
+			<td class="hcp2"><p 
+				 class="InfoHead-5"><img src="../_nobutton.png" alt="" border="0" class="hcp3">Toolbars</p>
+			<div>
+
+<p class="Menu-Descriptions" style="position: relative;"><a href="javascript:void(0);" id="a1448" style="position: relative; " onmouseover="if (parseInt(navigator.appVersion) >= 4 &amp;&amp; typeof(BSPSPopupOnMouseOver) == 'function') BSPSPopupOnMouseOver(event);" class="BSSCPopup" onclick="BSSCPopup('../Popup_MoreInformation/ToolbarWhatToDo.htm');return false;">Not&#160;on&#160;toolbars.</a></p>
+
+
+</div></td>
+			<td class="hcp4"><p class="InfoHead-5"><img src="../image/icons/MenuIcon.png" alt="" border="0" class="hcp3">Menus</p>
+			<p class="Menu-Descriptions"><a href="javascript:void(0);" id="a56" style="position: relative;" onmouseover="if (parseInt(navigator.appVersion) >= 4 &amp;&amp; typeof(BSPSPopupOnMouseOver) == 'function') BSPSPopupOnMouseOver(event);" class="BSSCPopup" onclick="BSSCPopup('../MenuMap/File_menu.htm');return false;">File</a></p>
+			<p class="Menu-Descriptions-2">Exit</p></td>
+			<td class="hcp4"><p class="InfoHead-5"><img src="../ctrlplus.png" alt="" border="0" class="hcp3">Shortcut</p></td>
+		</tr>
+	</table>
+</div>
+<p class="Dialog-Box-Title">Exit command</p>
+<p>Closes the current Rhino session.</p>
+<p class="CommandSub"><a name="Pause_command642b3b9347ca42c9b00b820c00c373fa=11"></a><a name="Pause_command" id="Pause_command"></a>Pause</p>
+<script type="text/javascript" language="JavaScript1.2">//<![CDATA[
+$(document).ready((function() { $("#accordion9" ).accordion({collapsible:true, active: false, icons: { "header": "ui-icon-circle-plus", "headerSelected": "ui-icon-circle-minus" }}); }));
+//]]></script>
+<div id="accordion9">
+	<h3><a href="#" id="a24" class="hcp1">Where can I find 
+	 this command?</a></h3>
+	<table class="TableNormal" style="margin-left: 0px; left: 0px; top: 0px; 
+			 height: 130px; margin-right: 0pt; margin-top: 0pt;" cellspacing="0px" width="100%" bgcolor="#E6E6E6">
+		<col style="width: 33.333%;">
+		<col style="width: 33.333%;">
+		<col style="width: 33.333%;">
+		<tr>
+			<td class="hcp2"><p 
+				 class="InfoHead-5"><img src="../_nobutton.png" alt="" border="0" class="hcp3">Toolbars</p>
+			<div>
+
+<p class="Menu-Descriptions" style="position: relative;"><a href="javascript:void(0);" id="a1449" style="position: relative; " onmouseover="if (parseInt(navigator.appVersion) >= 4 &amp;&amp; typeof(BSPSPopupOnMouseOver) == 'function') BSPSPopupOnMouseOver(event);" class="BSSCPopup" onclick="BSSCPopup('../Popup_MoreInformation/ToolbarWhatToDo.htm');return false;">Not&#160;on&#160;toolbars.</a></p>
+
+
+</div></td>
+			<td class="hcp4"><p class="InfoHead-5"><img src="../image/icons/MenuIcon.png" alt="" border="0" class="hcp3">Menus</p>
+			<div>
+
+<p class="Menu-Descriptions" style="position: relative;"><a href="javascript:void(0);" id="a1450" style="position: relative; " onmouseover="if (parseInt(navigator.appVersion) >= 4 &amp;&amp; typeof(BSPSPopupOnMouseOver) == 'function') BSPSPopupOnMouseOver(event);" class="BSSCPopup" onclick="BSSCPopup('../Popup_MoreInformation/MenuWhatToDo.htm');return false;">Not&#160;on&#160;menus.</a></p>
+
+
+</div></td>
+			<td class="hcp4"><p class="InfoHead-5"><img src="../ctrlplus.png" alt="" border="0" class="hcp3">Shortcut</p></td>
+		</tr>
+	</table>
+</div>
+<p class="Dialog-Box-Title">Pause command</p>
+<p>Stops a macro for user input.</p>
+<p class="Option-Head">Example</p>
+<p>This macro asks for a point and then draws a circle with a 50 unit radius 
+ centered there.</p>
+<p class="Option-Description"><span class="code">! _Circle _Pause 50</span></p>
+<p class="CommandSub"><a name="Run_command642b3b9347ca42c9b00b820c00c373fa=13"></a><a name="Run_command" id="Run_command"></a>Run</p>
+<script type="text/javascript" language="JavaScript1.2">//<![CDATA[
+$(document).ready((function() { $("#accordion10" ).accordion({collapsible:true, active: false, icons: { "header": "ui-icon-circle-plus", "headerSelected": "ui-icon-circle-minus" }}); }));
+//]]></script>
+<div id="accordion10">
+	<h3><a href="#" id="a28" class="hcp1">Where can I find 
+	 this command?</a></h3>
+	<table class="TableNormal" style="margin-left: 0px; left: 0px; top: 0px; 
+			 height: 130px; margin-right: 0pt; margin-top: 0pt;" cellspacing="0px" width="100%" bgcolor="#E6E6E6">
+		<col style="width: 33.333%;">
+		<col style="width: 33.333%;">
+		<col style="width: 33.333%;">
+		<tr>
+			<td class="hcp2"><p 
+				 class="InfoHead-5"><img src="../_nobutton.png" alt="" border="0" class="hcp3">Toolbars</p>
+			<div>
+
+<p class="Menu-Descriptions" style="position: relative;"><a href="javascript:void(0);" id="a1451" style="position: relative; " onmouseover="if (parseInt(navigator.appVersion) >= 4 &amp;&amp; typeof(BSPSPopupOnMouseOver) == 'function') BSPSPopupOnMouseOver(event);" class="BSSCPopup" onclick="BSSCPopup('../Popup_MoreInformation/ToolbarWhatToDo.htm');return false;">Not&#160;on&#160;toolbars.</a></p>
+
+
+</div></td>
+			<td class="hcp4"><p class="InfoHead-5"><img src="../image/icons/MenuIcon.png" alt="" border="0" class="hcp3">Menus</p>
+			<div>
+
+<p class="Menu-Descriptions" style="position: relative;"><a href="javascript:void(0);" id="a1452" style="position: relative; " onmouseover="if (parseInt(navigator.appVersion) >= 4 &amp;&amp; typeof(BSPSPopupOnMouseOver) == 'function') BSPSPopupOnMouseOver(event);" class="BSSCPopup" onclick="BSSCPopup('../Popup_MoreInformation/MenuWhatToDo.htm');return false;">Not&#160;on&#160;menus.</a></p>
+
+
+</div></td>
+			<td class="hcp4"><p class="InfoHead-5"><img src="../ctrlplus.png" alt="" border="0" class="hcp3">Shortcut</p></td>
+		</tr>
+	</table>
+</div>
+<p class="Dialog-Box-Title">Run command</p>
+<p>Runs another application from inside Rhino.</p>
+<p class="Procedure-Head">Steps</p>
+<p class="List-Step"><img src="../number_onestep.gif" alt="" border="0" class="hcp3">Type the name and path of the 
+ file to run.</p>
+<p class="CommandSub"><a name="SetRedrawOff_command642b3b9347ca42c9b00b820c00c373fa=17"></a><a name="SetRedrawOff_command" id="SetRedrawOff_command"></a><img src="../image/Command_Icons/Set%20redraw%20off.png" alt="" border="0" class="hcp3">SetRedrawOff</p>
+<script type="text/javascript" language="JavaScript1.2">//<![CDATA[
+$(document).ready((function() { $("#accordion11" ).accordion({collapsible:true, active: false, icons: { "header": "ui-icon-circle-plus", "headerSelected": "ui-icon-circle-minus" }}); }));
+//]]></script>
+<div id="accordion11">
+	<h3><a href="#" id="a29" class="hcp1">Where can I find 
+	 this command?</a></h3>
+	<table class="TableNormal" style="margin-left: 0px; left: 0px; top: 0px; 
+			 height: 130px; margin-right: 0pt; margin-top: 0pt;" cellspacing="0px" width="100%" bgcolor="#E6E6E6">
+		<col style="width: 33.333%;">
+		<col style="width: 33.333%;">
+		<col style="width: 33.333%;">
+		<tr>
+			<td class="hcp2"><p 
+				 class="InfoHead-5"><img src="../image/Command_Icons/Set%20redraw%20off.png" alt="" border="0" class="hcp3">Toolbars</p>
+			<p class="Menu-Descriptions"><a href="javascript:void(0);" id="a59" style="position: relative;" onmouseover="if (parseInt(navigator.appVersion) >= 4 &amp;&amp; typeof(BSPSPopupOnMouseOver) == 'function') BSPSPopupOnMouseOver(event);" class="BSSCPopup" onclick="BSSCPopup('../ToolbarMap/View_Toolbar.htm');return false;">View</a></p></td>
+			<td class="hcp4"><p class="InfoHead-5"><img src="../image/icons/MenuIcon.png" alt="" border="0" class="hcp3">Menus</p>
+			<div>
+
+<p class="Menu-Descriptions" style="position: relative;"><a href="javascript:void(0);" id="a1453" style="position: relative; " onmouseover="if (parseInt(navigator.appVersion) >= 4 &amp;&amp; typeof(BSPSPopupOnMouseOver) == 'function') BSPSPopupOnMouseOver(event);" class="BSSCPopup" onclick="BSSCPopup('../Popup_MoreInformation/MenuWhatToDo.htm');return false;">Not&#160;on&#160;menus.</a></p>
+
+
+</div></td>
+			<td class="hcp4"><p class="InfoHead-5"><img src="../ctrlplus.png" alt="" border="0" class="hcp3">Shortcut</p></td>
+		</tr>
+	</table>
+</div>
+<p class="Dialog-Box-Title">SetRedrawOff command</p>
+<p>Disables screen redraw, construction plane, or camera changes during 
+ scripts.</p>
+<p class="List-Step"><img src="../number_onestep.gif" alt="" border="0" class="hcp3">To turn screen redraw back on, 
+ use the <b><a href="#SetRedrawOn_command" id="a1436" class="hcp1">SetRedrawOn</a></b> 
+ command</p>
+<p class="CommandSub"><a name="SetRedrawOn_command642b3b9347ca42c9b00b820c00c373fa=18"></a><a name="SetRedrawOn_command" id="SetRedrawOn_command"></a><img src="../image/Command_Icons/Set%20redraw%20off.png" alt="" border="0" class="hcp3">SetRedrawOn</p>
+<script type="text/javascript" language="JavaScript1.2">//<![CDATA[
+$(document).ready((function() { $("#accordion12" ).accordion({collapsible:true, active: false, icons: { "header": "ui-icon-circle-plus", "headerSelected": "ui-icon-circle-minus" }}); }));
+//]]></script>
+<div id="accordion12">
+	<h3><a href="#" id="a30" class="hcp1">Where can I find 
+	 this command?</a></h3>
+	<table class="TableNormal" style="margin-left: 0px; left: 0px; top: 0px; 
+			 height: 130px; margin-right: 0pt; margin-top: 0pt;" cellspacing="0px" width="100%" bgcolor="#E6E6E6">
+		<col style="width: 33.333%;">
+		<col style="width: 33.333%;">
+		<col style="width: 33.333%;">
+		<tr>
+			<td class="hcp2"><p 
+				 class="InfoHead-5"><img src="../image/Command_Icons/Set%20redraw%20off.png" alt="" border="0" class="hcp3"><img src="../_rightbuttononly.png" alt="" border="0" class="hcp3">Toolbars</p>
+			<p class="Menu-Descriptions"><a href="javascript:void(0);" id="a61" style="position: relative;" onmouseover="if (parseInt(navigator.appVersion) >= 4 &amp;&amp; typeof(BSPSPopupOnMouseOver) == 'function') BSPSPopupOnMouseOver(event);" class="BSSCPopup" onclick="BSSCPopup('../ToolbarMap/View_Toolbar.htm');return false;">View</a></p></td>
+			<td class="hcp4"><p class="InfoHead-5"><img src="../image/icons/MenuIcon.png" alt="" border="0" class="hcp3">Menus</p>
+			<div>
+
+<p class="Menu-Descriptions" style="position: relative;"><a href="javascript:void(0);" id="a1454" style="position: relative; " onmouseover="if (parseInt(navigator.appVersion) >= 4 &amp;&amp; typeof(BSPSPopupOnMouseOver) == 'function') BSPSPopupOnMouseOver(event);" class="BSSCPopup" onclick="BSSCPopup('../Popup_MoreInformation/MenuWhatToDo.htm');return false;">Not&#160;on&#160;menus.</a></p>
+
+
+</div></td>
+			<td class="hcp4"><p class="InfoHead-5"><img src="../ctrlplus.png" alt="" border="0" class="hcp3">Shortcut</p></td>
+		</tr>
+	</table>
+</div>
+<p class="Dialog-Box-Title">SetRedrawOn command</p>
+<p>Enables screen redraw, construction plane, or camera changes during 
+ scripts.</p>
+<p><img src="../number_onestep.gif" alt="" border="0" class="hcp3">To 
+ turn screen redraw off, use the <b><a href="#SetRedrawOff_command" id="a1437" class="hcp1">SetRedrawOff</a></b> 
+ command</p>
+<p class="CommandSub"><a name="VisualBasicScripting642b3b9347ca42c9b00b820c00c373fa=23"></a><a name="VisualBasicScripting" id="VisualBasicScripting"></a>Scripting</p>
+<p><span class="hcp11">RhinoScript</span> is a plug-in for 
+ running scripts. Scripting languages allow loops, variable names, browsing 
+ for files, queries, and other</p>
+<p>The commands to use:</p>
+<p class="hcp15"><a href="#LoadScript_command" id="A20" class="hcp14">LoadScript</a></p>
+<p class="hcp15"><a href="Rhino_Scripting.htm#RunScript_command" id="A57" class="hcp14">RunScript</a></p>
+<p class="hcp15"><a href="#EditScript_command" id="A26" class="hcp1">EditScript</a></p>
+<p class="Procedure-Head">The basic steps are</p>
+<p class="List-Step"><img src="../number-1.png" alt="" border="0" class="hcp3">Write a script function.</p>
+<p class="Option-Description-2">RhinoScripts use the file extension .rvb.</p>
+<p class="List-Step"><img src="../number-2.png" alt="" border="0" class="hcp3">Run the <a href="#LoadScript_command" id="A51" class="hcp14">LoadScript</a> 
+ command to load a script into memory.</p>
+<p class="List-Step"><img src="../number-3.png" alt="" border="0" class="hcp3">Use the <a href="#RunScript_command" id="A54" class="hcp14">RunScript</a> 
+ command to run the function name.</p>
+<p class="Option-Description-2"><span class="hcp11">Note</span>: 
+ Dragging a .rvb file onto the Rhino window will load and run the script.</p>
+<p class="Procedure-Head">For more help on scripts</p>
+<p class="List-Step"><img src="../number_onestep.gif" alt="" border="0" class="hcp3">From the Rhino <span class="hcp11">Help</span> 
+ menu, click <span class="hcp11">Plug-ins</span> and then 
+ click <span class="hcp11">RhinoScript</span>.</p>
+<p class="Option-Description-2">For more information on Rhino-specific 
+ scripting, see: <a href="http://www.rhino3d.com/scripting/" target="_blank" id="a27" class="hcp1">http://www.rhino3d.com/scripting/</a>.</p>
+<p class="CommandSub"><a name="LoadScript_command642b3b9347ca42c9b00b820c00c373fa=8"></a><a name="LoadScript_command" id="LoadScript_command"></a>LoadScript</p>
+<script type="text/javascript" language="JavaScript1.2">//<![CDATA[
+$(document).ready((function() { $("#accordion13" ).accordion({collapsible:true, active: false, icons: { "header": "ui-icon-circle-plus", "headerSelected": "ui-icon-circle-minus" }}); }));
+//]]></script>
+<div id="accordion13">
+	<h3><a href="#" id="a31" class="hcp1">Where can I find 
+	 this command?</a></h3>
+	<table class="TableNormal" style="margin-left: 0px; left: 0px; top: 0px; 
+			 height: 130px; margin-right: 0pt; margin-top: 0pt;" cellspacing="0px" width="100%" bgcolor="#E6E6E6">
+		<col style="width: 33.333%;">
+		<col style="width: 33.333%;">
+		<col style="width: 33.333%;">
+		<tr>
+			<td class="hcp2"><p 
+				 class="InfoHead-5"><img src="../_nobutton.png" alt="" border="0" class="hcp3">Toolbars</p>
+			<div>
+
+<p class="Menu-Descriptions" style="position: relative;"><a href="javascript:void(0);" id="a1455" style="position: relative; " onmouseover="if (parseInt(navigator.appVersion) >= 4 &amp;&amp; typeof(BSPSPopupOnMouseOver) == 'function') BSPSPopupOnMouseOver(event);" class="BSSCPopup" onclick="BSSCPopup('../Popup_MoreInformation/ToolbarWhatToDo.htm');return false;">Not&#160;on&#160;toolbars.</a></p>
+
+
+</div></td>
+			<td class="hcp4"><p class="InfoHead-5"><img src="../image/icons/MenuIcon.png" alt="" border="0" class="hcp3">Menus</p>
+			<p class="Menu-Descriptions"><a href="javascript:void(0);" id="a42" style="position: relative;" onmouseover="if (parseInt(navigator.appVersion) >= 4 &amp;&amp; typeof(BSPSPopupOnMouseOver) == 'function') BSPSPopupOnMouseOver(event);" class="BSSCPopup" onclick="BSSCPopup('../MenuMap/Tools_menu.htm');return false;">Tools 
+			 menu</a></p>
+			<p class="Menu-Descriptions-2">Rhino&#160;Script<img src="../menuarrow.gif" alt="" border="0" class="hcp3"></p>
+			<p class="Menu-Descriptions-3">Load</p></td>
+			<td class="hcp4"><p class="InfoHead-5"><img src="../ctrlplus.png" alt="" border="0" class="hcp3">Shortcut</p></td>
+		</tr>
+	</table>
+</div>
+<p class="Dialog-Box-Title">LoadScript command</p>
+<p>Reads a script file from disk, loads it into the script interpreter, 
+ and runs it.</p>
+<p><span class="hcp11">Note</span>: Dragging a .rvb file onto 
+ the Rhino window will load and run the script.</p>
+<p class="Procedure-Head">Steps</p>
+<p class="List-Step"><img src="../number_onestep.gif" alt="" border="0" class="hcp3">In the <span class="hcp11">Load 
+ Script File</span> dialog box, click the <span class="hcp11">Help</span> 
+ menu.</p>
+<p class="Option-Description-2">For more information on Rhino-specific 
+ scripting, see: <a href="http://www.rhino3d.com/scripting/" target="_blank" id="a34" class="hcp1">http://www.rhino3d.com/scripting/</a>.</p>
+<p class="Option-Description-2">For the on-line RhinoScript programmers 
+ reference, see: <a href="http://www.rhino3d.com/5/rhinoscript/index.html" target="_blank" id="a77" class="hcp1">http://www.rhino3d.com/5/rhinoscript/index.html</a></p>
+<p class="CommandSub"><a name="RunScript_command642b3b9347ca42c9b00b820c00c373fa=15"></a><a name="RunScript_command" id="RunScript_command"></a>RunScript</p>
+<script type="text/javascript" language="JavaScript1.2">//<![CDATA[
+$(document).ready((function() { $("#accordion14" ).accordion({collapsible:true, active: false, icons: { "header": "ui-icon-circle-plus", "headerSelected": "ui-icon-circle-minus" }}); }));
+//]]></script>
+<div id="accordion14">
+	<h3><a href="#" id="a32" class="hcp1">Where can I find 
+	 this command?</a></h3>
+	<table class="TableNormal" style="margin-left: 0px; left: 0px; top: 0px; 
+			 height: 130px; margin-right: 0pt; margin-top: 0pt;" cellspacing="0px" width="100%" bgcolor="#E6E6E6">
+		<col style="width: 33.333%;">
+		<col style="width: 33.333%;">
+		<col style="width: 33.333%;">
+		<tr>
+			<td class="hcp2"><p 
+				 class="InfoHead-5"><img src="../_nobutton.png" alt="" border="0" class="hcp3">Toolbars</p>
+			<div>
+
+<p class="Menu-Descriptions" style="position: relative;"><a href="javascript:void(0);" id="a1456" style="position: relative; " onmouseover="if (parseInt(navigator.appVersion) >= 4 &amp;&amp; typeof(BSPSPopupOnMouseOver) == 'function') BSPSPopupOnMouseOver(event);" class="BSSCPopup" onclick="BSSCPopup('../Popup_MoreInformation/ToolbarWhatToDo.htm');return false;">Not&#160;on&#160;toolbars.</a></p>
+
+
+</div></td>
+			<td class="hcp4"><p class="InfoHead-5"><img src="../image/icons/MenuIcon.png" alt="" border="0" class="hcp3">Menus</p>
+			<p class="Menu-Descriptions"><a href="javascript:void(0);" id="a43" style="position: relative;" onmouseover="if (parseInt(navigator.appVersion) >= 4 &amp;&amp; typeof(BSPSPopupOnMouseOver) == 'function') BSPSPopupOnMouseOver(event);" class="BSSCPopup" onclick="BSSCPopup('../MenuMap/Tools_menu.htm');return false;">Tools 
+			 menu</a></p>
+			<p class="Menu-Descriptions-2">Rhino&#160;Script<img src="../menuarrow.gif" alt="" border="0" class="hcp3"></p>
+			<p class="Menu-Descriptions-3">Run</p></td>
+			<td class="hcp4"><p class="InfoHead-5"><img src="../ctrlplus.png" alt="" border="0" class="hcp3">Shortcut</p></td>
+		</tr>
+	</table>
+</div>
+<p class="Dialog-Box-Title">RunScript command</p>
+<p>Runs a previously loaded script.</p>
+<p><span class="hcp11">Note</span>: Dragging a .rvb file onto 
+ the Rhino window will load and run the script.</p>
+<p class="Procedure-Head">Steps</p>
+<p class="List-Step"><img src="../number_onestep.gif" alt="" border="0" class="hcp3">In the <span class="hcp11">Run 
+ Script Subroutine</span> dialog box, click the <span class="hcp11">Help</span> 
+ menu.</p>
+<p class="Option-Description-2">For more information on Rhino-specific 
+ scripting, see: <a href="http://www.rhino3d.com/scripting/" target="_blank" id="a50" class="hcp1">http://www.rhino3d.com/scripting/</a>.</p>
+<p class="CommandSub"><a name="EditScript_command642b3b9347ca42c9b00b820c00c373fa=2"></a><a name="EditScript_command" id="EditScript_command"></a>EditScript</p>
+<script type="text/javascript" language="JavaScript1.2">//<![CDATA[
+$(document).ready((function() { $("#accordion15" ).accordion({collapsible:true, active: false, icons: { "header": "ui-icon-circle-plus", "headerSelected": "ui-icon-circle-minus" }}); }));
+//]]></script>
+<div id="accordion15">
+	<h3><a href="#" id="a33" class="hcp1">Where can I find 
+	 this command?</a></h3>
+	<table class="TableNormal" style="margin-left: 0px; left: 0px; top: 0px; 
+			 height: 130px; margin-right: 0pt; margin-top: 0pt;" cellspacing="0px" width="100%" bgcolor="#E6E6E6">
+		<col style="width: 33.333%;">
+		<col style="width: 33.333%;">
+		<col style="width: 33.333%;">
+		<tr>
+			<td class="hcp2"><p 
+				 class="InfoHead-5"><img src="../_nobutton.png" alt="" border="0" class="hcp3">Toolbars</p>
+			<div>
+
+<p class="Menu-Descriptions" style="position: relative;"><a href="javascript:void(0);" id="a1457" style="position: relative; " onmouseover="if (parseInt(navigator.appVersion) >= 4 &amp;&amp; typeof(BSPSPopupOnMouseOver) == 'function') BSPSPopupOnMouseOver(event);" class="BSSCPopup" onclick="BSSCPopup('../Popup_MoreInformation/ToolbarWhatToDo.htm');return false;">Not&#160;on&#160;toolbars.</a></p>
+
+
+</div></td>
+			<td class="hcp4"><p class="InfoHead-5"><img src="../image/icons/MenuIcon.png" alt="" border="0" class="hcp3">Menus</p>
+			<p class="Menu-Descriptions"><a href="javascript:void(0);" id="a44" style="position: relative;" onmouseover="if (parseInt(navigator.appVersion) >= 4 &amp;&amp; typeof(BSPSPopupOnMouseOver) == 'function') BSPSPopupOnMouseOver(event);" class="BSSCPopup" onclick="BSSCPopup('../MenuMap/Tools_menu.htm');return false;">Tools</a></p>
+			<p class="Menu-Descriptions-2">Rhino&#160;Script<img src="../menuarrow.gif" alt="" border="0" class="hcp3"></p>
+			<p class="Menu-Descriptions-3">Edit</p></td>
+			<td class="hcp4"><p class="InfoHead-5"><img src="../ctrlplus.png" alt="" border="0" class="hcp3">Shortcut</p></td>
+		</tr>
+	</table>
+</div>
+<p class="Dialog-Box-Title">Command Macros and Scripting 
+ command</p>
+<p>Opens a text editor utility for editing RhinoScript files.</p>
+<p class="Procedure-Head">Steps</p>
+<p class="List-Step"><img src="../number_onestep.gif" alt="" border="0" class="hcp3">In the <span class="hcp11">Edit 
+ Script</span> dialog box, click the <span class="hcp11">Help</span> 
+ menu.</p>
+<p class="Option-Description-2">For more information on Rhino-specific 
+ scripting, see: <a href="http://www.rhino3d.com/scripting/" target="_blank" id="a39" class="hcp1">http://www.rhino3d.com/scripting/</a>.</p>
+<p class="CommandSub"><a name="RunPythonScript_command642b3b9347ca42c9b00b820c00c373fa=14"></a><a name="RunPythonScript_command" id="RunPythonScript_command"></a>RunPythonScript</p>
+<script type="text/javascript" language="JavaScript1.2">//<![CDATA[
+$(document).ready((function() { $("#accordion16" ).accordion({collapsible:true, active: false, icons: { "header": "ui-icon-circle-plus", "headerSelected": "ui-icon-circle-minus" }}); }));
+//]]></script>
+<div id="accordion16">
+	<h3><a href="#" id="a35" class="hcp1">Where can I find 
+	 this command?</a></h3>
+	<table class="TableNormal" style="margin-left: 0px; left: 0px; top: 0px; 
+			 height: 130px; margin-right: 0pt; margin-top: 0pt;" cellspacing="0px" width="100%" bgcolor="#E6E6E6">
+		<col style="width: 33.333%;">
+		<col style="width: 33.333%;">
+		<col style="width: 33.333%;">
+		<tr>
+			<td class="hcp2"><p 
+				 class="InfoHead-5"><img src="../_nobutton.png" alt="" border="0" class="hcp3">Toolbars</p>
+			<div>
+
+<p class="Menu-Descriptions" style="position: relative;"><a href="javascript:void(0);" id="a1458" style="position: relative; " onmouseover="if (parseInt(navigator.appVersion) >= 4 &amp;&amp; typeof(BSPSPopupOnMouseOver) == 'function') BSPSPopupOnMouseOver(event);" class="BSSCPopup" onclick="BSSCPopup('../Popup_MoreInformation/ToolbarWhatToDo.htm');return false;">Not&#160;on&#160;toolbars.</a></p>
+
+
+</div></td>
+			<td class="hcp4"><p class="InfoHead-5"><img src="../image/icons/MenuIcon.png" alt="" border="0" class="hcp3">Menus</p>
+			<p class="Menu-Descriptions"><a href="javascript:void(0);" id="a46" style="position: relative;" onmouseover="if (parseInt(navigator.appVersion) >= 4 &amp;&amp; typeof(BSPSPopupOnMouseOver) == 'function') BSPSPopupOnMouseOver(event);" class="BSSCPopup" onclick="BSSCPopup('../MenuMap/Tools_menu.htm');return false;">Tools</a></p>
+			<p class="Menu-Descriptions-2">Python&#160;Script<img src="../menuarrow.gif" alt="" border="0" class="hcp3"></p>
+			<p class="Menu-Descriptions-3">Run</p></td>
+			<td class="hcp4"><p class="InfoHead-5"><img src="../ctrlplus.png" alt="" border="0" class="hcp3">Shortcut</p></td>
+		</tr>
+	</table>
+</div>
+<p class="Dialog-Box-Title">RunPythonScript command</p>
+<p>Runs a Python script.</p>
+<p>For more information on Rhino-specific scripting, see: <a href="http://www.rhino3d.com/scripting/" target="_blank" id="a63" class="hcp1">http://www.rhino3d.com/scripting/</a>.</p>
+<p>For the on-line Rhino.Python programmers reference, see:</p>
+<p style="position: relative;"><a href="http://www.rhino3d.com/5/ironpython/index.html" target="_blank" id="a78" class="hcp1">http://www.rhino3d.com/5/ironpython/index.html</a></p>
+<p class="InfoHead-3">-RunPythonScript</p>
+<p class="Option-Head-2">Options</p>
+<p class="Option-Title-2">ResetEngine</p>
+<p class="Option-Description-2">Forces the python engine to re-initialize. 
+ This is only useful while python scripts that span multiple files are 
+ being written and tested.</p>
+<p class="CommandSub"><a name="EditPythonScript_command642b3b9347ca42c9b00b820c00c373fa=1"></a><a name="EditPythonScript_command" id="EditPythonScript_command"></a>EditPythonScript</p>
+<script type="text/javascript" language="JavaScript1.2">//<![CDATA[
+$(document).ready((function() { $("#accordion17" ).accordion({collapsible:true, active: false, icons: { "header": "ui-icon-circle-plus", "headerSelected": "ui-icon-circle-minus" }}); }));
+//]]></script>
+<div id="accordion17">
+	<h3><a href="#" id="a36" class="hcp1">Where can I find 
+	 this command?</a></h3>
+	<table class="TableNormal" style="margin-left: 0px; left: 0px; top: 0px; 
+			 height: 130px; margin-right: 0pt; margin-top: 0pt;" cellspacing="0px" width="100%" bgcolor="#E6E6E6">
+		<col style="width: 33.333%;">
+		<col style="width: 33.333%;">
+		<col style="width: 33.333%;">
+		<tr>
+			<td class="hcp2"><p 
+				 class="InfoHead-5"><img src="../_nobutton.png" alt="" border="0" class="hcp3">Toolbars</p>
+			<div>
+
+<p class="Menu-Descriptions" style="position: relative;"><a href="javascript:void(0);" id="a1459" style="position: relative; " onmouseover="if (parseInt(navigator.appVersion) >= 4 &amp;&amp; typeof(BSPSPopupOnMouseOver) == 'function') BSPSPopupOnMouseOver(event);" class="BSSCPopup" onclick="BSSCPopup('../Popup_MoreInformation/ToolbarWhatToDo.htm');return false;">Not&#160;on&#160;toolbars.</a></p>
+
+
+</div></td>
+			<td class="hcp4"><p class="InfoHead-5"><img src="../image/icons/MenuIcon.png" alt="" border="0" class="hcp3">Menus</p>
+			<p class="Menu-Descriptions"><a href="javascript:void(0);" id="a47" style="position: relative;" onmouseover="if (parseInt(navigator.appVersion) >= 4 &amp;&amp; typeof(BSPSPopupOnMouseOver) == 'function') BSPSPopupOnMouseOver(event);" class="BSSCPopup" onclick="BSSCPopup('../MenuMap/Tools_menu.htm');return false;">Tools</a></p>
+			<p class="Menu-Descriptions-2">Python&#160;Script<img src="../menuarrow.gif" alt="" border="0" class="hcp3"></p>
+			<p class="Menu-Descriptions-3">Edit</p></td>
+			<td class="hcp4"><p class="InfoHead-5"><img src="../ctrlplus.png" alt="" border="0" class="hcp3">Shortcut</p></td>
+		</tr>
+	</table>
+</div>
+<p class="Dialog-Box-Title">EditPythonScript command</p>
+<p>Edits a Python script.</p>
+<p>For more information on Rhino-specific scripting, see: <a href="http://wiki.mcneel.com/developer/python" id="a65" class="hcp1">http://wiki.mcneel.com/developer/python</a>.</p>
+<p class="CommandSub"><a name="SetUserText_command642b3b9347ca42c9b00b820c00c373fa=19"></a><a name="SetUserText_command" id="SetUserText_command"></a>SetUserText</p>
+<script type="text/javascript" language="JavaScript1.2">//<![CDATA[
+$(document).ready((function() { $("#accordion18" ).accordion({collapsible:true, active: false, icons: { "header": "ui-icon-circle-plus", "headerSelected": "ui-icon-circle-minus" }}); }));
+//]]></script>
+<div id="accordion18">
+	<h3><a href="#" id="a37" class="hcp1">Where can I find 
+	 this command?</a></h3>
+	<table class="TableNormal" style="margin-left: 0px; left: 0px; top: 0px; 
+			 height: 130px; margin-right: 0pt; margin-top: 0pt;" cellspacing="0px" width="100%" bgcolor="#E6E6E6">
+		<col style="width: 33.333%;">
+		<col style="width: 33.333%;">
+		<col style="width: 33.333%;">
+		<tr>
+			<td class="hcp2"><p 
+				 class="InfoHead-5"><img src="../_nobutton.png" alt="" border="0" class="hcp3">Toolbars</p>
+			<div>
+
+<p class="Menu-Descriptions" style="position: relative;"><a href="javascript:void(0);" id="a1460" style="position: relative; " onmouseover="if (parseInt(navigator.appVersion) >= 4 &amp;&amp; typeof(BSPSPopupOnMouseOver) == 'function') BSPSPopupOnMouseOver(event);" class="BSSCPopup" onclick="BSSCPopup('../Popup_MoreInformation/ToolbarWhatToDo.htm');return false;">Not&#160;on&#160;toolbars.</a></p>
+
+
+</div></td>
+			<td class="hcp4"><p class="InfoHead-5"><img src="../image/icons/MenuIcon.png" alt="" border="0" class="hcp3">Menus</p>
+			<div>
+
+<p class="Menu-Descriptions" style="position: relative;"><a href="javascript:void(0);" id="a1461" style="position: relative; " onmouseover="if (parseInt(navigator.appVersion) >= 4 &amp;&amp; typeof(BSPSPopupOnMouseOver) == 'function') BSPSPopupOnMouseOver(event);" class="BSSCPopup" onclick="BSSCPopup('../Popup_MoreInformation/MenuWhatToDo.htm');return false;">Not&#160;on&#160;menus.</a></p>
+
+
+</div></td>
+			<td class="hcp4"><p class="InfoHead-5"><img src="../ctrlplus.png" alt="" border="0" class="hcp3">Shortcut</p></td>
+		</tr>
+	</table>
+</div>
+<p class="Dialog-Box-Title">SetUserText command</p>
+<p>Attaches text information to an object.</p>
+<p>The information is stored in a key/value format similar to what the 
+ Windows registry uses.</p>
+<p>Retrieve the information with the <a href="#GetUserText_command" id="A14" class="hcp14">GetUserText</a> 
+ command. This information can also be attached by .NET plug-ins and VisualBasic 
+ scripts.</p>
+<p>This information is easily accessed in .NET and Visual Basic scripts.</p>
+<p class="Option-Head">Example</p>
+<p>Text key = Weight</p>
+<p>Text = Kilograms</p>
+<p class="Procedure-Head">Steps</p>
+<p class="List-Step"><img src="../number-1.png" alt="" border="0" class="hcp3"><a href="javascript:void(0);" id="a15" style="position: relative;" onmouseover="if (parseInt(navigator.appVersion) >= 4 &amp;&amp; typeof(BSPSPopupOnMouseOver) == 'function') BSPSPopupOnMouseOver(event);" class="BSSCPopup" onclick="BSSCPopup('../Popup_Actions/Select_objects.htm');return false;">Select</a> 
+ objects.</p>
+<p class="List-Step"><img src="../number-2.png" alt="" border="0" class="hcp3">Type a text key.</p>
+<p class="List-Step"><img src="../number-3.png" alt="" border="0" class="hcp3">Type the text.</p>
+<p class="Procedure-Head">To remove a key</p>
+<p class="List-Step"><img src="../number-1.png" alt="" border="0" class="hcp3"><a href="javascript:void(0);" id="a74" style="position: relative;" onmouseover="if (parseInt(navigator.appVersion) >= 4 &amp;&amp; typeof(BSPSPopupOnMouseOver) == 'function') BSPSPopupOnMouseOver(event);" class="BSSCPopup" onclick="BSSCPopup('../Popup_Actions/Select_objects.htm');return false;">Select</a> 
+ objects.</p>
+<p class="List-Step"><img src="../number-2.png" alt="" border="0" class="hcp3">Type a text key.</p>
+<p class="List-Step"><img src="../number-3.png" alt="" border="0" class="hcp3">Type &quot;&quot; (double quotes).</p>
+<p class="Option-Head">Options</p>
+<p class="Option-Title">AttachTo</p>
+<p class="Option-Title-2"><a name="SetUserText_ToObject" id="SetUserText_ToObject"></a>Object</p>
+<p class="Option-Description-2">Attaches text information to the object 
+ geometry.</p>
+<p class="Option-Description-2">If the information is closely associated 
+ with the geometry, attach it to the geometry. For example, a circle's 
+ radius should be attached to the geometry because the information will 
+ be invalid if the circle is control-point edited and changed into a NURBS 
+ curve.</p>
+<p class="Option-Title-2"><a name="SetUserText_ToAttributes" id="SetUserText_ToAttributes"></a>Attributes</p>
+<p class="Option-Description-2">Attaches text information to the attributes 
+ of an object.</p>
+<p class="Option-Description-2">If the information is higher-level attribute 
+ information, like color, then it should be attached to the object's attributes. 
+ Attribute information will persist when an object is control point edited, 
+ trimmed, copied, and so on.</p>
+<p class="CommandSub"><a name="GetUserText_command642b3b9347ca42c9b00b820c00c373fa=7"></a><a name="GetUserText_command" id="GetUserText_command"></a>GetUserText</p>
+<script type="text/javascript" language="JavaScript1.2">//<![CDATA[
+$(document).ready((function() { $("#accordion19" ).accordion({collapsible:true, active: false, icons: { "header": "ui-icon-circle-plus", "headerSelected": "ui-icon-circle-minus" }}); }));
+//]]></script>
+<div id="accordion19">
+	<h3><a href="#" id="a38" class="hcp1">Where can I find 
+	 this command?</a></h3>
+	<table class="TableNormal" style="margin-left: 0px; left: 0px; top: 0px; 
+			 height: 130px; margin-right: 0pt; margin-top: 0pt;" cellspacing="0px" width="100%" bgcolor="#E6E6E6">
+		<col style="width: 33.333%;">
+		<col style="width: 33.333%;">
+		<col style="width: 33.333%;">
+		<tr>
+			<td class="hcp2"><p 
+				 class="InfoHead-5"><img src="../_nobutton.png" alt="" border="0" class="hcp3">Toolbars</p>
+			<div>
+
+<p class="Menu-Descriptions" style="position: relative;"><a href="javascript:void(0);" id="a1462" style="position: relative; " onmouseover="if (parseInt(navigator.appVersion) >= 4 &amp;&amp; typeof(BSPSPopupOnMouseOver) == 'function') BSPSPopupOnMouseOver(event);" class="BSSCPopup" onclick="BSSCPopup('../Popup_MoreInformation/ToolbarWhatToDo.htm');return false;">Not&#160;on&#160;toolbars.</a></p>
+
+
+</div></td>
+			<td class="hcp4"><p class="InfoHead-5"><img src="../image/icons/MenuIcon.png" alt="" border="0" class="hcp3">Menus</p>
+			<div>
+
+<p class="Menu-Descriptions" style="position: relative;"><a href="javascript:void(0);" id="a1463" style="position: relative; " onmouseover="if (parseInt(navigator.appVersion) >= 4 &amp;&amp; typeof(BSPSPopupOnMouseOver) == 'function') BSPSPopupOnMouseOver(event);" class="BSSCPopup" onclick="BSSCPopup('../Popup_MoreInformation/MenuWhatToDo.htm');return false;">Not&#160;on&#160;menus.</a></p>
+
+
+</div></td>
+			<td class="hcp4"><p class="InfoHead-5"><img src="../ctrlplus.png" alt="" border="0" class="hcp3">Shortcut</p></td>
+		</tr>
+	</table>
+</div>
+<p class="Dialog-Box-Title">GetUserText command</p>
+<p>Retrieves text information attached to an object using the <a href="#SetUserText_command" id="a7" class="hcp14">SetUserText</a> 
+ command. This information can also be retrieved by .NET plug-ins and VisualBasic 
+ scripts.</p>
+<p class="Procedure-Head">Steps</p>
+<p class="List-Step"><img src="../number-1.png" alt="" border="0" class="hcp3"><a href="javascript:void(0);" id="a45" style="position: relative;" onmouseover="if (parseInt(navigator.appVersion) >= 4 &amp;&amp; typeof(BSPSPopupOnMouseOver) == 'function') BSPSPopupOnMouseOver(event);" class="BSSCPopup" onclick="BSSCPopup('../Popup_Actions/Select_objects.htm');return false;">Select</a> 
+ objects.</p>
+<p class="List-Step"><img src="../number-2.png" alt="" border="0" class="hcp3">Type a text key or press <a href="javascript:void(0);" id="a48" style="position: relative;" onmouseover="if (parseInt(navigator.appVersion) >= 4 &amp;&amp; typeof(BSPSPopupOnMouseOver) == 'function') BSPSPopupOnMouseOver(event);" class="BSSCPopup" onclick="BSSCPopup('../Popup_Actions/Enter_key.htm');return false;">Enter</a> for all keys.</p>
+<p class="CommandSub"><a name="SetDocumentUserText_command642b3b9347ca42c9b00b820c00c373fa=16"></a><a name="SetDocumentUserText_command" id="SetDocumentUserText_command"></a>SetDocumentUserText</p>
+<script type="text/javascript" language="JavaScript1.2">//<![CDATA[
+$(document).ready((function() { $("#accordion20" ).accordion({collapsible:true, active: false, icons: { "header": "ui-icon-circle-plus", "headerSelected": "ui-icon-circle-minus" }}); }));
+//]]></script>
+<div id="accordion20">
+	<h3><a href="#" id="a40" class="hcp1">Where can I find 
+	 this command?</a></h3>
+	<table class="TableNormal" style="margin-left: 0px; left: 0px; top: 0px; 
+			 height: 130px; margin-right: 0pt; margin-top: 0pt;" cellspacing="0px" width="100%" bgcolor="#E6E6E6">
+		<col style="width: 33.333%;">
+		<col style="width: 33.333%;">
+		<col style="width: 33.333%;">
+		<tr>
+			<td class="hcp2"><p 
+				 class="InfoHead-5"><img src="../_nobutton.png" alt="" border="0" class="hcp3">Toolbars</p>
+			<div>
+
+<p class="Menu-Descriptions" style="position: relative;"><a href="javascript:void(0);" id="a1464" style="position: relative; " onmouseover="if (parseInt(navigator.appVersion) >= 4 &amp;&amp; typeof(BSPSPopupOnMouseOver) == 'function') BSPSPopupOnMouseOver(event);" class="BSSCPopup" onclick="BSSCPopup('../Popup_MoreInformation/ToolbarWhatToDo.htm');return false;">Not&#160;on&#160;toolbars.</a></p>
+
+
+</div></td>
+			<td class="hcp4"><p class="InfoHead-5"><img src="../image/icons/MenuIcon.png" alt="" border="0" class="hcp3">Menus</p>
+			<div>
+
+<p class="Menu-Descriptions" style="position: relative;"><a href="javascript:void(0);" id="a1465" style="position: relative; " onmouseover="if (parseInt(navigator.appVersion) >= 4 &amp;&amp; typeof(BSPSPopupOnMouseOver) == 'function') BSPSPopupOnMouseOver(event);" class="BSSCPopup" onclick="BSSCPopup('../Popup_MoreInformation/MenuWhatToDo.htm');return false;">Not&#160;on&#160;menus.</a></p>
+
+
+</div></td>
+			<td class="hcp4"><p class="InfoHead-5"><img src="../ctrlplus.png" alt="" border="0" class="hcp3">Shortcut</p></td>
+		</tr>
+	</table>
+</div>
+<p class="Dialog-Box-Title">SetDocumentUserText command</p>
+<p>Attaches text information to a Rhino .3dm file.</p>
+<p>The information is stored in a key/value format similar to what the 
+ Windows registry uses.</p>
+<p>Retrieve the information with the <span class="hcp11"><a href="#GetDocumentUserText_command" id="A69" class="hcp1">GetDocumentUserText</a></span> 
+ command. This information can also be attached by .NET plug-ins and VisualBasic 
+ scripts.</p>
+<p>This information is easily accessed in .NET and Visual Basic scripts.</p>
+<p class="Procedure-Head">Steps</p>
+<p class="List-Step"><img src="../number-1.png" alt="" border="0" class="hcp3">Type a text key.</p>
+<p class="List-Step"><img src="../number-2.png" alt="" border="0" class="hcp3">Type the text.</p>
+<p class="CommandSub"><a name="GetDocumentUserText_command642b3b9347ca42c9b00b820c00c373fa=6"></a><a name="GetDocumentUserText_command" id="GetDocumentUserText_command"></a>GetDocumentUserText</p>
+<script type="text/javascript" language="JavaScript1.2">//<![CDATA[
+$(document).ready((function() { $("#accordion21" ).accordion({collapsible:true, active: false, icons: { "header": "ui-icon-circle-plus", "headerSelected": "ui-icon-circle-minus" }}); }));
+//]]></script>
+<div id="accordion21">
+	<h3><a href="#" id="a41" class="hcp1">Where can I find 
+	 this command?</a></h3>
+	<table class="TableNormal" style="margin-left: 0px; left: 0px; top: 0px; 
+			 height: 130px; margin-right: 0pt; margin-top: 0pt;" cellspacing="0px" width="100%" bgcolor="#E6E6E6">
+		<col style="width: 33.333%;">
+		<col style="width: 33.333%;">
+		<col style="width: 33.333%;">
+		<tr>
+			<td class="hcp2"><p 
+				 class="InfoHead-5"><img src="../_nobutton.png" alt="" border="0" class="hcp3">Toolbars</p>
+			<div>
+
+<p class="Menu-Descriptions" style="position: relative;"><a href="javascript:void(0);" id="a1466" style="position: relative; " onmouseover="if (parseInt(navigator.appVersion) >= 4 &amp;&amp; typeof(BSPSPopupOnMouseOver) == 'function') BSPSPopupOnMouseOver(event);" class="BSSCPopup" onclick="BSSCPopup('../Popup_MoreInformation/ToolbarWhatToDo.htm');return false;">Not&#160;on&#160;toolbars.</a></p>
+
+
+</div></td>
+			<td class="hcp4"><p class="InfoHead-5"><img src="../image/icons/MenuIcon.png" alt="" border="0" class="hcp3">Menus</p>
+			<div>
+
+<p class="Menu-Descriptions" style="position: relative;"><a href="javascript:void(0);" id="a1467" style="position: relative; " onmouseover="if (parseInt(navigator.appVersion) >= 4 &amp;&amp; typeof(BSPSPopupOnMouseOver) == 'function') BSPSPopupOnMouseOver(event);" class="BSSCPopup" onclick="BSSCPopup('../Popup_MoreInformation/MenuWhatToDo.htm');return false;">Not&#160;on&#160;menus.</a></p>
+
+
+</div></td>
+			<td class="hcp4"><p class="InfoHead-5"><img src="../ctrlplus.png" alt="" border="0" class="hcp3">Shortcut</p></td>
+		</tr>
+	</table>
+</div>
+<p class="Dialog-Box-Title">GetDocumentUserText command</p>
+<p>Retrieves text information attached using the <span class="hcp11"><a href="#SetDocumentUserText_command" id="a66" class="hcp1">SetDocumentUserText</a></span> 
+ command. This information can also be retrieved by .NET plug-ins and VisualBasic 
+ scripts.</p>
+<p class="Procedure-Head">Steps</p>
+<p class="List-Step"><img src="../number_onestep.gif" alt="" border="0" class="hcp3">Type a text key or press <a href="javascript:void(0);" id="a79" style="position: relative;" onmouseover="if (parseInt(navigator.appVersion) >= 4 &amp;&amp; typeof(BSPSPopupOnMouseOver) == 'function') BSPSPopupOnMouseOver(event);" class="BSSCPopup" onclick="BSSCPopup('../Popup_Actions/Enter_key.htm');return false;">Enter</a> for all keys.</p>
+<p class="List-Step">&#160;</p>
+
+
+<script type="text/javascript" language="JavaScript1.2">//<![CDATA[
+	if( typeof( InitEffects ) != 'function' ) InitEffects = new Function();
+	InitEffects('A69','');
+	InitEffects('a38','');
+	InitEffects('A14','');
+	InitEffects('a27','');
+	InitEffects('a1435','');
+	InitEffects('a49','');
+	InitEffects('a16','');
+	InitEffects('a1457','');
+	InitEffects('a1446','');
+	InitEffects('a39','');
+	InitEffects('A26','');
+	InitEffects('a1436','');
+	InitEffects('a28','');
+	InitEffects('a17','');
+	InitEffects('a1458','');
+	InitEffects('a1447','');
+	InitEffects('a1437','');
+	InitEffects('a29','');
+	InitEffects('a18','');
+	InitEffects('a1459','');
+	InitEffects('a1448','');
+	InitEffects('a1','');
+	InitEffects('a19','');
+	InitEffects('a1449','');
+	InitEffects('a1438','');
+	InitEffects('a2','');
+	InitEffects('a1439','');
+	InitEffects('a3','');
+	InitEffects('a4','');
+	InitEffects('a50','');
+	InitEffects('a61','');
+	InitEffects('a5','');
+	InitEffects('a40','');
+	InitEffects('A60','');
+	InitEffects('a62','');
+	InitEffects('a6','');
+	InitEffects('a41','');
+	InitEffects('a7','');
+	InitEffects('a74','');
+	InitEffects('a63','');
+	InitEffects('a30','');
+	InitEffects('a52','');
+	InitEffects('A72','');
+	InitEffects('a1460','');
+	InitEffects('a42','');
+	InitEffects('a31','');
+	InitEffects('A51','');
+	InitEffects('a53','');
+	InitEffects('a64','');
+	InitEffects('A73','');
+	InitEffects('a8','');
+	InitEffects('a1461','');
+	InitEffects('a1450','');
+	InitEffects('a65','');
+	InitEffects('a43','');
+	InitEffects('a32','');
+	InitEffects('a21','');
+	InitEffects('a9','');
+	InitEffects('a1462','');
+	InitEffects('a1451','');
+	InitEffects('a1440','');
+	InitEffects('a66','');
+	InitEffects('a44','');
+	InitEffects('a33','');
+	InitEffects('a77','');
+	InitEffects('A20','');
+	InitEffects('a22','');
+	InitEffects('a55','');
+	InitEffects('a1463','');
+	InitEffects('a1452','');
+	InitEffects('a1441','');
+	InitEffects('a45','');
+	InitEffects('a78','');
+	InitEffects('a34','');
+	InitEffects('A54','');
+	InitEffects('a56','');
+	InitEffects('a23','');
+	InitEffects('A10','');
+	InitEffects('a1431','');
+	InitEffects('a12','');
+	InitEffects('a1464','');
+	InitEffects('a1453','');
+	InitEffects('a1442','');
+	InitEffects('a79','');
+	InitEffects('a46','');
+	InitEffects('a35','');
+	InitEffects('a24','');
+	InitEffects('A11','');
+	InitEffects('a13','');
+	InitEffects('a1432','');
+	InitEffects('a1465','');
+	InitEffects('a1454','');
+	InitEffects('a1443','');
+	InitEffects('a47','');
+	InitEffects('a36','');
+	InitEffects('a25','');
+	InitEffects('a1433','');
+	InitEffects('a58','');
+	InitEffects('a1466','');
+	InitEffects('a1455','');
+	InitEffects('a1444','');
+	InitEffects('a48','');
+	InitEffects('a15','');
+	InitEffects('a37','');
+	InitEffects('A57','');
+	InitEffects('a59','');
+	InitEffects('a1434','');
+	InitEffects('a1467','');
+	InitEffects('a1456','');
+	InitEffects('a1445','');
+//]]></script>
+</body>
+</html>

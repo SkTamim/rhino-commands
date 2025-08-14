@@ -1,0 +1,173 @@
+
+<!doctype HTML public "-//W3C//DTD HTML 4.0 Frameset//EN">
+<html>
+<head>
+<meta http-equiv="Content-Type" content="text/html; charset=windows-1252">
+<meta http-equiv="Content-Language" content="en-US">
+<meta name="MS-HAID" content="ModelingAids">
+ <meta name="generator" content="Adobe RoboHelp 9">
+<title>Planar</title>
+<link rel="StyleSheet" href="../RhinoHelp.css" type="text/css">
+<link rel="StyleSheet" href="../jquery-ui-1.8.19.custom.css" type="text/css">
+<style title="hcp" type="text/css">
+<!--
+a.hcp1 { position:relative; }
+td.hcp2 { border-top:Solid 1px #c0c0c0;
+vertical-align:top; }
+img.hcp3 { border:none; }
+td.hcp4 { border-top:Solid 1px #c0c0c0;
+vertical-align:top;
+padding-bottom:9px; }
+span.hcp5 { font-weight:bold; }
+-->
+</style>
+</head>
+<body>
+<script src="../ehlpdhtm.js" type="text/javascript" language="JavaScript1.2">
+</script><script type="text/javascript" language="JavaScript1.2" src="../RmaMedia.js">
+</script><script type="text/javascript" src="../jquery-1.7.1.min.js" language="JavaScript1.2">
+</script><script type="text/javascript" src="../jquery-ui-1.8.19.custom.min.js" language="JavaScript1.2">
+</script><script type="text/javascript" language="JavaScript1.2">
+//<![CDATA[
+$(document).ready((function() { $("#accordion1" ).accordion({collapsible:true, active: false, icons: { "header": "ui-icon-circle-plus", "headerSelected": "ui-icon-circle-minus" }}); }));
+//]]>
+</script>
+<table class="CommandTopStyle" style="left: 0px; top: 16px;" cellspacing="0" width="100%">
+<col style="width: 95%;">
+<col style="width: 5%;">
+<tr>
+<td bgcolor="#E6E6E6">
+<p class="CommandTop">Planar</p>
+</td>
+<td bgcolor="#E6E6E6">
+<p style="text-align: right;">&#160;</p>
+</td>
+</tr>
+</table>
+<div id="accordion1">
+<h3><a href="#" id="a19" class="hcp1">Where can I find this command?</a></h3>
+<table class="TableNormal" style="margin-left: 0px; left: 0px; top: 0px; height: 130px; margin-right: 0pt; margin-top: 0pt;" cellspacing="0px" width="100%" bgcolor="#E6E6E6">
+<col style="width: 33.333%;">
+<col style="width: 33.333%;">
+<col style="width: 33.333%;">
+<tr>
+<td class="hcp2">
+<p class="InfoHead-5"><img src="../_a_blank.png" alt="" border="0" class="hcp3">Toolbars</p>
+<div>
+
+<p class="Menu-Descriptions" style="position: relative;"><a href="javascript:void(0);" id="a25" style="position: relative; " onmouseover="if (parseInt(navigator.appVersion) >= 4 &amp;&amp; typeof(BSPSPopupOnMouseOver) == 'function') BSPSPopupOnMouseOver(event);" class="BSSCPopup" onclick="BSSCPopup('../Popup_MoreInformation/ToolbarWhatToDo.htm');return false;">Not&#160;on&#160;toolbars.</a></p>
+
+
+</div></td>
+<td class="hcp4">
+<p class="InfoHead-5"><img src="../image/icons/MenuIcon.png" alt="" border="0" class="hcp3">Menus</p>
+<div>
+
+<p class="Menu-Descriptions" style="position: relative;"><a href="javascript:void(0);" id="a26" style="position: relative; " onmouseover="if (parseInt(navigator.appVersion) >= 4 &amp;&amp; typeof(BSPSPopupOnMouseOver) == 'function') BSPSPopupOnMouseOver(event);" class="BSSCPopup" onclick="BSSCPopup('../Popup_MoreInformation/MenuWhatToDo.htm');return false;">Not&#160;on&#160;menus.</a></p>
+
+
+</div>
+<p class="Menu-Descriptions"><a href="../User_Interface/Rhino_window.htm#AppWindow_StatusBar" id="a1" class="hcp1">Status bar</a></p>
+<p class="Menu-Descriptions-2">Planar</p>
+</td>
+<td class="hcp4">
+<p class="InfoHead-5"><img src="../ctrlplus.png" alt="" border="0" class="hcp3">Shortcut</p>
+</td>
+</tr>
+</table>
+</div>
+<p class="Dialog-Box-Title">Planar command</p>
+<p>Limits successive picked locations to the same construction plane elevation as the previous location.</p>
+<p>Planar mode aids in creating planar objects with commands that allow free picking. Successive points have the same construction plane elevation.</p>
+<p class="Procedure-Head">Example</p>
+<p class="List-Step"><img src="../number-1.png" alt="" border="0" class="hcp3">From the <span class="hcp5">Curve</span> menu, click <span class="hcp5">Free-form</span>, then click <span class="hcp5">Control Points</span>.</p>
+<p class="List-Step"><img src="../number-2.png" alt="" border="0" class="hcp3">Pick the first point in the lower part of the <span class="hcp5">Top</span> viewport.</p>
+<p class="List-Step"><img src="../number-3.png" alt="" border="0" class="hcp3">Move the cursor to the Front viewport and continue drawing.</p>
+<p class="Option-Description-2">You will see that all the points you pick define a planar curve at the same elevation in the Front viewport. (Watch the Top and Right viewports). That elevation for the Front viewport was defined by the very first point you placed in the Top viewport. With <span class="hcp5">Planar</span> off, the subsequent points would be at elevation 0 in the Front viewport.</p>
+<p class="Option-Head">Notes</p>
+<p class="List-Step"><img src="../round_bullet.gif" alt="" border="0">Each point picked in a viewport will have the same elevation from that viewport's construction plane as the previous point, regardless of where the previous point was picked.</p>
+<p class="List-Step"><img src="../round_bullet.gif" alt="" border="0">Planar mode can be overridden with <a href="../User_Interface/Cursor_constraints.htm#Elevator_mode" id="A16" class="hcp1">elevator mode</a> or <a href="../User_Interface/Object_Snaps.htm" id="a8" class="hcp1">object snaps</a>.</p>
+<table class="CommandSubStyle" cellspacing="0" width="100%">
+<col style="width: 95%;">
+<col style="width: 5%;">
+<tr>
+<td><a name="SetPlanar642b3b9347ca42c9b00b820c00c373fa=1"></a><a name="SetPlanar" id="SetPlanar"></a> SetPlanar</td>
+<td>
+<p style="text-align: right; position: relative;">&#160;</p>
+</td>
+</tr>
+</table>
+<script type="text/javascript" language="JavaScript1.2">
+//<![CDATA[
+$(document).ready((function() { $("#accordion2" ).accordion({collapsible:true, active: false, icons: { "header": "ui-icon-circle-plus", "headerSelected": "ui-icon-circle-minus" }}); }));
+//]]>
+</script>
+<div id="accordion2">
+<h3><a href="#" id="a3" class="hcp1">Where can I find this command?</a></h3>
+<table class="TableNormal" style="margin-left: 0px; left: 0px; top: 0px; height: 130px; margin-right: 0pt; margin-top: 0pt;" cellspacing="0px" width="100%" bgcolor="#E6E6E6">
+<col style="width: 33.333%;">
+<col style="width: 33.333%;">
+<col style="width: 33.333%;">
+<tr>
+<td class="hcp2">
+<p class="InfoHead-5"><img src="../_a_blank.png" alt="" border="0" class="hcp3">Toolbars</p>
+<div>
+
+<p class="Menu-Descriptions" style="position: relative;"><a href="javascript:void(0);" id="a27" style="position: relative; " onmouseover="if (parseInt(navigator.appVersion) >= 4 &amp;&amp; typeof(BSPSPopupOnMouseOver) == 'function') BSPSPopupOnMouseOver(event);" class="BSSCPopup" onclick="BSSCPopup('../Popup_MoreInformation/ToolbarWhatToDo.htm');return false;">Not&#160;on&#160;toolbars.</a></p>
+
+
+</div></td>
+<td class="hcp4">
+<p class="InfoHead-5"><img src="../image/icons/MenuIcon.png" alt="" border="0" class="hcp3">Menus</p>
+<div>
+
+<p class="Menu-Descriptions" style="position: relative;"><a href="javascript:void(0);" id="a28" style="position: relative; " onmouseover="if (parseInt(navigator.appVersion) >= 4 &amp;&amp; typeof(BSPSPopupOnMouseOver) == 'function') BSPSPopupOnMouseOver(event);" class="BSSCPopup" onclick="BSSCPopup('../Popup_MoreInformation/MenuWhatToDo.htm');return false;">Not&#160;on&#160;menus.</a></p>
+
+
+</div>
+<p class="Menu-Descriptions"><a href="../User_Interface/Rhino_window.htm#StatusBarPanes" id="a2" class="hcp1">Status bar<img src="../menuarrow.gif" alt="" border="0" class="hcp3"></a></p>
+<p class="Menu-Descriptions-2">Right-click Planar pane<img src="../menuarrow.gif" alt="" border="0" class="hcp3"></p>
+<p class="Menu-Descriptions-3">Planar Mode On/Off</p>
+</td>
+<td class="hcp4">
+<p class="InfoHead-5"><img src="../ctrlplus.png" alt="" border="0" class="hcp3">Shortcut</p>
+</td>
+</tr>
+</table>
+</div>
+<p class="Dialog-Box-Title">SetPlanar command</p>
+<p>Turns <span class="hcp5"><a href="Planar.htm" id="A6" class="hcp1">Planar</a></span> mode on, off, or toggles the current state.</p>
+<p class="Procedure-Head">Steps</p>
+<p class="List-Step"><img src="../number_onestep.gif" alt="" border="0" class="hcp3"><a href="javascript:void(0);" style="position: relative;" id="A4" onmouseover="if (parseInt(navigator.appVersion) >= 4 &amp;&amp; typeof(BSPSPopupOnMouseOver) == 'function') BSPSPopupOnMouseOver(event);" class="BSSCPopup" onclick="BSSCPopup('../Popup_Actions/SpecifyCommandLineOption.htm');return false;">Specify a command line option.</a></p>
+<p class="Option-Description-2">This is useful for inclusion in a script file for the <span class="hcp5"><a href="../Information/Rhino_Scripting.htm#ReadCommandFile_command" id="a24" class="hcp1">ReadCommandFile</a></span> command.</p>
+<p class="Option-Head">Options</p>
+<p class="Option-Title">On</p>
+<p class="Option-Title">Off</p>
+<p class="Option-Title">Toggle</p>
+<h2>See Also</h2>
+<div>
+
+<p><a href="javascript:void(0);" id="a29" style="position: relative; " onmouseover="if (parseInt(navigator.appVersion) >= 4 &amp;&amp; typeof(BSPSPopupOnMouseOver) == 'function') BSPSPopupOnMouseOver(event);" class="BSSCPopup" onclick="BSSCPopup('../SeeAlso/SAK_ModelingAids.htm');return false;">Use modeling aids.</a></p>
+
+
+</div>
+
+<script type="text/javascript" language="JavaScript1.2">//<![CDATA[
+	if( typeof( InitEffects ) != 'function' ) InitEffects = new Function();
+	InitEffects('a27','');
+	InitEffects('a28','');
+	InitEffects('A16','');
+	InitEffects('a29','');
+	InitEffects('a1','');
+	InitEffects('a19','');
+	InitEffects('A4','');
+	InitEffects('a2','');
+	InitEffects('a3','');
+	InitEffects('A6','');
+	InitEffects('a8','');
+	InitEffects('a24','');
+	InitEffects('a25','');
+	InitEffects('a26','');
+//]]></script>
+</body>
+</html>

@@ -1,0 +1,134 @@
+
+<!doctype HTML public "-//W3C//DTD HTML 4.0 Frameset//EN">
+<html>
+<head>
+<meta http-equiv="Content-Type" content="text/html; charset=windows-1252">
+<meta http-equiv="Content-Language" content="en-US">
+<meta name="MS-HAID" content="Fillet">
+ <meta name="generator" content="Adobe RoboHelp 9">
+<title>FilletSrf</title>
+<link rel="StyleSheet" href="../RhinoHelp.css" type="text/css">
+<link rel="StyleSheet" href="../jquery-ui-1.8.19.custom.css" type="text/css">
+<style title="hcp" type="text/css">
+<!--
+img.hcp1 { border:none; }
+td.hcp2 { border-top:Solid 1px #c0c0c0;
+vertical-align:top;
+padding-bottom:9px; }
+-->
+</style>
+</head>
+<body><a name="642b3b9347ca42c9b00b820c00c373fa=1"></a>
+<script src="../ehlpdhtm.js" type="text/javascript" language="JavaScript1.2">
+</script><script type="text/javascript" language="JavaScript1.2" src="../RmaMedia.js">
+</script><script type="text/javascript" src="../jquery-1.7.1.min.js" language="JavaScript1.2">
+</script><script type="text/javascript" src="../jquery-ui-1.8.19.custom.min.js" language="JavaScript1.2">
+</script><script type="text/javascript" language="JavaScript1.2">
+//<![CDATA[
+$(document).ready((function() { $("#accordion" ).accordion({collapsible:true, active: false, icons: { "header": "ui-icon-circle-plus", "headerSelected": "ui-icon-circle-minus" }}); }));
+//]]>
+</script>
+<table class="CommandTopStyle" style="left: 0px; top: 16px;" cellspacing="0" width="100%">
+<col style="width: 95%;">
+<col style="width: 5%;">
+<tr>
+<td bgcolor="#E6E6E6">
+<p class="CommandTop"><img src="../image/Command_Icons/Fillet%20Surface.png" alt="" border="0" class="hcp1">FilletSrf</p>
+</td>
+<td bgcolor="#E6E6E6">
+<p style="text-align: right;">&#160;</p>
+</td>
+</tr>
+</table>
+<div id="accordion">
+<h3><a href="#" style="position: relative;" id="a19">Where can I find this command?</a></h3>
+<table class="TableNormal" style="margin-left: 0px; left: 0px; top: 0px; height: 130px; margin-right: 0pt; margin-top: 0pt;" cellspacing="0px" width="100%" bgcolor="#E6E6E6">
+<col style="width: 33.333%;">
+<col style="width: 33.333%;">
+<col style="width: 33.333%;">
+<tr>
+<td style="border-top: Solid 1px #c0c0c0; vertical-align: top;">
+<p class="InfoHead-5"><img src="../image/Command_Icons/Fillet%20Surface.png" alt="" border="0" class="hcp1">Toolbars</p>
+<p class="Menu-Descriptions"><a href="javascript:void(0);" style="position: relative;" id="a1" onmouseover="if (parseInt(navigator.appVersion) >= 4 &amp;&amp; typeof(BSPSPopupOnMouseOver) == 'function') BSPSPopupOnMouseOver(event);" class="BSSCPopup" onclick="BSSCPopup('../ToolbarMap/Surface_Tools_Toolbar.htm');return false;">Surface&#160;Tools</a></p>
+<p class="Menu-Descriptions"><a href="javascript:void(0);" style="position: relative;" id="a4" onmouseover="if (parseInt(navigator.appVersion) >= 4 &amp;&amp; typeof(BSPSPopupOnMouseOver) == 'function') BSPSPopupOnMouseOver(event);" class="BSSCPopup" onclick="BSSCPopup('../ToolbarMap/Main2_Toolbar.htm');return false;">Main2</a></p>
+</td>
+<td class="hcp2">
+<p class="InfoHead-5"><img src="../image/icons/MenuIcon.png" alt="" border="0" class="hcp1">Menus</p>
+<p class="Menu-Descriptions"><a href="javascript:void(0);" style="position: relative;" id="a2" onmouseover="if (parseInt(navigator.appVersion) >= 4 &amp;&amp; typeof(BSPSPopupOnMouseOver) == 'function') BSPSPopupOnMouseOver(event);" class="BSSCPopup" onclick="BSSCPopup('../MenuMap/Surface_menu.htm');return false;">Surface</a></p>
+<p class="Menu-Descriptions-2">Fillet&#160;Surfaces</p>
+</td>
+<td class="hcp2">
+<p class="InfoHead-5"><img src="../ctrlplus.png" alt="" border="0" class="hcp1">Shortcut</p>
+</td>
+</tr>
+</table>
+</div>
+<p class="Dialog-Box-Title">FilletSrf command</p>
+<p>Creates a constant-radius round surface between two surfaces.</p>
+<p><script type="text/javascript" language="javascript">
+//<![CDATA[
+RhEmbedFlash("FilletSrf.swf",200,200);
+//]]>
+</script></p>
+<p class="Procedure-Head">Steps</p>
+<p class="List-Step"><img src="../number-1.png" alt="" border="0" class="hcp1"><a href="javascript:void(0);" style="position: relative;" id="a20" onmouseover="if (parseInt(navigator.appVersion) >= 4 &amp;&amp; typeof(BSPSPopupOnMouseOver) == 'function') BSPSPopupOnMouseOver(event);" class="BSSCPopup" onclick="BSSCPopup('../Popup_Actions/Select_objects.htm');return false;">Select</a> the first surface.</p>
+<p class="List-Step"><img src="../number-2.png" alt="" border="0" class="hcp1">Click the surface at the side you want to keep after filleting. Component surfaces will be selected and unjoined from their polysurfaces.</p>
+<p class="List-Step"><img src="../number-3.png" alt="" border="0" class="hcp1">Select second surface.</p>
+<p class="List-Step"><img src="../number-4.png" alt="" border="0" class="hcp1">Click the surface at the side you want to keep after filleting.</p>
+<div>
+<p><span style="font-weight: bold; color: #ff0000;">Warning</span><span 
+	 style="color: #ff0000;">:</span> This command works on the analogy 
+ of rolling a ball of a defined radius along the edges of the surfaces. 
+ If a corner is narrower than the ball radius, the ball cannot negotiate 
+ the turn which can cause the command to fail.</p>
+</div>
+<p class="Option-Head">Options</p>
+<p class="Option-Title">Radius</p>
+<p class="Option-Description"><a href="javascript:void(0);" style="position: relative;" id="a3" onmouseover="if (parseInt(navigator.appVersion) >= 4 &amp;&amp; typeof(BSPSPopupOnMouseOver) == 'function') BSPSPopupOnMouseOver(event);" class="BSSCPopup" onclick="BSSCPopup('../Popup_Actions/Distance_pick_2pts.htm');return false;">Specify</a> the fillet radius.</p>
+<p class="Option-Title">Extend</p>
+<p class="Option-Description">When one input surface is longer than the other, the fillet surface is extended to the input surface edges.</p>
+<p class="Option-Description"><script type="text/javascript" language="javascript">
+//<![CDATA[
+RhEmbedFlash("FilletSrf_Extend.swf",200,200);
+//]]>
+</script></p>
+<div>
+<p class="Option-Title">Trim</p>
+<p class="Option-Title-2">Yes</p>
+<p class="Option-Description-2">Trims the original surfaces to the intersections 
+ with the resulting surface.</p>
+<p class="Option-Title-2">No</p>
+<p class="Option-Description-2">Does not trim.</p>
+<p class="Option-Title-2">Split</p>
+<p class="Option-Description-2">Splits the original surfaces at the resulting 
+ surface edges.</p>
+</div>
+<p class="Option-Description-2"><script type="text/javascript" language="javascript">
+//<![CDATA[
+RhEmbedFlash("FilletSrf_Trim.swf",200,200);
+//]]>
+</script></p>
+<h2>See Also</h2>
+<div>
+
+<p><a href="javascript:void(0);" id="a21" style="position: relative; " onmouseover="if (parseInt(navigator.appVersion) >= 4 &amp;&amp; typeof(BSPSPopupOnMouseOver) == 'function') BSPSPopupOnMouseOver(event);" class="BSSCPopup" onclick="BSSCPopup('../SeeAlso/SAK_Fillet-Blend-Chamfer.htm');return false;">Fillet, blend, or chamfer 
+ between curves and surfaces.</a></p>
+
+
+</div>
+<p style="font-style: italic;"><a href="http://wiki.mcneel.com/rhino/advancedfilleting" target="_blank" style="position: relative; font-style: italic;" id="a7"><img src="../image/icons/WikiWorld.png" alt="" border="0" class="hcp1">McNeel Wiki: Advanced Filleting</a></p>
+
+
+<script type="text/javascript" language="JavaScript1.2">//<![CDATA[
+	if( typeof( InitEffects ) != 'function' ) InitEffects = new Function();
+	InitEffects('a1','');
+	InitEffects('a19','');
+	InitEffects('a2','');
+	InitEffects('a3','');
+	InitEffects('a4','');
+	InitEffects('a7','');
+	InitEffects('a20','');
+	InitEffects('a21','');
+//]]></script>
+</body>
+</html>

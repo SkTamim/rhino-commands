@@ -1,0 +1,148 @@
+
+<!doctype HTML public "-//W3C//DTD HTML 4.0 Frameset//EN">
+<html>
+<head>
+<meta http-equiv="Content-Type" content="text/html; charset=windows-1252">
+<meta http-equiv="Content-Language" content="en-US">
+<meta name="MS-HAID" content="CurveFromObject">
+ <meta name="generator" content="Adobe RoboHelp 9">
+<title>Contour</title>
+<link rel="StyleSheet" href="../RhinoHelp.css" type="text/css">
+<link rel="StyleSheet" href="../jquery-ui-1.8.19.custom.css" type="text/css">
+<style title="hcp" type="text/css">
+<!--
+img.hcp1 { border:none; }
+td.hcp2 { border-top:Solid 1px #c0c0c0;
+vertical-align:top;
+padding-bottom:9px; }
+-->
+</style>
+</head>
+<body><a name="642b3b9347ca42c9b00b820c00c373fa=1"></a>
+<script src="../ehlpdhtm.js" type="text/javascript" language="JavaScript1.2">
+</script><script type="text/javascript" language="JavaScript1.2" src="../RmaMedia.js">
+</script><script type="text/javascript" src="../jquery-1.7.1.min.js" language="JavaScript1.2">
+</script><script type="text/javascript" src="../jquery-ui-1.8.19.custom.min.js" language="JavaScript1.2">
+</script><script type="text/javascript" language="JavaScript1.2">
+//<![CDATA[
+$(document).ready((function() { $("#accordion" ).accordion({collapsible:true, active: false, icons: { "header": "ui-icon-circle-plus", "headerSelected": "ui-icon-circle-minus" }}); }));
+//]]>
+</script>
+<table class="CommandTopStyle" style="left: 0px; top: 16px;" cellspacing="0" width="100%">
+<col style="width: 95%;">
+<col style="width: 5%;">
+<tr>
+<td bgcolor="#E6E6E6">
+<p class="CommandTop"><img src="../image/Command_Icons/Contour.png" alt="" border="0" class="hcp1">Contour</p>
+</td>
+<td bgcolor="#E6E6E6">
+<p style="text-align: right;">&#160;</p>
+</td>
+</tr>
+</table>
+<div id="accordion">
+<h3><a href="#" style="position: relative;" id="a19">Where can I find this command?</a></h3>
+<table class="TableNormal" style="margin-left: 0px; left: 0px; top: 0px; height: 130px; margin-right: 0pt; margin-top: 0pt;" cellspacing="0px" width="100%" bgcolor="#E6E6E6">
+<col style="width: 33.333%;">
+<col style="width: 33.333%;">
+<col style="width: 33.333%;">
+<tr>
+<td style="border-top: Solid 1px #c0c0c0; vertical-align: top;">
+<p class="InfoHead-5"><img src="../image/Command_Icons/Contour.png" alt="" border="0" class="hcp1">Toolbars</p>
+<p class="Menu-Descriptions"><a href="javascript:void(0);" style="position: relative;" id="a2" onmouseover="if (parseInt(navigator.appVersion) >= 4 &amp;&amp; typeof(BSPSPopupOnMouseOver) == 'function') BSPSPopupOnMouseOver(event);" class="BSSCPopup" onclick="BSSCPopup('../ToolbarMap/Curve_From_Object_Toolbar.htm');return false;">Curve&#160;From&#160;Object</a></p>
+<p class="Menu-Descriptions">&#160;</p>
+</td>
+<td class="hcp2">
+<p class="InfoHead-5"><img src="../image/icons/MenuIcon.png" alt="" border="0" class="hcp1">Menus</p>
+<p class="Menu-Descriptions"><a href="javascript:void(0);" style="position: relative;" id="a5" onmouseover="if (parseInt(navigator.appVersion) >= 4 &amp;&amp; typeof(BSPSPopupOnMouseOver) == 'function') BSPSPopupOnMouseOver(event);" class="BSSCPopup" onclick="BSSCPopup('../MenuMap/Curve_menu.htm');return false;">Curve</a></p>
+<p class="Menu-Descriptions-2">Curve&#160;From&#160;Objects<img src="../menuarrow.gif" alt="" border="0" class="hcp1"></p>
+<p class="Menu-Descriptions-3">Contour</p>
+</td>
+<td class="hcp2">
+<p class="InfoHead-5"><img src="../ctrlplus.png" alt="" border="0" class="hcp1">Shortcut</p>
+</td>
+</tr>
+</table>
+</div>
+<p class="Dialog-Box-Title">Contour command</p>
+<p>Creates a spaced series of planar curves and points resulting from the intersection of a defined cutting planes through curves, surfaces, <a href="javascript:void(0);" style="position: relative;" id="A55" onmouseover="if (parseInt(navigator.appVersion) >= 4 &amp;&amp; typeof(BSPSPopupOnMouseOver) == 'function') BSPSPopupOnMouseOver(event);" class="BSSCPopup" onclick="BSSCPopup('../Popup_MoreInformation/Polysurface.htm');return false;">polysurfaces</a>, or meshes.</p>
+<p><script type="text/javascript" language="javascript">
+//<![CDATA[
+RhEmbedFlash("Contour.swf",200,200);
+//]]>
+</script></p>
+<p class="Procedure-Head">Steps</p>
+<p class="List-Step"><img src="../number-1.png" alt="" border="0" class="hcp1"><a href="javascript:void(0);" style="position: relative;" id="a8" onmouseover="if (parseInt(navigator.appVersion) >= 4 &amp;&amp; typeof(BSPSPopupOnMouseOver) == 'function') BSPSPopupOnMouseOver(event);" class="BSSCPopup" onclick="BSSCPopup('../Popup_Actions/Select_objects.htm');return false;">Select</a> objects for contour creation.</p>
+<p class="List-Step"><img src="../number-2.png" alt="" border="0" class="hcp1"><a href="javascript:void(0);" style="position: relative;" id="a4" onmouseover="if (parseInt(navigator.appVersion) >= 4 &amp;&amp; typeof(BSPSPopupOnMouseOver) == 'function') BSPSPopupOnMouseOver(event);" class="BSSCPopup" onclick="BSSCPopup('../Popup_Actions/Pick_location.htm');return false;">Pick</a> the base point.</p>
+<p class="Option-Description-2">One of the contour planes will go through this point. The contour curves and points are created from the intersections of a series of invisible parallel planes cutting through the selected object.</p>
+<p class="List-Step"><img src="../number-3.png" alt="" border="0" class="hcp1">Pick a direction perpendicular to the contour planes.</p>
+<p class="Option-Description-2">The contour planes will be generated in both directions from the base point and will be perpendicular to the picked direction.</p>
+<p class="List-Step"><img src="../number-4.png" alt="" border="0" class="hcp1"><a href="javascript:void(0);" style="position: relative;" id="a26" onmouseover="if (parseInt(navigator.appVersion) >= 4 &amp;&amp; typeof(BSPSPopupOnMouseOver) == 'function') BSPSPopupOnMouseOver(event);" class="BSSCPopup" onclick="BSSCPopup('../Popup_Actions/Distance_pick_2pts.htm');return false;">Specify the distance</a> between contours and press <a href="javascript:void(0);" style="position: relative;" id="a648" onmouseover="if (parseInt(navigator.appVersion) >= 4 &amp;&amp; typeof(BSPSPopupOnMouseOver) == 'function') BSPSPopupOnMouseOver(event);" class="BSSCPopup" onclick="BSSCPopup('../Popup_Actions/Enter_key.htm');return false;">Enter</a>.</p>
+<p class="Option-Description-2">This will create contour curves where the contour planes intersect the selected surfaces and polysurfaces and points where the contour planes intersect the selected curves.</p>
+<p class="Option-Head">Options</p>
+<div>
+<p class="Option-Title">AssignLayersBy</p>
+<p class="Option-Description">Specifies the layer for the contour curves 
+ and points.</p>
+<p class="Option-Title-2">CurrentLayer</p>
+<p class="Option-Description-2">The output will be on the current layer.</p>
+<p class="Option-Title-2">InputObject</p>
+<p class="Option-Description-2">Contour curves and points will be on the 
+ same layer as the input objects.</p>
+<p class="Option-Title">GroupObjectsByContourPlane</p>
+<p class="Option-Description">Specifies how contour curves will be grouped.</p>
+<p class="Option-Title-2">No</p>
+<p class="Option-Description-2">No grouping.</p>
+<p class="Option-Title-2">Yes</p>
+<p class="Option-Description-2">Curves on the same contour plane will be 
+ grouped.</p>
+<p class="Option-Title">JoinCurves</p>
+<p class="Option-Description">Specifies how contour curves created from 
+ polysurfaces will be joined.</p>
+<p class="Option-Title-2">ByPolysurface</p>
+<p class="Option-Description-2">Curves in the same contour plane created 
+ from a polysurface will be joined.</p>
+<p class="Option-Title-2">ByContourPlane</p>
+<p class="Option-Description-2">All curves in the same contour plane will 
+ be joined.</p>
+<p class="Option-Title-2">None</p>
+<p class="Option-Description-2">No curve joining.</p>
+</div>
+<p class="Option-Title">Range</p>
+<p class="Option-Description">Specifies limits for the contours.</p>
+<p class="Procedure-Head-2">Steps</p>
+<p class="List-Step"><img src="../number-1.png" alt="" border="0" class="hcp1"><a href="javascript:void(0);" style="position: relative;" id="a27" onmouseover="if (parseInt(navigator.appVersion) >= 4 &amp;&amp; typeof(BSPSPopupOnMouseOver) == 'function') BSPSPopupOnMouseOver(event);" class="BSSCPopup" onclick="BSSCPopup('../Popup_Actions/Select_objects.htm');return false;">Select</a> objects for contour creation.</p>
+<p class="List-Step"><span style="font-weight: bold;"><img src="../number-2.png" alt="" border="0" class="hcp1"></span><a href="javascript:void(0);" style="position: relative;" id="a6" onmouseover="if (parseInt(navigator.appVersion) >= 4 &amp;&amp; typeof(BSPSPopupOnMouseOver) == 'function') BSPSPopupOnMouseOver(event);" class="BSSCPopup" onclick="BSSCPopup('../Popup_Actions/Pick_location.htm');return false;">Pick</a> the start for the contour curves and points.</p>
+<p class="List-Step"><img src="../number-3.png" alt="" border="0" class="hcp1">Pick the end of the contour range perpendicular to the contour planes.</p>
+<p class="Option-Description-2">The range line determines the direction for the contours curves.</p>
+<p class="Option-Description-2">The contour planes will be perpendicular to this direction, generated from the base point to the end point.</p>
+<p class="List-Step"><img src="../number-4.png" alt="" border="0" class="hcp1"><a href="javascript:void(0);" style="position: relative;" id="a1" onmouseover="if (parseInt(navigator.appVersion) >= 4 &amp;&amp; typeof(BSPSPopupOnMouseOver) == 'function') BSPSPopupOnMouseOver(event);" class="BSSCPopup" onclick="BSSCPopup('../Popup_Actions/Distance_pick_2pts.htm');return false;">Specify the distance</a> between contours and press <a href="javascript:void(0);" style="position: relative;" id="a3" onmouseover="if (parseInt(navigator.appVersion) >= 4 &amp;&amp; typeof(BSPSPopupOnMouseOver) == 'function') BSPSPopupOnMouseOver(event);" class="BSSCPopup" onclick="BSSCPopup('../Popup_Actions/Enter_key.htm');return false;">Enter</a>.</p>
+<p class="Option-Description-2">Contour curves are created where the contour planes intersect the objects.</p>
+<h2>See Also</h2>
+<div>
+
+<p><a href="javascript:void(0);" id="a649" style="position: relative; " onmouseover="if (parseInt(navigator.appVersion) >= 4 &amp;&amp; typeof(BSPSPopupOnMouseOver) == 'function') BSPSPopupOnMouseOver(event);" class="BSSCPopup" onclick="BSSCPopup('../SeeAlso/SAK_CurveFromObject.htm');return false;">Create curves from other objects.</a></p>
+
+
+</div>
+<p>&#160;</p>
+
+
+<script type="text/javascript" language="JavaScript1.2">//<![CDATA[
+	if( typeof( InitEffects ) != 'function' ) InitEffects = new Function();
+	InitEffects('a27','');
+	InitEffects('a1','');
+	InitEffects('a19','');
+	InitEffects('a2','');
+	InitEffects('a3','');
+	InitEffects('a4','');
+	InitEffects('a5','');
+	InitEffects('a6','');
+	InitEffects('a8','');
+	InitEffects('a648','');
+	InitEffects('a649','');
+	InitEffects('A55','');
+	InitEffects('a26','');
+//]]></script>
+</body>
+</html>

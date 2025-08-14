@@ -1,0 +1,85 @@
+
+<!doctype HTML public "-//W3C//DTD HTML 4.0 Frameset//EN">
+<html>
+<head>
+<meta http-equiv="Content-Type" content="text/html; charset=windows-1252">
+<meta http-equiv="Content-Language" content="en-US">
+ <meta name="generator" content="Adobe RoboHelp 9">
+<title>GradientView</title>
+<link rel="StyleSheet" href="../RhinoHelp.css" type="text/css">
+<style title="hcp" type="text/css">
+<!--
+span.hcp1 { font-weight:bold; }
+a.hcp2 { position:relative; }
+img.hcp3 { border:none; }
+-->
+</style>
+</head>
+
+<body>
+<script src="../ehlpdhtm.js" type="text/javascript" language="JavaScript1.2"></script>
+<script type="text/javascript" language="JavaScript1.2" src="../RmaMedia.js"></script>
+<table class="CommandTopStyle" style="left: 0px; top: 16px;" cellspacing="0" 
+		 width="100%">
+	<col style="width: 95%;">
+	<col style="width: 5%;">
+	<tr>
+		<td bgcolor="#E6E6E6"><p class="CommandTop">GradientView</p></td>
+		<td bgcolor="#E6E6E6"><p style="text-align: right;">&#160;</p></td>
+	</tr>
+</table>
+<p><span class="hcp1">Legacy command</span>. See <a href="../Options/View/Display_Mode_Options.htm#Background" id="a1" class="hcp2">Options &gt; View &gt; Display 
+ Mode &gt; Background</a></p>
+<p>Toggles gradient view mode.</p>
+<p>Displays a customizable color gradient as a viewport background.</p>
+<p>Defaults to two colors top-to-bottom.</p>
+<p>The command acts as a &quot;toggle.&quot; Run it once to turn gradient 
+ background on, run it again to turn it off.</p>
+<p><span class="hcp1">Note</span>: This command only affects 
+ display modes where the <a href="../Options/View/Display_Mode_Options.htm#Background" id="a2" class="hcp2">Background</a> 
+ is set to use <a href="../Options/View/Display_Mode_Options.htm#Viewport_UseApplicationSettings" id="a3" class="hcp2">Application Settings</a>.</p>
+<p class="Option-Head">-GradientView (command-line version) options</p>
+<p class="Option-Title">View</p>
+<p class="Option-Description">Determines the state of all viewports. Choosing 
+ the Active option turns off gradient background in all of the views except 
+ the active viewport.</p>
+<p class="Option-Title-2">All</p>
+<p class="Option-Description-2">Applies the gradient settings to all of 
+ the views.</p>
+<p class="Option-Title-2">Active</p>
+<p class="Option-Description-2">Applies the gradient settings to the active 
+ view.</p>
+<p class="Option-Title">State</p>
+<p class="Option-Title-2">On</p>
+<p class="Option-Description-2">Turns gradient background on.</p>
+<p class="Option-Title-2">Off</p>
+<p class="Option-Description-2">Turns gradient background off.</p>
+<p class="Option-Title">Top</p>
+<p class="Option-Description">Sets the color for the top of the gradient.</p>
+<p class="Option-Title">Bottom</p>
+<p class="Option-Description">Sets the color for the bottom of the gradient.</p>
+<p class="Option-Title">Colors</p>
+<p class="Option-Description">Sets the color mode to 2 or 4. If the number 
+ of colors is set to 4, more color options appear: <span class="hcp1">TopLeft</span>, 
+ <span class="hcp1">TopRight</span>, <span class="hcp1">BottomLeft</span>, 
+ and <span class="hcp1">BottomRight</span>.</p>
+<p class="Option-Head-3">Examples</p>
+<p class="List-Step-2"><img src="../number-1.png" alt="" border="0" class="hcp3">Set two-color gradient that goes 
+ from red to blue (top-to-bottom).</p>
+<p class="Option-Description-3"><span class="code">! -GradientView _Colors=2 
+ _Top=128,0,0 _Bottom=0,0,128 Enter</span></p>
+<p class="List-Step-2"><img src="../number-2.png" alt="" border="0" class="hcp3">Set four-color gradient that 
+ goes from a blue-violet to a pink-salmon.</p>
+<p class="Option-Description-3"><span class="code">! -GradientView _Colors=4 
+ _TopLeft=0,0,64 _TopRight=70,0,140 _BottomLeft=240,150,135 _BottomRight=240,130,164 
+ Enter</span></p>
+
+
+<script type="text/javascript" language="JavaScript1.2">//<![CDATA[
+	if( typeof( InitEffects ) != 'function' ) InitEffects = new Function();
+	InitEffects('a1','');
+	InitEffects('a2','');
+	InitEffects('a3','');
+//]]></script>
+</body>
+</html>

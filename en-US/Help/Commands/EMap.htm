@@ -1,0 +1,174 @@
+
+<!doctype HTML public "-//W3C//DTD HTML 4.0 Frameset//EN">
+<html>
+<head>
+<meta http-equiv="Content-Type" content="text/html; charset=windows-1252">
+<meta http-equiv="Content-Language" content="en-US">
+<meta name="MS-HAID" content="ObjectDiagnosis">
+ <meta name="generator" content="Adobe RoboHelp 9">
+<title>EMap</title>
+<link rel="StyleSheet" href="../RhinoHelp.css" type="text/css">
+<link rel="StyleSheet" href="../jquery-ui-1.8.19.custom.css" type="text/css">
+<style title="hcp" type="text/css">
+<!--
+img.hcp1 { border:none; }
+a.hcp2 { position:relative; }
+td.hcp3 { border-top:Solid 1px #c0c0c0;
+vertical-align:top; }
+td.hcp4 { border-top:Solid 1px #c0c0c0;
+vertical-align:top;
+padding-bottom:9px; }
+span.hcp5 { font-weight:bold; }
+-->
+</style>
+</head>
+<body>
+<script src="../ehlpdhtm.js" type="text/javascript" language="JavaScript1.2">
+</script><script type="text/javascript" language="JavaScript1.2" src="../RmaMedia.js">
+</script><script type="text/javascript" src="../jquery-1.7.1.min.js" language="JavaScript1.2">
+</script><script type="text/javascript" src="../jquery-ui-1.8.19.custom.min.js" language="JavaScript1.2">
+</script><script type="text/javascript" language="JavaScript1.2">
+//<![CDATA[
+$(document).ready((function() { $("#accordion1" ).accordion({collapsible:true, active: false, icons: { "header": "ui-icon-circle-plus", "headerSelected": "ui-icon-circle-minus" }}); }));
+//]]>
+</script>
+<table class="CommandTopStyle" style="left: 0px; top: 16px;" cellspacing="0" width="100%">
+<col style="width: 95%;">
+<col style="width: 5%;">
+<tr>
+<td bgcolor="#E6E6E6">
+<p class="CommandTop"><img src="../image/Command_Icons/Environment%20map.png" alt="" border="0" class="hcp1">EMap</p>
+</td>
+<td bgcolor="#E6E6E6">
+<p style="text-align: right;">&#160;</p>
+</td>
+</tr>
+</table>
+<div id="accordion1">
+<h3><a href="#" id="a19" class="hcp2">Where can I find this command?</a></h3>
+<table class="TableNormal" style="margin-left: 0px; left: 0px; top: 0px; height: 130px; margin-right: 0pt; margin-top: 0pt;" cellspacing="0px" width="100%" bgcolor="#E6E6E6">
+<col style="width: 33.333%;">
+<col style="width: 33.333%;">
+<col style="width: 33.333%;">
+<tr>
+<td class="hcp3">
+<p class="InfoHead-5"><img src="../image/Command_Icons/Environment%20map.png" alt="" border="0" class="hcp1">Toolbars</p>
+<p class="Menu-Descriptions"><a href="javascript:void(0);" style="position: relative;" id="a4" onmouseover="if (parseInt(navigator.appVersion) >= 4 &amp;&amp; typeof(BSPSPopupOnMouseOver) == 'function') BSPSPopupOnMouseOver(event);" class="BSSCPopup" onclick="BSSCPopup('../ToolbarMap/Surface_Analysis_Toolbar.htm');return false;">Surface&#160;Analysis</a></p>
+</td>
+<td class="hcp4">
+<p class="InfoHead-5"><img src="../image/icons/MenuIcon.png" alt="" border="0" class="hcp1">Menus</p>
+<p class="Menu-Descriptions"><a href="javascript:void(0);" style="position: relative;" id="a2" onmouseover="if (parseInt(navigator.appVersion) >= 4 &amp;&amp; typeof(BSPSPopupOnMouseOver) == 'function') BSPSPopupOnMouseOver(event);" class="BSSCPopup" onclick="BSSCPopup('../MenuMap/Analyze_menu.htm');return false;">Analyze</a></p>
+<p class="Menu-Descriptions-2">Surface<img src="../menuarrow.gif" alt="" border="0"></p>
+<p class="Menu-Descriptions-3">Environment&#160;Map</p>
+</td>
+<td class="hcp4">
+<p class="InfoHead-5"><img src="../ctrlplus.png" alt="" border="0" class="hcp1">Shortcut</p>
+</td>
+</tr>
+</table>
+</div>
+<p class="Dialog-Box-Title">EMap command</p>
+<p>Visually evaluates surface smoothness using an image bitmap reflected in the surface.</p>
+<p><img src="../image/Topic_Illustrations/emap-002.png" alt="" border="0"></p>
+<p class="Procedure-Head">Steps</p>
+<p class="List-Step"><img src="../number_onestep.gif" alt="" border="0" class="hcp1">In the <span class="hcp5">Environment Map Options</span> dialog box, select a bitmap file to use for mapping.</p>
+<p class="Option-Head">Options</p>
+<p class="Option-Title">Blend with object render color</p>
+<p class="Option-Description">This blends the bitmap with the render color of the object, which lets you simulate different materials with the environment map. To simulate different materials, use a neutral colored bitmap and blend with the object render color.</p>
+<p class="Option-Description">&#160;<img src="../image/Topic_Illustrations/emap-006.png" alt="" border="0"></p>
+<p class="Option-Head">Notes</p>
+<p class="List-Step"><img src="../round_bullet.gif" alt="" border="0">The <span class="hcp5">EMap</span> command is one of a series of visual surface analysis commands. These commands use <a href="http://www.rhino3d.com/nurbs" target="_blank" id="a7" class="hcp2">NURBS</a> surface evaluation and rendering techniques to help you visually analyze surface smoothness, curvature, and other important properties.</p>
+<p class="List-Step"><img src="../round_bullet.gif" alt="" border="0">If, when you use the <span class="hcp5">EMap</span> command, any selected object does not have a surface analysis mesh, an invisible mesh will be created based on the settings in the <span class="hcp5">Polygon Mesh Options</span> dialog box.</p>
+<p class="Dialog-Box-Title-2">Polygon Mesh Options</p>
+<div style="margin-left: 16px;">
+
+<p class="Option-Title">Fewer polygons – More polygons</p>
+<p class="Option-Description">The slider roughly controls the density and 
+ number of mesh polygons. Set the slider and click</p>
+<p class="Option-Title"><span class="buttontext">Preview</span></p>
+<p class="Option-Description">The mesh is drawn as a preview in the viewports, 
+ and the dialog box stays on screen for more adjustments.</p>
+<p class="Option-Title"><span class="buttontext"><a href="../Popup_MoreInformation/Polygon_Mesh_Detailed_Options.htm" id="a1" class="hcp2">Detailed 
+ Controls</a></span></p>
+
+
+</div>
+<p class="List-Step-2"><img src="../round_bullet.gif" alt="" border="0">The surface analysis meshes are saved in the Rhino files. These meshes can be large. Both the <span class="hcp5"><a href="RefreshShade.htm" id="a89" class="hcp2">RefreshShade</a></span> command and the <span class="hcp5">Save geometry only</span> option of the <span class="hcp5"><a href="Save.htm" id="a90" class="hcp2">Save</a></span> and <span class="hcp5"><a href="SaveAs.htm" id="a91" class="hcp2">SaveAs</a></span> commands remove any existing surface analysis meshes.</p>
+<p class="List-Step-2"><img src="../round_bullet.gif" alt="" border="0">To properly analyze a free-form NURBS surface, the analysis commands generally require a detailed mesh.</p>
+<p class="List-Step-2"><img src="../round_bullet.gif" alt="" border="0">Environment mapping is a rendering style that makes it look as though a scene is being reflected by a highly polished metal. There may be a few cases in which environment mapping actually shows a surface defect that can't be seen when you use <span class="hcp5"><a href="Zebra.htm" id="A92" class="hcp2">Zebra</a></span> and rotate the scene.</p>
+<p class="Option-Description-2"><img src="../image/Topic_Illustrations/emap-001.png" alt="" border="0"></p>
+<p class="InfoHead-3">Environment map images</p>
+<p>Images for environment mapping are created by photographing a reflective sphere in various environments.</p>
+<p><img src="../image/Topic_Illustrations/space%20needle.png" alt="" border="0"> <img src="../image/Topic_Illustrations/polished_silver.png" alt="" border="0"></p>
+<p>Manipulating a flat image to be round using a paint program does not work, for this procedure doesn't capture the whole environment. To better understand why, find something (anything) that's reflective and look at the reflections carefully. A chrome toaster, or some other approximately spherical object, will aid your understanding especially well.</p>
+<p>As you look into the center of the object you will see yourself. But as you look toward the edge of the object (where the surface normal is almost perpendicular to the direction you are looking) you will see that the reflected object is almost exactly behind the object you are looking at. The result is that a reflective sphere shows a distorted view of the entire scene around it - in front of, beside, and behind the sphere. All reflective objects do the same.</p>
+<p>A photograph, on the other hand, shows only a small portion of what is in front of the camera, which is not even close to a 360 degree view. You can use a fish-eye lens to get a closer approximation, but you still only get a 180 degree view at best.</p>
+<p>There are some software programs that will take a series of panoramic photos (take them by putting your camera on a tripod and rotating the camera until you get shots of everything around the camera) and combine them into a spherical map.</p>
+<table class="CommandSubStyle" cellspacing="0" width="100%">
+<col style="width: 95%;">
+<col style="width: 5%;">
+<tr>
+<td><a name="EMapOff642b3b9347ca42c9b00b820c00c373fa=1"></a><a name="EMapOff" id="EMapOff"></a> <img src="../image/Command_Icons/Environment%20map.png" alt="" border="0" class="hcp1">EMapOff</td>
+<td>
+<p style="text-align: right; position: relative;">&#160;</p>
+</td>
+</tr>
+</table>
+<script type="text/javascript" language="JavaScript1.2">
+//<![CDATA[
+$(document).ready((function() { $("#accordion2" ).accordion({collapsible:true, active: false, icons: { "header": "ui-icon-circle-plus", "headerSelected": "ui-icon-circle-minus" }}); }));
+//]]>
+</script>
+<div id="accordion2">
+<h3><a href="#" id="a3" class="hcp2">Where can I find this command?</a></h3>
+<table class="TableNormal" style="margin-left: 0px; left: 0px; top: 0px; height: 130px; margin-right: 0pt; margin-top: 0pt;" cellspacing="0px" width="100%" bgcolor="#E6E6E6">
+<col style="width: 33.333%;">
+<col style="width: 33.333%;">
+<col style="width: 33.333%;">
+<tr>
+<td class="hcp3">
+<p class="InfoHead-5"><img src="../image/Command_Icons/Environment%20map.png" alt="" border="0" class="hcp1"><img src="../_rightbuttononly.png" alt="" border="0" class="hcp1">Toolbars</p>
+<p class="Menu-Descriptions"><a href="javascript:void(0);" style="position: relative;" id="a5" onmouseover="if (parseInt(navigator.appVersion) >= 4 &amp;&amp; typeof(BSPSPopupOnMouseOver) == 'function') BSPSPopupOnMouseOver(event);" class="BSSCPopup" onclick="BSSCPopup('../ToolbarMap/Surface_Analysis_Toolbar.htm');return false;">Surface&#160;Analysis</a></p>
+</td>
+<td class="hcp4">
+<p class="InfoHead-5"><img src="../image/icons/MenuIcon.png" alt="" border="0" class="hcp1">Menus</p>
+<div>
+
+<p class="Menu-Descriptions" style="position: relative;"><a href="javascript:void(0);" id="a93" style="position: relative; " onmouseover="if (parseInt(navigator.appVersion) >= 4 &amp;&amp; typeof(BSPSPopupOnMouseOver) == 'function') BSPSPopupOnMouseOver(event);" class="BSSCPopup" onclick="BSSCPopup('../Popup_MoreInformation/MenuWhatToDo.htm');return false;">Not&#160;on&#160;menus.</a></p>
+
+
+</div>
+<p class="Menu-Descriptions-2"><span>Close the dialog box</span></p>
+</td>
+<td class="hcp4">
+<p class="InfoHead-5"><img src="../ctrlplus.png" alt="" border="0" class="hcp1">Shortcut</p>
+</td>
+</tr>
+</table>
+</div>
+<p class="Dialog-Box-Title">EMapOff command</p>
+<p>Turns off environment map display.</p>
+<h2>See Also</h2>
+<div>
+
+<p><a href="javascript:void(0);" id="a94" onmouseover="if (parseInt(navigator.appVersion) >= 4 &amp;&amp; typeof(BSPSPopupOnMouseOver) == 'function') BSPSPopupOnMouseOver(event);" class="BSSCPopup" onclick="BSSCPopup('../SeeAlso/SAK_ObjectDiagnostics.htm');return false;">Analyze objects.</a></p>
+
+</div>
+
+<script type="text/javascript" language="JavaScript1.2">//<![CDATA[
+	if( typeof( InitEffects ) != 'function' ) InitEffects = new Function();
+	InitEffects('a90','');
+	InitEffects('a19','');
+	InitEffects('a1','');
+	InitEffects('a91','');
+	InitEffects('a2','');
+	InitEffects('a3','');
+	InitEffects('a4','');
+	InitEffects('a93','');
+	InitEffects('a5','');
+	InitEffects('A92','');
+	InitEffects('a7','');
+	InitEffects('a89','');
+//]]></script>
+</body>
+</html>

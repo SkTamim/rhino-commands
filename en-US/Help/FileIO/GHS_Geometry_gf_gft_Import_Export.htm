@@ -1,0 +1,175 @@
+
+<!doctype HTML public "-//W3C//DTD HTML 4.0 Frameset//EN">
+<html>
+<head>
+<meta http-equiv="Content-Type" content="text/html; charset=windows-1252">
+ <meta name="generator" content="Adobe RoboHelp 9">
+<title>GHS Geometry (.gf, .gft) Import/Export</title>
+<link rel="StyleSheet" href="../RhinoHelp.css" type="text/css">
+<style title="hcp" type="text/css">
+<!--
+p.hcp1 { text-align:right; }
+img.hcp2 { border:none; }
+span.hcp3 { font-weight:bold; }
+a.hcp4 { position:relative; }
+-->
+</style>
+</head>
+
+<body>
+<script src="../ehlpdhtm.js" type="text/javascript" language="JavaScript1.2"></script>
+<table class="CommandTopStyle" style="left: 0px; top: 16px;" cellspacing="0" 
+		 width="100%">
+	<col style="width: 95%;">
+	<col style="width: 5%;">
+	<tr>
+		<td bgcolor="#E6E6E6"><p class="CommandTop">GHS Geometry (.gf, .gft) Import/Export</p></td>
+		<td bgcolor="#E6E6E6"><p class="hcp1">&#160;</p></td>
+	</tr>
+</table>
+<p>GHS geometry files are used to analyze floating vessels (boats, ships, 
+ docks).</p>
+<table class="CommandSubStyle" style="left: 0px; top: 16px;" cellspacing="0" 
+		 width="100%">
+	<col style="width: 95%;">
+	<col style="width: 5%;">
+	<tr>
+		<td bgcolor="#E6E6E6"><p class="CommandTop">Import</p></td>
+		<td bgcolor="#E6E6E6"><p class="hcp1">&#160;</p></td>
+	</tr>
+</table>
+<div>
+
+<p class="Procedure-Head">To open, import, insert, and attach a file as
+ a worksession</p>
+<p class="List-Step"><img src="../number-1.png" alt="" border="0" class="hcp2">From the <span class="hcp3">File</span>
+ menu, click <span class="hcp3"><a href="../Commands/Open.htm" target="_top" id="a53" class="hcp4">Open</a></span>
+ or <span class="hcp3"><a href="../Commands/Import.htm" target="_top" id="a54" class="hcp4">Import</a></span>.</p>
+<p class="List-Step"><img src="../number-2.png" alt="" border="0" class="hcp2">In the <span class="hcp3">Open</span>
+ dialog box, select the supported file type.</p>
+<p class="List-Step"><img src="../number-3.png" alt="" border="0" class="hcp2">If the import can be configured,
+ click the <span class="hcp3">Options</span> button to specify
+ import settings.</p>
+<p class="List-Step"><img src="../number-4.png" alt="" border="0" class="hcp2">Click the <span class="hcp3">Open</span>
+ button. or press the <a href="javascript:void(0);" target="_top" id="a55" style="position: relative;" onmouseover="if (parseInt(navigator.appVersion) >= 4 &amp;&amp; typeof(BSPSPopupOnMouseOver) == 'function') BSPSPopupOnMouseOver(event);" class="BSSCPopup" onclick="BSSCPopup('../Popup_Actions/Enter_key.htm');return false;">Enter key</a>.</p>
+<p class="List-Step">&#160;</p>
+<p><span class="hcp3">Note</span>: When Rhino opens a non-3dm
+ model, the title bar reflects the name of the model that was opened. When
+ the model is saved for the first time, this model name is entered as the
+ file name. </p>
+
+
+</div>
+<p class="Dialog-Box-Title">GHS Import Options</p>
+<p class="Option-Title">Style</p>
+<p class="Option-Title-2">Mesh</p>
+<p class="Option-Description-2">Import the data in the geometry file as 
+ a set of meshes</p>
+<p class="Option-Title-2">Body View</p>
+<p class="Option-Description-2">Generate 2-D body sections</p>
+<p class="Option-Title-2">Plan View</p>
+<p class="Option-Description-2">Generate a 2-D plan (top down) view</p>
+<p class="Option-Title-2">Profile View</p>
+<p class="Option-Description-2">Generate a 2-D profile (from side) view</p>
+<p class="Option-Title-2">Wire Frame</p>
+<p class="Option-Description-2">Generate 3-D polylines from data in the 
+ geometry file</p>
+<p class="Option-Title">Attach GHS Data to Meshes</p>
+<p class="Option-Description">Add GHS geometry file information to the 
+ meshes generated on import. This includes all of the hull and tank information 
+ (contents, permeability, sounding tubes). This is the same information 
+ embedded with the <span class="hcp3"><a href="../Commands/AttachGHSData.htm" id="a50" class="hcp4">AttachGHSData</a></span> 
+ command.</p>
+<p class="Option-Description">This is an option only available with the 
+ Mesh import option. Using the other modes will contain only the geometry, 
+ not the GHS data.</p>
+<p class="Option-Title">Remove collinear points</p>
+<p class="Option-Description">Simplify imported polylines by removing collinear 
+ points. If three point along a station all lay on the same line, the middle 
+ point will be removed.</p>
+<p><span class="hcp3">Note:</span> When a GHS file is imported 
+ using the mesh option, it is possible that the mesh may not have the exactly 
+ correct join information. You can edit the mesh with the mesh editing 
+ commands.</p>
+<div>
+
+<p class="Option-Title"><img src="../checkbox.png" alt="" border="0" class="hcp2">Always use these settings.
+ Do not show this dialog again.</p>
+<p class="Option-Description">Saves the current settings and turns off
+ the dialog display.</p>
+<p class="Procedure-Head-2">To turn the message back on</p>
+<p class="List-Step-2"><img src="../number_onestep.gif" alt="" border="0" class="hcp2">Click the <a href="../Commands/Save.htm#SaveOptions" target="_top" id="a56" class="hcp4">Options</a>
+ button in the <a href="../Commands/Save.htm" target="_top" id="a57" class="hcp4">Save</a>
+ dialog box.</p>
+
+
+</div>
+<table class="CommandSubStyle" style="left: 0px; top: 16px;" cellspacing="0" 
+		 width="100%">
+	<col style="width: 95%;">
+	<col style="width: 5%;">
+	<tr>
+		<td bgcolor="#E6E6E6"><p class="CommandTop">Export</p></td>
+		<td bgcolor="#E6E6E6"><p class="hcp1">&#160;</p></td>
+	</tr>
+</table>
+<p class="Procedure-Head">Creating a GHS file is a two-step process</p>
+<p class="List-Step"><img src="../number-1.png" alt="" border="0">Use 
+ the <span class="hcp3"><a href="../Commands/AttachGHSData.htm" id="a51" class="hcp4">AttachGHSData</a></span> 
+ command to define portions of the hull.</p>
+<p class="List-Step"><img src="../number-2.png" alt="" border="0">Save 
+ or export the data to a GHS file format.</p>
+<p class="Procedure-Head">To save a GHS Geometry file</p>
+<p class="List-Step"><img src="../number-1.png" alt="" border="0">From 
+ the <span class="hcp3">File</span> menu, click <span class="hcp3"><a href="../Commands/Export.htm" id="a3" class="hcp4">Export 
+ Selected</a></span> or <span class="hcp3"><a href="../Commands/SaveAs.htm" id="a4" class="hcp4">Save 
+ As</a></span>.</p>
+<p class="Option-Description-2"><span class="hcp3">Note:</span> 
+ Before saving a GHS Geometry file, GHS data needs to be associated the 
+ surfaces or meshes through the <span class="hcp3"><a href="../Commands/AttachGHSData.htm" id="a52" class="hcp4">AttachGHSData</a></span> command.</p>
+<p class="List-Step"><img src="../number-2.png" alt="" border="0">In 
+ the <span class="hcp3">Files of type</span> box, select 
+ <span class="hcp3">GHS Geometry File (*.gf)</span>.</p>
+<p class="List-Step"><img src="../number-3.png" alt="" border="0">In 
+ the <span class="hcp3">File name</span> box, select or type 
+ a file name.</p>
+<p class="List-Step"><img src="../number-4.png" alt="" border="0">Specify 
+ what is to be saved.</p>
+<p class="Option-Description-2"><a href="../Commands/Save.htm#SaveSmall" id="a1" class="hcp4">Save 
+ Small</a></p>
+<p class="Option-Description-2"><a href="../Commands/Save.htm#Save_geometry_only" id="a2" class="hcp4">Save 
+ geometry only</a></p>
+<p class="InfoHead-3"><a name="GHS_Part_Maker_File_pm_Export"></a>GHS Part 
+ Maker File (PM)</p>
+<p>A GHS Part Maker file is a script that is processed by the Part Maker 
+ application to create or modify a GHS geometry file. In many cases this 
+ is a better alternative than the straight GHS Geometry File export because 
+ the script can be modified with a plain text editor such as Notepad to 
+ include additional geometric information.</p>
+<p class="Procedure-Head">To save GHS Part Maker Files (PM)</p>
+<p class="List-Step"><img src="../number_onestep.gif" alt="" border="0" class="hcp2">In the <span class="hcp3">Save</span> 
+ dialog box, select <span class="hcp3">GHS Part Maker File 
+ (*.pm)</span>.</p>
+<h2 class="InfoHead-3">See Also</h2>
+<p><a href="http://www.ghsport.com/home.htm" id="a47" target="_blank" style="position: relative; 
+		 font-style: italic;">Creative Systems, Inc</a>. </p>
+
+
+<script type="text/javascript" language="JavaScript1.2">//<![CDATA[
+	if( typeof( InitEffects ) != 'function' ) InitEffects = new Function();
+	InitEffects('a1','');
+	InitEffects('a2','');
+	InitEffects('a3','');
+	InitEffects('a4','');
+	InitEffects('a50','');
+	InitEffects('a51','');
+	InitEffects('a52','');
+	InitEffects('a53','');
+	InitEffects('a54','');
+	InitEffects('a55','');
+	InitEffects('a56','');
+	InitEffects('a57','');
+	InitEffects('a47','');
+//]]></script>
+</body>
+</html>

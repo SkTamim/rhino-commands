@@ -1,0 +1,267 @@
+
+<!doctype HTML public "-//W3C//DTD HTML 4.0 Frameset//EN">
+<html>
+<head>
+<meta http-equiv="Content-Type" content="text/html; charset=windows-1252">
+ <meta name="generator" content="Adobe RoboHelp 9">
+<title>AutoCAD (.dwg, .dxf) Import/Export</title>
+<link rel="StyleSheet" href="../RhinoHelp.css" type="text/css">
+<style title="hcp" type="text/css">
+<!--
+p.hcp1 { text-align:right; }
+a.hcp2 { position:relative; }
+img.hcp3 { border:none; }
+span.hcp4 { font-weight:bold; }
+a.hcp5 { font-style:italic;
+position:relative; }
+-->
+</style>
+</head>
+
+<body>
+<script src="../ehlpdhtm.js" type="text/javascript" language="JavaScript1.2"></script>
+<table class="CommandTopStyle" style="left: 0px; top: 16px;" cellspacing="0" 
+		 width="100%">
+	<col style="width: 95%;">
+	<col style="width: 5%;">
+	<tr>
+		<td bgcolor="#E6E6E6"><p class="CommandTop">AutoCAD (.dwg, .dxf) Import/Export</p></td>
+		<td bgcolor="#E6E6E6"><p class="hcp1">&#160;</p></td>
+	</tr>
+</table>
+<p>A binary file format used for storing two and three-dimensional design 
+ data and metadata. It is the native format for several CAD packages including 
+ <a href="http://usa.autodesk.com/adsk/servlet/pc/index?id=6703438&amp;siteID=123112" target="_blank" id="a5" class="hcp2">AutoCAD</a>.</p>
+<table class="CommandSubStyle" style="left: 0px; top: 16px;" cellspacing="0" 
+		 width="100%">
+	<col style="width: 95%;">
+	<col style="width: 5%;">
+	<tr>
+		<td bgcolor="#E6E6E6"><p class="CommandTop">Import</p></td>
+		<td bgcolor="#E6E6E6"><p class="hcp1">&#160;</p></td>
+	</tr>
+</table>
+<div>
+
+<p class="Procedure-Head">To open, import, insert, and attach a file as
+ a worksession</p>
+<p class="List-Step"><img src="../number-1.png" alt="" border="0" class="hcp3">From the <span class="hcp4">File</span>
+ menu, click <span class="hcp4"><a href="../Commands/Open.htm" target="_top" id="a162" class="hcp2">Open</a></span>
+ or <span class="hcp4"><a href="../Commands/Import.htm" target="_top" id="a163" class="hcp2">Import</a></span>.</p>
+<p class="List-Step"><img src="../number-2.png" alt="" border="0" class="hcp3">In the <span class="hcp4">Open</span>
+ dialog box, select the supported file type.</p>
+<p class="List-Step"><img src="../number-3.png" alt="" border="0" class="hcp3">If the import can be configured,
+ click the <span class="hcp4">Options</span> button to specify
+ import settings.</p>
+<p class="List-Step"><img src="../number-4.png" alt="" border="0" class="hcp3">Click the <span class="hcp4">Open</span>
+ button. or press the <a href="javascript:void(0);" target="_top" id="a164" style="position: relative;" onmouseover="if (parseInt(navigator.appVersion) >= 4 &amp;&amp; typeof(BSPSPopupOnMouseOver) == 'function') BSPSPopupOnMouseOver(event);" class="BSSCPopup" onclick="BSSCPopup('../Popup_Actions/Enter_key.htm');return false;">Enter key</a>.</p>
+<p class="List-Step">&#160;</p>
+<p><span class="hcp4">Note</span>: When Rhino opens a non-3dm
+ model, the title bar reflects the name of the model that was opened. When
+ the model is saved for the first time, this model name is entered as the
+ file name. </p>
+
+
+</div>
+<p class="Dialog-Box-Title">DWG/DXF Import Options</p>
+<p class="Option-Title">Import unreferenced layers</p>
+<p class="Option-Description">Imports empty layers.</p>
+<p class="Option-Title">Import unreferenced blocks</p>
+<p class="Option-Description">Imports unused block definitions.</p>
+<p class="Option-Title">Import unreferenced linetypes</p>
+<p class="Option-Description">Imports unused linetype definitions.</p>
+<p class="Option-Title">Convert wide polylines to surfaces</p>
+<p class="Option-Title">Ignore thickness</p>
+<p class="Option-Title">Convert regions to curves</p>
+<p class="Option-Title">Mesh precision</p>
+<p class="Option-Title-2">Automatic</p>
+<p class="Option-Description-2">If the mesh imported from DWG/DXF is too 
+ big or too far from the origin to work properly as a single-precision 
+ mesh, Rhino will import the mesh as double precision.</p>
+<p class="Option-Title-2">Double precision</p>
+<p class="Option-Title-2">Single precision</p>
+<p class="Option-Title"><a href="../DocumentProperties/Units.htm" id="a3" class="hcp2">Model units</a></p>
+<p class="Option-Title" style="position: relative;"><a href="../DocumentProperties/LayoutUnits.htm" id="a4" class="hcp2">Layout 
+ units</a></p>
+<p class="Option-Title"><img src="../checkbox.png" alt="" border="0" class="hcp3">Set layer material to layer color</p>
+<p class="Option-Description">Assigns a material to each layer that matches 
+ the layer color.</p>
+<div>
+
+<p class="Option-Title"><img src="../checkbox.png" alt="" border="0" class="hcp3">Always use these settings.
+ Do not show this dialog again.</p>
+<p class="Option-Description">Saves the current settings and turns off
+ the dialog display.</p>
+<p class="Procedure-Head-2">To turn the message back on</p>
+<p class="List-Step-2"><img src="../number_onestep.gif" alt="" border="0" class="hcp3">Click the <a href="../Commands/Save.htm#SaveOptions" target="_top" id="a165" class="hcp2">Options</a>
+ button in the <a href="../Commands/Save.htm" target="_top" id="a166" class="hcp2">Save</a>
+ dialog box.</p>
+
+
+</div>
+<p class="Option-Head">Import notes</p>
+<p class="List-Step"><img src="../round_bullet.gif" alt="" border="0">Polyface 
+ mesh and 3DFace entities import as polygon mesh objects. They do not convert 
+ to NURBS.</p>
+<p class="List-Step"><img src="../round_bullet.gif" alt="" border="0">Wide 
+ polylines import as surfaces. If the polylines are narrower than Rhino's 
+ current tolerance setting, wide polylines import as polylines. Graphics, 
+ rays, regions, or OLE objects do not import.</p>
+<p class="List-Step"><img src="../round_bullet.gif" alt="" border="0">Line 
+ widths by layer and by object import as print widths by layer and by object.</p>
+<p class="List-Step"><img src="../round_bullet.gif" alt="" border="0">Attributes 
+ import as text.</p>
+<p class="List-Step"><img src="../round_bullet.gif" alt="" border="0">Hatches 
+ may not import in the same position relative to objects since Rhino does 
+ not support varying the origin.</p>
+<p class="List-Step"><img src="../round_bullet.gif" alt="" border="0">Off 
+ and frozen layers import as off layers.</p>
+<p class="List-Step"><img src="../round_bullet.gif" alt="" border="0">XREFs 
+ are imported. XREF layers with the same names as the base drawing layers 
+ are merged. If any of the layers contributing to a merged layer is off 
+ or frozen in AutoCAD, the combined layer will be off in Rhino.</p>
+<p class="List-Step"><img src="../round_bullet.gif" alt="" border="0">If 
+ objects in a block definition are on AutoCAD layer 0, their properties 
+ will be set to <a href="../Commands/Properties.htm#By_Parent" id="A99" class="hcp2">ByParent</a>.</p>
+<p class="List-Step"><img src="../round_bullet.gif" alt="" border="0">AutoCAD 
+ Dimension Style scale (dimscale) is now imported and assigned to the <a href="../DocumentProperties/Dimensions_Style.htm#Model_space_scale" id="A104" class="hcp2">Model space scale</a> in the 
+ <a href="../DocumentProperties/Dimensions_Style.htm" id="A147" class="hcp2">dimension 
+ style</a> that is generated on import.</p>
+<p class="List-Step"><img src="../round_bullet.gif" alt="" border="0">Images 
+ are imported as Rhino <a href="../Commands/PictureFrame.htm" id="a155" class="hcp2">PictureFrames</a>.</p>
+<table class="CommandSubStyle" style="left: 0px; top: 16px;" cellspacing="0" 
+		 width="100%">
+	<col style="width: 95%;">
+	<col style="width: 5%;">
+	<tr>
+		<td bgcolor="#E6E6E6"><p class="CommandTop">Export</p></td>
+		<td bgcolor="#E6E6E6"><p class="hcp1">&#160;</p></td>
+	</tr>
+</table>
+<div>
+
+<p class="Procedure-Head">To save as or export a Rhino model</p>
+<p class="List-Step"><img src="../number-1.png" alt="" border="0" class="hcp3">From the <span class="hcp4">File</span>
+ menu, click <span class="hcp4"><a href="../Commands/Export.htm" target="_top" id="a167" class="hcp2">Export
+ Selected</a></span> or <span class="hcp4"><a href="../Commands/SaveAs.htm" target="_top" id="a168" class="hcp2">Save
+ As</a></span>.</p>
+<p class="List-Step"><img src="../number-2.png" alt="" border="0" class="hcp3">In the dialog box, the <span class="hcp4">Files of type</span> list displays the
+ currently supported file types for export.</p>
+<p class="List-Step"><img src="../number-3.png" alt="" border="0" class="hcp3">In the <span class="hcp4">Files
+ of type</span> box, select the supported file type.</p>
+<p class="List-Step"><img src="../number-4.png" alt="" border="0" class="hcp3">In the <span class="hcp4">File
+ name</span> box, select or type a file name.</p>
+<p class="List-Step"><img src="../number-5.png" alt="" border="0" class="hcp3">Specify what is to be saved.</p>
+<p class="Option-Description-2"><a href="../Commands/Save.htm#SaveSmall" target="_top" id="a169" class="hcp2">Save Small</a></p>
+<p class="Option-Description-2"><a href="../Commands/Save.htm#Save_geometry_only" target="_top" id="a170" class="hcp2">Save
+ geometry only</a></p>
+<p class="List-Step"><img src="../number-6.png" alt="" border="0" class="hcp3">If the export can be configured,
+ click the <span class="hcp4">Options</span> button to specify
+ export settings.</p>
+<p class="List-Step"><img src="../number-7.png" alt="" border="0" class="hcp3">If the file type creates only
+ mesh objects, in the <a href="../Information/Polygon_Mesh_Simple_Options.htm" target="_top" id="a171" class="hcp2">Polygon Mesh
+ Objects</a> dialog box, specify the mesh settings.</p>
+
+
+</div>
+<p class="Dialog-Box-Title">DWG/DXF Export Options</p>
+<p class="Option-Title">Export Scheme</p>
+<p class="Option-Description">Select the export scheme to use.</p>
+<p class="Option-Title-2">Default</p>
+<p class="Option-Title-2">2004 Lines</p>
+<p class="Option-Title-2">2004 Natural</p>
+<p class="Option-Title-2">2004 Polylines</p>
+<p class="Option-Title-2">2004 Solids</p>
+<p class="Option-Title-2">CAM Imperial</p>
+<p class="Option-Title-2">CAM Metric</p>
+<p class="Option-Title-2">R12 Lines &amp; Arcs</p>
+<p class="Option-Title-2">R12 Natural</p>
+<div>
+
+<p class="Option-Title"><img src="../checkbox.png" alt="" border="0" class="hcp3">Always use these settings.
+ Do not show this dialog again.</p>
+<p class="Option-Description">Saves the current settings and turns off
+ the dialog display.</p>
+<p class="Procedure-Head-2">To turn the message back on</p>
+<p class="List-Step-2"><img src="../number_onestep.gif" alt="" border="0" class="hcp3">Click the <a href="../Commands/Save.htm#SaveOptions" target="_top" id="a172" class="hcp2">Options</a>
+ button in the <a href="../Commands/Save.htm" target="_top" id="a173" class="hcp2">Save</a>
+ dialog box.</p>
+
+
+</div>
+<p class="Option-Title"><span class="buttontext">Edit Schemes</span></p>
+<p>Opens the <a href="../Commands/AcadSchemes.htm" id="a2" class="hcp2">AutoCAD 
+ Export Schemes</a> dialog box.</p>
+<p class="Option-Head">Export notes</p>
+<p class="List-Step"><img src="../round_bullet.gif" alt="" border="0">Characters 
+ that are unsupported by AutoCAD in Layout names are replaced with underscore 
+ characters.</p>
+<p class="List-Step"><img src="../round_bullet.gif" alt="" border="0"><a href="../Commands/PictureFrame.htm" id="a98" class="hcp2">PictureFrames</a> 
+ are exported as Images.</p>
+<p class="Option-Head">Import and Export Notes</p>
+<p class="List-Step"><img src="../round_bullet.gif" alt="" border="0">Block 
+ definitions and instances import and export.</p>
+<p class="Option-Description-2"><span class="hcp4">Warning</span>: 
+ Surfaces and polysurfaces will come into AutoCAD as either curves or meshes 
+ because the native AutoCAD DWG files does not support NURBS geometry.</p>
+<p class="List-Step"><img src="../round_bullet.gif" alt="" border="0">Paperspace 
+ objects import as <a href="../Commands/Layout.htm" id="a161" class="hcp2">Layouts</a>.</p>
+<p class="List-Step"><img src="../round_bullet.gif" alt="" border="0">Layer 
+ names and colors import and export.</p>
+<p class="List-Step"><img src="../round_bullet.gif" alt="" border="0">Use 
+ IGES with the IGES import/export module to exchange <a href="http://www.rhino3d.com/nurbs" id="a7" target="_blank" class="hcp2">NURBS</a> 
+ geometry with AutoCAD.</p>
+<p class="List-Step"><img src="../round_bullet.gif" alt="" border="0">The 
+ ACIS SAT file format can be used to export solids to AutoCAD 2000 and 
+ above; AutoCAD 2000 ACIS objects are imported.</p>
+<p class="List-Step"><img src="../round_bullet.gif" alt="" border="0">ByBlock 
+ and ByLayer properties settings are translated as ByParent and ByLayer 
+ in Rhino.</p>
+<p class="List-Step"><img src="../round_bullet.gif" alt="" border="0">AutoCAD 
+ blocks with attributes are now imported into Rhino as user text. This 
+ can be manipulated with the <span class="hcp4"><a href="../Information/Rhino_Scripting.htm#GetUserText_command" id="a159" class="hcp2">GetUserText</a></span> and <span class="hcp4"><a href="../Information/Rhino_Scripting.htm#SetUserText_command" id="a160" class="hcp2">SetUserText</a></span> 
+ commands.</p>
+<h2 class="InfoHead-3">See Also</h2>
+<div>
+
+<p class="Command-Title"><img src="../star-gold16.png" alt="" border="0" class="hcp3"><a href="../Commands/AcadSchemes.htm" target="_top" id="a174" class="hcp2">AcadSchemes</a></p>
+<p class="Command-Description">Edit AutoCAD export schemes.</p>
+</div>
+<p style="font-style: italic;"><a href="http://en.wikipedia.org/wiki/.dwg" target="_blank" id="a1" class="hcp5">Wikipedia: .DWG</a> 
+ </p>
+<p><a href="http://en.wikipedia.org/wiki/DXF" id="a34" class="hcp5">Wikipedia: DXF</a></p>
+<p>&#160;</p>
+
+
+<script type="text/javascript" language="JavaScript1.2">//<![CDATA[
+	if( typeof( InitEffects ) != 'function' ) InitEffects = new Function();
+	InitEffects('a163','');
+	InitEffects('a164','');
+	InitEffects('a165','');
+	InitEffects('a1','');
+	InitEffects('a155','');
+	InitEffects('a166','');
+	InitEffects('a2','');
+	InitEffects('A147','');
+	InitEffects('a167','');
+	InitEffects('A104','');
+	InitEffects('a3','');
+	InitEffects('a168','');
+	InitEffects('a4','');
+	InitEffects('a169','');
+	InitEffects('a159','');
+	InitEffects('a5','');
+	InitEffects('a7','');
+	InitEffects('a98','');
+	InitEffects('a34','');
+	InitEffects('a170','');
+	InitEffects('a160','');
+	InitEffects('A99','');
+	InitEffects('a171','');
+	InitEffects('a161','');
+	InitEffects('a172','');
+	InitEffects('a173','');
+	InitEffects('a162','');
+//]]></script>
+</body>
+</html>

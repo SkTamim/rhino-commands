@@ -1,0 +1,725 @@
+
+<!doctype HTML public "-//W3C//DTD HTML 4.0 Frameset//EN">
+<html>
+<head>
+<meta http-equiv="Content-Type" content="text/html; charset=windows-1252">
+<meta name="MS-HAID" content="ObjectProperties">
+ <meta name="generator" content="Adobe RoboHelp 9">
+<title>Texture Mapping Properties</title>
+<link rel="StyleSheet" href="../RhinoHelp.css" type="text/css">
+<link rel="StyleSheet" href="../jquery-ui-1.8.19.custom.css" type="text/css">
+<style title="hcp" type="text/css">
+<!--
+img.hcp1 { border:none; }
+p.hcp2 { text-align:right; }
+a.hcp3 { position:relative; }
+td.hcp4 { border-top:Solid 1px #c0c0c0;
+vertical-align:top; }
+td.hcp5 { border-top:Solid 1px #c0c0c0;
+vertical-align:top;
+padding-bottom:9px; }
+span.hcp6 { font-style:italic; }
+-->
+</style>
+</head>
+
+<body><a name="642b3b9347ca42c9b00b820c00c373fa=7"></a><a name="642b3b9347ca42c9b00b820c00c373fa=6"></a>
+<script src="../ehlpdhtm.js" type="text/javascript" language="JavaScript1.2"></script>
+<script type="text/javascript" language="JavaScript1.2" src="../RmaMedia.js"></script>
+<script type="text/javascript" src="../jquery-1.7.1.min.js" language="JavaScript1.2"></script>
+<script type="text/javascript" src="../jquery-ui-1.8.19.custom.min.js" language="JavaScript1.2"></script>
+<script type="text/javascript" language="JavaScript1.2">$(document).ready((function() { $("#accordion1" ).accordion({collapsible:true, active: false, icons: { "header": "ui-icon-circle-plus", "headerSelected": "ui-icon-circle-minus" }}); }));</script>
+<table class="CommandTopStyle" style="left: 0px; top: 16px;" cellspacing="0" 
+		 width="100%">
+	<col style="width: 95%;">
+	<col style="width: 5%;">
+	<tr>
+		<td bgcolor="#E6E6E6"><p class="CommandTop"><img src="../image/icons/TextureMappingProperties.png" alt="" border="0" class="hcp1">Texture Mapping Properties</p></td>
+		<td bgcolor="#E6E6E6"><p class="hcp2">&#160;</p></td>
+	</tr>
+</table>
+<div id="accordion1">
+	<h3><a href="#" id="a19" class="hcp3">Where can I find 
+	 this command?</a></h3>
+	<table class="TableNormal" style="margin-left: 0px; left: 0px; top: 0px; 
+			 height: 130px; margin-right: 0pt; margin-top: 0pt;" cellspacing="0px" width="100%" bgcolor="#E6E6E6">
+		<col style="width: 33.333%;">
+		<col style="width: 33.333%;">
+		<col style="width: 33.333%;">
+		<tr>
+			<td class="hcp4"><p 
+				 class="InfoHead-5"><img src="../image/Command_Icons/Object%20properties.png" alt="" border="0" class="hcp1">Toolbars</p>
+			<p class="Menu-Descriptions"><a href="javascript:void(0);" id="a42" style="position: relative;" onmouseover="if (parseInt(navigator.appVersion) >= 4 &amp;&amp; typeof(BSPSPopupOnMouseOver) == 'function') BSPSPopupOnMouseOver(event);" class="BSSCPopup" onclick="BSSCPopup('../ToolbarMap/Popup_Toolbar.htm');return false;">Popup</a></p>
+			<p class="Menu-Descriptions"><a href="javascript:void(0);" id="a44" style="position: relative;" onmouseover="if (parseInt(navigator.appVersion) >= 4 &amp;&amp; typeof(BSPSPopupOnMouseOver) == 'function') BSPSPopupOnMouseOver(event);" class="BSSCPopup" onclick="BSSCPopup('../ToolbarMap/Properties_Toolbar.htm');return false;">Properties</a></p>
+			<p class="Menu-Descriptions"><a href="javascript:void(0);" id="a45" style="position: relative;" onmouseover="if (parseInt(navigator.appVersion) >= 4 &amp;&amp; typeof(BSPSPopupOnMouseOver) == 'function') BSPSPopupOnMouseOver(event);" class="BSSCPopup" onclick="BSSCPopup('../ToolbarMap/Standard_Toolbar.htm');return false;">Standard</a></p></td>
+			<td class="hcp5"><p class="InfoHead-5"><img src="../image/icons/MenuIcon.png" alt="" border="0" class="hcp1">Menus</p>
+			<p class="Menu-Descriptions"><a href="javascript:void(0);" id="a46" style="position: relative;" onmouseover="if (parseInt(navigator.appVersion) >= 4 &amp;&amp; typeof(BSPSPopupOnMouseOver) == 'function') BSPSPopupOnMouseOver(event);" class="BSSCPopup" onclick="BSSCPopup('../MenuMap/Edit_menu.htm');return false;">Edit</a></p>
+			<p class="Menu-Descriptions"><a href="javascript:void(0);" id="a47" style="position: relative;" onmouseover="if (parseInt(navigator.appVersion) >= 4 &amp;&amp; typeof(BSPSPopupOnMouseOver) == 'function') BSPSPopupOnMouseOver(event);" class="BSSCPopup" onclick="BSSCPopup('../MenuMap/Panels_Menu.htm');return false;">Panels 
+			 Menu</a></p>
+			<p class="Menu-Descriptions-2">Object Properties</p></td>
+			<td class="hcp5"><p class="InfoHead-5"><img src="../ctrlplus.png" alt="" border="0" class="hcp1">Shortcut</p>
+			<p class="Option-Description"><img src="../image/Keys_Mice/F3-key.png" alt="" border="0" class="hcp1"></p></td>
+		</tr>
+	</table>
+</div>
+<p class="Dialog-Box-Title">Texture Mapping</p>
+<p>Manage texture map projections for selected surfaces, polysurfaces and 
+ meshes. </p>
+<p>When a two dimensional image is applied to a three dimensional model, 
+ the process is called <span class="hcp6">mapping</span>. 
+ The easiest way to understand the concept is to think of putting a sticker 
+ on anything with rounded edges. The sticker is flat when you peeled it 
+ off the backing, but it will bunch up if you try to stick it over any 
+ complex curvature like the corner of a rounded box. This same problem 
+ exists in 3-D rendering but can be overcome by means of custom UV mapping. 
+ Think of u as one direction on a piece of graph paper (side to side). 
+ Think of v as the other (up and down). These directions are used to map 
+ an image onto the 3-D model. Anytime an image is applied in a material 
+ and then applied that material to a model, UV texture mapping is used.</p>
+<p><a name="MappingChannels"></a>Mapping channel characteristics</p>
+<p class="List-Step"><img src="../round_bullet.gif" alt="" border="0" class="hcp1">A mapping channel holds a set 
+ of texture-mapping parameters. Each mapping channel is identified by a 
+ number. An object can have any number of channels and therefore can hold 
+ any number of texture mapping types.</p>
+<p class="List-Step"><img src="../round_bullet.gif" alt="" border="0" class="hcp1">Textures in materials can be 
+ assigned a channel number. When the textures are applied to an object, 
+ the texture is applied using the matching channel number on the object. 
+ Texture channels default to channel 1.</p>
+<p class="List-Step"><img src="../round_bullet.gif" alt="" border="0" class="hcp1">If an object has no applied texture 
+ mapping, uv-surface mapping is used to map the texture.</p>
+<p class="Option-Head">Options</p>
+<p class="Option-Title"><a name="Surface_Mapping"></a><img src="../image/icons/TextureMappingSurface.png" alt="" border="0" class="hcp1">Surface 
+ Mapping</p>
+<p class="Option-Description">Add <a href="../Commands/ApplySurfaceMapping.htm" id="A6" class="hcp3">a 
+ surface mapping</a> channel. The default texture mapping method for surfaces 
+ and polysurfaces is set by the control point structure of the surfaces 
+ and is called <span class="hcp6">surface mapping</span>.</p>
+<p class="Option-Description">In this example, a variable radius fillet 
+ connects two planar surfaces and all are joined into one polysurface. 
+ The default surface mapping method uses the control point structure of 
+ each individual surface to orient the checkered texture map applied to 
+ the material. Notice how the checker texture does not match across seams 
+ in the polysurface. </p>
+<p class="Option-Description"><img src="../image/Topic_Illustrations/SurfaceMapping-001.png" alt="" border="0" class="hcp1"></p>
+<p class="Option-Title"><img src="../image/icons/TextureMappingPlanar.png" alt="" border="0" class="hcp1">Planar 
+ Mapping</p>
+<p class="Option-Description">Add <a href="../Commands/ApplyPlanarMapping.htm" id="A7" class="hcp3">a 
+ planar mapping</a> channel.</p>
+<p class="Option-Description"><img src="../image/Topic_Illustrations/PlanarMapping.png" alt="" border="0" class="hcp1"></p>
+<p class="Option-Title"><img src="../image/icons/TextureMappingBox.png" alt="" border="0" class="hcp1">Box 
+ Mapping</p>
+<p class="Option-Description">Add <a href="../Commands/ApplyBoxMapping.htm" id="A8" class="hcp3">a 
+ box mapping</a> channel.</p>
+<p class="Option-Description"><img src="../image/Topic_Illustrations/BoxMapping.png" alt="" border="0" class="hcp1"></p>
+<p class="Option-Title"><img src="../image/icons/TextureMappingSpherical.png" alt="" border="0" class="hcp1">Spherical 
+ Mapping</p>
+<p class="Option-Description">Add a <a href="../Commands/ApplySphericalMapping.htm" id="a4" class="hcp3">spherical 
+ mapping</a> channel.</p>
+<p class="Option-Description"><img src="../image/Topic_Illustrations/SphericalMapping.png" alt="" border="0" class="hcp1"></p>
+<p class="Option-Title"><img src="../image/icons/TextureMappingCylindrical.png" alt="" border="0" class="hcp1">Cylindrical 
+ Mapping</p>
+<p class="Option-Description">Add a <a href="../Commands/ApplyCylindricalMapping.htm" id="A10" class="hcp3">cylindrical 
+ mapping</a> channel.</p>
+<p class="Option-Description"><img src="../image/Topic_Illustrations/CylindricalMapping.png" alt="" border="0" class="hcp1"></p>
+<p class="Option-Title"><img src="../image/icons/TextureMappingCustom.png" alt="" border="0" class="hcp1">Custom 
+ Mapping<a name="Custom_Mapping"></a></p>
+<p class="Option-Description">Add a <a href="../Commands/ApplyCustomMapping.htm" id="A5" class="hcp3">custom 
+ mapping</a> channel.</p>
+<p class="Option-Description">Custom surface objects control the mapping 
+ of textures over any other object. </p>
+<p class="Option-Description">This process is limited to single surfaces 
+ as the surface control point structure is used to control the applied 
+ mapping. Here, the surface in front of the polysurface was selected when 
+ prompted for the custom object in the command line. </p>
+<p class="Procedure-Head-2">Custom Mapping Steps</p>
+<p class="List-Step-2"><img src="../number_onestep.gif" alt="" border="0" class="hcp1"><a href="javascript:void(0);" id="a15" style="position: relative;" onmouseover="if (parseInt(navigator.appVersion) >= 4 &amp;&amp; typeof(BSPSPopupOnMouseOver) == 'function') BSPSPopupOnMouseOver(event);" class="BSSCPopup" onclick="BSSCPopup('../Popup_Actions/Select_objects.htm');return false;">Select</a> 
+ the custom mapping object.</p>
+<p class="Option-Title"><img src="../image/icons/TextureMappingDelete.png" alt="" border="0" class="hcp1">Delete 
+ Mapping</p>
+<p class="Option-Description">Delete a mapping channel.</p>
+<p class="Option-Title"><img src="../image/icons/TextureMappingMatch.png" alt="" border="0" class="hcp1">Match 
+ Mapping</p>
+<p class="Option-Description"><a href="#MatchMapping_command" id="A11" class="hcp3">Match the 
+ mapping</a> to another object's mapping.</p>
+<p class="Option-Title"><img src="../image/icons/TextureMappingEditChannel.png" alt="" border="0" class="hcp1">Edit 
+ Channel <span class="hcp6">(Use multiple mapping channels 
+ only)</span></p>
+<p class="Option-Description">Allows changing the channel number.</p>
+<p class="Option-Title"><img src="../image/icons/TextureMappingShowWidget.png" alt="" border="0" class="hcp1">Show 
+ Mapping</p>
+<p class="Option-Description">Display the <a href="#MappingWidget_command" id="A2" class="hcp3">mapping 
+ widgets</a> for the object.</p>
+<p class="Option-Title"><img src="../image/icons/TextureMappingHideWidget.png" alt="" border="0" class="hcp1">Hide 
+ Mapping</p>
+<p class="Option-Description">Hide the <a href="#MappingWidget_command" id="A3" class="hcp3">mapping 
+ widgets</a> for all objects.</p>
+<p class="Option-Title"><img src="../image/icons/TextureMappingUnWrap.png" alt="" border="0" class="hcp1">Unwrap</p>
+<p class="Option-Description">Unwraps the texture for editing.</p>
+<p class="Option-Description">See: <a href="TextureMapping.htm#Unwrap_command" id="a20" class="hcp3"><b>Unwrap</b></a>.</p>
+<p class="Option-Title"><img src="../image/icons/UVEditorButton.png" alt="" border="0" class="hcp1">UVEditor</p>
+<p class="Option-Description">Opens the UV Editor.</p>
+<p class="Option-Description">See: <a href="TextureMapping.htm#UVEditor_command" id="a36" class="hcp3"><b>UVEditor</b></a>.</p>
+<p class="Option-Title"><img src="../checkbox.png" alt="" border="0" class="hcp1">Use multiple mapping channels</p>
+<p class="Option-Description">Allows more than one mapping channel for 
+ a single object. The channel numbers can be changed by using the edit 
+ channel icon. These mapping channel numbers are used in the texture map 
+ settings for an objects material to control which mapping channel is used 
+ for that texture.</p>
+<p class="Option-Head-2">Channels</p>
+<p class="Option-Title-2">#</p>
+<p class="Option-Description-2">The mapping channel number.</p>
+<p class="Option-Title-2">Type</p>
+<p class="Option-Description-2">The mapping type.</p>
+<p class="Option-Title-2">Name</p>
+<p class="Option-Description-2">The name of the mapping.</p>
+<p class="Option-Head">Options</p>
+<p class="Option-Title">Name</p>
+<p class="Option-Description">The name of the mapping.</p>
+<p class="Option-Title">Type</p>
+<p class="Option-Description">The mapping type.</p>
+<p class="Option-Title-2"><a name="DefaultMapping"></a>Surface</p>
+<p class="Option-Description-2">Stretches the texture over the object.</p>
+<p class="Option-Description-2">See <b><a href="../Commands/ApplySurfaceMapping.htm" id="a22" class="hcp3">ApplySurfaceMapping</a></b>.</p>
+<p class="Option-Title-2">Planar UV</p>
+<p class="Option-Description-2">See <a href="../Commands/ApplyPlanarMapping.htm" id="a23" class="hcp3"><b>ApplyPlanarMapping</b></a>.</p>
+<p class="Option-Description-2">The U and V coordinates are taken from 
+ the plane size, and the W coordinate is taken as the distance from the 
+ plane along the normal.</p>
+<p class="Option-Title-2">Planar UVW</p>
+<p class="Option-Description-2">The U and V coordinates are taken from 
+ the plane size, the W coordinate is always zero.</p>
+<p class="Option-Title-2">Box</p>
+<p class="Option-Description-2">See <a href="../Commands/ApplyBoxMapping.htm" id="a24" class="hcp3"><b>ApplyBoxMapping</b></a>.</p>
+<p class="Option-Description-2"><img src="../image/Topic_Illustrations/TextureMapping_Box-001.png" alt="" border="0" class="hcp1"></p>
+<p class="Option-Title-2">Box (sides only)</p>
+<p class="Option-Description-2">See <a href="../Commands/ApplyBoxMapping.htm" id="a25" class="hcp3"><b>ApplyBoxMapping</b></a>.</p>
+<p class="Option-Description-2"><img src="../image/Topic_Illustrations/TextureMapping_Box-002.png" alt="" border="0" class="hcp1"></p>
+<p class="Option-Title-2">Spherical</p>
+<p class="Option-Description-2">See: <a href="../Commands/ApplySphericalMapping.htm" id="a26" class="hcp3"><b>ApplySphericalMapping</b></a>.</p>
+<p class="Option-Description-2"><img src="../image/Topic_Illustrations/TextureMapping_Spherical-001.png" alt="" border="0" class="hcp1"></p>
+<p class="Option-Title-2">Cylindrical</p>
+<p class="Option-Description-2">See <a href="../Commands/ApplyCylindricalMapping.htm" id="a27" class="hcp3"><b>ApplyCylindricalMapping</b></a>.</p>
+<p class="Option-Description-2"><img src="../image/Topic_Illustrations/TextureMapping_Cylindrical-001.png" alt="" border="0" class="hcp1"></p>
+<p class="Option-Title-2">Capped cylindrical</p>
+<p class="Option-Description-2"><img src="../image/Topic_Illustrations/TextureMapping_Cylindrical-002.png" alt="" border="0" class="hcp1"></p>
+<p class="Option-Title-2">Custom object</p>
+<p class="Option-Description-2">See <a href="../Commands/ApplyCustomMapping.htm" id="a28" class="hcp3"><b>ApplyCustomMapping</b></a>.</p>
+<p class="Option-Title">Projection</p>
+<p class="Option-Description-2">When a mesh is texture mapped, some UV(W) 
+ values have to be assigned to each vertex from another object – either 
+ a primitive like a sphere or a custom object like another mesh or surface.</p>
+<p class="Option-Description-2">Each mesh vertex is assigned a parameter 
+ from the other object’s UV space.</p>
+<p class="Option-Title-2">Closest point</p>
+<p class="Option-Description-2">Finds the closest point on the primitive 
+ from the point on the mesh.</p>
+<p class="Option-Title-2">Ray</p>
+<p class="Option-Description-2">Ray draws a line from the mesh along its 
+ normal until it hits the primitive.</p>
+<p class="Option-Title">Texture space</p>
+<p class="Option-Description-2"><img src="../image/Topic_Illustrations/TextureSingleBox-001.png" alt="" border="0" class="hcp1"></p>
+<p class="Option-Description-2" style="font-style: italic;">Single texture 
+ space (left), divided texture space (right).</p>
+<p class="Option-Title-2">Single</p>
+<p class="Option-Description-2">Specifies that the texture will be mapped 
+ individually over each independent space.</p>
+<p class="Option-Title-2">Divided</p>
+<p class="Option-Description-2">Specifies that distinct regions of the 
+ texture will be used for each space, matching parts of the mapped object 
+ to the six independent texture spaces.</p>
+<p class="Option-Title">XYZ position</p>
+<p class="Option-Description">Sets the center point of the texture mapping 
+ widget in world coordinates.</p>
+<p class="Option-Description"><img src="../image/Topic_Illustrations/TextureMappingPosition-002.png" alt="" border="0" class="hcp1"><br>
+<span class="hcp6">Default position (left), position moved 
+ to a different location (right).</span></p>
+<p class="Option-Title">XYZ rotation</p>
+<p class="Option-Description">Sets the rotation of the texture in world 
+ space.</p>
+<p class="Option-Description"><img src="../image/Topic_Illustrations/TextureRotation-002.png" alt="" border="0" class="hcp1"><br>
+<span class="hcp6">Default rotation (left), x-rotation 60 
+ degrees (right).</span></p>
+<p class="Option-Title">XYZ size</p>
+<p class="Option-Description">The texture size.</p>
+<p class="Option-Title-2"><img src="../checkbox.png" alt="" border="0" class="hcp1">Lock</p>
+<p class="Option-Description-2">Comes into play when the mapping widget 
+ has been resized with unequal scaling.</p>
+<p class="Option-Title-2">1,1,1</p>
+<p class="Option-Description-2">Sets the texture size to 1 in all three 
+ directions.</p>
+<p class="Option-Title-2">x=y=z</p>
+<p class="Option-Description-2">Sets the texture size to be equal in all 
+ three directions.</p>
+<p class="Option-Title-2">&gt;[ ]&lt;</p>
+<p class="Option-Description-2">Fits the texture to the object as established 
+ by the original mapping.</p>
+<p class="Option-Title">UVW offset</p>
+<p class="Option-Description">The amount the texture is offset from the 
+ origin of the UVW texture space.</p>
+<p class="Option-Title">UVW repeat</p>
+<p class="Option-Description">The number of times the texture repeats across 
+ the object in UVW texture space.</p>
+<p class="Option-Title-2"><img src="../checkbox.png" alt="" border="0" class="hcp1">Lock</p>
+<p class="Option-Title">UVW rotation</p>
+<p class="Option-Description">The rotation angle of the texture over the 
+ object in UVW texture space.</p>
+<table class="CommandSubStyle" style="left: 0px; top: 16px;" cellspacing="0" 
+		 width="100%">
+	<col style="width: 95%;">
+	<col style="width: 5%;">
+	<tr>
+		<td bgcolor="#E6E6E6"><p class="CommandTop"><a name="Unwrap_command"></a>Unwrap</p></td>
+		<td bgcolor="#E6E6E6"><p class="hcp2">&#160;</p></td>
+	</tr>
+</table>
+<script type="text/javascript" language="JavaScript1.2">$(document).ready((function() { $("#accordion2" ).accordion({collapsible:true, active: false, icons: { "header": "ui-icon-circle-plus", "headerSelected": "ui-icon-circle-minus" }}); }));</script>
+<div id="accordion2">
+	<h3><a href="#" id="a49" class="hcp3">Where can I find 
+	 this command?</a></h3>
+	<table class="TableNormal" style="margin-left: 0px; left: 0px; top: 0px; 
+			 height: 130px; margin-right: 0pt; margin-top: 0pt;" cellspacing="0px" width="100%" bgcolor="#E6E6E6">
+		<col style="width: 33.333%;">
+		<col style="width: 33.333%;">
+		<col style="width: 33.333%;">
+		<tr>
+			<td class="hcp4"><p 
+				 class="InfoHead-5"><img src="../_a_blank.png" alt="" border="0" class="hcp1">Toolbars</p>
+			<div>
+
+<p class="Menu-Descriptions" style="position: relative;"><a href="javascript:void(0);" id="a56" style="position: relative; " onmouseover="if (parseInt(navigator.appVersion) >= 4 &amp;&amp; typeof(BSPSPopupOnMouseOver) == 'function') BSPSPopupOnMouseOver(event);" class="BSSCPopup" onclick="BSSCPopup('../Popup_MoreInformation/ToolbarWhatToDo.htm');return false;">Not&#160;on&#160;toolbars.</a></p>
+
+
+</div></td>
+			<td class="hcp5"><p class="InfoHead-5"><img src="../image/icons/MenuIcon.png" alt="" border="0" class="hcp1">Menus</p>
+			<div>
+
+<p class="Menu-Descriptions" style="position: relative;"><a href="javascript:void(0);" id="a57" style="position: relative; " onmouseover="if (parseInt(navigator.appVersion) >= 4 &amp;&amp; typeof(BSPSPopupOnMouseOver) == 'function') BSPSPopupOnMouseOver(event);" class="BSSCPopup" onclick="BSSCPopup('../Popup_MoreInformation/MenuWhatToDo.htm');return false;">Not&#160;on&#160;menus.</a></p>
+
+
+</div></td>
+			<td class="hcp5"><p class="InfoHead-5"><img src="../ctrlplus.png" alt="" border="0" class="hcp1">Shortcut</p></td>
+		</tr>
+	</table>
+</div>
+<p class="Dialog-Box-Title">Unwrap command</p>
+<p>Projects the texture coordinates of the selected object to a specified 
+ region of space.</p>
+<p>Flattens the render meshes for the selection and uses that flattened 
+ mesh as the mapping space for applying textures. </p>
+<p><img src="../image/Topic_Illustrations/Unwrap.png" alt="" border="0" class="hcp1"></p>
+<p>Surface mapping texture coordinates and the texture assigned to the 
+ object are projected onto the world xy-plane.</p>
+<p class="Procedure-Head">Steps</p>
+<p class="List-Step"><img src="../number_onestep.gif" alt="" border="0" class="hcp1">Select surface edges.</p>
+<p class="Option-Description-2">Seams are allowed to separate during the 
+ flattening/unwrapping. Select a non-self-intersecting loop on the object. 
+ </p>
+<p class="Option-Description-2">In many cases, particularly with closed 
+ objects, unwrapping will not be possible without the specification of 
+ seams.</p>
+<p class="Option-Description-2"><img src="../image/Topic_Illustrations/UnwrapSeam.png" alt="" border="0" class="hcp1"></p>
+<p class="Option-Head-3">Command-line options</p>
+<p class="Option-Title-3">Chain</p>
+<p class="Option-Description-3"><a href="../Commands/Selection_Commands.htm#SelChain" id="a38" class="hcp3">Chain 
+ select</a> the seams.</p>
+<p class="Option-Title-3">PreviousSeamSelection</p>
+<p class="Option-Description-3">Reselect the previous set of seams.</p>
+<p class="Option-Title-3">Apply</p>
+<p class="Option-Description-3">Applies the seam selection.</p>
+<p class="Option-Title-3">Edit</p>
+<p class="Option-Description-3">Opens the <a href="TextureMapping.htm#UVEditor_command" id="a37" class="hcp3">UV 
+ Editor</a>.</p>
+<p class="Option-Title-3">Cancel</p>
+<p class="Option-Description-3">Cancels the command.</p>
+<table class="CommandSubStyle" style="left: 0px; top: 16px;" cellspacing="0" 
+		 width="100%">
+	<col style="width: 95%;">
+	<col style="width: 5%;">
+	<tr>
+		<td bgcolor="#E6E6E6"><p class="CommandTop"><a name="UVEditor_command642b3b9347ca42c9b00b820c00c373fa=5"></a><a name="UVEditor_command"></a><img src="../image/Command_Icons/UV%20Editor.png" alt="" border="0" class="hcp1">UVEditor</p></td>
+		<td bgcolor="#E6E6E6"><p class="hcp2">&#160;</p></td>
+	</tr>
+</table>
+<script type="text/javascript" language="JavaScript1.2">$(document).ready((function() { $("#accordion3" ).accordion({collapsible:true, active: false, icons: { "header": "ui-icon-circle-plus", "headerSelected": "ui-icon-circle-minus" }}); }));</script>
+<div id="accordion3">
+	<h3><a href="#" id="a39" class="hcp3">Where can I find 
+	 this command?</a></h3>
+	<table class="TableNormal" style="margin-left: 0px; left: 0px; top: 0px; 
+			 height: 130px; margin-right: 0pt; margin-top: 0pt;" cellspacing="0px" width="100%" bgcolor="#E6E6E6">
+		<col style="width: 33.333%;">
+		<col style="width: 33.333%;">
+		<col style="width: 33.333%;">
+		<tr>
+			<td class="hcp4"><p 
+				 class="InfoHead-5"><img src="../image/Command_Icons/UV%20Editor.png" alt="" border="0" class="hcp1">Toolbars</p>
+			<div>
+
+<p class="Menu-Descriptions"><a href="javascript:void(0);" id="a58" style="position: relative;" onmouseover="if (parseInt(navigator.appVersion) >= 4 &amp;&amp; typeof(BSPSPopupOnMouseOver) == 'function') BSPSPopupOnMouseOver(event);" class="BSSCPopup" onclick="BSSCPopup('../Popup_MoreInformation/New_in_V5_toolbar.htm');return false;">New 
+ in V5.</a></p>
+
+
+</div></td>
+			<td class="hcp5"><p class="InfoHead-5"><img src="../image/icons/MenuIcon.png" alt="" border="0" class="hcp1">Menus</p>
+			<div>
+
+<p class="Menu-Descriptions" style="position: relative;"><a href="javascript:void(0);" id="a59" style="position: relative; " onmouseover="if (parseInt(navigator.appVersion) >= 4 &amp;&amp; typeof(BSPSPopupOnMouseOver) == 'function') BSPSPopupOnMouseOver(event);" class="BSSCPopup" onclick="BSSCPopup('../Popup_MoreInformation/MenuWhatToDo.htm');return false;">Not&#160;on&#160;menus.</a></p>
+
+
+</div></td>
+			<td class="hcp5"><p class="InfoHead-5"><img src="../ctrlplus.png" alt="" border="0" class="hcp1">Shortcut</p></td>
+		</tr>
+	</table>
+</div>
+<p class="Dialog-Box-Title">UVEditor command</p>
+<p>Edits to the meshes affect the texture coordinates of the original object.&#160;The 
+ texture meshes can be joined and split, and their control points edited.</p>
+<p class="Procedure-Head">Steps</p>
+<p class="List-Step"><img src="../number-1.png" alt="" border="0" class="hcp1"><a href="../Popup_Actions/Select_objects.htm" id="a41" class="hcp3">Select 
+ objects</a>.</p>
+<p class="List-Step"><img src="../number-2.png" alt="" border="0" class="hcp1">Draw a rectangular region on 
+ the world xy plane.</p>
+<div>
+
+<p class="Option-Description-2">See the <a href="../Commands/Rectangle.htm" target="_top" id="a60" style="font-weight: bold;
+											 position: relative;">Rectangle</a>
+ command for option descriptions.</p>
+</div>
+<p class="Option-Description-2">The <a href="../Commands/PackTextures.htm" id="a43" class="hcp3">packed</a> 
+ surface mapping texture coordinates are projected onto the world xy plane, 
+ and the texture assigned to the object is drawn in the same region.</p>
+<p class="Option-Description-2">The texture coordinates are represented 
+ as a collection of <span class="hcp6">texture meshes</span>.</p>
+<p class="Option-Description-2">When the texture meshes are edited, the 
+ texture changes on the object.</p>
+<p class="Option-Description-2"><img src="../image/Topic_Illustrations/UVeditor_MappingMeshes.png" alt="" border="0" class="hcp1"></p>
+<p class="Option-Description-2">If an interior surface seam is selected 
+ in the polysurface prior to unwrapping, that seam will separate in the 
+ resulting flattened mapping meshes.</p>
+<p class="Option-Description-2"><img src="../image/Topic_Illustrations/UnwrapSeam_Editor.png" alt="" border="0" class="hcp1"></p>
+<p class="Option-Description-2">While the editor is open, control points 
+ for the mapping mesh objects can be turned on, and modeling commands such 
+ as <a href="../Commands/Scale1D.htm" id="a33" class="hcp3"><b>Scale1D</b></a>, 
+ <a href="../Commands/SetPt.htm" id="a34" class="hcp3"><b>SetPt</b></a>, 
+ and <a href="../Commands/CageEdit.htm" id="a35" class="hcp3"><b>CageEdit</b></a> 
+ can be used to adjust the mapping mesh. </p>
+<p class="Option-Description-2"><img src="../image/Topic_Illustrations/UVeditor_MappingMeshes_Edited.png" alt="" border="0" class="hcp1"></p>
+<p class="Option-Description-2"><img src="../image/Topic_Illustrations/Unwrap_EditedMeshes.png" alt="" border="0" class="hcp1"></p>
+<p class="Dialog-Box-Title-2">Unwrap Textures</p>
+<p class="Option-Title-2">Texture transparency</p>
+<p class="Option-Description-2">Sets the transparency of the texture in 
+ the viewport for visibility.</p>
+<p class="Option-Title-2"><img src="../checkbox.png" alt="" border="0" class="hcp1">Highlight selected</p>
+<p class="Option-Description-2">Highlights the surface mesh when the projected 
+ mesh is selected.</p>
+<p class="Option-Title-2"><img src="../checkbox.png" alt="" border="0" class="hcp1">Show wireframe</p>
+<p class="Option-Description-2">Shows the mesh wireframe on the object 
+ even when in a viewport display mode that does not support mesh wires.</p>
+<p class="Option-Title-2">Texture</p>
+<p class="Option-Title-3"><img src="../radiobutton.png" alt="" border="0" class="hcp1">Use material</p>
+<p class="Option-Description-3"><img src="../infonotavailableatthistime.png" alt="" border="0" class="hcp1"></p>
+<p class="Option-Title-3"><img src="../radiobutton.png" alt="" border="0" class="hcp1">Use texture</p>
+<p class="Option-Description-3"><img src="../infonotavailableatthistime.png" alt="" border="0" class="hcp1"></p>
+<table class="CommandSubStyle" style="left: 0px; top: 16px;" cellspacing="0" 
+		 width="100%">
+	<col style="width: 95%;">
+	<col style="width: 5%;">
+	<tr>
+		<td bgcolor="#E6E6E6"><p class="CommandTop"><img src="../image/Command_Icons/Mapping%20on.png" alt="" border="0" class="hcp1"><a name="MappingWidget_command642b3b9347ca42c9b00b820c00c373fa=1"></a><a 
+		 name="MappingWidget_command"></a>MappingWidget</p></td>
+		<td bgcolor="#E6E6E6"><p class="hcp2">&#160;</p></td>
+	</tr>
+</table>
+<script type="text/javascript" language="JavaScript1.2">$(document).ready((function() { $("#accordion4" ).accordion({collapsible:true, active: false, icons: { "header": "ui-icon-circle-plus", "headerSelected": "ui-icon-circle-minus" }}); }));</script>
+<div id="accordion4">
+	<h3><a href="#" id="a9" class="hcp3">Where can I find 
+	 this command?</a></h3>
+	<table class="TableNormal" style="margin-left: 0px; left: 0px; top: 0px; 
+			 height: 130px; margin-right: 0pt; margin-top: 0pt;" cellspacing="0px" width="100%" bgcolor="#E6E6E6">
+		<col style="width: 33.333%;">
+		<col style="width: 33.333%;">
+		<col style="width: 33.333%;">
+		<tr>
+			<td class="hcp4"><p 
+				 class="InfoHead-5"><img src="../image/Command_Icons/Mapping%20on.png" alt="" border="0" class="hcp1">Toolbars</p>
+			<p class="Menu-Descriptions" style="position: relative;"><a href="javascript:void(0);" id="a29" style="position: relative;" onmouseover="if (parseInt(navigator.appVersion) >= 4 &amp;&amp; typeof(BSPSPopupOnMouseOver) == 'function') BSPSPopupOnMouseOver(event);" class="BSSCPopup" onclick="BSSCPopup('../ToolbarMap/Render_Tools_Toolbar.htm');return false;">Rende</a><a href="javascript:void(0);" id="a21" style="position: relative;" onmouseover="if (parseInt(navigator.appVersion) >= 4 &amp;&amp; typeof(BSPSPopupOnMouseOver) == 'function') BSPSPopupOnMouseOver(event);" class="BSSCPopup" onclick="BSSCPopup('../ToolbarMap/Render_Tools_Toolbar.htm');return false;">r Tools</a></p>
+			<p class="Menu-Descriptions"><a href="javascript:void(0);" id="a30" style="position: relative;" onmouseover="if (parseInt(navigator.appVersion) >= 4 &amp;&amp; typeof(BSPSPopupOnMouseOver) == 'function') BSPSPopupOnMouseOver(event);" class="BSSCPopup" onclick="BSSCPopup('../ToolbarMap/Texture_mapping_Toolbar.htm');return false;">Texture 
+			 Mapping</a></p></td>
+			<td class="hcp5"><p class="InfoHead-5"><img src="../image/icons/MenuIcon.png" alt="" border="0" class="hcp1">Menus</p>
+			<div>
+
+<p class="Menu-Descriptions" style="position: relative;"><a href="javascript:void(0);" id="a61" style="position: relative; " onmouseover="if (parseInt(navigator.appVersion) >= 4 &amp;&amp; typeof(BSPSPopupOnMouseOver) == 'function') BSPSPopupOnMouseOver(event);" class="BSSCPopup" onclick="BSSCPopup('../Popup_MoreInformation/MenuWhatToDo.htm');return false;">Not&#160;on&#160;menus.</a></p>
+
+
+</div></td>
+			<td class="hcp5"><p class="InfoHead-5"><img src="../ctrlplus.png" alt="" border="0" class="hcp1">Shortcut</p></td>
+		</tr>
+	</table>
+</div>
+<p class="Dialog-Box-Title">MappingWidget command</p>
+<p>Turn on the mapping widgets for the selected objects.</p>
+<p><img src="../image/Topic_Illustrations/TextureMappingWidget-001.png" alt="" border="0" class="hcp1"><br>
+<span class="hcp6">Box mapping widget.</span></p>
+<p class="List-Step"><img src="../round_bullet.gif" alt="" border="0" class="hcp1">Show graphically how the texture 
+ mapping is bound to an object using a primitive (box, cylinder, sphere, 
+ or plane).</p>
+<p class="List-Step"><img src="../round_bullet.gif" alt="" border="0">Can 
+ be dragged, moved, rotated, and scaled by normal Rhino commands.</p>
+<p class="List-Step"><img src="../round_bullet.gif" alt="" border="0" class="hcp1">Can have their control points 
+ turned on to resize them.</p>
+<p class="Procedure-Head">Steps</p>
+<p class="List-Step"><img src="../number-1.png" alt="" border="0" class="hcp1"><a href="javascript:void(0);" id="a48" style="position: relative;" onmouseover="if (parseInt(navigator.appVersion) >= 4 &amp;&amp; typeof(BSPSPopupOnMouseOver) == 'function') BSPSPopupOnMouseOver(event);" class="BSSCPopup" onclick="BSSCPopup('../Popup_Actions/Select_objects.htm');return false;">Select</a> 
+ objects.</p>
+<p class="List-Step"><img src="../number-2.png" alt="" border="0" class="hcp1">Type the mapping channel number 
+ or press <a href="javascript:void(0);" id="a55" style="position: relative;" onmouseover="if (parseInt(navigator.appVersion) >= 4 &amp;&amp; typeof(BSPSPopupOnMouseOver) == 'function') BSPSPopupOnMouseOver(event);" class="BSSCPopup" onclick="BSSCPopup('../Popup_Actions/Enter_key.htm');return false;">Enter</a>.</p>
+<table class="CommandSubStyle" cellspacing="0" width="100%">
+	<col style="width: 95%;">
+	<col style="width: 5%;">
+	<tr>
+		<td><img src="../image/Command_Icons/Hide%20mapping%20widgets.png" alt="" border="0" class="hcp1">MappingWidgetOff<a 
+		 name="MappingWidgetOff"></a></td>
+		<td><p style="text-align: right; position: relative;">&#160;</p></td>
+	</tr>
+</table>
+<p><script type="text/javascript" language="JavaScript1.2">$(document).ready((function() { $("#accordion5" ).accordion({collapsible:true, active: false, icons: { "header": "ui-icon-circle-plus", "headerSelected": "ui-icon-circle-minus" }}); }));</script></p>
+<div id="accordion5">
+	<h3><a href="#" id="a14" class="hcp3">Where can I find 
+	 this command?</a></h3>
+	<table class="TableNormal" style="margin-left: 0px; left: 0px; top: 0px; 
+			 height: 130px; margin-right: 0pt; margin-top: 0pt;" cellspacing="0px" width="100%" bgcolor="#E6E6E6">
+		<col style="width: 33.333%;">
+		<col style="width: 33.333%;">
+		<col style="width: 33.333%;">
+		<tr>
+			<td class="hcp4"><p 
+				 class="InfoHead-5"><img src="../image/Command_Icons/Hide%20mapping%20widgets.png" alt="" border="0" class="hcp1">Toolbars</p>
+			<p class="Menu-Descriptions" style="position: relative;"><a href="javascript:void(0);" id="a31" style="position: relative;" onmouseover="if (parseInt(navigator.appVersion) >= 4 &amp;&amp; typeof(BSPSPopupOnMouseOver) == 'function') BSPSPopupOnMouseOver(event);" class="BSSCPopup" onclick="BSSCPopup('../ToolbarMap/Render_Tools_Toolbar.htm');return false;">Rende</a><a href="javascript:void(0);" id="a51" style="position: relative;" onmouseover="if (parseInt(navigator.appVersion) >= 4 &amp;&amp; typeof(BSPSPopupOnMouseOver) == 'function') BSPSPopupOnMouseOver(event);" class="BSSCPopup" onclick="BSSCPopup('../ToolbarMap/Render_Tools_Toolbar.htm');return false;">r Tools</a></p>
+			<p class="Menu-Descriptions"><a href="javascript:void(0);" id="a32" style="position: relative;" onmouseover="if (parseInt(navigator.appVersion) >= 4 &amp;&amp; typeof(BSPSPopupOnMouseOver) == 'function') BSPSPopupOnMouseOver(event);" class="BSSCPopup" onclick="BSSCPopup('../ToolbarMap/Texture_mapping_Toolbar.htm');return false;">Texture 
+			 Mapping</a></p></td>
+			<td class="hcp5"><p class="InfoHead-5"><img src="../image/icons/MenuIcon.png" alt="" border="0" class="hcp1">Menus</p>
+			<div>
+
+<p class="Menu-Descriptions" style="position: relative;"><a href="javascript:void(0);" id="a62" style="position: relative; " onmouseover="if (parseInt(navigator.appVersion) >= 4 &amp;&amp; typeof(BSPSPopupOnMouseOver) == 'function') BSPSPopupOnMouseOver(event);" class="BSSCPopup" onclick="BSSCPopup('../Popup_MoreInformation/MenuWhatToDo.htm');return false;">Not&#160;on&#160;menus.</a></p>
+
+
+</div></td>
+			<td class="hcp5"><p class="InfoHead-5"><img src="../ctrlplus.png" alt="" border="0" class="hcp1">Shortcut</p></td>
+		</tr>
+	</table>
+</div>
+<p class="Dialog-Box-Title">MappingWidgetOff command</p>
+<p>Turn off the mapping widgets for selected objects.</p>
+<table class="CommandSubStyle" style="left: 0px; top: 16px;" cellspacing="0" 
+		 width="100%">
+	<col style="width: 95%;">
+	<col style="width: 5%;">
+	<tr>
+		<td bgcolor="#E6E6E6"><p class="CommandTop"><a name="MatchMapping_command642b3b9347ca42c9b00b820c00c373fa=2"></a><a name="MatchMapping_command642b3b9347ca42c9b00b820c00c373fa=4"></a><a name="MatchMapping_command"></a>MatchMapping</p></td>
+		<td bgcolor="#E6E6E6"><p class="hcp2">&#160;</p></td>
+	</tr>
+</table>
+<script type="text/javascript" language="JavaScript1.2">$(document).ready((function() { $("#accordion6" ).accordion({collapsible:true, active: false, icons: { "header": "ui-icon-circle-plus", "headerSelected": "ui-icon-circle-minus" }}); }));</script>
+<div id="accordion6">
+	<h3><a href="#" id="a17" class="hcp3">Where can I find 
+	 this command?</a></h3>
+	<table class="TableNormal" style="margin-left: 0px; left: 0px; top: 0px; 
+			 height: 130px; margin-right: 0pt; margin-top: 0pt;" cellspacing="0px" width="100%" bgcolor="#E6E6E6">
+		<col style="width: 33.333%;">
+		<col style="width: 33.333%;">
+		<col style="width: 33.333%;">
+		<tr>
+			<td class="hcp4"><p 
+				 class="InfoHead-5"><img src="../_a_blank.png" alt="" border="0" class="hcp1">Toolbars</p>
+			<div>
+
+<p class="Menu-Descriptions" style="position: relative;"><a href="javascript:void(0);" id="a63" style="position: relative; " onmouseover="if (parseInt(navigator.appVersion) >= 4 &amp;&amp; typeof(BSPSPopupOnMouseOver) == 'function') BSPSPopupOnMouseOver(event);" class="BSSCPopup" onclick="BSSCPopup('../Popup_MoreInformation/ToolbarWhatToDo.htm');return false;">Not&#160;on&#160;toolbars.</a></p>
+
+
+</div></td>
+			<td class="hcp5"><p class="InfoHead-5"><img src="../image/icons/MenuIcon.png" alt="" border="0" class="hcp1">Menus</p>
+			<div>
+
+<p class="Menu-Descriptions" style="position: relative;"><a href="javascript:void(0);" id="a64" style="position: relative; " onmouseover="if (parseInt(navigator.appVersion) >= 4 &amp;&amp; typeof(BSPSPopupOnMouseOver) == 'function') BSPSPopupOnMouseOver(event);" class="BSSCPopup" onclick="BSSCPopup('../Popup_MoreInformation/MenuWhatToDo.htm');return false;">Not&#160;on&#160;menus.</a></p>
+
+
+</div></td>
+			<td class="hcp5"><p class="InfoHead-5"><img src="../ctrlplus.png" alt="" border="0" class="hcp1">Shortcut</p></td>
+		</tr>
+	</table>
+</div>
+<p class="Dialog-Box-Title">MatchMapping command</p>
+<p>Changes the texture mapping properties of a selected object to duplicate 
+ a specified object.</p>
+<p>A <span style="font-weight: bold;">Match Mapping</span> button also 
+ appears in <a href="TextureMapping.htm" id="a12" class="hcp3">Texture 
+ Mapping Properties</a>.</p>
+<table class="CommandSubStyle" cellspacing="0" width="100%">
+	<col style="width: 95%;">
+	<col style="width: 5%;">
+	<tr>
+		<td><a name="ExtractUVMesh"></a>
+		ExtractUVMesh</td>
+		<td><p class="hcp2">&#160;</p></td>
+	</tr>
+</table>
+<script type="text/javascript" language="JavaScript1.2">$(document).ready((function() { $("#accordion7" ).accordion({collapsible:true, active: false, icons: { "header": "ui-icon-circle-plus", "headerSelected": "ui-icon-circle-minus" }}); }));</script>
+<div id="accordion7">
+	<h3><a href="#" id="a40" class="hcp3">Where can I find 
+	 this command?</a></h3>
+	<table class="TableNormal" style="margin-left: 0px; left: 0px; top: 0px; 
+			 height: 130px; margin-right: 0pt; margin-top: 0pt;" cellspacing="0px" width="100%" bgcolor="#E6E6E6">
+		<col style="width: 33.333%;">
+		<col style="width: 33.333%;">
+		<col style="width: 33.333%;">
+		<tr>
+			<td class="hcp4"><p 
+				 class="InfoHead-5"><img src="../_a_blank.png" alt="" border="0" class="hcp1">Toolbars</p>
+			<div>
+
+<p class="Menu-Descriptions" style="position: relative;"><a href="javascript:void(0);" id="a65" style="position: relative; " onmouseover="if (parseInt(navigator.appVersion) >= 4 &amp;&amp; typeof(BSPSPopupOnMouseOver) == 'function') BSPSPopupOnMouseOver(event);" class="BSSCPopup" onclick="BSSCPopup('../Popup_MoreInformation/ToolbarWhatToDo.htm');return false;">Not&#160;on&#160;toolbars.</a></p>
+
+
+</div></td>
+			<td class="hcp5"><p class="InfoHead-5"><img src="../image/icons/MenuIcon.png" alt="" border="0" class="hcp1">Menus</p>
+			<div>
+
+<p class="Menu-Descriptions" style="position: relative;"><a href="javascript:void(0);" id="a66" style="position: relative; " onmouseover="if (parseInt(navigator.appVersion) >= 4 &amp;&amp; typeof(BSPSPopupOnMouseOver) == 'function') BSPSPopupOnMouseOver(event);" class="BSSCPopup" onclick="BSSCPopup('../Popup_MoreInformation/MenuWhatToDo.htm');return false;">Not&#160;on&#160;menus.</a></p>
+
+
+</div></td>
+			<td class="hcp5"><p class="InfoHead-5"><img src="../ctrlplus.png" alt="" border="0" class="hcp1">Shortcut</p></td>
+		</tr>
+	</table>
+</div>
+<p class="Dialog-Box-Title">ExtractUVMesh command</p>
+<p>Creates separate mesh objects extracted from the flattened UV meshes 
+ of a model.</p>
+<table class="CommandSubStyle" style="left: 0px; top: 16px;" cellspacing="0" 
+		 width="100%">
+	<col style="width: 95%;">
+	<col style="width: 5%;">
+	<tr>
+		<td bgcolor="#E6E6E6"><p class="CommandTop"><a name="RemoveMappingChannel642b3b9347ca42c9b00b820c00c373fa=3"></a><a name="RemoveMappingChannel"></a><img src="../image/Command_Icons/Remove%20mapping%20channel.png" alt="" border="0" class="hcp1">RemoveMappingChannel</p></td>
+		<td bgcolor="#E6E6E6"><p class="hcp2">&#160;</p></td>
+	</tr>
+</table>
+<script type="text/javascript" language="JavaScript1.2">$(document).ready((function() { $("#accordion8" ).accordion({collapsible:true, active: false, icons: { "header": "ui-icon-circle-plus", "headerSelected": "ui-icon-circle-minus" }}); }));</script>
+<div id="accordion8">
+	<h3><a href="#" id="a18" class="hcp3">Where can I find 
+	 this command?</a></h3>
+	<table class="TableNormal" style="margin-left: 0px; left: 0px; top: 0px; 
+			 height: 130px; margin-right: 0pt; margin-top: 0pt;" cellspacing="0px" width="100%" bgcolor="#E6E6E6">
+		<col style="width: 33.333%;">
+		<col style="width: 33.333%;">
+		<col style="width: 33.333%;">
+		<tr>
+			<td class="hcp4"><p 
+				 class="InfoHead-5"><img src="../image/Command_Icons/Remove%20mapping%20channel.png" alt="" border="0" class="hcp1">Toolbars</p>
+			<p class="Menu-Descriptions"><a href="javascript:void(0);" id="a16" style="position: relative;" onmouseover="if (parseInt(navigator.appVersion) >= 4 &amp;&amp; typeof(BSPSPopupOnMouseOver) == 'function') BSPSPopupOnMouseOver(event);" class="BSSCPopup" onclick="BSSCPopup('../ToolbarMap/Texture_mapping_Toolbar.htm');return false;">Texture 
+			 Mapping</a></p></td>
+			<td class="hcp5"><p class="InfoHead-5"><img src="../image/icons/MenuIcon.png" alt="" border="0" class="hcp1">Menus</p>
+			<div>
+
+<p class="Menu-Descriptions" style="position: relative;"><a href="javascript:void(0);" id="a67" style="position: relative; " onmouseover="if (parseInt(navigator.appVersion) >= 4 &amp;&amp; typeof(BSPSPopupOnMouseOver) == 'function') BSPSPopupOnMouseOver(event);" class="BSSCPopup" onclick="BSSCPopup('../Popup_MoreInformation/MenuWhatToDo.htm');return false;">Not&#160;on&#160;menus.</a></p>
+
+
+</div></td>
+			<td class="hcp5"><p class="InfoHead-5"><img src="../ctrlplus.png" alt="" border="0" class="hcp1">Shortcut</p></td>
+		</tr>
+	</table>
+</div>
+<p class="Dialog-Box-Title">RemoveMappingChannel command</p>
+<p>Removes the specified mapping channels from an object.</p>
+<p class="Procedure-Head">Steps</p>
+<p class="List-Step"><img src="../number-1.png" alt="" border="0" class="hcp1"><a href="../Popup_Actions/Select_objects.htm" id="a50" class="hcp3">Select</a> 
+ objects.</p>
+<p class="List-Step"><img src="../number-2.png" alt="" border="0" class="hcp1">Type the mapping channel number.</p>
+<h2>See Also</h2>
+<p><a href="http://www.siggraph.org/education/materials/HyperGraph/mapping/surface0.htm" id="a1" class="hcp3">Siggraph Education Materials: 
+ Mapping</a> </p>
+<p style="position: relative;"><a href="http://www.siggraph.org/education/materials/HyperGraph/mapping/r_wolfe/r_wolfe_mapping_1.htm" target="_blank" id="a13" class="hcp3">Texture 
+ Mapping Visually, <span class="hcp6">Rosalee Wolfe, DePaul 
+ University</span></a></p>
+<div>
+
+<p><a href="javascript:void(0);" id="a68" style="position: relative; " onmouseover="if (parseInt(navigator.appVersion) >= 4 &amp;&amp; typeof(BSPSPopupOnMouseOver) == 'function') BSPSPopupOnMouseOver(event);" class="BSSCPopup" onclick="BSSCPopup('../SeeAlso/SAK_MaterialsAndTextures.htm');return false;">Use materials and textures.</a></p>
+
+
+</div>
+<div>
+
+<p><a href="javascript:void(0);" id="a69" onmouseover="if (parseInt(navigator.appVersion) >= 4 &amp;&amp; typeof(BSPSPopupOnMouseOver) == 'function') BSPSPopupOnMouseOver(event);" class="BSSCPopup" onclick="BSSCPopup('../SeeAlso/SAK_Render.htm');return false;">Render
+ your model scene.</a></p>
+
+</div>
+<p>&#160;</p>
+
+
+<script type="text/javascript" language="JavaScript1.2">//<![CDATA[
+	if( typeof( InitEffects ) != 'function' ) InitEffects = new Function();
+	InitEffects('a16','');
+	InitEffects('a38','');
+	InitEffects('a49','');
+	InitEffects('a27','');
+	InitEffects('a17','');
+	InitEffects('a39','');
+	InitEffects('a28','');
+	InitEffects('a18','');
+	InitEffects('a29','');
+	InitEffects('A2','');
+	InitEffects('a1','');
+	InitEffects('A3','');
+	InitEffects('a19','');
+	InitEffects('A5','');
+	InitEffects('a4','');
+	InitEffects('A6','');
+	InitEffects('a50','');
+	InitEffects('A7','');
+	InitEffects('a61','');
+	InitEffects('a40','');
+	InitEffects('a51','');
+	InitEffects('A8','');
+	InitEffects('a62','');
+	InitEffects('a30','');
+	InitEffects('a41','');
+	InitEffects('a63','');
+	InitEffects('a31','');
+	InitEffects('a20','');
+	InitEffects('a42','');
+	InitEffects('a64','');
+	InitEffects('a32','');
+	InitEffects('a21','');
+	InitEffects('a9','');
+	InitEffects('a43','');
+	InitEffects('a65','');
+	InitEffects('a55','');
+	InitEffects('a33','');
+	InitEffects('a22','');
+	InitEffects('a44','');
+	InitEffects('a66','');
+	InitEffects('a12','');
+	InitEffects('a34','');
+	InitEffects('a23','');
+	InitEffects('A10','');
+	InitEffects('a45','');
+	InitEffects('a67','');
+	InitEffects('a56','');
+	InitEffects('a13','');
+	InitEffects('a35','');
+	InitEffects('a24','');
+	InitEffects('A11','');
+	InitEffects('a46','');
+	InitEffects('a68','');
+	InitEffects('a57','');
+	InitEffects('a14','');
+	InitEffects('a25','');
+	InitEffects('a36','');
+	InitEffects('a47','');
+	InitEffects('a58','');
+	InitEffects('a48','');
+	InitEffects('a37','');
+	InitEffects('a26','');
+	InitEffects('a15','');
+	InitEffects('a59','');
+//]]></script>
+</body>
+</html>

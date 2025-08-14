@@ -1,0 +1,103 @@
+
+<!doctype HTML public "-//W3C//DTD HTML 4.0 Frameset//EN">
+<html>
+<head>
+<meta http-equiv="Content-Type" content="text/html; charset=windows-1252">
+<meta http-equiv="Content-Language" content="en-US">
+<meta name="MS-HAID" content="Navigate">
+ <meta name="generator" content="Adobe RoboHelp 9">
+<title>PerspectiveMatch</title>
+<link rel="StyleSheet" href="../RhinoHelp.css" type="text/css">
+<link rel="StyleSheet" href="../jquery-ui-1.8.19.custom.css" type="text/css">
+<style title="hcp" type="text/css">
+<!--
+img.hcp1 { border:none; }
+a.hcp2 { position:relative; }
+td.hcp3 { border-top:Solid 1px #c0c0c0;
+vertical-align:top;
+padding-bottom:9px; }
+span.hcp4 { font-weight:bold; }
+-->
+</style>
+</head>
+<body>
+<script src="../ehlpdhtm.js" type="text/javascript" language="JavaScript1.2">
+</script><script type="text/javascript" language="JavaScript1.2" src="../RmaMedia.js">
+</script><script type="text/javascript" src="../jquery-1.7.1.min.js" language="JavaScript1.2">
+</script><script type="text/javascript" src="../jquery-ui-1.8.19.custom.min.js" language="JavaScript1.2">
+</script><script type="text/javascript" language="JavaScript1.2">
+//<![CDATA[
+$(document).ready((function() { $("#accordion" ).accordion({collapsible:true, active: false, icons: { "header": "ui-icon-circle-plus", "headerSelected": "ui-icon-circle-minus" }}); }));
+//]]>
+</script>
+<table class="CommandTopStyle" style="left: 0px; top: 16px;" cellspacing="0" width="100%">
+<col style="width: 95%;">
+<col style="width: 5%;">
+<tr>
+<td bgcolor="#E6E6E6">
+<p class="CommandTop"><img src="../image/Command_Icons/Match%20perspective%20projection.png" alt="" border="0" class="hcp1">PerspectiveMatch</p>
+</td>
+<td bgcolor="#E6E6E6">
+<p style="text-align: right;">&#160;</p>
+</td>
+</tr>
+</table>
+<div id="accordion">
+<h3><a href="#" id="a19" class="hcp2">Where can I find this command?</a></h3>
+<table class="TableNormal" style="margin-left: 0px; left: 0px; top: 0px; height: 130px; margin-right: 0pt; margin-top: 0pt;" cellspacing="0px" width="100%" bgcolor="#E6E6E6">
+<col style="width: 33.333%;">
+<col style="width: 33.333%;">
+<col style="width: 33.333%;">
+<tr>
+<td style="border-top: Solid 1px #c0c0c0; vertical-align: top;">
+<p class="InfoHead-5"><img src="../image/Command_Icons/Match%20perspective%20projection.png" alt="" border="0" class="hcp1">Toolbars</p>
+<p class="Menu-Descriptions"><a href="javascript:void(0);" style="position: relative;" id="a4" onmouseover="if (parseInt(navigator.appVersion) >= 4 &amp;&amp; typeof(BSPSPopupOnMouseOver) == 'function') BSPSPopupOnMouseOver(event);" class="BSSCPopup" onclick="BSSCPopup('../ToolbarMap/Set_View_Toolbar.htm');return false;">Set View</a></p>
+</td>
+<td class="hcp3">
+<p class="InfoHead-5"><img src="../image/icons/MenuIcon.png" alt="" border="0" class="hcp1">Menus</p>
+<p class="Menu-Descriptions"><a href="javascript:void(0);" style="position: relative;" id="a2" onmouseover="if (parseInt(navigator.appVersion) >= 4 &amp;&amp; typeof(BSPSPopupOnMouseOver) == 'function') BSPSPopupOnMouseOver(event);" class="BSSCPopup" onclick="BSSCPopup('../MenuMap/View_menu.htm');return false;">View</a></p>
+<p class="Menu-Descriptions"><a href="javascript:void(0);" style="position: relative;" id="a3" onmouseover="if (parseInt(navigator.appVersion) >= 4 &amp;&amp; typeof(BSPSPopupOnMouseOver) == 'function') BSPSPopupOnMouseOver(event);" class="BSSCPopup" onclick="BSSCPopup('../MenuMap/Viewport_Title_menu.htm');return false;">Viewport Title</a></p>
+<p class="Menu-Descriptions-2">Set Camera<img src="../menuarrow.gif" alt="" border="0"></p>
+<p class="Menu-Descriptions-3">Match Wallpaper Image</p>
+</td>
+<td class="hcp3">
+<p class="InfoHead-5"><img src="../ctrlplus.png" alt="" border="0" class="hcp1">Shortcut</p>
+</td>
+</tr>
+</table>
+</div>
+<p class="Dialog-Box-Title">PerspectiveMatch command</p>
+<p>Manually matches the perspective view to the image used as the viewport wallpaper.</p>
+<p><img src="../image/Topic_Illustrations/perspectivematch-a.png" alt="" border="0"></p>
+<p class="Procedure-Head">Steps</p>
+<p class="List-Step"><img src="../number-1.png" alt="" border="0" class="hcp1">Use <span class="hcp4"><a href="ViewportProperties.htm#Wallpaper" id="a5" class="hcp2">Wallpaper</a></span> (<span class="hcp4"><a href="../Properties/Viewport.htm" id="A39" class="hcp2">ViewportProperties</a></span>) to place an image in a perspective viewport.</p>
+<p class="List-Step"><img src="../number-2.png" alt="" border="0" class="hcp1">Click in the viewport with the wallpaper image to make it the active viewport, and type <span class="hcp4">PerspectiveMatch</span>.</p>
+<p class="List-Step"><img src="../number-3.png" alt="" border="0" class="hcp1">Carefully pick a location on the wallpaper image, and then carefully pick the corresponding 3-D location on the model.</p>
+<p class="List-Step"><img src="../number-4.png" alt="" border="0" class="hcp1">Pick pairs of image and 3-D points until you have at least six pairs, and press <a href="javascript:void(0);" style="position: relative;" id="a2605" onmouseover="if (parseInt(navigator.appVersion) >= 4 &amp;&amp; typeof(BSPSPopupOnMouseOver) == 'function') BSPSPopupOnMouseOver(event);" class="BSSCPopup" onclick="BSSCPopup('../Popup_Actions/Enter_key.htm');return false;">Enter</a>.</p>
+<p class="Option-Head">Notes</p>
+<p class="List-Step"><img src="../round_bullet.gif" alt="" border="0">The image must be a true perspective image. Photos taken with lenses that remove perspective distortion will not work.</p>
+<p class="List-Step"><img src="../round_bullet.gif" alt="" border="0">The Center of the image must be on the camera's viewing axis. In particular, an image or photo that has had non-symmetric cropping will not work because the Center of the resulting image is not the same as the Center of the original image.</p>
+<p class="List-Step"><img src="../round_bullet.gif" alt="" border="0">Pick carefully. Accurate picking is rewarded with accurate results.</p>
+<p class="List-Step"><img src="../round_bullet.gif" alt="" border="0">Make the image view large. This aids in accurate image location picking.</p>
+<p class="List-Step"><img src="../round_bullet.gif" alt="" border="0">If possible, pick point pairs where an end or point snap can be used to select the 3-D point. This aids in accurate 3-D point picking.</p>
+<p class="List-Step"><img src="../round_bullet.gif" alt="" border="0">Pick locations that are spread out in all dimensions.</p>
+<h2>See Also</h2>
+<div>
+
+<p><a href="javascript:void(0);" id="a1" onmouseover="if (parseInt(navigator.appVersion) >= 4 &amp;&amp; typeof(BSPSPopupOnMouseOver) == 'function') BSPSPopupOnMouseOver(event);" class="BSSCPopup" onclick="BSSCPopup('../SeeAlso/SAK_Navigate.htm');return false;">Navigate
+ in the viewports.</a></p>
+
+</div>
+
+<script type="text/javascript" language="JavaScript1.2">//<![CDATA[
+	if( typeof( InitEffects ) != 'function' ) InitEffects = new Function();
+	InitEffects('A39','');
+	InitEffects('a19','');
+	InitEffects('a2605','');
+	InitEffects('a2','');
+	InitEffects('a3','');
+	InitEffects('a4','');
+	InitEffects('a5','');
+//]]></script>
+</body>
+</html>

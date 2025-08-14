@@ -1,0 +1,691 @@
+
+<!doctype HTML public "-//W3C//DTD HTML 4.0 Frameset//EN">
+<html>
+<head>
+<meta http-equiv="Content-Type" content="text/html; charset=windows-1252">
+
+<meta name="MS-HAID" content="Render">
+ <meta name="generator" content="Adobe RoboHelp 9">
+<title>MaterialEditor</title>
+<link rel="StyleSheet" href="../RhinoHelp.css" type="text/css">
+<link rel="StyleSheet" href="../jquery-ui-1.8.19.custom.css" type="text/css">
+<style title="hcp" type="text/css">
+<!--
+img.hcp1 { border:none; }
+a.hcp2 { position:relative; }
+td.hcp3 { border-top:Solid 1px #c0c0c0;
+vertical-align:top;
+padding-bottom:9px; }
+span.hcp4 { font-style:italic; }
+span.hcp5 { font-weight:bold; }
+tr.hcp6 { vertical-align:top; }
+td.hcp7 { border-bottom:Solid 1px #000000;
+padding-right:10px;
+padding-left:0px; }
+td.hcp8 { padding-right:10px;
+padding-left:0px; }
+td.hcp9 { padding-left:0px;
+padding-right:0px; }
+-->
+</style>
+</head>
+
+<body><a name="642b3b9347ca42c9b00b820c00c373fa=1"></a>
+<script src="../ehlpdhtm.js" type="text/javascript" language="JavaScript1.2"></script>
+<script type="text/javascript" language="JavaScript1.2" src="../RmaMedia.js"></script>
+<script type="text/javascript" src="../jquery-1.7.1.min.js"></script>
+<script type="text/javascript" src="../jquery-ui-1.8.19.custom.min.js"></script>
+<script type="text/javascript">//<![CDATA[
+$(document).ready((function() { $("#accordion" ).accordion({collapsible:true, active: false, icons: { "header": "ui-icon-circle-plus", "headerSelected": "ui-icon-circle-minus" }}); }));
+//]]></script>
+<table class="CommandTopStyle" style="left: 0px; top: 16px;" cellspacing="0" 
+		 width="100%">
+	<col style="width: 95%;">
+	<col style="width: 5%;">
+	<tr>
+		<td bgcolor="#E6E6E6"><p class="CommandTop"><img src="../image/icons/MaterialTab.png" alt="" border="0" class="hcp1">MaterialEditor</p></td>
+		<td bgcolor="#E6E6E6"><p style="text-align: right;">&#160;</p></td>
+	</tr>
+</table>
+<div id="accordion">
+	<h3><a href="#" id="a19" class="hcp2">Where can I find 
+	 this command?</a></h3>
+	<table class="TableNormal" style="margin-left: 0px; left: 0px; top: 0px; 
+			 height: 130px; margin-right: 0pt; margin-top: 0pt;" cellspacing="0px" width="100%" bgcolor="#E6E6E6">
+		<col style="width: 33.333%;">
+		<col style="width: 33.333%;">
+		<col style="width: 33.333%;">
+		<tr>
+			<td style="border-top: Solid 1px #c0c0c0; vertical-align: top;"><p 
+				 class="InfoHead-5"><img src="../_a_blank.png" alt="" border="0" class="hcp1">Toolbars</p>
+			<div>
+
+<p class="Menu-Descriptions" style="position: relative;"><a href="javascript:BSSCPopup('../Popup_MoreInformation/ToolbarWhatToDo.htm');" id="a33" class="hcp2">Not&#160;on&#160;toolbars.</a></p>
+
+
+</div></td>
+			<td class="hcp3"><p class="InfoHead-5"><img src="../image/icons/MenuIcon.png" alt="" border="0" class="hcp1">Menus</p>
+			<p class="Menu-Descriptions" style="position: relative;"><a href="../MenuMap/Panels_Menu.htm" id="a32" class="hcp2">Panels</a></p>
+			<p class="Menu-Descriptions"><a href="javascript:BSSCPopup('../MenuMap/Render_menu.htm');" id="a4" class="hcp2">Render</a></p>
+			<p class="Menu-Descriptions-2">Material Editor</p></td>
+			<td class="hcp3"><p class="InfoHead-5"><img src="../ctrlplus.png" alt="" border="0" class="hcp1">Shortcut</p></td>
+		</tr>
+	</table>
+</div>
+<p class="Dialog-Box-Title">MaterialEditor 
+ command</p>
+<p>Specifies the color, finish, transparency, texture, and bump for use 
+ by the built-in Rhino renderer.</p>
+<p>Materials can be dragged and dropped onto <a href="MaterialEditor.htm" id="A15" class="hcp2">Material</a>, 
+ <a href="TexturePalette.htm" id="a3" class="hcp2">Texture</a>, 
+ and <a href="EnvironmentEditor.htm" id="A18" class="hcp2">Environment</a> 
+ controls.</p>
+<p>Any number of materials can be stored in the model. Materials can be 
+ designed in-place in the material and environment editors by adding textures 
+ as child. Opening a floating preview allows visualization of the texture 
+ during its development.</p>
+<p>Colors and textures can be dragged from the color swatch and dropped 
+ onto any other color swatch or control in the Material Editor, <a href="TexturePalette.htm" id="a11" class="hcp2">Texture Palette</a>, or <a href="EnvironmentEditor.htm" id="a14" class="hcp2">Environment Editor</a>.</p>
+<p class="Dialog-Box-Title">Materials Panel</p>
+<p class="Option-Title"><span class="hcp4"><a href="javascript:BSSCPopup('../Popup_MoreInformation/Panel_Options.htm');" id="a9" class="hcp2"><img src="../image/icons/PanelOptions.png" alt="" border="0" class="hcp1"></a></span><a href="javascript:BSSCPopup('../Popup_MoreInformation/Panel_Options.htm');" id="a6" class="hcp2">Options</a></p>
+<p class="Option-Title"><img src="../image/icons/MET_LeftArrow.png" alt="" border="0" class="hcp1">Back</p>
+<p class="Option-Description">Walks back though the previously selected 
+ materials.</p>
+<p class="Option-Title"><img src="../image/icons/MET_RightArrow.png" alt="" border="0" class="hcp1">Forward</p>
+<p class="Option-Description">Walks forward through the previously selected 
+ materials.</p>
+<p class="Option-Title"><img src="../image/icons/MaterialTiny.png" alt="" border="0" class="hcp1">Currently 
+ selected material name</p>
+<p class="Option-Description">Displays the current material name.</p>
+<p class="Option-Title"><img src="../image/icons/PanelWrench.png" alt="" border="0" class="hcp1">Menu</p>
+<p class="Option-Description">Displays the <a href="MaterialEditor.htm#Tools_menu" id="a30" class="hcp2">Tools 
+ menu.</a></p>
+<p class="Option-Title"><img src="../image/icons/PanelHelp.png" alt="" border="0" class="hcp1">Help</p>
+<p class="Dialog-Box-Title">Previews</p>
+<p>Displays the preview thumbnail.</p>
+<p class="Procedure-Head">To display context menus</p>
+<p class="List-Step"><img src="../number_onestep.gif" alt="" border="0" class="hcp1">Right-click a thumbnail to display 
+ the <a href="javascript:BSSCPopup('../Popup_MoreInformation/MaterialToolsMenu.htm');" id="a5" class="hcp2">material context menu</a>.</p>
+<p class="List-Step"><img src="../number_onestep.gif" alt="" border="0" class="hcp1">Right-click the blank area to 
+ display the <a href="javascript:BSSCPopup('../Popup_MoreInformation/New_material_tools_menu.htm');" id="a28" class="hcp2">new material context 
+ menu</a>.</p>
+<p class="Option-Title"><img src="../image/icons/AddNewPlus.png" alt="" border="0" class="hcp1"><a href="MaterialEditor.htm#Create_New" id="a29" class="hcp2">Add new</a></p>
+<p class="Option-Description">Opens the Render Content <a href="Libraries.htm" id="a26" class="hcp2">library</a> 
+ of materials.</p>
+<p class="Option-Description">The materials in the library act as templates 
+ for creating materials in the model.</p>
+<p class="Option-Title"><img src="../image/icons/WindowBlind.png" alt="" border="0" class="hcp1">Window 
+ blind control</p>
+<p class="Option-Description">Closes the editor.</p>
+<p class="Dialog-Box-Title">Name</p>
+<p>Names the material.</p>
+<p><span class="hcp5">Note</span>: When a texture or image 
+ file is dragged to a Rhino object, a material with that image is assigned 
+ to the object.</p>
+<p class="Dialog-Box-Title"><a name="Basic_Settings" id="Basic_Settings"></a>Basic 
+ Settings<a name="LayerAndObject_BasicMaterialProperties" id="LayerAndObject_BasicMaterialProperties"></a></p>
+<p>All materials have basic settings. The default material is white and 
+ matte, with no reflectivity or transparency.</p>
+<p class="Option-Head"><a name="Color_diffuse" id="Color_diffuse"></a>Color</p>
+<p>Sets the material's base (also called <span class="hcp4">diffuse</span>) 
+ color.</p>
+<p>The color used to <a href="Render.htm" id="a8" class="hcp2">render</a> 
+ surfaces, polysurfaces, or polygon meshes.</p>
+<p>The color option does not affect the select wireframe display. To change 
+ the color of the wireframe display, change the color of the object's <a href="Layer.htm" id="a12" class="hcp2">layer</a> or 
+ set the color in <a href="Properties.htm" id="A7" class="hcp2">Object 
+ Properties</a></p>
+<p class="Procedure-Head">To change the color</p>
+<p class="List-Step"><img src="../number-1.png" alt="" border="0" class="hcp1">Click the color swatch to select 
+ a color from the <a href="../Properties/Select_Color.htm" id="a1" class="hcp2">Select 
+ Color</a> dialog box.</p>
+<p class="Option-Description-2"><img src="../image/icons/ColorSwatch-002.png" alt="" border="0" class="hcp1"></p>
+<p class="List-Step"><img src="../number-2.png" alt="" border="0" class="hcp1">Click the menu arrow or <a href="javascript:BSSCPopup('../Popup_Actions/Right-mouse_click.htm');" id="a2" class="hcp2">right-click</a> the swatch to 
+ open the context menu.</p>
+<p class="Option-Head-3">Menu options</p>
+<p class="Option-Title-3">Color Picker</p>
+<p class="Option-Description-3">Opens the <a href="../Properties/Select_Color.htm" id="a10" class="hcp2">Select 
+ Color</a> dialog box.</p>
+<p class="Option-Title-3">Eye Dropper</p>
+<p class="Option-Description-3">Allows picking the color from anywhere 
+ on the screen.</p>
+<p class="Option-Title-3">Copy</p>
+<p class="Option-Description-3">Copies the color in the color swatch.</p>
+<p class="Option-Title-3">Paste</p>
+<p class="Option-Description-3">Pastes the color from one color swatch 
+ to another.</p>
+<p class="List-Step"><img src="../number-3.png" alt="" border="0" class="hcp1">In the edit box, specify the 
+ percentage of strength the color.</p>
+<p class="Option-Head"><a name="GlossFinish" id="GlossFinish"></a>Gloss 
+ finish</p>
+<p>Adjusts the highlight from matte to glossy.</p>
+<p class="Procedure-Head">To change the glossiness</p>
+<p class="List-Step"><img src="../number_onestep.gif" alt="" border="0" class="hcp1">Move the slider to the right 
+ to increase the glossiness.</p>
+<p class="Option-Description-2"><img src="../image/Topic_Illustrations/MaterialEditor-005.png" alt="" border="0" class="hcp1"></p>
+<p class="Option-Head">To set the gloss color<a name="HighlightColor" id="HighlightColor"></a><a 
+	 name="GlossColor" id="GlossColor"></a></p>
+<p class="List-Step"><img src="../number_onestep.gif" alt="" border="0" class="hcp1">Select the gloss color using 
+ the color swatch.</p>
+<p class="Option-Description-2"><img src="../image/icons/ColorSwatch-001.png" alt="" border="0" class="hcp1"></p>
+<p class="Option-Description-2"><span class="hcp5">Note:</span> 
+ Set the highlight color to match the base color for metallic materials. 
+ Set the gloss color to white for plastic materials.</p>
+<p class="Option-Description-2"><img src="../image/Topic_Illustrations/MaterialEditor-006.png" alt="" border="0" class="hcp1"></p>
+<p class="Option-Head">Reflectivity<a name="Reflectivity" id="Reflectivity"></a></p>
+<p>Sets the material's reflectivity.</p>
+<p class="List-Step"><img src="../number-1.png" alt="" border="0" class="hcp1">Move the slider to the right 
+ to increase the reflectivity.</p>
+<p class="List-Step"><img src="../number-2.png" alt="" border="0" class="hcp1">Select the reflective color using 
+ the color swatch.</p>
+<p class="Option-Head">Transparency<a name="Transparency" id="Transparency"></a></p>
+<p>Adjusts the transparency of an object in the <a href="Render.htm" id="a13" class="hcp2">rendered</a> 
+ image.</p>
+<p class="List-Step"><img src="../number-1.png" alt="" border="0" class="hcp1">Move the slider to the right 
+ to increase the transparency.</p>
+<p class="List-Step"><img src="../number-2.png" alt="" border="0" class="hcp1">Select the transparent color 
+ using the color swatch.</p>
+<p class="Option-Title-2"><a name="IOR" id="IOR"></a>IOR (Index of Refraction)</p>
+<p class="Option-Description-2">Sets the level of transparency based on 
+ the index of refraction (IOR) scale.</p>
+<p class="Option-Description-2">Example IOR values are shown in the following 
+ table:</p>
+<table style="vertical-align: top; left: 0px; top: 2821px; margin-left: 32px;" 
+		 cellspacing="0">
+	<col>
+	<col>
+	<tr class="hcp6">
+		<td class="hcp7"><p class="Option-Title">Material</p></td>
+		<td class="hcp7"><p class="Option-Title">IOR</p></td>
+	</tr>
+	<tr class="hcp6">
+		<td class="hcp8"><p class="Option-Description">Vacuum</p></td>
+		<td class="hcp8"><p class="Option-Description">1.0</p></td>
+	</tr>
+	<tr class="hcp6">
+		<td class="hcp8"><p class="Option-Description">Air</p></td>
+		<td class="hcp8"><p class="Option-Description">1.00029</p></td>
+	</tr>
+	<tr class="hcp6">
+		<td class="hcp8"><p class="Option-Description">Ice</p></td>
+		<td class="hcp8"><p class="Option-Description">1.309</p></td>
+	</tr>
+	<tr class="hcp6">
+		<td class="hcp8"><p class="Option-Description">Water</p></td>
+		<td class="hcp8"><p class="Option-Description">1.33</p></td>
+	</tr>
+	<tr class="hcp6">
+		<td class="hcp8"><p class="Option-Description">Glass</p></td>
+		<td class="hcp8"><p class="Option-Description">1.52 
+		 to 1.8</p></td>
+	</tr>
+	<tr class="hcp6">
+		<td class="hcp8"><p class="Option-Description">Emerald</p></td>
+		<td class="hcp8"><p class="Option-Description">1.57</p></td>
+	</tr>
+	<tr class="hcp6">
+		<td class="hcp8"><p class="Option-Description">Ruby/Sapphire</p></td>
+		<td class="hcp8"><p class="Option-Description">1.77</p></td>
+	</tr>
+	<tr class="hcp6">
+		<td class="hcp8"><p class="Option-Description">Diamond</p></td>
+		<td class="hcp8"><p class="Option-Description">2.417</p></td>
+	</tr>
+</table>
+<p class="Dialog-Box-Title">Textures<a name="Texture" id="Texture"></a></p>
+<p>Textures (bitmap images or procedural textures) can be used for color, 
+ transparency, bump, and environment.</p>
+<p><span class="hcp5">Note</span>: Images changed outside 
+ of Rhino in Photoshop or a similar program automatically update in the 
+ rendered view.</p>
+<p><a name="Texture_Image_file_types" id="Texture_Image_file_types"></a>The 
+ following bitmap formats are supported:</p>
+<p class="List-Step"><img src="../round_bullet.gif" alt="" border="0" class="hcp1">Windows Bitmap (.bmp)</p>
+<p class="List-Step"><img src="../round_bullet.gif" alt="" border="0" class="hcp1">JPEG - JFIF Compliant (.jpg, 
+ .jpeg, .jpe)</p>
+<p class="List-Step"><img src="../round_bullet.gif" alt="" border="0" class="hcp1">Portable Network Graphics (.png)</p>
+<p class="List-Step"><img src="../round_bullet.gif" alt="" border="0" class="hcp1">Tagged Image File Format (.tif, 
+ .tiff)</p>
+<p class="List-Step"><img src="../round_bullet.gif" alt="" border="0" class="hcp1">Truevision Targa (.tga)</p>
+<p class="List-Step"><img src="../round_bullet.gif" alt="" border="0" class="hcp1">DDS files (.dds)</p>
+<p class="List-Step"><img src="../round_bullet.gif" alt="" border="0" class="hcp1">HDRi files (.hdr, .hdri)</p>
+<p class="List-Step"><img src="../round_bullet.gif" alt="" border="0" class="hcp1">OpenEXR files (.exr)</p>
+<p class="Procedure-Head">To specify an image</p>
+<p class="List-Step"><img src="../number-1.png" alt="" border="0" class="hcp1">Click in the <span class="hcp5">(empty 
+ - click to assign)</span> control.</p>
+<p class="Option-Description-2">The checkbox automatically becomes checked 
+ the first time you do this. You can clear the checkbox to turn off the 
+ assignment.</p>
+<p class="List-Step"><img src="../number-2.png" alt="" border="0" class="hcp1">Select an image file to use.</p>
+<p class="List-Step"><img src="../number-3.png" alt="" border="0" class="hcp1">In the edit box, specify the 
+ percentage of strength the image will use to affect the color, transparency, 
+ bump, or environment.</p>
+<p class="Option-Head"><img src="../checkbox.png" alt="" border="0" class="hcp1">Color<a name="TextureColor" id="TextureColor"></a></p>
+<p class="Option-Description">Specifies a texture to use as the material's 
+ color.</p>
+<p class="Option-Description"><img src="../image/Topic_Illustrations/MaterialEditor-002.png" alt="" border="0" class="hcp1"></p>
+<p class="Option-Head"><img src="../checkbox.png" alt="" border="0" class="hcp1">Transparency<a name="TextureTransparency" 
+														 id="TextureTransparency"></a></p>
+<p class="Option-Description">Sets a texture to use as the material's transparency.</p>
+<p class="Option-Description"><img src="../image/Topic_Illustrations/MaterialEditor-004.png" alt="" border="0" class="hcp1"></p>
+<p class="Option-Head"><img src="../checkbox.png" alt="" border="0" class="hcp1">Bump<a name="bump" id="bump"></a><a 
+	 name="TextureBump" id="TextureBump"></a></p>
+<p class="Option-Description">Sets a texture to use as the material's bump.</p>
+<p class="Option-Description">Defines the name of a bitmap file that will 
+ be mapped on the surface as a bumpmap when you render the scene.</p>
+<p class="Option-Description">A bitmap image makes a surface appear bumpy 
+ in a rendered image but does not modify the shape of the surface.</p>
+<p class="Option-Description"><img src="../image/Topic_Illustrations/MaterialEditor-003.png" alt="" border="0" class="hcp1"></p>
+<p class="Option-Head"><img src="../checkbox.png" alt="" border="0" class="hcp1">Environment<a name="TextureEnvironment" 
+														 id="TextureEnvironment"></a></p>
+<p class="Option-Description">Sets a texture to use as the material's environment. 
+ This will be mapped onto the surface as though it were being reflected.</p>
+<p class="Option-Description"><span class="hcp5">Note</span>: 
+ The bitmap should be an <span class="hcp4">angular map</span> 
+ or <span class="hcp4">light probe</span> projection (spherical) 
+ image.&#160;Other image projections will produce the reflection effect, 
+ but it will be distorted and not produce the realistic environment reflection.</p>
+<p class="Option-Description"><img src="../image/Topic_Illustrations/MaterialEditor-008.png" alt="" border="0" class="hcp1"></p>
+<p class="Dialog-Box-Title"><a name="Advanced_Settings" id="Advanced_Settings"></a>Advanced 
+ Settings</p>
+<p class="Option-Title"><a name="Emission_color" id="Emission_color"></a>Emission 
+ color</p>
+<p class="Option-Description">Adds a color to the shaded result. It does 
+ not take into account the lighting, so if the emission color is white, 
+ the object will always appear white. If the emission color is grey, all 
+ parts of the object will appear brighter than they would otherwise.</p>
+<p class="Option-Description"><img src="../image/Topic_Illustrations/MaterialEditor-009.png" alt="" border="0" class="hcp1"><br>
+<span class="hcp4">Orange material emission color black 
+ (left); emission color blue (right).</span></p>
+<p class="Option-Title"><a name="Ambient_color" id="Ambient_color"></a>Ambient 
+ color</p>
+<p class="Option-Description">Adds a color to the unlit part of the object. 
+ This is used rarely to brighten up shadowed areas. The results are not 
+ normally useful.</p>
+<p class="Option-Title"><img src="../checkbox.png" alt="" border="0" class="hcp1">Enable diffuse lighting<a name="Enable_diffuse_lighting" 
+	 id="Enable_diffuse_lighting"></a></p>
+<p class="Option-Description">If this setting is off, the object will render 
+ the diffuse color all over with no shadowing or shading. It is used for 
+ picture frames to ensure that the color of the texture remains constant 
+ over the surface.</p>
+<p class="Option-Description"><img src="../image/Topic_Illustrations/MaterialEditor-010.png" alt="" border="0" class="hcp1"><br>
+<span class="hcp4">Orange material diffuse lighting on (left); 
+ diffuse lighting off (right).</span></p>
+<p class="Dialog-Box-Title"><a name="Notes" id="Notes"></a>Notes</p>
+<p>Add notes to provide extra information. The notes are saved with the 
+ model and appear as tooltips in the Library, Material, Environment, and 
+ Texture panels when you mouse-over the thumbnails.</p>
+<p class="Dialog-Box-Title"><a name="Material_Blend" id="Material_Blend"></a>Blend 
+ Material Settings</p>
+<p>The Blend material takes two materials and blends between them by the 
+ amount specified.</p>
+<p class="Option-Title">Material 1 / Material 2</p>
+<p class="Option-Description">The two materials to mix.</p>
+<p class="Option-Title">Mix amount</p>
+<p class="Option-Description">The value represents the percentage of Material 
+ 1.</p>
+<p class="Option-Description"><img src="../infonotavailableatthistime.png" alt="" border="0" class="hcp1"></p>
+<p class="Dialog-Box-Title"><a name="Material_Composite" id="Material_Composite"></a>Composite 
+ Material Settings</p>
+<p>The Composite material is a more complex blending material capable of 
+ merging up to ten materials with different blending modes (Add, Subtract, 
+ Multiply). Each material can have a different mode and amount specified.</p>
+<p><img src="../infonotavailableatthistime.png" alt="" border="0" class="hcp1"></p>
+<div>
+
+<p class="CommandSub">Saving render content</p>
+<p>Materials, environments, and textures are stored in the model, but render
+ content can also be saved to files that can be shared between models.
+ Content can be dragged between Rhino sessions and into a folder. </p>
+<p>Color swatches can be dragged and dropped in the same way.</p>
+<p>The <span class="hcp5"><a href="Libraries.htm" target="_top" id="a34" class="hcp2">Libraries</a></span>
+ panel displays the default content folder. Use this to drag and drop content
+ into the model or to drag and drop model content to an external file.</p>
+</div>
+<p class="CommandSub"><img src="../image/icons/PanelWrench.png" alt="" border="0" class="hcp1">Tools menu<a 
+	 name="Tools_menu" id="Tools_menu"></a></p>
+<p>These settings also appear on right-click context menus for the thumbnail 
+ previews and the thumbnail background.</p>
+<p class="Option-Title"><img src="../image/icons/AssignToObjects.png" alt="" border="0" class="hcp1">Assign 
+ to Selection<a name="Assign_to_Selection" id="Assign_to_Selection"></a></p>
+<p class="Option-Description">Assigns the current material to selected 
+ objects.</p>
+<p class="Procedure-Head-2">To assign a material to objects</p>
+<p class="List-Step-2"><img src="../number-1.png" alt="" border="0" class="hcp1">Click <span class="hcp5">Assign 
+ to Selection</span>.</p>
+<p class="List-Step-2"><img src="../number-2.png" alt="" border="0" class="hcp1">In the Rhino viewport, select 
+ the target objects.</p>
+<p class="Procedure-Head-2">To pre-select objects</p>
+<p class="List-Step-2"><img src="../number-1.png" alt="" border="0" class="hcp1">In the Rhino viewport, select 
+ the target objects.</p>
+<p class="List-Step-2"><img src="../number-2.png" alt="" border="0" class="hcp1">Click <span class="hcp5">Assign 
+ to Selection</span>.</p>
+<p class="Option-Description-3"><span class="hcp5">Note</span>: 
+ The target objects can be selected either before or after clicking Assign 
+ to Selection.</p>
+<p class="Procedure-Head-2">To drag and drop materials to objects</p>
+<p class="List-Step-2"><img src="../number_onestep.gif" alt="" border="0" class="hcp1">Drag the material from the thumbnails 
+ or list onto the target objects.</p>
+<p class="Option-Description-3"><span class="hcp5">Note</span>: 
+ Drag and drop works for only one object at a time.</p>
+<p class="Option-Title"><img src="../image/icons/AssignToLayers.png" alt="" border="0" class="hcp1">Assign 
+ to Layers<a name="Assign_to_Layers" id="Assign_to_Layers"></a></p>
+<p class="Option-Description">Assigns the current material to layers.</p>
+<p class="Procedure-Head-2">To assign a material to layers</p>
+<p class="List-Step-2"><img src="../number-1.png" alt="" border="0" class="hcp1">Click <span class="hcp5">Assign 
+ to Layers</span>.</p>
+<p class="List-Step-2"><img src="../number-2.png" alt="" border="0" class="hcp1">In the <span class="hcp5">Choose 
+ Layers</span> dialog box, check the boxes for the material assignment.</p>
+<p class="Procedure-Head-2">To assign materials from the Layers panel</p>
+<p class="List-Step-2"><img src="../number-1.png" alt="" border="0" class="hcp1">In the <span class="hcp5"><a href="Layer.htm" id="a16" class="hcp2">Layer</a></span> 
+ panel, select one or more layers and click the <span class="hcp5"><a href="Layer.htm#Material" id="a31" class="hcp2">Material</a></span> 
+ column.</p>
+<p class="List-Step-2"><img src="../number-2.png" alt="" border="0" class="hcp1">In the <span class="hcp5">Layer 
+ Material</span> dialog box, select the material to assign.</p>
+<p class="Procedure-Head-2">To drag and drop materials to objects</p>
+<p class="List-Step-2"><img src="../number_onestep.gif" alt="" border="0" class="hcp1">Drag the material from the thumbnails 
+ or list onto the target layer.</p>
+<p class="Option-Description-3"><span class="hcp5">Note</span>: 
+ Drag and drop works for only one layer at a time.</p>
+<p class="Option-Title"><img src="../image/icons/SelectObjects.png" alt="" border="0" class="hcp1">Select 
+ Objects<a name="Select_Objects" id="Select_Objects"></a></p>
+<p class="Option-Description">Select objects in the model for material 
+ assignment.</p>
+<hr size="1" align="center">
+<p class="Option-Title"><img src="../image/icons/ToolbarPlus.png" alt="" border="0" class="hcp1">Create 
+ New Material<a name="Create_New" id="Create_New"></a></p>
+<p class="Option-Description">Opens the Render Content <a href="Libraries.htm" id="a27" class="hcp2">library</a> 
+ of materials.</p>
+<p class="Option-Description">The materials in the library act as templates 
+ for creating materials in the model.</p>
+<p class="Option-Title"><img src="../image/icons/Import.png" alt="" border="0" class="hcp1">Import Material from File<a name="Import_Material_from_File" 
+	 id="Import_Material_from_File"></a></p>
+<p class="Option-Description">Imports materials from a saved Rhino .rmtl 
+ file.</p>
+<p class="Option-Title"><img src="../image/icons/SaveToFile.png" alt="" border="0" class="hcp1">Save to 
+ File<a name="Save_to_File" id="Save_to_File"></a></p>
+<p class="Option-Description">Saves a material to a Rhino .rmtl file.</p>
+<hr size="1" align="center">
+<p class="Option-Title"><img src="../image/icons/ChangeType.png" alt="" border="0" class="hcp1">Change 
+ Type<a name="Change_Type" id="Change_Type"></a></p>
+<p class="Option-Description">Changes the material to a different type.</p>
+<p class="Dialog-Box-Title-2">Types</p>
+<p class="Option-Head-2">Start from scratch</p>
+<p class="Option-Description">Provides templates for materials.</p>
+<p class="Option-Title-2"><img src="../image/icons/Import.png" alt="" border="0" class="hcp1">Import from file</p>
+<p class="Option-Description-2">Imports materials from a saved Rhino .rmtl 
+ file.</p>
+<p class="Option-Title-2"><a href="MaterialEditor.htm#Basic_Settings" id="a21" class="hcp2">Basic Material</a></p>
+<p class="Option-Title-2"><a href="MaterialEditor.htm#Material_Blend" id="a22" class="hcp2">Blend Material</a></p>
+<p class="Option-Title-2"><a href="MaterialEditor.htm#Material_Composite" id="a23" class="hcp2">Composite 
+ Material</a></p>
+<p class="Option-Head-2">Start from existing</p>
+<p class="Option-Description">Displays the materials in the model to use 
+ as templates.</p>
+<p class="Option-Title"><img src="../image/icons/ChangeType.png" alt="" border="0" class="hcp1">Change 
+ Type (Copy Similar Settings)<a name="Change_Type__Copy_Similar_Settings_" 
+								 id="Change_Type__Copy_Similar_Settings_"></a></p>
+<p class="Option-Description">Changes the material to a different type.</p>
+<p class="Option-Description">The default behavior depends on the current 
+ state of the <a href="../Options/rendering.htm" id="a17" class="hcp2">Rendering 
+ Options</a> &gt; <span class="hcp5"><a href="../Options/rendering.htm#Copy_similar_settings_when_content_type_is_changed" id="a20" class="hcp2">Copy 
+ similar settings when content type is changed</a></span> box. If checked, 
+ compatible settings from the old content will be copied to the new one.</p>
+<p class="Option-Title"><img src="../image/icons/Reset.png" alt="" border="0" class="hcp1">Reset to Defaults<a name="Reset_to_Defaults" 
+	 id="Reset_to_Defaults"></a></p>
+<p class="Option-Description">Changes all of the material settings to the 
+ default white, matte, non-reflective, untextured material.</p>
+<hr size="1" align="center">
+<p class="Option-Title"><img src="../image/icons/Copy.png" alt="" border="0" class="hcp1">Copy<a name="Copy" id="Copy"></a></p>
+<p class="Option-Description">Copies the selected material to the Windows 
+ Clipboard. The Clipboard can then be pasted into the editor to create 
+ a new material or pasted directly into a folder to create a <a href="Libraries.htm" id="a24" class="hcp2">library</a> file.</p>
+<p class="Option-Title"><img src="../image/icons/Paste.png" alt="" border="0" class="hcp1">Paste<a name="Paste" id="Paste"></a></p>
+<p class="Option-Description">Creates a new material based on the contents 
+ of the Clipboard.</p>
+<p class="Option-Title"><img src="../image/icons/PasteAsInstance.png" alt="" border="0" class="hcp1">Paste as 
+ Instance<a name="Paste_as_Instance" id="Paste_as_Instance"></a></p>
+<p class="Option-Description">Creates a new material based on the contents 
+ of the Clipboard that is linked to the original through instancing.</p>
+<hr size="1" align="center">
+<p class="Option-Title"><img src="../image/icons/Delete.png" alt="" border="0" class="hcp1">Delete<a name="Delete" id="Delete"></a></p>
+<p class="Option-Description">Deletes the selected material.</p>
+<p class="Option-Title"><img src="../image/icons/Rename.png" alt="" border="0" class="hcp1">Rename<a name="Rename" id="Rename"></a></p>
+<p class="Option-Description">Renames the selected material.</p>
+<p class="Option-Title"><img src="../image/icons/Duplicate.png" alt="" border="0" class="hcp1">Duplicate<a 
+	 name="Duplicate" id="Duplicate"></a></p>
+<p class="Option-Description">Copies the selected material to a new material 
+ with the same settings.</p>
+<p class="Option-Title"><img src="../image/icons/RemoveInstancing.png" alt="" border="0" class="hcp1">Remove 
+ Instancing<a name="Remove_Instancing" id="Remove_Instancing"></a></p>
+<p class="Option-Description">Removes the connection between <a href="#Paste_as_Instance" id="a25" class="hcp2">instanced</a> materials.</p>
+<div>
+<hr size="1" align="center">
+<p class="Option-Title"><img src="../image/icons/FloatingPreview.png" alt="" border="0" class="hcp1">Floating 
+ Preview</p>
+<p class="Option-Description">Floats the preview image in a resizable window.</p>
+<hr size="1" align="center">
+<p class="Option-Title"><img src="../image/icons/Grid.png" alt="" border="0" class="hcp1">Grid</p>
+<p class="Option-Description">Displays the previews as a grid of thumbnails. 
+ The editors default to <span class="hcp5">Grid</span> mode.</p>
+<p class="Option-Title"><img src="../image/icons/List.png" alt="" border="0" class="hcp1">List</p>
+<p class="Option-Description">Displays the previews as a list of thumbnails. 
+ </p>
+<hr size="1" align="center">
+<p class="Option-Title"><img src="../image/icons/Tree.png" alt="" border="0" class="hcp1">Tree</p>
+<p class="Option-Description">Displays the previews as a tree showing nesting.</p>
+<hr size="1" align="center">
+<p class="Option-Title"><img src="../image/icons/Small.png" alt="" border="0" class="hcp1">Small</p>
+<p class="Option-Description">Sets the thumbnail size to the smallest size.</p>
+<p class="Option-Title"><img src="../image/icons/Medium.png" alt="" border="0" class="hcp1">Medium</p>
+<p class="Option-Description">Sets the thumbnail size to medium size.</p>
+<p class="Option-Title"><img src="../image/icons/Large.png" alt="" border="0" class="hcp1">Large</p>
+<p class="Option-Description">Sets the thumbnail size to large size.</p>
+<hr size="1" align="center">
+<p class="Option-Title"><img src="../image/icons/Horizontal.png" alt="" border="0" class="hcp1">Horizontal Layout</p>
+<p class="Option-Description">Displays the previews to the left of the 
+ controls.</p>
+<hr size="1" align="center">
+<p class="Option-Title"><img src="../image/icons/ShowLabels.png" alt="" border="0" class="hcp1">Show Labels</p>
+<p class="Option-Description">Displays thumbnail name labels when in <span class="hcp5">Grid</span> mode.</p>
+<p class="Option-Description"><span class="hcp5">List</span> 
+ mode always displays labels.</p>
+<p class="Option-Description"><img src="../image/Topic_Illustrations/ThumbnailLabel-001.png" alt="" border="0" class="hcp1"></p>
+<p class="Option-Title"><img src="../image/icons/ShowUnits.png" alt="" border="0" class="hcp1">Show Units</p>
+<p class="Option-Description">Displays size in model units.</p>
+<p class="Option-Description"><img src="../image/Topic_Illustrations/ThumbnailLabel-002.png" alt="" border="0" class="hcp1"></p>
+<p class="Option-Title"><img src="../image/icons/ShowPreview.png" alt="" border="0" class="hcp1">Show Preview Pane</p>
+<p class="Option-Description">Displays the preview properties for the currently-selected 
+ thumbnail. Set the preview geometry, size, background, rotation behavior.</p>
+</div>
+<p class="Option-Title"><img src="../image/icons/ContentFilter.png" alt="" border="0" class="hcp1">Content 
+ Filter<a name="Content_Filter" id="Content_Filter"></a></p>
+<p class="Option-Description">Opens the <span class="hcp5">Content 
+ Filters</span> dialog box.</p>
+<div>
+
+<p class="Dialog-Box-Title-2">Content Filters</p>
+<p class="Option-Head-2">Name filter</p>
+<p class="Option-Description">Use wildcards to select content items by
+ name.</p>
+<p class="Option-Title-2"><img src="../checkbox.png" alt="" border="0" class="hcp1">Invert</p>
+<p class="Option-Description-2">Reverse the name filtering.</p>
+<p class="Option-Title-3">Clear</p>
+<p class="Option-Description-3">Clear the name filtering</p>
+<p class="Option-Title-2"><img src="../checkbox.png" alt="" border="0" class="hcp1">Show unassigned materials</p>
+<p class="Option-Description-2">Displays materials that are not assigned
+ to objects or layers.</p>
+<p class="Option-Title-2"><img src="../checkbox.png" alt="" border="0" class="hcp1">Show V4 materials</p>
+<p class="Option-Description-2">Displays materials that were created in
+ Rhino V4.</p>
+<p class="Option-Title-2"><img src="../checkbox.png" alt="" border="0" class="hcp1">Show hidden materials, environments
+ and textures</p>
+<p class="Option-Description-2">Displays items that are hidden by their
+ rendering engine.</p>
+<p class="Option-Title-2"><img src="../checkbox.png" alt="" border="0" class="hcp1">Show reference materials,
+ environments and textures</p>
+<p class="Option-Description-2">Displays items that are generated by <a href="Worksession.htm" target="_top" id="a35" class="hcp2">worksession
+ references</a> or <a href="Insert.htm" target="_top" id="a36" class="hcp2">linked
+ blocks</a>.</p>
+<p class="Option-Head-2">Show content for these render engines</p>
+<p class="Option-Title-2"><img src="../checkbox.png" alt="" border="0" class="hcp1">Universal</p>
+<p class="Option-Title-3"><span class="buttontext">Check All</span></p>
+<p class="Option-Title-3"><span class="buttontext">Uncheck All</span></p>
+<p class="Option-Title-3"><span class="buttontext">Invert</span></p>
+
+
+</div>
+<p class="Option-Title"><img src="../image/icons/MaterialEditorProperties.png" alt="" border="0" class="hcp1">Properties<a 
+	 name="Properties" id="Properties"></a></p>
+<p class="Option-Description">Opens the <span class="hcp5">Preview 
+ Properties</span> dialog box.</p>
+<div>
+
+<p class="Dialog-Box-Title-2">Preview Properties</p>
+<p class="Option-Description-2">Preview thumbnail images and the background 
+ area between thumbnail images both have context menus.</p>
+<p class="Option-Title-2">Thumbnail preview actions</p>
+<p class="List-Step-2"><img src="../number_onestep.gif" alt="" border="0" class="hcp1">Right-click and drag to change 
+ the view. </p>
+<p class="Option-Description-3">This does not have much affect if the preview 
+ object is a sphere, but if it is a cube, cone, or other shape, rotating 
+ the view or object shows the preview object from different viewpoints.</p>
+<p class="List-Step-2"><img src="../number_onestep.gif" alt="" border="0" class="hcp1">Right-click to display a context 
+ menu. </p>
+<p class="List-Step-2"><img src="../number_onestep.gif" alt="" border="0" class="hcp1">Double-click to display a larger 
+ preview window below the thumbnails.</p>
+<p class="List-Step-2"><img src="../number_onestep.gif" alt="" border="0" class="hcp1">Drag the preview thumbnails to 
+ reorder the list. </p>
+<p class="List-Step-2"><img src="../number_onestep.gif" alt="" border="0" class="hcp1">Press the <a href="javascript:BSSCPopup('../Popup_Actions/Ctrl_Key.htm');" onmouseover="if (parseInt(navigator.appVersion) &gt;= 4 &amp;&amp; typeof(BSPSPopupOnMouseOver) == 'function') BSPSPopupOnMouseOver(event)" onclick="javascript:BSSCPopup('../Popup_Actions/Ctrl_Key.htm');;return false" id="a37" style="position: relative; 
+														 font-weight: normal;">Ctrl</a> 
+ key while dragging to duplicate a material.</p>
+<p class="List-Step-2"><img src="../number_onestep.gif" alt="" border="0" class="hcp1">Double-click the larger preview 
+ to open a floating window that can be resized to get a higher resolution 
+ view of the preview. </p>
+<p class="Option-Description-3">This window has all the same functionality 
+ as the original preview image including the context menu and the ability 
+ to drag and drop onto other materials or objects in the model.</p>
+<p class="Option-Head-2">Geometry</p>
+<p class="Option-Title-2">Materials</p>
+<p class="Option-Description-2">Materials can use various geometry types. 
+ </p>
+<table style="vertical-align: top;" cellspacing="0">
+	<col>
+	<col>
+	<tr style="height:133px;" class="hcp6">
+		<td class="hcp9"><p class="Option-Description-2"><img src="../image/Topic_Illustrations/ThumbnailSphere.png" alt="" border="0" class="hcp1"><span class="hcp4"><br>
+		Sphere</span></p></td>
+		<td class="hcp9"><p><img src="../image/Topic_Illustrations/ThumbnailPyramid.png" alt="" border="0" class="hcp1"><span class="hcp4"><br>
+		Pyramid</span></p></td>
+	</tr>
+	<tr style="height:137px;" class="hcp6">
+		<td class="hcp9"><p class="Option-Description-2"><img src="../image/Topic_Illustrations/ThumbnailCube.png" alt="" border="0" class="hcp1"><span class="hcp4"><br>
+		Cube</span></p></td>
+		<td class="hcp9"><p><img src="../image/Topic_Illustrations/Thumbnailtorus.png" alt="" border="0" class="hcp1"><span class="hcp4"><br>
+		Torus</span></p></td>
+	</tr>
+	<tr style="height:137px;" class="hcp6">
+		<td class="hcp9"><p class="Option-Description-2"><img src="../image/Topic_Illustrations/ThumbnailCone.png" alt="" border="0" class="hcp1"><span class="hcp4"><br>
+		Cone</span></p></td>
+		<td class="hcp9"><p><img src="../image/Topic_Illustrations/ThumbnailPlane.png" alt="" border="0" class="hcp1"><span class="hcp4"><br>
+		Plane</span></p></td>
+	</tr>
+</table>
+<p class="Option-Title-2">Environments</p>
+<p class="Option-Description-2">Environments only use the cone and sphere. 
+ </p>
+<p class="Option-Description-2"><img src="../image/Topic_Illustrations/EnvironmentThumbnail.png" alt="" border="0" class="hcp1"><br>
+<span class="hcp4">Cone and sphere</span></p>
+<p class="Option-Title-2">Textures</p>
+<p class="Option-Description-2">Textures are displayed only as a two-dimensional, 
+ flat surface facing the camera.</p>
+<p class="Option-Description-2"><img src="../image/Topic_Illustrations/TexturePreview.png" alt="" border="0" class="hcp1"></p>
+<p class="Option-Title-2"><a name="Thumbnail_Size"></a>Size</p>
+<p class="Option-Description-2">Sets the unit size for the thumbnail.</p>
+<p class="Option-Head-2"><a name="View"></a>View</p>
+<p class="Option-Description">Controls the right-mouse drag object or camera 
+ rotation.</p>
+<p class="Option-Title-2">Rotate object</p>
+<p class="Option-Description-2">Right-mouse drag rotates the object.</p>
+<p class="Option-Title-2">Rotate camera</p>
+<p class="Option-Description-2">Right-mouse drag rotates the camera.</p>
+<p class="Option-Title-2">X angle</p>
+<p class="Option-Description-2">Sets the horizontal rotation angle for 
+ the object or camera.</p>
+<p class="Option-Title-2">Y angle</p>
+<p class="Option-Description-2">Sets the vertical rotation angle for the 
+ object or camera.</p>
+<p class="Option-Head-2">Background</p>
+<p class="Option-Description">Controls the appearance of the thumbnail 
+ background.</p>
+<p class="Option-Title-2">None</p>
+<p class="Option-Description-2">The default gray environment is used.</p>
+<p class="Option-Description-2"><img src="../image/Topic_Illustrations/ThumbnailBackground-001.png" alt="" border="0" class="hcp1"></p>
+<p class="Option-Title-2">Checkered</p>
+<p class="Option-Description-2">A gray checkered background is used.</p>
+<p class="Option-Description-2"><img src="../image/Topic_Illustrations/ThumbnailBackground-002.png" alt="" border="0" class="hcp1"></p>
+<p class="Option-Title-2">Custom</p>
+<p class="Option-Description-2">Any material or texture can be used as 
+ a custom background.</p>
+<p class="Option-Description-2"><img src="../image/Topic_Illustrations/ThumbnailBackground-003.png" alt="" border="0" class="hcp1"></p>
+<p class="Option-Title-2"><span class="buttontext">Save as Defaults</span></p>
+<p class="Option-Description-2">Saves the thumbnail properties as the default 
+ settings.</p>
+<p class="Option-Title-2"><span class="buttontext">Load from Defaults</span></p>
+<p class="Option-Description-2">Loads the thumbnail properties from the 
+ default settings.</p>
+
+
+</div>
+<p class="Option-Description">&#160;</p>
+<h2>See Also</h2>
+<div>
+
+<p><a href="javascript:BSSCPopup('../SeeAlso/SAK_MaterialsAndTextures.htm');" id="a38" class="hcp2">Use materials and textures.</a></p>
+
+
+</div>
+
+
+<script type="text/javascript">//<![CDATA[
+	if( typeof( InitEffects ) != 'function' ) InitEffects = new Function();
+	InitEffects('a27','');
+	InitEffects('a16','');
+	InitEffects('a38','');
+	InitEffects('a17','');
+	InitEffects('a28','');
+	InitEffects('A15','');
+	InitEffects('a29','');
+	InitEffects('a1','');
+	InitEffects('a19','');
+	InitEffects('a2','');
+	InitEffects('A18','');
+	InitEffects('a3','');
+	InitEffects('a4','');
+	InitEffects('A7','');
+	InitEffects('a5','');
+	InitEffects('a6','');
+	InitEffects('a30','');
+	InitEffects('a20','');
+	InitEffects('a31','');
+	InitEffects('a8','');
+	InitEffects('a21','');
+	InitEffects('a10','');
+	InitEffects('a9','');
+	InitEffects('a32','');
+	InitEffects('a22','');
+	InitEffects('a11','');
+	InitEffects('a33','');
+	InitEffects('a23','');
+	InitEffects('a12','');
+	InitEffects('a24','');
+	InitEffects('a13','');
+	InitEffects('a35','');
+	InitEffects('a25','');
+	InitEffects('a14','');
+	InitEffects('a36','');
+	InitEffects('a26','');
+	InitEffects('a37','');
+//]]></script>
+</body>
+</html>

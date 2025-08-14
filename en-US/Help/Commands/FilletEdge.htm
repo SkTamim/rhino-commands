@@ -1,0 +1,139 @@
+
+<!doctype HTML public "-//W3C//DTD HTML 4.0 Frameset//EN">
+<html>
+<head>
+<meta http-equiv="Content-Type" content="text/html; charset=windows-1252">
+<meta http-equiv="Content-Language" content="en-US">
+<meta name="MS-HAID" content="Fillet">
+<meta name="MS-HAID" content="SolidTools">
+ <meta name="generator" content="Adobe RoboHelp 9">
+<title>FilletEdge</title>
+<link rel="StyleSheet" href="../RhinoHelp.css" type="text/css">
+<link rel="StyleSheet" href="../jquery-ui-1.8.19.custom.css" type="text/css">
+<style title="hcp" type="text/css">
+<!--
+img.hcp1 { border:none; }
+a.hcp2 { position:relative; }
+td.hcp3 { border-top:Solid 1px #c0c0c0;
+vertical-align:top;
+padding-bottom:9px; }
+-->
+</style>
+</head>
+
+<body><a name="642b3b9347ca42c9b00b820c00c373fa=1"></a>
+<script src="../ehlpdhtm.js" type="text/javascript" language="JavaScript1.2"></script>
+<script type="text/javascript" language="JavaScript1.2" src="../RmaMedia.js"></script>
+<script type="text/javascript" src="../jquery-1.7.1.min.js" language="JavaScript1.2"></script>
+<script type="text/javascript" src="../jquery-ui-1.8.19.custom.min.js" language="JavaScript1.2"></script>
+<script type="text/javascript" language="JavaScript1.2">//<![CDATA[
+$(document).ready((function() { $("#accordion" ).accordion({collapsible:true, active: false, icons: { "header": "ui-icon-circle-plus", "headerSelected": "ui-icon-circle-minus" }}); }));
+//]]></script>
+<table class="CommandTopStyle" style="left: 0px; top: 16px;" cellspacing="0" 
+		 width="100%">
+	<col style="width: 95%;">
+	<col style="width: 5%;">
+	<tr>
+		<td bgcolor="#E6E6E6"><p class="CommandTop"><img src="../image/Command_Icons/Variable%20radius%20fillet.png" alt="" border="0" class="hcp1">FilletEdge</p></td>
+		<td bgcolor="#E6E6E6"><p style="text-align: right;">&#160;</p></td>
+	</tr>
+</table>
+<div id="accordion">
+	<h3><a href="#" id="a19" class="hcp2">Where can I find 
+	 this command?</a></h3>
+	<table class="TableNormal" style="margin-left: 0px; left: 0px; top: 0px; 
+			 height: 130px; margin-right: 0pt; margin-top: 0pt;" cellspacing="0px" width="100%" bgcolor="#E6E6E6">
+		<col style="width: 33.333%;">
+		<col style="width: 33.333%;">
+		<col style="width: 33.333%;">
+		<tr>
+			<td style="border-top: Solid 1px #c0c0c0; vertical-align: top;"><p 
+				 class="InfoHead-5"><img src="../image/Command_Icons/Variable%20radius%20fillet.png" alt="" border="0" class="hcp1">Toolbars</p>
+			<p class="Menu-Descriptions"><a href="javascript:void(0);" id="a8" style="position: relative;" onmouseover="if (parseInt(navigator.appVersion) >= 4 &amp;&amp; typeof(BSPSPopupOnMouseOver) == 'function') BSPSPopupOnMouseOver(event);" class="BSSCPopup" onclick="BSSCPopup('../ToolbarMap/Solid_Tools_Toolbar.htm');return false;">Solid 
+			 Tools</a></p></td>
+			<td class="hcp3"><p class="InfoHead-5"><img src="../image/icons/MenuIcon.png" alt="" border="0" class="hcp1">Menus</p>
+			<p class="Menu-Descriptions"><a href="javascript:void(0);" id="a6" style="position: relative;" onmouseover="if (parseInt(navigator.appVersion) >= 4 &amp;&amp; typeof(BSPSPopupOnMouseOver) == 'function') BSPSPopupOnMouseOver(event);" class="BSSCPopup" onclick="BSSCPopup('../MenuMap/Solid_menu.htm');return false;">Solid</a></p>
+			<p class="Menu-Descriptions-2">Fillet&#160;Edge<img src="../menuarrow.gif" alt="" border="0"></p>
+			<p class="Menu-Descriptions-3">Fillet&#160;Edge</p></td>
+			<td class="hcp3"><p class="InfoHead-5"><img src="../ctrlplus.png" alt="" border="0" class="hcp1">Shortcut</p></td>
+		</tr>
+	</table>
+</div>
+<p class="Dialog-Box-Title">FilletEdge 
+ command</p>
+<p>Creates a tangent surface between polysurface edges with varying radius 
+ values then trims and joins the original faces to the fillet surfaces.</p>
+<p><script type="text/javascript" language="javascript">//<![CDATA[
+RhEmbedFlash("VariableFilletEdge.swf",200,200);
+//]]></script></p>
+<p class="Procedure-Head">Steps</p>
+<p class="List-Step"><img src="../number-1.png" alt="" border="0" class="hcp1"><a href="javascript:void(0);" id="a4" style="position: relative;" onmouseover="if (parseInt(navigator.appVersion) >= 4 &amp;&amp; typeof(BSPSPopupOnMouseOver) == 'function') BSPSPopupOnMouseOver(event);" class="BSSCPopup" onclick="BSSCPopup('../Popup_Actions/Select_objects.htm');return false;">Select</a> 
+ edges.</p>
+<p class="List-Step"><img src="../number-2.png" alt="" border="0" class="hcp1">Select a handle.</p>
+<p class="Option-Description-2"><span style="font-weight: bold;">Note</span>: 
+ Moving a handle at the end of the edge will cause the fillet to extend 
+ beyond the surface. This will have to be trimmed by other means.</p>
+<p class="Option-Head">Options</p>
+<div>
+<p class="Option-Title">ShowRadius</p>
+<p class="Option-Description">Controls the display of the current radius 
+ in the viewport.</p>
+<p class="Option-Title">NextRadius</p>
+<p class="Option-Description">Specifies the radius for the next handle.</p>
+</div>
+<p class="Option-Title"><a href="javascript:void(0);" id="a2" style="position: relative;" onmouseover="if (parseInt(navigator.appVersion) >= 4 &amp;&amp; typeof(BSPSPopupOnMouseOver) == 'function') BSPSPopupOnMouseOver(event);" class="BSSCPopup" onclick="BSSCPopup('../Popup_MoreInformation/Chain_Edges_Options.htm');return false;">Chain 
+ Edges Options...</a></p>
+<div>
+<p class="Option-Title">PreviousEdgeSelection</p>
+<p class="Option-Description">In cases where the command is canceled or 
+ ended prematurely, re-selects the previously selected edges. Supports 
+ multiple sets of previously selected edges for up 20 previous edge sets.</p>
+</div>
+<p class="Option-Title"><a href="../Popup_MoreInformation/Radius_and_Distance_Options.htm" id="a3" class="hcp2">Radius/Distance 
+ options...</a></p>
+<p class="Option-Title"><a href="javascript:void(0);" id="a1" style="position: relative;" onmouseover="if (parseInt(navigator.appVersion) >= 4 &amp;&amp; typeof(BSPSPopupOnMouseOver) == 'function') BSPSPopupOnMouseOver(event);" class="BSSCPopup" onclick="BSSCPopup('../Popup_MoreInformation/Rail-type_options.htm');return false;">RailType 
+ options...</a></p>
+<div>
+<p class="Option-Title">TrimAndJoin</p>
+<p class="Option-Description">Trims and joins the resulting surface to 
+ the input surfaces.</p>
+</div>
+<p class="Option-Title">SelectEdges</p>
+<p class="Option-Description">Allows selecting more edges after the selection 
+ has been closed.</p>
+<div>
+<p class="Option-Title">Preview</p>
+<p class="Option-Title-2">Yes</p>
+<p class="Option-Description-2">Displays a dynamic preview. You can change 
+ the options at this point and the preview will update.</p>
+<p class="Option-Title-2">No</p>
+<p class="Option-Description-2">No preview will display. There is no opportunity 
+ to change the options.</p>
+</div>
+<h2>See Also</h2>
+<div>
+
+<p><a href="javascript:void(0);" id="a20" style="position: relative; " onmouseover="if (parseInt(navigator.appVersion) >= 4 &amp;&amp; typeof(BSPSPopupOnMouseOver) == 'function') BSPSPopupOnMouseOver(event);" class="BSSCPopup" onclick="BSSCPopup('../SeeAlso/SAK_Fillet-Blend-Chamfer.htm');return false;">Fillet, blend, or chamfer 
+ between curves and surfaces.</a></p>
+
+
+</div>
+<p style="font-style: italic;"><a href="http://wiki.mcneel.com/rhino/advancedfilleting" 
+									 target="_blank" id="a7" style="position: relative; 
+									 font-style: italic;"><img src="../image/icons/WikiWorld.png" alt="" border="0" class="hcp1">McNeel Wiki: Advanced Filleting</a></p>
+
+
+<script type="text/javascript" language="JavaScript1.2">//<![CDATA[
+	if( typeof( InitEffects ) != 'function' ) InitEffects = new Function();
+	InitEffects('a1','');
+	InitEffects('a19','');
+	InitEffects('a2','');
+	InitEffects('a3','');
+	InitEffects('a4','');
+	InitEffects('a6','');
+	InitEffects('a7','');
+	InitEffects('a8','');
+	InitEffects('a20','');
+//]]></script>
+</body>
+</html>

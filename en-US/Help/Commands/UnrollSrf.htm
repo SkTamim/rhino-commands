@@ -1,0 +1,286 @@
+
+<!doctype HTML public "-//W3C//DTD HTML 4.0 Frameset//EN">
+<html>
+<head>
+<meta http-equiv="Content-Type" content="text/html; charset=windows-1252">
+<meta http-equiv="Content-Language" content="en-US">
+<meta name="MS-HAID" content="Surface">
+ <meta name="generator" content="Adobe RoboHelp 9">
+<title>UnrollSrf</title>
+<link rel="StyleSheet" href="../RhinoHelp.css" type="text/css">
+<link rel="StyleSheet" href="../jquery-ui-1.8.19.custom.css" type="text/css">
+<style title="hcp" type="text/css">
+<!--
+img.hcp1 { border:none; }
+a.hcp2 { position:relative; }
+td.hcp3 { border-top:Solid 1px #c0c0c0;
+vertical-align:top;
+padding-bottom:9px; }
+span.hcp4 { font-weight:bold; }
+span.hcp5 { font-style:italic; }
+-->
+</style>
+</head>
+
+<body><a name="642b3b9347ca42c9b00b820c00c373fa=1"></a>
+<script src="../ehlpdhtm.js" type="text/javascript" language="JavaScript1.2"></script>
+<script type="text/javascript" language="JavaScript1.2" src="../RmaMedia.js"></script>
+<script type="text/javascript" src="../jquery-1.7.1.min.js" language="JavaScript1.2"></script>
+<script type="text/javascript" src="../jquery-ui-1.8.19.custom.min.js" language="JavaScript1.2"></script>
+<script type="text/javascript" language="JavaScript1.2">//<![CDATA[
+$(document).ready((function() { $("#accordion" ).accordion({collapsible:true, active: false, icons: { "header": "ui-icon-circle-plus", "headerSelected": "ui-icon-circle-minus" }}); }));
+//]]></script>
+<table class="CommandTopStyle" style="left: 0px; top: 16px;" cellspacing="0" 
+		 width="100%">
+	<col style="width: 95%;">
+	<col style="width: 5%;">
+	<tr>
+		<td bgcolor="#E6E6E6"><p class="CommandTop"><img src="../image/Command_Icons/Unroll%20developable%20surface.png" alt="" border="0" class="hcp1">UnrollSrf</p></td>
+		<td bgcolor="#E6E6E6"><p style="text-align: right;">&#160;</p></td>
+	</tr>
+</table>
+<div id="accordion">
+	<h3><a href="#" id="a19" class="hcp2">Where can I find 
+	 this command?</a></h3>
+	<table class="TableNormal" style="margin-left: 0px; left: 0px; top: 0px; 
+			 height: 130px; margin-right: 0pt; margin-top: 0pt;" cellspacing="0px" width="100%" bgcolor="#E6E6E6">
+		<col style="width: 33.333%;">
+		<col style="width: 33.333%;">
+		<col style="width: 33.333%;">
+		<tr>
+			<td style="border-top: Solid 1px #c0c0c0; vertical-align: top;"><p 
+				 class="InfoHead-5"><img src="../image/Command_Icons/Unroll%20developable%20surface.png" alt="" border="0" class="hcp1">Toolbars</p>
+			<p class="Menu-Descriptions"><a href="javascript:void(0);" id="a6" style="position: relative;" onmouseover="if (parseInt(navigator.appVersion) >= 4 &amp;&amp; typeof(BSPSPopupOnMouseOver) == 'function') BSPSPopupOnMouseOver(event);" class="BSSCPopup" onclick="BSSCPopup('../ToolbarMap/Surface_Tools_Toolbar.htm');return false;">Surface&#160;Tools</a></p></td>
+			<td class="hcp3"><p class="InfoHead-5"><img src="../image/icons/MenuIcon.png" alt="" border="0" class="hcp1">Menus</p>
+			<p class="Menu-Descriptions"><a href="javascript:void(0);" id="a5" style="position: relative;" onmouseover="if (parseInt(navigator.appVersion) >= 4 &amp;&amp; typeof(BSPSPopupOnMouseOver) == 'function') BSPSPopupOnMouseOver(event);" class="BSSCPopup" onclick="BSSCPopup('../MenuMap/Surface_menu.htm');return false;">Surface</a></p>
+			<p class="Menu-Descriptions-2">Unroll&#160;Developable&#160;Srf</p></td>
+			<td class="hcp3"><p class="InfoHead-5"><img src="../ctrlplus.png" alt="" border="0" class="hcp1">Shortcut</p></td>
+		</tr>
+	</table>
+</div>
+<p class="Dialog-Box-Title">UnrollSrf 
+ command</p>
+<p>Flattens ( <a href="UnrollSrf.htm#DevelopableSurface" id="A14" class="hcp2">develops</a>) 
+ a surface or polysurface with curvature in one direction to a planar surface.</p>
+<p><script type="text/javascript" language="javascript">//<![CDATA[
+RhEmbedFlash("UnrollSrf.swf",200,200);
+//]]></script></p>
+<p class="Procedure-Head">Steps</p>
+<p class="List-Step"><img src="../number-1.png" alt="" border="0" class="hcp1"><a href="javascript:void(0);" id="a20" style="position: relative;" onmouseover="if (parseInt(navigator.appVersion) >= 4 &amp;&amp; typeof(BSPSPopupOnMouseOver) == 'function') BSPSPopupOnMouseOver(event);" class="BSSCPopup" onclick="BSSCPopup('../Popup_Actions/Select_objects.htm');return false;">Select</a> 
+ surfaces or polysurfaces.</p>
+<p class="List-Step"><img src="../number-2.png" alt="" border="0" class="hcp1">Select curves on the surface.</p>
+<p class="Option-Description-2">This is useful if you are trying to develop 
+ a trimmed polysurface. In situations in which the surface cannot be developed, 
+ <a href="Trim.htm#Untrim" id="a21" class="hcp2">remove 
+ the trim curves</a>, develop the surface and curves, and then re-trim 
+ the developed surface with the trim curves.</p>
+<p class="Option-Head">Notes</p>
+<p class="List-Step"><img src="../round_bullet.gif" alt="" border="0">Use 
+ Gaussian <a href="CurvatureAnalysis.htm" id="A2" class="hcp2">curvature 
+ analysis</a> to determine which areas of a surface have double curvature 
+ and are not developable.</p>
+<p class="List-Step"><img src="../round_bullet.gif" alt="" border="0">Surfaces 
+ such as spheres, tori, and surfaces that are curved in two directions 
+ cannot be unrolled.</p>
+<p class="Option-Head">Options</p>
+<p class="Option-Title">Explode</p>
+<p class="Option-Title-2">Yes</p>
+<p class="Option-Description-2">Resulting surfaces are not joined.</p>
+<p class="Option-Title-2">No</p>
+<p class="Option-Description-2">The resulting surfaces are joined along 
+ the same edges that were joined in the original polysurface.</p>
+<p class="Option-Description-2"><span class="hcp4">Note</span>: 
+ To specify where a polysurface splits on an unroll with Explode set to 
+ No, use the <a href="JoinEdge.htm#UnjoinEdge" id="a7" style="font-weight: bold; 
+				 position: relative;">UnjoinEdge</a> command. Select the 
+ edges on the polysurface you want open at unfolding to be unjoined prior 
+ to unrolling. </p>
+<p class="Option-Title">Labels</p>
+<p class="Option-Description">Matching numbered dots are placed on the 
+ edges of the original polysurface and the flattened surfaces.</p>
+<p class="Option-Title">KeepProperties</p>
+<p class="Option-Description">Copies the <a href="Properties.htm" id="a1" class="hcp2">object 
+ properties</a> from the original surface to the new surface.</p>
+<p class="Option-Title">RelativeTolerance</p>
+<p class="Option-Description">Compares the maximum deviation of a curve 
+ from a line between its endpoints to the <a href="../DocumentProperties/Units.htm#RelativeTolerance" id="a8" class="hcp2">Relative 
+ Tolerance</a> * length of the curve. If a curve is 10 units long and the 
+ relative tolerance is .01, the maximum deviation is compared to 0.1. If 
+ the line is 100 units long, max deviation is compared to 1.</p>
+<p class="CommandSub"><a name="DevelopableSurface" id="DevelopableSurface"></a>Developable 
+ Surface</p>
+<p>Rhino has commands to create and unroll developable surfaces with holes 
+ and marking curves.</p>
+<p>Developable surfaces are surfaces that can be formed by rolling a flat 
+ sheet of material such that the material does not stretch, tear, or wrinkle. 
+ Examples of this type of shape are cylinders, cones, and some steel ship 
+ hulls.</p>
+<p><img src="../image/Topic_Illustrations/developsurface-002.png" alt="" border="0"><span class="hcp5"><br>
+</span><span class="hcp5">Developed surfaces used to make 
+ patterns for cutting steel.</span></p>
+<p>Picture trying to make your surface out of aluminum foil. If it crinkles 
+ or tears as you try to bend it into position, the surface is not developable. 
+ A sphere is an example of a surface that are not developable (try wrapping 
+ an apple with aluminum foil). So are most of the shapes on car bodies 
+ and most modern car windshields.</p>
+<p>The <span class="hcp4">Developable</span> option of the 
+ <span class="hcp4"><a href="Loft.htm" id="a17" class="hcp2">Loft</a></span> 
+ command creates surfaces that are linear in one direction only. Surfaces 
+ can be created in other ways, too, but they must still be linear in one 
+ direction for <span class="hcp4"><a href="UnrollSrf.htm" id="a22" class="hcp2">UnrollSrf</a></span> 
+ to unroll them. You could lay a ruler along the surface and it would touch 
+ the surface from one edge to the other. These are called ruling lines.</p>
+<p><img src="../image/Topic_Illustrations/developsurface-003.png" alt="" border="0"><span class="hcp5"><br>
+</span><span class="hcp5">Ruling lines.</span></p>
+<p>Because these surfaces are linear in one direction, the Gaussian curvature 
+ is zero at every point on the surface. If the Gaussian curvature is not 
+ zero, Rhino will not be able to unroll the surface. If the surface is 
+ not linear in one direction, Rhino will not be able to unroll the surface.</p>
+<p>Since developable surfaces cannot be created from just any two curves, 
+ results from a developable style loft can be unpredictable. Curves of 
+ similar shape without kinks work best.</p>
+<p>You can use <a href="CurvatureAnalysis.htm" id="a23" class="hcp2">Gaussian 
+ curvature analysis</a> to determine which areas of a surface are not developable.</p>
+<p>These developable surface tools work best for designing airfoil and 
+ hydrofoil type surfaces. They were not designed to be used for bending 
+ and unfolding sheet metal like duct work or for developing fabric patterns.</p>
+<p class="Option-Head">Advice from an expert user</p>
+<p>Using developable surfaces in Rhino and exporting planar Rhino geometry 
+ to DWG or DXF for NC cutting are the two areas that may have problems.</p>
+<p class="Option-Title">Developable surface pitfalls:</p>
+<p>The <span class="hcp4"><a href="Loft.htm" id="a24" class="hcp2">Loft</a></span> 
+ command with the <span class="hcp4">Developable</span> option 
+ is very sensitive to the makeup of the curves being lofted. You can get 
+ very different results depending on the complexity and similarity of the 
+ two edge curves. It is best if they are as simple as possible and have 
+ the same parameterization.</p>
+<p>Picking different ends of the curves can give different results. You 
+ can sometimes combine the different results to get a better developable 
+ surface.</p>
+<p>A developable surface is not necessarily a fair surface.</p>
+<p>It is possible to make a developable surface that unrolls with a difference 
+ in area and ruling lengths from the 3 D surface. It is easy to miss the 
+ warning Rhino gives.</p>
+<p>You can unroll surfaces that are not developable.</p>
+<p>Rhino does not have any method of making a surface a bit 'more or less' 
+ developable. Some programs have a way of spreading out the concentrated 
+ fans of rulings that often occur, thereby smoothing the surface. Since 
+ metal has some elasticity (especially aluminum), you can deviate quite 
+ a bit from a mathematically correct developable surface and still plate 
+ it up. Some builders that use developable surfaces in their models, expand 
+ the plates, and then add up to 1&quot; chord depth of radius to the flat 
+ sides in the sections to make the plate &quot;taut.&quot; The expanded 
+ plates fit up to the changed sections. They have not figured out how to 
+ get this &quot;blow&quot; into their 3 D models, though.</p>
+<p>One way to approach the problem is to use the <span class="hcp4"><a href="CurvatureAnalysis.htm" id="a25" class="hcp2">CurvatureAnalysis</a></span> 
+ command to analyze the Gaussian curvature as a guide to surface creation 
+ instead of the developable loft. But there is no way in Rhino to expand 
+ surfaces created this way (unless they happen to meet the requirements 
+ for the <span class="hcp4"><a href="UnrollSrf.htm" id="a26" class="hcp2">UnrollSrf</a></span> 
+ command).</p>
+<p class="Option-Title">Exporting geometry for NC planar cutting from Rhino:</p>
+<p>It is important to compare the geometry Rhino exports in DWG (or DXF) 
+ format to the original. The settings in the DWG export dialog are critical. 
+ It is easy to end up with arcs in Rhino translated into dense polylines, 
+ or curves in Rhino interpolated too loosely.</p>
+<p class="CommandSub">Why Some Surfaces Do Not Unroll</p>
+<p>The goal of many designers is to obtain flattened, two-dimensional patterns 
+ from their three-dimensional designs. The three-dimensional surfaces are 
+ analyzed using Gaussian curvature analysis and classified into two types 
+ of surfaces: developable and non-developable.</p>
+<p>Developable surfaces can be flattened using exact solutions. These are 
+ surfaces like cones, truncated cones, and cylinders.</p>
+<p><img src="../image/Topic_Illustrations/UnrollSrf-001.png" alt="" border="0" class="hcp1"><br>
+<span class="hcp5">Unrolled cone, truncated cone, and cylinder 
+ surfaces.</span></p>
+<p>Spheres and other surfaces, that have compound curvature, cannot be 
+ unfolded or “developed” accurately without knowing something about the 
+ characteristics of the material (amount of stretch available and more.)</p>
+<p><img src="../image/Topic_Illustrations/UnrollSrf-003.png" alt="" border="0" class="hcp1"><br>
+<span class="hcp5">Non-developable surfaces.</span></p>
+<p>Non-developable surfaces have compound curvature, that is, curvature 
+ in two directions. Flattening or developing these surfaces requires stretching 
+ or shrinking of the material used.</p>
+<p>The <span class="hcp4"><a href="Curvature.htm" id="A3" class="hcp2">Curvature</a></span> 
+ command will show the curvature curve as you move your cursor over the 
+ surface. The non-developable surface show the curvature with two arcs, 
+ to illustrate the compound curvature. Developable surfaces will show curvature 
+ with a single arc and a line, illustrating the curvature in a single direction.</p>
+<p><img src="../image/Topic_Illustrations/UnrollSrf-005.png" alt="" border="0" class="hcp1"><br>
+<span class="hcp5">Curvature circle of a developable cylinder.</span></p>
+<p><img src="../image/Topic_Illustrations/UnrollSrf-006.png" alt="" border="0" class="hcp1"><br>
+<span class="hcp5">Curvature circles of a non-developable 
+ sphere.</span></p>
+<p>The unrolling or flattening of non-developable surfaces is based on 
+ complex transformation matrices that factor in material characteristics 
+ and transform the surface on to the XY plane as a two-dimensional boundary. 
+ The material’s characteristics help determine stretch that material will 
+ experience to produce the shape.</p>
+<p>It is helpful to imagine cutting and folding paper. A developable surface 
+ can be folded or rolled from a sheet of paper. Clearly, a sphere does 
+ not fit that criterion. A sphere of sorts can be constructed from a series 
+ of developable panels and can be developed panel by panel, but of course 
+ it will not be a true sphere, but an approximation. In short, if a surface 
+ can be constructed with paper, then it is determined to be developable 
+ and Rhino should be able to unroll it. If you need a sheet of rubber to 
+ make the 3d shape, then it is non-developable and Rhino’s UnrollSrf command 
+ will not unroll it.</p>
+<p><img src="../image/Topic_Illustrations/UnrollSrf-007.png" alt="" border="0" class="hcp1"></p>
+<p style="font-style: italic;">A sphere made from developable panels.</p>
+<p>The <span class="hcp4"><a href="Smash.htm" id="A4" class="hcp2">Smash</a></span> 
+ command makes an approximate 2-D development of surfaces that have compound 
+ curvature. This command can be used to deal with fabrics that have a certain 
+ amount of flexibility and stretch.</p>
+<h2>See Also</h2>
+<div>
+
+<p><a href="javascript:void(0);" id="a27" style="position: relative; " onmouseover="if (parseInt(navigator.appVersion) >= 4 &amp;&amp; typeof(BSPSPopupOnMouseOver) == 'function') BSPSPopupOnMouseOver(event);" class="BSSCPopup" onclick="BSSCPopup('../SeeAlso/SAK_Flatten.htm');return false;">Flatten 
+ curves and surfaces.</a></p>
+
+
+</div>
+<div>
+
+<p class="Command-Title"><a href="Smash.htm" target="_top" id="A28" class="hcp2">Smash</a></p>
+<p class="Command-Description">Flatten a surface without restriction to
+ single-directional curvature.</p>
+
+
+</div>
+<div>
+
+<p class="Command-Title"><a href="Squish.htm" target="_top" id="A29" class="hcp2">Squish</a></p>
+<p class="Command-Description">Flatten a non-developable (curved in two
+ directions) 3-D mesh or NURBS surface into a flat 2-D pattern.</p>
+
+
+</div>
+<p>&#160;</p>
+
+
+<script type="text/javascript" language="JavaScript1.2">//<![CDATA[
+	if( typeof( InitEffects ) != 'function' ) InitEffects = new Function();
+	InitEffects('A14','');
+	InitEffects('a27','');
+	InitEffects('a17','');
+	InitEffects('A2','');
+	InitEffects('A3','');
+	InitEffects('a1','');
+	InitEffects('a19','');
+	InitEffects('A28','');
+	InitEffects('A4','');
+	InitEffects('A29','');
+	InitEffects('a5','');
+	InitEffects('a6','');
+	InitEffects('a7','');
+	InitEffects('a8','');
+	InitEffects('a20','');
+	InitEffects('a21','');
+	InitEffects('a22','');
+	InitEffects('a23','');
+	InitEffects('a24','');
+	InitEffects('a25','');
+	InitEffects('a26','');
+//]]></script>
+</body>
+</html>

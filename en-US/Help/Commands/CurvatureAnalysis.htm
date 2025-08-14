@@ -1,0 +1,271 @@
+
+<!doctype HTML public "-//W3C//DTD HTML 4.0 Frameset//EN">
+<html>
+<head>
+<meta http-equiv="Content-Type" content="text/html; charset=windows-1252">
+<meta http-equiv="Content-Language" content="en-US">
+<meta name="MS-HAID" content="ObjectDiagnosis">
+ <meta name="generator" content="Adobe RoboHelp 9">
+<title>CurvatureAnalysis</title>
+<link rel="StyleSheet" href="../RhinoHelp.css" type="text/css">
+<link rel="StyleSheet" href="../jquery-ui-1.8.19.custom.css" type="text/css">
+<style title="hcp" type="text/css">
+<!--
+img.hcp1 { border:none; }
+a.hcp2 { position:relative; }
+td.hcp3 { border-top:Solid 1px #c0c0c0;
+vertical-align:top; }
+td.hcp4 { border-top:Solid 1px #c0c0c0;
+vertical-align:top;
+padding-bottom:9px; }
+span.hcp5 { font-style:italic; }
+span.hcp6 { font-weight:bold; }
+-->
+</style>
+</head>
+<body><a name="642b3b9347ca42c9b00b820c00c373fa=2"></a>
+<script src="../ehlpdhtm.js" type="text/javascript" language="JavaScript1.2">
+</script><script type="text/javascript" language="JavaScript1.2" src="../RmaMedia.js">
+</script><script type="text/javascript" src="../jquery-1.7.1.min.js" language="JavaScript1.2">
+</script><script type="text/javascript" src="../jquery-ui-1.8.19.custom.min.js" language="JavaScript1.2">
+</script><script type="text/javascript" language="JavaScript1.2">
+//<![CDATA[
+$(document).ready((function() { $("#accordion1" ).accordion({collapsible:true, active: false, icons: { "header": "ui-icon-circle-plus", "headerSelected": "ui-icon-circle-minus" }}); }));
+//]]>
+</script>
+<table class="CommandTopStyle" style="left: 0px; top: 16px;" cellspacing="0" width="100%">
+<col style="width: 95%;">
+<col style="width: 5%;">
+<tr>
+<td bgcolor="#E6E6E6">
+<p class="CommandTop"><img src="../image/Command_Icons/Curvature%20analysis.png" alt="" border="0" class="hcp1">CurvatureAnalysis</p>
+</td>
+<td bgcolor="#E6E6E6">
+<p style="text-align: right;">&#160;</p>
+</td>
+</tr>
+</table>
+<div id="accordion1">
+<h3><a href="#" id="a19" class="hcp2">Where can I find this command?</a></h3>
+<table class="TableNormal" style="margin-left: 0px; left: 0px; top: 0px; height: 130px; margin-right: 0pt; margin-top: 0pt;" cellspacing="0px" width="100%" bgcolor="#E6E6E6">
+<col style="width: 33.333%;">
+<col style="width: 33.333%;">
+<col style="width: 33.333%;">
+<tr>
+<td class="hcp3">
+<p class="InfoHead-5"><img src="../image/Command_Icons/Curvature%20analysis.png" alt="" border="0" class="hcp1">Toolbars</p>
+<p class="Menu-Descriptions"><a href="javascript:void(0);" style="position: relative;" id="a7" onmouseover="if (parseInt(navigator.appVersion) >= 4 &amp;&amp; typeof(BSPSPopupOnMouseOver) == 'function') BSPSPopupOnMouseOver(event);" class="BSSCPopup" onclick="BSSCPopup('../ToolbarMap/Analyze_Toolbar.htm');return false;">Analyze</a></p>
+<p class="Menu-Descriptions"><a href="javascript:void(0);" style="position: relative;" id="a4" onmouseover="if (parseInt(navigator.appVersion) >= 4 &amp;&amp; typeof(BSPSPopupOnMouseOver) == 'function') BSPSPopupOnMouseOver(event);" class="BSSCPopup" onclick="BSSCPopup('../ToolbarMap/Surface_Analysis_Toolbar.htm');return false;">Surface&#160;Analysis</a></p>
+<p class="Menu-Descriptions"><a href="javascript:void(0);" style="position: relative;" id="a5" onmouseover="if (parseInt(navigator.appVersion) >= 4 &amp;&amp; typeof(BSPSPopupOnMouseOver) == 'function') BSPSPopupOnMouseOver(event);" class="BSSCPopup" onclick="BSSCPopup('../ToolbarMap/Surface_Tools_Toolbar.htm');return false;">Surface&#160;Tools</a></p>
+</td>
+<td class="hcp4">
+<p class="InfoHead-5"><img src="../image/icons/MenuIcon.png" alt="" border="0" class="hcp1">Menus</p>
+<p class="Menu-Descriptions"><a href="javascript:void(0);" style="position: relative;" id="a6" onmouseover="if (parseInt(navigator.appVersion) >= 4 &amp;&amp; typeof(BSPSPopupOnMouseOver) == 'function') BSPSPopupOnMouseOver(event);" class="BSSCPopup" onclick="BSSCPopup('../MenuMap/Analyze_menu.htm');return false;">Analyze</a></p>
+<p class="Menu-Descriptions-2">Surface<img src="../menuarrow.gif" alt="" border="0" class="hcp1"></p>
+<p class="Menu-Descriptions-3">Curvature&#160;Analysis</p>
+</td>
+<td class="hcp4">
+<p class="InfoHead-5"><img src="../ctrlplus.png" alt="" border="0" class="hcp1">Shortcut</p>
+</td>
+</tr>
+</table>
+</div>
+<p class="Dialog-Box-Title">CurvatureAnalysis command</p>
+<p>Visually evaluates surface <a title="Go to Wikipedia article" href="http://en.wikipedia.org/wiki/Curvature" target="_blank" id="a2" class="hcp2">curvature</a> using false-color analysis.</p>
+<p><img src="../image/Topic_Illustrations/curvatureanalysis-001.png" alt="" border="0"></p>
+<p>These tools can be used to gain information about the type and amount of curvature on a surface. Gaussian and Mean curvature analysis can show if and where there may be anomalies in the curvature of a surface.</p>
+<p>Unacceptably sudden changes like bumps, dents, flat areas or ripples, or in general areas of curvature that are higher or lower than the surrounding surface can be located and corrected if needed.</p>
+<p>Gaussian curvature display is helpful in deciding whether or not a surface can be developed into a flat pattern.</p>
+<p>A smooth surface has two principal curvatures. The Gaussian curvature is a product of the principal curvatures. The mean curvature is the average of the two principal curvatures.</p>
+<p class="Procedure-Head">Steps</p>
+<p class="List-Step"><img src="../number-1.png" alt="" border="0" class="hcp1"><a href="javascript:void(0);" style="position: relative;" id="a3" onmouseover="if (parseInt(navigator.appVersion) >= 4 &amp;&amp; typeof(BSPSPopupOnMouseOver) == 'function') BSPSPopupOnMouseOver(event);" class="BSSCPopup" onclick="BSSCPopup('../Popup_Actions/Select_objects.htm');return false;">Select</a> objects.</p>
+<p class="List-Step"><img src="../number-2.png" alt="" border="0" class="hcp1">Set the style and range.</p>
+<p class="Option-Head">Options</p>
+<p class="Option-Title">Gaussian</p>
+<p class="Option-Description">In the images below, red is assigned to a positive value of Gaussian curvature, green is assigned to zero Gaussian curvature, and blue to a negative value of Gaussian curvature.</p>
+<p class="Option-Description">Any points on the surface with curvature values between the ones you specify will display using the corresponding color. For example, points with a curvature value half way between the specified values will be green. Points on the surface that have curvature values beyond the red end of the range will be red and points with curvature values beyond the blue end of the range will be blue.</p>
+<p class="Option-Head">Results</p>
+<p class="Option-Title">Positive curvature</p>
+<p class="Option-Description">A positive Gaussian curvature value means the surface is bowl-like.</p>
+<p><img src="../image/Topic_Illustrations/curvatureanalysis-004.png" alt="" border="0"></p>
+<p class="Option-Title">Negative curvature</p>
+<p class="Option-Description">A negative value means the surface is saddle-like.</p>
+<p><img src="../image/Topic_Illustrations/curvatureanalysis-002.png" alt="" border="0"></p>
+<p class="Option-Title">Zero curvature</p>
+<p>A zero value means the surface is flat in at least one direction. (Planes, cylinders, and cones have zero Gaussian curvature).</p>
+<p><img src="../image/Topic_Illustrations/curvatureanalysis-003.png" alt="" border="0"></p>
+<p class="Option-Description">If you know the value range of the curvature you are interested in analyzing, type those values in the edit boxes next to the red and blue portions of the "rainbow." The values you use for red should be different from the value you use for blue, but the value for red can be larger or smaller than the value for blue.</p>
+<p class="Option-Head">Options</p>
+<p class="Option-Title">Mean</p>
+<p class="Option-Description">Displays the absolute value of the mean curvature. It is useful for finding areas of abrupt change in the surface curvature.</p>
+<p class="Option-Title">Max radius</p>
+<p class="Option-Description">This option is useful for flat spot detection. Set the value of blue to be rather high (10-&gt;100-&gt;1000) and of red to be close to infinity. Red areas in the model then indicate flat spots where the curvature is practically zero.</p>
+<p class="Option-Title">Min radius</p>
+<p class="Option-Description">If you are going to offset a surface at distance <span class="hcp5">r</span> or are going to mill a surface with a cutting ball of radius <span class="hcp5">r</span>, then any place on the surface that "curves" with a radius smaller than <span class="variable">r</span> will cause trouble.</p>
+<p class="Option-Description">In the case of an offset, you'll get a twisty mess that goes through itself. In the case of the mill, your cutting ball will remove material you want to keep.</p>
+<p class="Option-Description">In these cases you need to be able to answer the question, "Does this surface have any place where it bends too tightly?" The <span class="hcp6">Min Radius</span> option should help you answer this question.</p>
+<p class="Option-Description">Set RED = <span class="hcp5">r</span> set BLUE = 1.5 x <span class="hcp5">r</span></p>
+<p class="Option-Description">You cannot offset/mill anywhere on the surface that is red. Blue areas should be safe. However, you should view areas from green to red with suspicion.</p>
+<p class="Option-Title">Auto Range</p>
+<p class="Option-Description">Using false color mapping, the <span class="hcp6">CurvatureAnalysis</span> command analyzes surface curvature. You have to map values to saturated computer colors. As a starting point, use <span class="hcp6">Auto Range</span> and then adjust the values to be symmetric but with magnitudes comparable to those selected by <span class="hcp6">Auto Range</span>.</p>
+<p class="Option-Description">The <span class="hcp6">CurvatureAnalysis</span> command attempts to remember the settings you used the last time you analyzed a surface. If you have dramatically changed the geometry of a surface or have switched to a new surface, these values may not be appropriate. In this case, you can use <span class="hcp6">Auto Range</span> to automatically compute a curvature value to color mapping that will result in a good color distribution.</p>
+<p class="Option-Title">Max Range</p>
+<p class="Option-Description">Choose this option if you want the maximum curvature to map to red and the minimum curvature mapped to blue. On surfaces with extreme curvature variation, this may result in a rather uninformative image.</p>
+<p class="Option-Head">Notes</p>
+<p class="List-Step"><img src="../round_bullet.gif" alt="" border="0">If, when you use the <span class="hcp6">CurvatureAnalysis</span> command, any selected object does not have a surface analysis mesh, an invisible mesh will be created based on the settings in the <span class="hcp6">Polygon Mesh Options</span> dialog box.</p>
+<p class="Dialog-Box-Title-2">Polygon Mesh Options</p>
+<div style="margin-left: 16px;">
+
+<p class="Option-Title">Fewer polygons – More polygons</p>
+<p class="Option-Description">The slider roughly controls the density and 
+ number of mesh polygons. Set the slider and click</p>
+<p class="Option-Title"><span class="buttontext">Preview</span></p>
+<p class="Option-Description">The mesh is drawn as a preview in the viewports, 
+ and the dialog box stays on screen for more adjustments.</p>
+<p class="Option-Title"><span class="buttontext"><a href="../Popup_MoreInformation/Polygon_Mesh_Detailed_Options.htm" id="a1" class="hcp2">Detailed 
+ Controls</a></span></p>
+
+
+</div>
+<p class="List-Step"><img src="../round_bullet.gif" alt="" border="0">The surface analysis meshes are saved in the Rhino files. These meshes can be large. The <span class="hcp6"><a href="RefreshShade.htm" id="a26" class="hcp2">RefreshShade</a></span> command and the <span class="hcp6">Save geometry only</span> option of the <span class="hcp6"><a href="Save.htm" id="a27" class="hcp2">Save</a></span> and <span class="hcp6"><a href="SaveAs.htm" id="a28" class="hcp2">SaveAs</a></span> commands remove any existing surface analysis meshes.</p>
+<p class="List-Step"><img src="../round_bullet.gif" alt="" border="0">To properly analyze a free-form NURBS surface, the analysis commands generally require a detailed mesh.</p>
+<div>
+<h2>Curve curvature</h2>
+<p>To understand Gaussian curvature of a point on a surface, you must first 
+ know what the curvature of curve is.</p>
+<p>At any point on a curve in the plane, the line best approximating the 
+ curve that passes through this point is the tangent line. We can also 
+ find the best approximating circle that passes through this point and 
+ is tangent to the curve. The reciprocal of the radius of this circle is 
+ the <span class="hcp5">curvature</span> of the curve at 
+ this point.</p>
+<p>The best approximating circle may lie either to the left of the curve, 
+ or to the right of the curve. If we care about this, then we establish 
+ a convention, such as giving the curvature positive sign if the circle 
+ lies to the left and negative sign if the circle lies to the right of 
+ the curve. This is known as <span class="hcp5">signed curvature</span>.</p>
+<p><span class="hcp5">Normal section curvature</span> is 
+ one generalization of curvature to surfaces. Given a point on the surface 
+ and a direction lying in the tangent plane of the surface at that point, 
+ the normal section curvature is computed by intersecting the surface with 
+ the plane spanned by the point, the normal to the surface at that point, 
+ and the direction. The normal section curvature is the signed curvature 
+ of this curve at the point of interest.</p>
+<p>If we look at all directions in the tangent plane to the surface at 
+ our point, and we compute the normal section curvature in all these directions, 
+ then there will be a maximum value and a minimum value.</p>
+<h2>Surface curvature</h2>
+<p class="Option-Title">Gaussian curvature</p>
+<p class="Option-Description">The <span class="hcp5">Gaussian</span> 
+ curvature of a surface at a point is the product of the principal curvatures 
+ at that point. The tangent plane of any point with positive Gaussian curvature 
+ touches the surface at a single point, whereas the tangent plane of any 
+ point with negative Gaussian curvature cuts the surface. Any point with 
+ zero mean curvature has negative or zero Gaussian curvature.</p>
+<p class="Option-Title-2">Principal curvatures</p>
+<p class="Option-Description-2">The <span class="hcp5">principal 
+ curvatures</span> of a surface at a point are the minimum and maximum 
+ of the normal curvatures at that point. (Normal curvatures are the curvatures 
+ of curves on the surface lying in planes including the tangent vector 
+ at the given point.) The principal curvatures are used to compute the 
+ Gaussian and Mean curvatures of the surface.</p>
+<p class="Option-Title-2">Mean curvature</p>
+<p class="Option-Description-2">The <span class="hcp5">Mean</span> 
+ curvature of a surface at a point is one half the sum of the principal 
+ curvatures at that point. Any point with zero mean curvature has negative 
+ or zero Gaussian curvature.</p>
+<p class="Option-Description-2">Surfaces with zero mean curvature everywhere 
+ are minimal surfaces. Surfaces with constant mean curvature everywhere 
+ are often referred to as constant mean curvature (CMC) surfaces.</p>
+<p class="Option-Description-2">CMC surfaces have the same mean curvature 
+ everywhere on the surface.</p>
+<p class="Option-Description-2">Physical processes which can be modeled 
+ by CMC surfaces include the formation of soap bubbles, both free and attached 
+ to objects. A soap bubble, unlike a simple soap film, encloses a volume 
+ and exists in an equilibrium where slightly greater pressure inside the 
+ bubble is balanced by the area-minimizing forces of the bubble itself.</p>
+<p class="Option-Description-2">Minimal surfaces are the subset of CMC 
+ surfaces where the curvature is zero everywhere.</p>
+<p class="Option-Description-2">Physical processes which can be modeled 
+ by minimal surfaces include the formation of soap films spanning fixed 
+ objects, such as wire loops. A soap film is not distorted by air pressure 
+ (which is equal on both sides) and is free to minimize its area. This 
+ contrasts with a soap bubble, which encloses a fixed quantity of air and 
+ has unequal pressures on its inside and outside.</p>
+</div>
+<table class="CommandSubStyle" cellspacing="0" width="100%">
+<col style="width: 95%;">
+<col style="width: 5%;">
+<tr>
+<td><a name="CurvatureAnalysisOff642b3b9347ca42c9b00b820c00c373fa=1"></a><a name="CurvatureAnalysisOff" id="CurvatureAnalysisOff"></a> <img src="../image/Command_Icons/Curvature%20analysis.png" alt="" border="0" class="hcp1">CurvatureAnalysisOff</td>
+<td>
+<p style="text-align: right; position: relative;">&#160;</p>
+</td>
+</tr>
+</table>
+<script type="text/javascript" language="JavaScript1.2">
+//<![CDATA[
+$(document).ready((function() { $("#accordion2" ).accordion({collapsible:true, active: false, icons: { "header": "ui-icon-circle-plus", "headerSelected": "ui-icon-circle-minus" }}); }));
+//]]>
+</script>
+<div id="accordion2">
+<h3><a href="#" id="a9" class="hcp2">Where can I find this command?</a></h3>
+<table class="TableNormal" style="margin-left: 0px; left: 0px; top: 0px; height: 130px; margin-right: 0pt; margin-top: 0pt;" cellspacing="0px" width="100%" bgcolor="#E6E6E6">
+<col style="width: 33.333%;">
+<col style="width: 33.333%;">
+<col style="width: 33.333%;">
+<tr>
+<td class="hcp3">
+<p class="InfoHead-5"><img src="../image/Command_Icons/Curvature%20analysis.png" alt="" border="0" class="hcp1"><img src="../_rightbuttononly.png" alt="" border="0" class="hcp1">Toolbars</p>
+<p class="Menu-Descriptions"><a href="javascript:void(0);" style="position: relative;" id="a10" onmouseover="if (parseInt(navigator.appVersion) >= 4 &amp;&amp; typeof(BSPSPopupOnMouseOver) == 'function') BSPSPopupOnMouseOver(event);" class="BSSCPopup" onclick="BSSCPopup('../ToolbarMap/Analyze_Toolbar.htm');return false;">Analyze</a></p>
+<p class="Menu-Descriptions"><a href="javascript:void(0);" style="position: relative;" id="a11" onmouseover="if (parseInt(navigator.appVersion) >= 4 &amp;&amp; typeof(BSPSPopupOnMouseOver) == 'function') BSPSPopupOnMouseOver(event);" class="BSSCPopup" onclick="BSSCPopup('../ToolbarMap/Surface_Analysis_Toolbar.htm');return false;">Surface&#160;Analysis</a></p>
+<p class="Menu-Descriptions"><a href="javascript:void(0);" style="position: relative;" id="a12" onmouseover="if (parseInt(navigator.appVersion) >= 4 &amp;&amp; typeof(BSPSPopupOnMouseOver) == 'function') BSPSPopupOnMouseOver(event);" class="BSSCPopup" onclick="BSSCPopup('../ToolbarMap/Surface_Tools_Toolbar.htm');return false;">Surface&#160;Tools</a></p>
+</td>
+<td class="hcp4">
+<p class="InfoHead-5"><img src="../image/icons/MenuIcon.png" alt="" border="0" class="hcp1">Menus</p>
+<div>
+
+<p class="Menu-Descriptions" style="position: relative;"><a href="javascript:void(0);" id="a29" style="position: relative; " onmouseover="if (parseInt(navigator.appVersion) >= 4 &amp;&amp; typeof(BSPSPopupOnMouseOver) == 'function') BSPSPopupOnMouseOver(event);" class="BSSCPopup" onclick="BSSCPopup('../Popup_MoreInformation/MenuWhatToDo.htm');return false;">Not&#160;on&#160;menus.</a></p>
+
+
+</div>
+<p class="Menu-Descriptions-2">Close the <span>Curvature</span> dialog box.</p>
+</td>
+<td class="hcp4">
+<p class="InfoHead-5"><img src="../ctrlplus.png" alt="" border="0" class="hcp1">Shortcut</p>
+</td>
+</tr>
+</table>
+</div>
+<p class="Dialog-Box-Title">CurvatureAnalysisOff command</p>
+<p>Turns off curvature analysis display.</p>
+<h2>See Also</h2>
+<div>
+
+<p><a href="javascript:void(0);" id="a30" onmouseover="if (parseInt(navigator.appVersion) >= 4 &amp;&amp; typeof(BSPSPopupOnMouseOver) == 'function') BSPSPopupOnMouseOver(event);" class="BSSCPopup" onclick="BSSCPopup('../SeeAlso/SAK_ObjectDiagnostics.htm');return false;">Analyze objects.</a></p>
+
+</div>
+<p>&#160;</p>
+
+
+<script type="text/javascript" language="JavaScript1.2">//<![CDATA[
+	if( typeof( InitEffects ) != 'function' ) InitEffects = new Function();
+	InitEffects('a27','');
+	InitEffects('a28','');
+	InitEffects('a29','');
+	InitEffects('a19','');
+	InitEffects('a1','');
+	InitEffects('a2','');
+	InitEffects('a3','');
+	InitEffects('a4','');
+	InitEffects('a5','');
+	InitEffects('a6','');
+	InitEffects('a7','');
+	InitEffects('a10','');
+	InitEffects('a9','');
+	InitEffects('a11','');
+	InitEffects('a12','');
+	InitEffects('a26','');
+//]]></script>
+</body>
+</html>

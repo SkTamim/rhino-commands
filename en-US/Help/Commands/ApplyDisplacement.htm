@@ -1,0 +1,158 @@
+
+<!doctype HTML public "-//W3C//DTD HTML 4.0 Frameset//EN">
+<html>
+<head>
+<meta http-equiv="Content-Type" content="text/html; charset=windows-1252">
+<meta http-equiv="Content-Language" content="en-US">
+ <meta name="generator" content="Adobe RoboHelp 9">
+<title>ApplyDisplacement</title>
+<link rel="StyleSheet" href="../RhinoHelp.css" type="text/css">
+<link rel="StyleSheet" href="../jquery-ui-1.8.19.custom.css" type="text/css">
+<style title="hcp" type="text/css">
+<!--
+img.hcp1 { border:none; }
+p.hcp2 { text-align:right; }
+a.hcp3 { position:relative; }
+td.hcp4 { border-top:Solid 1px #c0c0c0;
+vertical-align:top;
+padding-bottom:9px; }
+-->
+</style>
+</head>
+<body>
+<script src="../ehlpdhtm.js" type="text/javascript" language="JavaScript1.2">
+</script><script type="text/javascript" language="JavaScript1.2" src="../RmaMedia.js">
+</script><script type="text/javascript" src="../jquery-1.7.1.min.js" language="JavaScript1.2">
+</script><script type="text/javascript" src="../jquery-ui-1.8.19.custom.min.js" language="JavaScript1.2">
+</script><script type="text/javascript" language="JavaScript1.2">
+//<![CDATA[
+$(document).ready((function() { $("#accordion" ).accordion({collapsible:true, active: false, icons: { "header": "ui-icon-circle-plus", "headerSelected": "ui-icon-circle-minus" }}); }));
+//]]>
+</script>
+<table class="CommandTopStyle" style="left: 0px; top: 16px;" cellspacing="0" width="100%">
+<col style="width: 95%;">
+<col style="width: 5%;">
+<tr>
+<td bgcolor="#E6E6E6">
+<p class="CommandTop"><img src="../image/Command_Icons/Apply%20Displacement.png" alt="" border="0" class="hcp1">ApplyDisplacement</p>
+</td>
+<td bgcolor="#E6E6E6">
+<p class="hcp2">&#160;</p>
+</td>
+</tr>
+</table>
+<div id="accordion">
+<h3><a href="#" id="a19" class="hcp3">Where can I find this command?</a></h3>
+<table class="TableNormal" style="margin-left: 0px; left: 0px; top: 0px; height: 130px; margin-right: 0pt; margin-top: 0pt;" cellspacing="0px" width="100%" bgcolor="#E6E6E6">
+<col style="width: 33.333%;">
+<col style="width: 33.333%;">
+<col style="width: 33.333%;">
+<tr>
+<td style="border-top: Solid 1px #c0c0c0; vertical-align: top;">
+<p class="InfoHead-5"><img src="../image/Command_Icons/Apply%20Displacement.png" alt="" border="0" class="hcp1">Toolbars</p>
+<p class="Menu-Descriptions" style="position: relative;"><a href="javascript:void(0);" style="position: relative;" id="a7" onmouseover="if (parseInt(navigator.appVersion) >= 4 &amp;&amp; typeof(BSPSPopupOnMouseOver) == 'function') BSPSPopupOnMouseOver(event);" class="BSSCPopup" onclick="BSSCPopup('../ToolbarMap/Render_Tools_Toolbar.htm');return false;">Render&#160;Tools</a></p>
+</td>
+<td class="hcp4">
+<p class="InfoHead-5"><img src="../image/icons/MenuIcon.png" alt="" border="0" class="hcp1">Menus</p>
+<p class="Menu-Descriptions"><a href="javascript:void(0);" style="position: relative;" id="a9" onmouseover="if (parseInt(navigator.appVersion) >= 4 &amp;&amp; typeof(BSPSPopupOnMouseOver) == 'function') BSPSPopupOnMouseOver(event);" class="BSSCPopup" onclick="BSSCPopup('../MenuMap/Render_menu.htm');return false;">Render</a></p>
+<p class="Menu-Descriptions-2">Effects<img src="../menuarrow.gif" alt="" border="0" class="hcp1"></p>
+<p class="Menu-Descriptions-3">Displacement</p>
+</td>
+<td class="hcp4">
+<p class="InfoHead-5"><img src="../ctrlplus.png" alt="" border="0" class="hcp1">Shortcut</p>
+</td>
+</tr>
+</table>
+</div>
+<p class="Dialog-Box-Title">ApplyDisplacement command</p>
+<p>Constructs a displacement display mesh for surfaces, polysurfaces, or meshes.</p>
+<p>The displacement map can be a procedural or image texture.</p>
+<p><span style="font-weight: bold;">Note</span>: After running this command, <a href="ApplyDisplacement.htm#Displacement_Properties" id="a2" class="hcp3">Displacement</a> appears as an object property for the surface.</p>
+<p>The displacement map differs from a bump map set by the rendering material in that the displacement mesh is a real object with edges that produce real highlights and shadows. The illustrations use the same image for the bump and the displacement.</p>
+<p><img src="../image/Topic_Illustrations/ApplyDisplacement-002.png" alt="" border="0" class="hcp1"><br>
+<span style="font-style: italic;">Gold color material (left), gold color material with bump map (center), gold color material with displacement map (right).</span></p>
+<p class="Procedure-Head">Steps</p>
+<p class="List-Step"><img src="../number-1.png" alt="" border="0" class="hcp1"><a href="javascript:void(0);" style="position: relative;" id="a4" onmouseover="if (parseInt(navigator.appVersion) >= 4 &amp;&amp; typeof(BSPSPopupOnMouseOver) == 'function') BSPSPopupOnMouseOver(event);" class="BSSCPopup" onclick="BSSCPopup('Selection_Commands.htm#Select_object_basics');return false;">Select objects</a> to apply displacement mapping to.</p>
+<p class="List-Step"><img src="../number-2.png" alt="" border="0" class="hcp1">Specify a texture.</p>
+<p class="List-Step"><img src="../number-3.png" alt="" border="0" class="hcp1">Specify the displacement settings options.</p>
+<p class="Option-Head">Command-line option</p>
+<p class="Option-Title">RemoveAll</p>
+<p class="Option-Description">After displacement is applied, removes displacement mapping from all objects in the model.</p>
+<table class="CommandSubStyle" style="left: 0px; top: 16px;" cellspacing="0" width="100%">
+<col style="width: 95%;">
+<col style="width: 5%;">
+<tr>
+<td bgcolor="#E6E6E6">
+<p class="CommandTop"><img src="../image/icons/DisplacemenProperties.png" alt="" border="0" class="hcp1">Displacement&#160;Properties</p>
+</td>
+<td bgcolor="#E6E6E6">
+<p class="hcp2">&#160;</p>
+</td>
+</tr>
+</table>
+<p><a name="Displacement_Properties642b3b9347ca42c9b00b820c00c373fa=1"></a><a name="Displacement_Properties" id="Displacement_Properties"></a>Manages surface displacement <a href="Properties.htm" id="a8" class="hcp3">properties</a> for the selected objects.</p>
+<p class="Option-Head"><span class="buttontext">Basic settings</span></p>
+<p class="Option-Title"><img src="../checkbox.png" alt="" border="0" class="hcp1">On</p>
+<p class="Option-Description">Enables the displacement mapping display.</p>
+<p class="Option-Title"><span class="buttontext">Texture</span></p>
+<p class="Option-Description">Specifies a procedural texture or image file used to map the displacement.</p>
+<p class="Option-Title"><span class="buttontext"><img src="../image/icons/Open.png" alt="" border="0" class="hcp1">Import from file</span></p>
+<p class="Option-Description">Opens a <a href="TexturePalette.htm#Paste_as_Instance" id="a3" class="hcp3">Rhino Texture file (.rtex)</a>.</p>
+<p class="Option-Title"><span class="buttontext"><img src="../image/icons/NewTexture.png" alt="" border="0" class="hcp1">New</span></p>
+<p class="Option-Description">Creates a new displacement texture.</p>
+<p class="Option-Title"><span class="buttontext"><img src="../image/icons/Edit.png" alt="" border="0" class="hcp1">Edit</span></p>
+<p class="Option-Description">Edits the current displacement texture settings.</p>
+<p class="Option-Title"><span class="buttontext"><img src="../image/icons/DuplicateTexture.png" alt="" border="0" class="hcp1">Duplicate</span></p>
+<p class="Option-Description">Duplicates the current displacement texture settings.</p>
+<p class="Option-Title">Mapping&#160;channel</p>
+<p class="Option-Description">Mapping channel number for the displacement mapping.</p>
+<p class="Option-Head">Displacement</p>
+<p class="Option-Title">Black&#160;point</p>
+<p class="Option-Description">Amount of displacement (in currently used units) for black colors on displacement texture. Can be any number.</p>
+<p class="Option-Title">White&#160;point</p>
+<p class="Option-Description">The amount of displacement for the white color in the procedure or image.</p>
+<p class="Option-Head">Mesh&#160;detail&#160;settings</p>
+<p class="Option-Title">Initial&#160;quality</p>
+<p class="Option-Description">Specifies how densely the object is subdivided and displacement texture is sampled initially. Using too low initial quality may result in loss of some features in the displacement. Too high initial quality makes displacement process unnecessarily dense and slow.</p>
+<p class="Option-Title-2">Low</p>
+<p class="Option-Title-2">Medium</p>
+<p class="Option-Title-2">High</p>
+<p class="Option-Title-2">Very High</p>
+<p class="Option-Title-2">Extremely High</p>
+<p class="Option-Title"><img src="../checkbox.png" alt="" border="0" class="hcp1">Max&#160;faces</p>
+<p class="Option-Description">Runs a mesh reduction as a post process and simplifies the result of displacement to meet the specified number of faces.</p>
+<p class="Option-Title"><img src="../checkbox.png" alt="" border="0" class="hcp1">Fairing</p>
+<p class="Option-Description">Straightens rough feature edges. This is similar to anti-aliasing. The value specifies the number of passes.</p>
+<p class="Option-Head"><span class="buttontext">Advanced&#160;settings</span></p>
+<p class="Option-Title">Post&#160;weld&#160;angle</p>
+<p class="Option-Description">Specifies the maximum angle between face normals of adjacent faces that will get <a href="Weld.htm" id="A1" class="hcp3">welded</a> together.</p>
+<p class="Option-Title">Mesh memory limit (MB)</p>
+<p class="Option-Description">Specifies in megabytes how much memory can be allocated for use by the displacement mesh.</p>
+<p class="Option-Title">Refine&#160;steps</p>
+<p class="Option-Description">After the initial subdivision and displacement texture sampling further refinement takes place. The value specifies the number of refinement passes.</p>
+<p class="Option-Title">Refine&#160;sensitivity</p>
+<p class="Option-Description">Specifies how sensitive the divider for contrasts on the displacement texture is. Specify 1 to split all mesh edges on each refine step. Specify 0.99 to make even slight contrasts on the displacement texture cause edges to be split. Specifying 0.01 only splits edges where heavy contrast exists.</p>
+<h2>See Also</h2>
+<div>
+
+<p><a href="javascript:void(0);" id="a20" style="position: relative; " onmouseover="if (parseInt(navigator.appVersion) >= 4 &amp;&amp; typeof(BSPSPopupOnMouseOver) == 'function') BSPSPopupOnMouseOver(event);" class="BSSCPopup" onclick="BSSCPopup('../SeeAlso/SAK_MaterialsAndTextures.htm');return false;">Use materials and textures.</a></p>
+
+
+</div>
+<p style="position: relative;">&#160;</p>
+
+
+<script type="text/javascript" language="JavaScript1.2">//<![CDATA[
+	if( typeof( InitEffects ) != 'function' ) InitEffects = new Function();
+	InitEffects('A1','');
+	InitEffects('a19','');
+	InitEffects('a2','');
+	InitEffects('a3','');
+	InitEffects('a4','');
+	InitEffects('a7','');
+	InitEffects('a8','');
+	InitEffects('a20','');
+	InitEffects('a9','');
+//]]></script>
+</body>
+</html>

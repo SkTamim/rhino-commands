@@ -1,0 +1,907 @@
+
+<!doctype HTML public "-//W3C//DTD HTML 4.0 Frameset//EN">
+<html>
+<head>
+<meta http-equiv="Content-Type" content="text/html; charset=windows-1252">
+<meta http-equiv="Content-Language" content="en-US">
+<meta name="MS-HAID" content="Render">
+ <meta name="generator" content="Adobe RoboHelp 9">
+<title>Render</title>
+<link rel="StyleSheet" href="../RhinoHelp.css" type="text/css">
+<link rel="StyleSheet" href="../jquery-ui-1.8.19.custom.css" type="text/css">
+<style title="hcp" type="text/css">
+<!--
+img.hcp1 { border:none; }
+p.hcp2 { text-align:right; }
+a.hcp3 { position:relative; }
+td.hcp4 { border-top:Solid 1px #c0c0c0;
+vertical-align:top; }
+td.hcp5 { border-top:Solid 1px #c0c0c0;
+vertical-align:top;
+padding-bottom:9px; }
+span.hcp6 { font-weight:bold; }
+span.hcp7 { font:7.0pt 'Times New Roman'; }
+span.hcp8 { border:none; }
+a.hcp9 { position:relative;
+font-style:italic; }
+span.hcp10 { font-style:italic; }
+p.hcp11 { text-align:right;
+position:relative; }
+-->
+</style>
+</head>
+<body>
+<script src="../ehlpdhtm.js" type="text/javascript" language="JavaScript1.2">
+</script><script type="text/javascript" language="JavaScript1.2" src="../RmaMedia.js">
+</script><script type="text/javascript" src="../jquery-1.7.1.min.js" language="JavaScript1.2">
+</script><script type="text/javascript" src="../jquery-ui-1.8.19.custom.min.js" language="JavaScript1.2">
+</script><script type="text/javascript" language="JavaScript1.2">
+//<![CDATA[
+$(document).ready((function() { $("#accordion1" ).accordion({collapsible:true, active: false, icons: { "header": "ui-icon-circle-plus", "headerSelected": "ui-icon-circle-minus" }}); }));
+//]]>
+</script>
+<table class="CommandTopStyle" style="left: 0px; top: 16px;" cellspacing="0" width="100%">
+<col style="width: 95%;">
+<col style="width: 5%;">
+<tr>
+<td bgcolor="#E6E6E6">
+<p class="CommandTop"><img src="../image/Command_Icons/Render.png" alt="" border="0" class="hcp1">Render</p>
+</td>
+<td bgcolor="#E6E6E6">
+<p class="hcp2">&#160;</p>
+</td>
+</tr>
+</table>
+<div id="accordion1">
+<h3><a href="#" id="a19" class="hcp3">Where can I find this command?</a></h3>
+<table class="TableNormal" style="margin-left: 0px; left: 0px; top: 0px; height: 130px; margin-right: 0pt; margin-top: 0pt;" cellspacing="0px" width="100%" bgcolor="#E6E6E6">
+<col style="width: 33.333%;">
+<col style="width: 33.333%;">
+<col style="width: 33.333%;">
+<tr>
+<td class="hcp4">
+<p class="InfoHead-5"><img src="../image/Command_Icons/Render.png" alt="" border="0" class="hcp1">Toolbars</p>
+<p class="Menu-Descriptions"><a href="javascript:void(0);" style="position: relative;" id="a21" onmouseover="if (parseInt(navigator.appVersion) >= 4 &amp;&amp; typeof(BSPSPopupOnMouseOver) == 'function') BSPSPopupOnMouseOver(event);" class="BSSCPopup" onclick="BSSCPopup('../ToolbarMap/Render_Tools_Toolbar.htm');return false;">Render Tools</a></p>
+<p class="Menu-Descriptions"><a href="javascript:void(0);" style="position: relative;" id="a22" onmouseover="if (parseInt(navigator.appVersion) >= 4 &amp;&amp; typeof(BSPSPopupOnMouseOver) == 'function') BSPSPopupOnMouseOver(event);" class="BSSCPopup" onclick="BSSCPopup('../ToolbarMap/Standard_Toolbar.htm');return false;">Standard</a></p>
+</td>
+<td class="hcp5">
+<p class="InfoHead-5"><img src="../image/icons/MenuIcon.png" alt="" border="0" class="hcp1">Menus</p>
+<p class="Menu-Descriptions"><a href="javascript:void(0);" style="position: relative;" id="a20" onmouseover="if (parseInt(navigator.appVersion) >= 4 &amp;&amp; typeof(BSPSPopupOnMouseOver) == 'function') BSPSPopupOnMouseOver(event);" class="BSSCPopup" onclick="BSSCPopup('../MenuMap/Render_menu.htm');return false;">Render</a></p>
+<p class="Menu-Descriptions-2">Render</p>
+</td>
+<td class="hcp5">
+<p class="InfoHead-5"><img src="../ctrlplus.png" alt="" border="0" class="hcp1">Shortcut</p>
+</td>
+</tr>
+</table>
+</div>
+<p class="Dialog-Box-Title">Render command</p>
+<p>Renders the model using the current renderer producing a color image in a separate display window.</p>
+<p class="Procedure-Head">To set the current renderer</p>
+<p class="List-Step"><img src="../number-1.png" alt="" border="0" class="hcp1">On the <span class="hcp6">Render</span> menu, click <span class="hcp6">Current Renderer</span>.</p>
+<p class="List-Step"><img src="../number-2.png" alt="" border="0" class="hcp1">Choose the renderer from the list.</p>
+<p class="Option-Head">Notes</p>
+<p class="List-Step"><img src="../round_bullet.gif" alt="" border="0">Change render <a href="DocumentProperties.htm" id="a3" class="hcp3">Document Properties</a> and <a href="Options.htm" id="a8" class="hcp3">Options</a>. The dialog pages will reflect the current renderer.</p>
+<p class="List-Step"><img src="../round_bullet.gif" alt="" border="0">The materials assigned from the <a href="MaterialEditor.htm" id="a2" class="hcp3">Material Editor</a> to either with the <span class="hcp6"><a href="Properties.htm" id="a43" class="hcp3">Properties</a></span> command or the <span class="hcp6"><a href="Layer.htm#Material" id="A13" class="hcp3">Layers</a></span> determine the colors of the rendered objects.</p>
+<p class="List-Step"><img src="../round_bullet.gif" alt="" border="0">If the objects you are rendering are very complex, Rhino may be slow to shade or render them the first time. It is during that time that Rhino calculates from the smooth geometry a hidden mesh that is used for the rendering. The next time you render the same model, the performance will have improved.</p>
+<p class="Dialog-Box-Title"><a name="Missing_textures" id="Missing_textures"></a>Missing Textures</p>
+<p>If there are textures referred to in the model, that are not on your system, a dialog box provides a list of the missing textures.</p>
+<p><span class="hcp6">Note</span>: This setting must be enabled by checking the <a href="../Options/rendering.htm#Check_for_missing_textures_when_rendering" id="a1" class="hcp3">Check for missing textures when rendering</a> box in <a href="../Options/rendering.htm" id="a4" class="hcp3">Rendering Options</a>.</p>
+<p class="Option-Title"><span class="buttontext">Copy All</span></p>
+<p class="Option-Description">Saves the list of missing textures to the Windows Clipboard.</p>
+<p class="Option-Title"><span class="buttontext">Save As</span></p>
+<p class="Option-Description">Saves the list of missing textures to a text file.</p>
+<p class="Option-Title"><span class="buttontext">Continue</span></p>
+<p class="Option-Description">Continue to render without the missing textures.</p>
+<p class="Option-Title"><span class="buttontext">Abort</span></p>
+<p class="Option-Description">Stop the rendering in order to locate the texture files.</p>
+<p class="Option-Title"><img src="../image/icons/InfoButton.png" alt="" border="0" class="hcp1">Show usage of this resource</p>
+<p class="Option-Description">Click one of the resources in the list to display usage information.</p>
+<p class="Option-Title-2"><img src="../checkbox.png" alt="" border="0" class="hcp1">Don't show me this again</p>
+<p class="Option-Description-2">Turns off the dialog display.</p>
+<p class="Procedure-Head-3">To turn the message back on</p>
+<p class="List-Step-3"><img src="../number_onestep.gif" alt="" border="0" class="hcp1">Check the <a href="../Options/rendering.htm#Check_for_missing_textures_when_rendering" id="a5" class="hcp3">Check for missing textures when rendering</a> box in <a href="../Options/rendering.htm" id="a6" class="hcp3">Rendering Options</a>.</p>
+<p class="Dialog-Box-Title-2">Missing textures: usage information</p>
+<p class="Option-Description">Shows where the resource is being used.</p>
+<p class="Option-Title-2"><img src="../image/icons/BrowseForReplacement.png" alt="" border="0" class="hcp1">Browse for replacement</p>
+<p class="Option-Description-2">Allows browsing for a different file or folder location.</p>
+<p class="CommandSub"><a name="Rendering_Overview" id="Rendering_Overview"></a>Rendering Overview</p>
+<p class="List-Intro-1">The process needed to render scenes consists of four basic steps:</p>
+<p class="List-Step"><span class="hcp7"><img src="../round_bullet.gif" alt="" border="0" class="hcp1">&#160;</span><span class="hcp8">Add <a href="Lights.htm" id="a48" class="hcp3">lighting</a></span></p>
+<p class="List-Step"><span class="hcp7"><img src="../round_bullet.gif" alt="" border="0" class="hcp1"></span><span class="hcp8">Assign <a href="MaterialEditor.htm" id="a49" class="hcp3">materials</a></span></p>
+<p class="List-Step"><span class="hcp7"><img src="../round_bullet.gif" alt="" border="0" class="hcp1"></span><span class="hcp8">Set up the <a href="EnvironmentEditor.htm" id="a50" class="hcp3">environment</a></span></p>
+<p class="List-Step"><span class="hcp7"><img src="../round_bullet.gif" alt="" border="0" class="hcp1"></span><span class="hcp8">Render</span></p>
+<p class="Option-Description-2"><i style="font-style: italic;"><img id="_x0000_i1025" src="../image/Topic_Illustrations/Mug-001.png" alt="" name="_x0000_i1025" border="0"></i></p>
+<p>Although the steps do not have to be done in this order, using this method seems to make setting up a scene more efficient. To improve quality, repeat these steps until the image looks right to you.</p>
+<p>Set up materials</p>
+<p class="Procedure-Head">Assign materials to layers</p>
+<p class="List-Step"><img src="../number-1.png" alt="" border="0" class="hcp1">In the <span class="hcp6"><a href="javascript:void(0);" ehlpsource="robohelp classic" style="position: relative;" id="a52" onmouseover="if (parseInt(navigator.appVersion) >= 4 &amp;&amp; typeof(BSPSPopupOnMouseOver) == 'function') BSPSPopupOnMouseOver(event);" class="BSSCPopup" onclick="BSSCPopup('Layer.htm');return false;">Layers</a></span> dialog box, select one or more layer names, and click in the <span class="hcp6">Material</span> column.</p>
+<p class="List-Step"><img src="../number-2.png" alt="" border="0" class="hcp1">In the <span class="hcp6">Layer Material</span> dialog box, set up <a href="MaterialEditor.htm" id="a53" class="hcp3">material properties</a>.</p>
+<p class="Procedure-Head">Assign materials to objects</p>
+<p class="List-Step"><img src="../number-1.png" alt="" border="0" class="hcp1">Select an object.</p>
+<p class="List-Step"><img src="../number-2.png" alt="" border="0" class="hcp1">On the <span class="hcp6">Edit</span> menu, click <span class="hcp6"><a href="javascript:void(0);" ehlpsource="robohelp classic" style="position: relative;" id="a54" onmouseover="if (parseInt(navigator.appVersion) >= 4 &amp;&amp; typeof(BSPSPopupOnMouseOver) == 'function') BSPSPopupOnMouseOver(event);" class="BSSCPopup" onclick="BSSCPopup('Properties.htm');return false;">Object Properties</a></span>.</p>
+<p class="List-Step"><img src="../number-3.png" alt="" border="0" class="hcp1">In the <span class="hcp6"><a href="Properties.htm" id="a55" class="hcp3">Properties</a></span> panel, on the <span class="hcp6"><a href="../Properties/Material.htm" id="a56" class="hcp3">Material</a></span> page, set up <a href="MaterialEditor.htm" id="a57" class="hcp3">material properties</a>.</p>
+<p class="Procedure-Head">Set up lighting</p>
+<p class="List-Step"><img src="../number_onestep.gif" alt="" border="0" class="hcp1">Add <a href="Lights.htm#Spotlight" id="a58" class="hcp3">spotlights</a> or other <a href="Lights.htm" id="a59" class="hcp3">lights</a>.</p>
+<p class="Procedure-Head">Set up the rendering environment</p>
+<p>The rendering properties include environment settings like background color and image.</p>
+<p class="List-Step"><img src="../number-1.png" alt="" border="0" class="hcp1">Open the <a href="EnvironmentEditor.htm" id="a60" class="hcp3">Environment Editor</a>.</p>
+<p class="List-Step"><img src="../number-2.png" alt="" border="0" class="hcp1">Set up environment properties.</p>
+<p class="Procedure-Head">Turn on a ground plane</p>
+<p class="List-Step"><img src="../number-1.png" alt="" border="0" class="hcp1">Open the <a href="GroundPlane.htm" id="a61" class="hcp3">Ground Plane</a> panel.</p>
+<p class="List-Step"><img src="../number-2.png" alt="" border="0" class="hcp1">Set up ground plane properties.</p>
+<p class="Procedure-Head">Render and save</p>
+<p class="List-Step"><img src="../number-1.png" alt="" border="0" class="hcp1">On the <span class="hcp6">Render</span> menu, click <span class="hcp6">Render</span>.</p>
+<p class="List-Step"><img src="../number-2.png" alt="" border="0" class="hcp1">In the Render Window, on the <span class="hcp6">File</span> menu, click <span class="hcp6">Save As</span>.</p>
+<p class="CommandSub"><a name="The_Render_Window642b3b9347ca42c9b00b820c00c373fa=7"></a><a name="The_Render_Window" id="The_Render_Window"></a>The Render Window</p>
+<p>The standard render window includes built in support for cloning, saving to High-Dynamic-Range formats, post effects, zooming and channel display.</p>
+<p class="Option-Head">Toolbar</p>
+<p class="Option-Title"><a name="Clone_Window" id="Clone_Window"></a><img src="../image/icons/Clone.png" alt="" border="0" class="hcp1">Clone Window</p>
+<p class="Option-Description">Causes the current render window to be cloned to a second window. All channels and post-effect settings are preserved.</p>
+<p class="Option-Title"><a name="Save_As" id="Save_As"></a><img src="../image/icons/SaveRenderWindow.png" alt="" border="0" class="hcp1">Save As</p>
+<p class="Option-Description">Saves the rendered image to an image file. The render window also contains built in support for HDRi and OpenEXR output, but these formats need to be enabled by the renderer.</p>
+<p class="Option-Title-2">File types supported</p>
+<p class="List-Step-2"><img src="../round_bullet.gif" alt="" border="0" class="hcp1">Windows Bitmap (.bmp)</p>
+<p class="List-Step-2"><img src="../round_bullet.gif" alt="" border="0" class="hcp1">JPEG - JFIF Compliant (.jpg, jpeg, .jpe)</p>
+<p class="List-Step-2"><img src="../round_bullet.gif" alt="" border="0" class="hcp1">Portable Network Graphics (.png)</p>
+<p class="List-Step-2"><img src="../round_bullet.gif" alt="" border="0" class="hcp1">Tagged Image File Format (.tif, .tiff)</p>
+<p class="List-Step-2"><img src="../round_bullet.gif" alt="" border="0" class="hcp1">Truevision Targa (.tga)</p>
+<p class="List-Step-2"><img src="../round_bullet.gif" alt="" border="0" class="hcp1">HDRi files (.hdr, .hdri)</p>
+<p class="List-Step-2"><img src="../round_bullet.gif" alt="" border="0" class="hcp1">OpenEXR files (.exr)</p>
+<p class="List-Step-2"><img src="../round_bullet.gif" alt="" border="0" class="hcp1">Rhino Renderings (.rimage)</p>
+<p class="Option-Title"><img src="../image/icons/CopyImage.png" alt="" border="0" class="hcp1">Copy<a name="Copy" id="Copy"></a></p>
+<p class="Option-Description">Copies the image to the Windows Clipboard.</p>
+<p class="Option-Title"><img src="../image/icons/RGBChannel.png" alt="" border="0" class="hcp1">Show RGB Channels<a name="Show_RGB_Channels" id="Show_RGB_Channels"></a></p>
+<p class="Option-Description">Shows all of the color components in the image.</p>
+<p class="Option-Description" style="font-style: italic;">See also: <a href="http://en.wikipedia.org/wiki/Channel_(digital_image)" target="_blank" id="a26" class="hcp9">Wikipedia: Channel (digital image)</a>.</p>
+<p class="Option-Description"><img src="../image/Topic_Illustrations/RenderWindow-001.png" alt="" border="0" class="hcp1"></p>
+<p class="Option-Title"><img src="../image/icons/RedChannel.png" alt="" border="0" class="hcp1">Show Red Channel<a name="Show_Red_Channel" id="Show_Red_Channel"></a></p>
+<p class="Option-Description">Displays only the red component.</p>
+<p class="Option-Description"><img src="../image/Topic_Illustrations/RenderWindow-002.png" alt="" border="0" class="hcp1"></p>
+<p class="Option-Title"><img src="../image/icons/GreenChannel.png" alt="" border="0" class="hcp1">Show Green Channel<a name="Show_Green_Channel" id="Show_Green_Channel"></a></p>
+<p class="Option-Description">Displays only the green component.</p>
+<p class="Option-Description"><img src="../image/Topic_Illustrations/RenderWindow-003.png" alt="" border="0" class="hcp1"></p>
+<p class="Option-Title"><img src="../image/icons/BlueChannel.png" alt="" border="0" class="hcp1">Show Blue Channel<a name="Show_Blue_Channel" id="Show_Blue_Channel"></a></p>
+<p class="Option-Description">Displays only the blue component.</p>
+<p class="Option-Description"><img src="../image/Topic_Illustrations/RenderWindow-004.png" alt="" border="0" class="hcp1"></p>
+<p class="Option-Title"><img src="../image/icons/Alpha.png" alt="" border="0" class="hcp1">Show Alpha Channel<a name="Show_Alpha_Channel" id="Show_Alpha_Channel"></a></p>
+<p class="Option-Description">Displays only the alpha (transparency) component.</p>
+<p class="Option-Description" style="font-style: italic;">See also: <a href="http://www.webopedia.com/TERM/A/alpha_channel.html" target="_blank" id="a27" class="hcp9">Webopedia: Alpha channel</a>.</p>
+<p class="Option-Description"><img src="../image/Topic_Illustrations/RenderWindow-006.png" alt="" border="0" class="hcp1"></p>
+<p class="Option-Title"><img src="../image/icons/DistanceChannel.png" alt="" border="0" class="hcp1">Show Depth Channel<a name="Show_Depth_Channel" id="Show_Depth_Channel"></a></p>
+<p class="Option-Description">Displays the z-buffer (depth information ) as grayscale.</p>
+<p class="Option-Description" style="font-style: italic;">See also: <a href="http://en.wikipedia.org/wiki/Z-buffering" target="_blank" id="a28" class="hcp9">Wikipedia: Z-Buffering</a>.</p>
+<p class="Option-Description"><img src="../image/Topic_Illustrations/RenderWindow-005.png" alt="" border="0" class="hcp1"></p>
+<p class="Option-Title"><img src="../image/icons/Effects.png" alt="" border="0" class="hcp1">Open Effects Panel<a name="Open_Effects_Panel" id="Open_Effects_Panel"></a></p>
+<p class="Option-Description">Opens the <a href="#Effects_Panel" id="a29" class="hcp3">Effects Panel</a> where you can adjust the image exposure and add post-processing effects.</p>
+<p class="Option-Title"><img src="../image/icons/Stop.png" alt="" border="0" class="hcp1">Stop Rendering<a name="Stop_Rendering" id="Stop_Rendering"></a></p>
+<p class="Option-Description">Aborts the rendering process.</p>
+<p class="Option-Head">File menu</p>
+<p class="Option-Title" style="position: relative;"><a href="#Clone_Window" id="a30" class="hcp3">Clone Window</a></p>
+<p class="Option-Title"><a name="rimage_file_format" id="rimage_file_format"></a>Open</p>
+<p class="Option-Description">Opens a saved Rhino Rendering file (.rimage). This format is a lossless format that includes all channels. These files can be opened later for adding <a href="#Effects_Panel" id="a31" class="hcp3">post-processing effects</a>.</p>
+<p class="Option-Title" style="position: relative;"><a href="#Save_As" id="a32" class="hcp3">Save As</a></p>
+<p class="Option-Title">Print</p>
+<p class="Option-Description">Prints the rendered image to a printer.</p>
+<p class="Option-Description"><span class="hcp6">Note</span>: The printing controls are basic and do not support the kind of color management a high-quality image printing system would. The recommended way to print rendered images is to save the image and transfer to a dedicated image-processing application.</p>
+<p class="Option-Title"><a name="Recent" id="Recent"></a>Recent</p>
+<p class="Option-Description">Opens recently rendered images. These images are saved automatically in Rhino Rendering (.rimage) file format.</p>
+<p class="Option-Title">Exit</p>
+<p class="Option-Description">Closes the Render Window</p>
+<p class="Option-Head">Edit menu</p>
+<p class="Option-Title" style="position: relative;"><a href="#Copy" id="a33" class="hcp3">Copy</a></p>
+<p class="Option-Head">View menu</p>
+<p class="Option-Title">Toolbar</p>
+<p class="Option-Description">Shows/Hides the toolbar.</p>
+<p class="Option-Title" style="position: relative;"><a href="#Open_Effects_Panel" id="a34" class="hcp3">Effects Panel</a></p>
+<p class="Option-Title">Show Rendered Image</p>
+<p class="Option-Description">Shows/Hides the image.</p>
+<p class="Option-Title">Zoom</p>
+<p class="Option-Description">Zooms the image, increasing or decreasing the pixel size in the window.</p>
+<p class="Option-Title">Channels</p>
+<p class="Option-Title-2" style="position: relative;"><a href="#Show_RGB_Channels" id="a35" class="hcp3">Default (RGB)</a></p>
+<p class="Option-Title-2" style="position: relative;"><a href="#Show_Red_Channel" id="a36" class="hcp3">Red</a></p>
+<p class="Option-Title-2" style="position: relative;"><a href="#Show_Green_Channel" id="a37" class="hcp3">Green</a></p>
+<p class="Option-Title-2" style="position: relative;"><a href="#Show_Blue_Channel" id="a38" class="hcp3">Blue</a></p>
+<p class="Option-Title-2" style="position: relative;"><a href="#Show_Alpha_Channel" id="a39" class="hcp3">Alpha</a></p>
+<p class="Option-Title-2" style="position: relative;"><a href="#Show_Depth_Channel" id="a40" class="hcp3">Z-Buffer</a></p>
+<p class="Option-Title-2">Normal X</p>
+<p class="Option-Description-2">Displays normals in the x-direction as grayscale.</p>
+<p class="Option-Description-2"><img src="../image/Topic_Illustrations/RenderChannels-X.png" alt="" border="0" class="hcp1"></p>
+<p class="Option-Title-2">Normal Y</p>
+<p class="Option-Description-2">Displays normals in the y-direction as grayscale.</p>
+<p class="Option-Description-2"><img src="../image/Topic_Illustrations/RenderChannels-Y.png" alt="" border="0" class="hcp1"></p>
+<p class="Option-Title-2">Normal Z</p>
+<p class="Option-Description-2">Displays normals in the z-direction as grayscale.</p>
+<p class="Option-Description-2"><img src="../image/Topic_Illustrations/RenderChannels-Z.png" alt="" border="0" class="hcp1"></p>
+<p class="Option-Title">Dithering</p>
+<p class="Option-Description">A form of noise used to randomize quantization error, preventing large-scale patterns such as banding in images.</p>
+<p class="Option-Description" style="font-style: italic;">See also: <a href="http://en.wikipedia.org/wiki/Dithering" target="_blank" id="a41" class="hcp9">Wikipedia: Dither</a>.</p>
+<p class="Option-Title-2">None</p>
+<p class="Option-Description-2">No dithering is applied.</p>
+<p class="Option-Title-2">Floyd-Steinberg</p>
+<p class="Option-Description-2">Commonly used algorithm by image manipulation software, for example when an image is converted into GIF format that is restricted to a maximum of 256 colors.</p>
+<p class="Option-Title-2">Simple Noise</p>
+<p class="Option-Description-2">Randomly applied noise.</p>
+<p class="Option-Head">Help menu</p>
+<p class="Option-Description">Displays the Help topic for the current renderer.</p>
+<p class="CommandSub"><a name="Effects_Panel" id="Effects_Panel"></a>Effects Panel</p>
+<p>Controls the post-processing effects available for the rendered image.</p>
+<p class="Dialog-Box-Title">Exposure</p>
+<p>The Exposure tab controls gamma correction and tone mapping.</p>
+<p class="Option-Head">Gamma correction</p>
+<p class="Option-Description">Gamma correction codes luminance&#160;values&#160;in&#160;images. Powers larger than 1 make the shadows darker, while powers smaller than 1 make dark regions lighter.</p>
+<p class="Option-Description"><span class="hcp10">See: <a href="../DocumentProperties/rendering.htm#Gamma" id="a42" class="hcp9">Rendering Document Properties, Gamma</a>.</span></p>
+<p class="Option-Description"><img src="../image/Topic_Illustrations/RenderEffects_Gamma-002.png" alt="" border="0" class="hcp1"><br>
+<span class="hcp10">Gamma less than 1 (left), at the default value of 1 (center), and greater than 1 (right).</span></p>
+<p class="Option-Head">Tone Mapping</p>
+<p style="font-style: italic;">See: <a href="../DocumentProperties/rendering.htm#Tone_mapping" id="a44" class="hcp9">Rendering Document Properties, Tone mapping</a></p>
+<p class="Option-Head">Histogram</p>
+<p class="Option-Description">A graphical representation of the tonal distribution in a digital image. It plots the number of pixels for each tonal value. By looking at the histogram for a specific image, you can judge the entire tonal distribution at a glance.</p>
+<p class="Option-Description" style="font-style: italic;">See also: <a href="http://en.wikipedia.org/wiki/Image_histogram" id="a45" class="hcp9">Wikipedia: Image histogram</a></p>
+<p class="Option-Title"><span class="buttontext">Set As Doc. Defaults</span></p>
+<p class="Option-Title"><img src="../checkbox.png" alt="" border="0" class="hcp1">Show this panel by default</p>
+<p class="CommandSub"><a name="Post_Effects" id="Post_Effects"></a>Post Effects</p>
+<p>The Post Effects panel shows all of the post-processing effects available.</p>
+<p>You can enable and disable effects, re-order them using the <span class="hcp6">Move Up</span> and <span class="hcp6">Move Down</span> buttons and edit their properties. Effects at the top of the list are executed first.</p>
+<p>Post-processing effects can be applied after the image is rendered to add a special effect or effects.</p>
+<p class="Option-Head">Toolbar</p>
+<p class="Option-Title"><img src="../image/icons/On.png" alt="" border="0" class="hcp1">On</p>
+<p class="Option-Description">Turn the selected effects on/off.</p>
+<p class="Option-Title"><img src="../image/icons/MoveUp.png" alt="" border="0" class="hcp1">Move up</p>
+<p class="Option-Description">Move the effect up in the list. This causes the effect to process before the effects lower in the list.</p>
+<p class="Option-Title"><img src="../image/icons/MoveDown.png" alt="" border="0" class="hcp1">Move down</p>
+<p class="Option-Description">Move the effect down in the list. This causes the effect to process after the effects higher in the list.</p>
+<p class="Option-Title"><img src="../image/icons/Properties.png" alt="" border="0" class="hcp1">Properties</p>
+<p class="Option-Description">Opens the properties page for the specified effect.</p>
+<p class="Option-Title"><img src="../image/icons/SaveGold.png" alt="" border="0" class="hcp1">Save to defaults</p>
+<p class="Option-Description">Saves the effects list as the default settings for future renderings.</p>
+<p class="Dialog-Box-Title"><a name="PostProcessing_Fog" id="PostProcessing_Fog"></a>Fog Properties</p>
+<p>The fog effect adds depth dependant coloration in the image and can be used to add anything from a thick fog effect to a subtle depth cue. In this way it is similar to the environment based Haze, but instead of being rendered at raytrace time, it is added afterwards and can be adjusted in real time.</p>
+<p><img src="../image/Topic_Illustrations/PostEffects_Fog.png" alt="" border="0" class="hcp1"></p>
+<p class="Option-Head">Visual properties</p>
+<p class="Option-Title">Strength</p>
+<p class="Option-Description">Determines the maximum amount of fogginess. 0.0 means no fog at all (and therefore no effect), 1.0 represents total fog. Values higher than 1.0 can be used but only make sense when used with noise.</p>
+<p class="Option-Title">Noise</p>
+<p class="Option-Description">Adds a random variation to the fog strength.</p>
+<p class="Option-Title">Fog Color</p>
+<p class="Option-Description">Adjusts the color of the fog.</p>
+<p class="Option-Title-2"><span class="buttontext">Pick</span></p>
+<p class="Option-Description-2">Picks the color from the rendered image.</p>
+<p class="Option-Description-2"><img src="../image/icons/RenderEyedropper.png" alt="" border="0" class="hcp1"></p>
+<p class="Option-Head">Area of Effect</p>
+<p class="Option-Title">Start distance</p>
+<p class="Option-Description">Specifies the distance from the camera at which the fog begins to appear.</p>
+<p class="Option-Title-2"><span class="buttontext">Pick</span></p>
+<p class="Option-Description-2">Picks the depth from the rendered image.</p>
+<p class="Option-Title">End distance</p>
+<p class="Option-Description">Specifies the distance from the camera at which the maximum amount of fogginess is achieved.</p>
+<p class="Option-Title-2"><span class="buttontext">Pick</span></p>
+<p class="Option-Description-2">Pick the depth from the rendered image.</p>
+<p class="Option-Head">Bounds</p>
+<p class="Option-Title">Top / Right / Left / Bottom</p>
+<p class="Option-Description">Specifies the area of the image affected by the fog. This can be used to create a low lying mist effect.</p>
+<p class="Option-Title-2"><span class="buttontext">Pick Area</span></p>
+<p class="Option-Description-2">Pick the area in the image.</p>
+<p class="Option-Title"><img src="../checkbox.png" alt="" border="0" class="hcp1">Fog Background</p>
+<p class="Option-Description">Determines whether the background image is also made foggy. The background will be fogged at the maximum strength.</p>
+<p class="Option-Title">Feathering</p>
+<p class="Option-Description">Determines the number of pixels outside the bounding area to fade in the fogginess.</p>
+<p class="Option-Title"><span class="buttontext">Preview</span></p>
+<p class="Option-Description">Preview the effect on the image as you change the values in the dialog box.</p>
+<p class="Option-Description"><span class="hcp6">Note</span>: Hold the <a href="../Popup_Actions/Shift_key.htm" id="a25" class="hcp3">Shift</a>, <a href="../Popup_Actions/Ctrl_Key.htm" id="a67" class="hcp3">Ctrl</a>, or <a href="../Popup_Actions/Alt_Key.htm" id="a68" class="hcp3">Alt</a> key to see an immediate preview as you change the numbers using a spinner control.</p>
+<p class="Dialog-Box-Title"><a name="PostProcessing_Glow" id="PostProcessing_Glow"></a>Glow Properties</p>
+<p>Produces a bright area around specific colors. It can be used to make colored lights or objects appear to glow and works well with neon type lights.</p>
+<p><img src="../image/Topic_Illustrations/PostEffects_Glow.png" alt="" border="0" class="hcp1"></p>
+<p class="Option-Head">Visual Properties</p>
+<p class="Option-Title">On</p>
+<p class="Option-Description">Turns glow on for the color.</p>
+<p class="Option-Title">Color</p>
+<p class="Option-Description">Select up to 10 colors to affect in the image.</p>
+<p class="Option-Description"><img src="../image/icons/RenderEyedropper.png" alt="" border="0" class="hcp1">Click the color swatch to pick a color in the rendered image.</p>
+<p class="Option-Title">Sensitivity</p>
+<p class="Option-Description">Controls how much variation on the selected color is permitted when calculating glow on pixels close to that color.</p>
+<p class="Option-Title">Glow Size</p>
+<p class="Option-Description">Determines the radius of the glow around the bright pixel.</p>
+<p class="Option-Title">Gain</p>
+<p class="Option-Description">Multiplier for the lightness of the glow. The default value of 1.0 should result in normal glow effects. Higher values can be used for extremely bright glow.</p>
+<p class="Option-Title"><span class="buttontext">Preview</span></p>
+<p class="Option-Description">Preview the effect on the image as you change the values in the dialog box.</p>
+<p class="Option-Description"><span class="hcp6">Note</span>: Hold the <a href="../Popup_Actions/Shift_key.htm" id="a69" class="hcp3">Shift</a>, <a href="../Popup_Actions/Ctrl_Key.htm" id="a70" class="hcp3">Ctrl</a>, or <a href="../Popup_Actions/Alt_Key.htm" id="a71" class="hcp3">Alt</a> key to see an immediate preview as you change the numbers using a spinner control.</p>
+<p class="Dialog-Box-Title"><a name="PostProcessing_Glare" id="PostProcessing_Glare"></a>Glare Properties</p>
+<p>Glare makes extremely bright parts of the image appear to glare. It does this by making the area surrounding the bright area brighter too. The effect is usually used for night scenes where it will make the lights seem much more realistic.</p>
+<p><img src="../image/Topic_Illustrations/PostEffects_Glare.png" alt="" border="0" class="hcp1"></p>
+<p class="Option-Title">White point bound</p>
+<p class="Option-Description">This value determines where in the tonal range the glare will begin. It’s value is represented on the histogram at the bottom of the dialog and can also be adjusted graphically. Pixels lighter than the bound (either in luminance or the grey-scale value depending on the photometric mode) will glare.</p>
+<p class="Option-Title">Glare Size</p>
+<p class="Option-Description">Determines the radius of the glare around the bright pixel.</p>
+<p class="Option-Title">Gain</p>
+<p class="Option-Description">Multiplier for the lightness of the glare. The default value of 1.0 should result in normal glare effects. Higher values can be used for extremely bright glare.</p>
+<p class="Option-Title"><img src="../checkbox.png" alt="" border="0" class="hcp1">Use photometric information</p>
+<p class="Option-Description">Determines the glare mode. This checkbox is unavailable if there is no luminance information in the image (it was rendered with the simple raytracer). When using photometric glare, the amount of glare is controlled by how “whiter than white” the pixel is. &#160;Otherwise the effect uses the whitest pixels in the image.</p>
+<p class="Option-Title"><span class="buttontext">Preview</span></p>
+<p class="Option-Description">Preview the effect on the image as you change the values in the dialog box.</p>
+<p class="Option-Description"><span class="hcp6">Note</span>: Hold the <a href="../Popup_Actions/Shift_key.htm" id="a72" class="hcp3">Shift</a>, <a href="../Popup_Actions/Ctrl_Key.htm" id="a73" class="hcp3">Ctrl</a>, or <a href="../Popup_Actions/Alt_Key.htm" id="a74" class="hcp3">Alt</a> key to see an immediate preview as you change the numbers using a spinner control.</p>
+<p class="Dialog-Box-Title"><a name="PostProcessing_DOF" id="PostProcessing_DOF"></a>Depth of Field Properties</p>
+<p>Blurs the image depending on the distance from the camera.</p>
+<p><img src="../image/Topic_Illustrations/PostEffects_DOF.png" alt="" border="0" class="hcp1"></p>
+<p class="Option-Head">Visual properties</p>
+<p class="Option-Title">Blurring Strength</p>
+<p class="Option-Description">Determines the amount of blurring. This is an arbitrary value and you will find different values will work better with different images.</p>
+<p class="Option-Title">Max Blurring</p>
+<p class="Option-Description">Determines the maximum Gaussian blurring radius used. Since extremely blurred areas can cause the effect to be slow, this limits the effect.</p>
+<p class="Option-Head">Area of Effect</p>
+<p class="Option-Title">Focal distance</p>
+<p class="Option-Description">The distance from the camera at which the image is not blurry – in focus.</p>
+<p class="Option-Title-2"><span class="buttontext">Pick</span></p>
+<p class="Option-Description-2">Pick the distance from the rendered image.</p>
+<p class="Option-Title">Blur background</p>
+<p class="Option-Description">Determines whether the background is blurry. The background will be blurred at the maximum effect.</p>
+<p class="Option-Title"><span class="buttontext">Preview</span></p>
+<p class="Option-Description">Preview the effect on the image as you change the values in the dialog box.</p>
+<p class="Option-Description"><span class="hcp6">Note</span>: Hold the <a href="../Popup_Actions/Shift_key.htm" id="a75" class="hcp3">Shift</a>, <a href="../Popup_Actions/Ctrl_Key.htm" id="a76" class="hcp3">Ctrl</a>, or <a href="../Popup_Actions/Alt_Key.htm" id="a77" class="hcp3">Alt</a> key to see an immediate preview as you change the numbers using a spinner control.</p>
+<p class="Dialog-Box-Title"><a name="PostProcessing_Wireframe" id="PostProcessing_Wireframe"></a>Points, Curves, Isocurves, Annotations</p>
+<p>Determines whether the wireframe objects are displayed in the render window.</p>
+<p>These post effects have no options. They are either on or off.</p>
+<p><img src="../image/Topic_Illustrations/PostEffects_Curves.png" alt="" border="0" class="hcp1"><br>
+<span class="hcp10">Points on (left), Curves on (right).</span></p>
+<p><img src="../image/Topic_Illustrations/PostEffects_Text.png" alt="" border="0" class="hcp1"><br>
+<span class="hcp10">Isocurves on (left), Annotations on (right).</span></p>
+<p class="Dialog-Box-Title"><a name="Hue_Properties" id="Hue_Properties"></a>Hue Properties</p>
+<p>Adjusts the material color after rendering.</p>
+<p>The idea is this way you can try different color combinations without having to re-render the whole scene.</p>
+<p>Since the hue adjuster works on the pixels of the rendered image, it has no knowledge of what contributed to the color of the pixel other than the topmost object. For example reflections of the object on other objects and parts of the object seen through transparent objects will not update.</p>
+<p><img src="../image/Topic_Illustrations/PostEffects_Hue.png" alt="" border="0" class="hcp1"></p>
+<p class="Option-Title">Material 1 / 2 / /3</p>
+<p class="Option-Description">Up to three material colors at a time can be changed.</p>
+<p class="Option-Title"><img src="../image/icons/HueColorPicker.png" alt="" border="0" class="hcp1"></p>
+<p class="Option-Description">Select an object with a color from the image to change. The hue post process only affects objects with color other than white, neutral grey, or black.</p>
+<p class="Option-Title">Color preview swatch</p>
+<p class="Option-Description">Displays the current color.</p>
+<p class="Option-Title">Hue change value</p>
+<p class="Option-Description">Changes the hue. All objects using the same material will be updated.</p>
+<p class="Option-Title"><span class="buttontext">Preview</span></p>
+<p class="Option-Description">Preview the effect on the image as you change the values in the dialog box.</p>
+<p class="Option-Description"><span class="hcp6">Note</span>: Hold the <a href="../Popup_Actions/Shift_key.htm" id="a78" class="hcp3">Shift</a>, <a href="../Popup_Actions/Ctrl_Key.htm" id="a79" class="hcp3">Ctrl</a>, or <a href="../Popup_Actions/Alt_Key.htm" id="a80" class="hcp3">Alt</a> key to see an immediate preview as you change the numbers using a spinner control.</p>
+<p class="Option-Title"><span class="buttontext">Reset</span></p>
+<p class="Option-Description">Changes the settings back to the default values.</p>
+<p class="Dialog-Box-Title"><a name="Saturation_Properties" id="Saturation_Properties"></a>Saturation Properties</p>
+<p class="Option-Title"><img src="../image/Topic_Illustrations/PostEffects_Saturation.png" alt="" border="0" class="hcp1"></p>
+<p class="Option-Title">Saturation</p>
+<p class="Option-Description">Sets the saturation amount. The smaller the saturation, the more monochromatic the image.</p>
+<p class="Option-Title">Tint</p>
+<p class="Option-Description">Defines the color that will replace medium grey when saturation is set to zero. For example if you want to make a sepia shade rendering, set the Tint color to greyish olive/brown, and set <span style="font-weight: bold; font-style: italic;">Saturation</span> to zero.</p>
+<p class="Option-Title"><span class="buttontext">Preview</span></p>
+<p class="Option-Description">Preview the effect on the image as you change the values in the dialog box.</p>
+<p class="Option-Description"><span class="hcp6">Note</span>: Hold the <a href="../Popup_Actions/Shift_key.htm" id="a81" class="hcp3">Shift</a>, <a href="../Popup_Actions/Ctrl_Key.htm" id="a82" class="hcp3">Ctrl</a>, or <a href="../Popup_Actions/Alt_Key.htm" id="a83" class="hcp3">Alt</a> key to see an immediate preview as you change the numbers using a spinner control.</p>
+<p class="Option-Title"><span class="buttontext">Reset</span></p>
+<p class="Option-Description">Changes the settings back to the default values.</p>
+<p class="Dialog-Box-Title"><a name="Focal_Blur_Properties" id="Focal_Blur_Properties"></a>Focal Blur Properties</p>
+<p>Focal blur is a quick version of the &#160;<a href="../DocumentProperties/Rhino_Render_Focal_Blur.htm" id="a46" class="hcp3">Focal Blur Document Properties</a>. The parameters are compatible with 35mm single-lens-reflex camera and depend on the camera lens length in the viewport to render.</p>
+<p>The quick focal blur is done by going through the image pixel by pixel, determining the size of the pixel based on the depth, and pasting each pixel back to a new image. Pixels at focal plane are smaller and stronger, and pixels away from the focal plane are bigger and weaker.</p>
+<p>The quick focal blur is only an estimate. It cannot add any information to the scene, so, for example, objects in focus partially visible behind an object completely out of focus will not look as good and realistic as the same scene rendered with slow focal blur that actually traces additional rays to create the effect.</p>
+<p class="Option-Title"><img src="../image/Topic_Illustrations/PostEffects_FocalBlur.png" alt="" border="0" class="hcp1"></p>
+<p class="Option-Title">Focal distance</p>
+<p class="Option-Description">The distance from Rhino camera location to the plane perpendicular to it that should be in focus. The real-world equivalent is the focus ring on a SLR camera.</p>
+<p class="Option-Title">Aperture</p>
+<p class="Option-Description">The bigger the number, the deeper the area in focus. The smaller the number, the shorter the area in focus.</p>
+<p class="Option-Title"><img src="../checkbox.png" alt="" border="0" class="hcp1">Update slow focal blur settings in document properties.</p>
+<p class="Option-Description">The focal distance and aperture are copied to Rhino Render document settings so that a subsequent render using slow and accurate focal blur will use the settings.</p>
+<p class="Option-Title"><span class="buttontext">Preview</span></p>
+<p class="Option-Description">Preview the effect on the image as you change the values in the dialog box.</p>
+<p class="Option-Description"><span class="hcp6">Note</span>: Hold the <a href="../Popup_Actions/Shift_key.htm" id="a84" class="hcp3">Shift</a>, <a href="../Popup_Actions/Ctrl_Key.htm" id="a85" class="hcp3">Ctrl</a>, or <a href="../Popup_Actions/Alt_Key.htm" id="a86" class="hcp3">Alt</a> key to see an immediate preview as you change the numbers using a spinner control.</p>
+<p class="Option-Title"><span class="buttontext">Reset</span></p>
+<p class="Option-Description">Changes the settings back to the default values.</p>
+<p class="Dialog-Box-Title">Gaussian Blur Properties</p>
+<p>Adds Gaussian blur to the image. The number is the radius of the blur kernel, equivalent to the same setting in paint applications.</p>
+<p class="Option-Title"><img src="../image/Topic_Illustrations/PostEffects_GaussianBlur.png" alt="" border="0" class="hcp1"></p>
+<p class="Option-Title"><img src="../radiobutton.png" alt="" border="0" class="hcp1">Horizontal</p>
+<p class="Option-Description">Specifies the blurring to be horizontal. This can be used to create a horizontal motion blur effect.</p>
+<p class="Option-Title"><img src="../radiobutton.png" alt="" border="0" class="hcp1">Vertical</p>
+<p class="Option-Description">Specifies the blurring to be vertical. This can be used to create a vertical motion blur effect.</p>
+<p class="Option-Title"><img src="../radiobutton.png" alt="" border="0" class="hcp1">Both</p>
+<p class="Option-Description">Blurs in both directions.</p>
+<p class="Option-Title"><span class="buttontext">Preview</span></p>
+<p class="Option-Description">Preview the effect on the image as you change the values in the dialog box.</p>
+<p class="Option-Description"><span class="hcp6">Note</span>: Hold the <a href="../Popup_Actions/Shift_key.htm" id="a87" class="hcp3">Shift</a>, <a href="../Popup_Actions/Ctrl_Key.htm" id="a88" class="hcp3">Ctrl</a>, or <a href="../Popup_Actions/Alt_Key.htm" id="a89" class="hcp3">Alt</a> key to see an immediate preview as you change the numbers using a spinner control.</p>
+<p class="Option-Title"><span class="buttontext">Reset</span></p>
+<p class="Option-Description">Changes the settings back to the default values.</p>
+<p class="Dialog-Box-Title">Noise Properties</p>
+<p>Noise adds noise to the image.</p>
+<p><img src="../image/Topic_Illustrations/PostEffects_Noise.png" alt="" border="0" class="hcp1"></p>
+<p class="Option-Title">Noise</p>
+<p class="Option-Description">By default RGB channels are separated, so adding noise to a grayscale image makes individual pixels shift towards random color.</p>
+<p class="Option-Title"><img src="../checkbox.png" alt="" border="0" class="hcp1">Monochromatic</p>
+<p class="Option-Description">Only the darkness/lightness of the pixel is altered. The color stays the same.</p>
+<p class="Option-Title"><span class="buttontext">Preview</span></p>
+<p class="Option-Description">Preview the effect on the image as you change the values in the dialog box.</p>
+<p class="Option-Description"><span class="hcp6">Note</span>: Hold the <a href="../Popup_Actions/Shift_key.htm" id="a90" class="hcp3">Shift</a>, <a href="../Popup_Actions/Ctrl_Key.htm" id="a91" class="hcp3">Ctrl</a>, or <a href="../Popup_Actions/Alt_Key.htm" id="a92" class="hcp3">Alt</a> key to see an immediate preview as you change the numbers using a spinner control.</p>
+<p class="Option-Title"><span class="buttontext">Reset</span></p>
+<p class="Option-Description">Changes the settings back to the default values.</p>
+<p class="CommandSub"><a name="Rhino_Image_File_Format" id="Rhino_Image_File_Format"></a>Rhino Image File Format (.rimage)</p>
+<p>Rhino Render can save .rimage files. This is a proprietary file format that stores all of the information rendered by the rendering engine, including color, alpha, depth, normal channels, all with 32-bit per-channel resolution.</p>
+<p>This information is used by the render window to execute the post-effects and exposure operators, and can also be used by custom controls implemented by a third-party renderer to achieve other effects.</p>
+<p>Immediately after render time, the .rimage format can be used to store the data so that post-processing and exposure adjustments or format changes (saving in a different format without loss of information) can be done later.</p>
+<p>The .rimage format is only supported by the Rhino render window. It cannot be loaded into any other software. It is a high-dynamic range format that supports lossless information transfer to .HDR and .EXR formats. It is uncompressed and the files can be huge.</p>
+<p class="Procedure-Head">To open an .rimage file</p>
+<p class="List-Step"><img src="../number_onestep.gif" alt="" border="0" class="hcp1">In the <span class="hcp6">Rhino render window</span>, on the <span class="hcp6">File</span> menu, click <span class="hcp6">Open</span>.</p>
+<p class="Option-Description-2">Or use the <span class="hcp6"><a href="#RenderOpenRenderImage" id="a47" class="hcp3">RenderOpenRenderImage</a></span> command to open an .rimage file without having a render window open.</p>
+<p>Completed renderings are saved in the .rimage format to a temporary location on your hard disk. Once one of the renderings is re-opened, all post effects and exposure settings are available as if the rendering were just completed.</p>
+<p class="Procedure-Head">To open the most recent .rimage file</p>
+<p class="List-Step"><img src="../number_onestep.gif" alt="" border="0" class="hcp1">In the <span class="hcp6">Rhino render window</span>, on the <span class="hcp6">File</span> menu, click <span class="hcp6">Recent</span>, and then choose a file.</p>
+<p class="Option-Description-2">The files are named the by date and time of the rendering.</p>
+<table class="CommandSubStyle" cellspacing="0" width="100%">
+<col style="width: 100%;">
+<tr>
+<td><a name="RenderOpenLastRendering" id="RenderOpenLastRendering"></a> RenderOpenLastRendering</td>
+</tr>
+</table>
+<script type="text/javascript" language="JavaScript1.2">
+//<![CDATA[
+$(document).ready((function() { $("#accordion2" ).accordion({collapsible:true, active: false, icons: { "header": "ui-icon-circle-plus", "headerSelected": "ui-icon-circle-minus" }}); }));
+//]]>
+</script>
+<div id="accordion2">
+<h3><a href="#" id="a64" class="hcp3">Where can I find this command?</a></h3>
+<table class="TableNormal" style="margin-left: 0px; left: 0px; top: 0px; height: 130px; margin-right: 0pt; margin-top: 0pt;" cellspacing="0px" width="100%" bgcolor="#E6E6E6">
+<col style="width: 33.333%;">
+<col style="width: 33.333%;">
+<col style="width: 33.333%;">
+<tr>
+<td class="hcp4">
+<p class="InfoHead-5"><img src="../_a_blank.png" alt="" border="0" class="hcp1">Toolbars</p>
+<div>
+
+<p class="Menu-Descriptions" style="position: relative;"><a href="javascript:void(0);" id="a93" style="position: relative; " onmouseover="if (parseInt(navigator.appVersion) >= 4 &amp;&amp; typeof(BSPSPopupOnMouseOver) == 'function') BSPSPopupOnMouseOver(event);" class="BSSCPopup" onclick="BSSCPopup('../Popup_MoreInformation/ToolbarWhatToDo.htm');return false;">Not&#160;on&#160;toolbars.</a></p>
+
+
+</div></td>
+<td class="hcp5">
+<p class="InfoHead-5"><img src="../image/icons/MenuIcon.png" alt="" border="0" class="hcp1">Menus</p>
+<p class="Menu-Descriptions"><a href="javascript:void(0);" style="position: relative;" id="a66" onmouseover="if (parseInt(navigator.appVersion) >= 4 &amp;&amp; typeof(BSPSPopupOnMouseOver) == 'function') BSPSPopupOnMouseOver(event);" class="BSSCPopup" onclick="BSSCPopup('../MenuMap/Render_menu.htm');return false;">Render</a></p>
+<p class="Menu-Descriptions-2">Open Last Rendering</p>
+</td>
+<td class="hcp5">
+<p class="InfoHead-5"><img src="../ctrlplus.png" alt="" border="0" class="hcp1">Shortcut</p>
+</td>
+</tr>
+</table>
+</div>
+<p class="Dialog-Box-Title">RenderOpenLastRendering command</p>
+<p>Opens the last rendering image file (.rimage).</p>
+<table class="CommandSubStyle" cellspacing="0" width="100%">
+<col style="width: 100%;">
+<tr>
+<td><a name="RenderOpenRenderImage" id="RenderOpenRenderImage"></a> RenderOpenRenderImage</td>
+</tr>
+</table>
+<script type="text/javascript" language="JavaScript1.2">
+//<![CDATA[
+$(document).ready((function() { $("#accordion3" ).accordion({collapsible:true, active: false, icons: { "header": "ui-icon-circle-plus", "headerSelected": "ui-icon-circle-minus" }}); }));
+//]]>
+</script>
+<div id="accordion3">
+<h3><a href="#" id="a65" class="hcp3">Where can I find this command?</a></h3>
+<table class="TableNormal" style="margin-left: 0px; left: 0px; top: 0px; height: 130px; margin-right: 0pt; margin-top: 0pt;" cellspacing="0px" width="100%" bgcolor="#E6E6E6">
+<col style="width: 33.333%;">
+<col style="width: 33.333%;">
+<col style="width: 33.333%;">
+<tr>
+<td class="hcp4">
+<p class="InfoHead-5"><img src="../_a_blank.png" alt="" border="0" class="hcp1">Toolbars</p>
+<div>
+
+<p class="Menu-Descriptions" style="position: relative;"><a href="javascript:void(0);" id="a94" style="position: relative; " onmouseover="if (parseInt(navigator.appVersion) >= 4 &amp;&amp; typeof(BSPSPopupOnMouseOver) == 'function') BSPSPopupOnMouseOver(event);" class="BSSCPopup" onclick="BSSCPopup('../Popup_MoreInformation/ToolbarWhatToDo.htm');return false;">Not&#160;on&#160;toolbars.</a></p>
+
+
+</div></td>
+<td class="hcp5">
+<p class="InfoHead-5"><img src="../image/icons/MenuIcon.png" alt="" border="0" class="hcp1">Menus</p>
+<div>
+
+<p class="Menu-Descriptions" style="position: relative;"><a href="javascript:void(0);" id="a95" style="position: relative; " onmouseover="if (parseInt(navigator.appVersion) >= 4 &amp;&amp; typeof(BSPSPopupOnMouseOver) == 'function') BSPSPopupOnMouseOver(event);" class="BSSCPopup" onclick="BSSCPopup('../Popup_MoreInformation/MenuWhatToDo.htm');return false;">Not&#160;on&#160;menus.</a></p>
+
+
+</div></td>
+<td class="hcp5">
+<p class="InfoHead-5"><img src="../ctrlplus.png" alt="" border="0" class="hcp1">Shortcut</p>
+</td>
+</tr>
+</table>
+</div>
+<p class="Dialog-Box-Title">RenderOpenRenderImage command</p>
+<p>Opens a browser window with the recent rendering image files (.rimage).</p>
+<table class="CommandSubStyle" style="left: 0px; top: 16px;" cellspacing="0" width="100%">
+<col style="width: 95%;">
+<col style="width: 5%;">
+<tr>
+<td bgcolor="#E6E6E6">
+<p class="CommandTop"><a name="RenderPreview642b3b9347ca42c9b00b820c00c373fa=2"></a><a name="RenderPreview" id="RenderPreview"></a><img src="../image/Command_Icons/Render%20preview.png" alt="" border="0" class="hcp1">RenderPreview</p>
+</td>
+<td bgcolor="#E6E6E6">
+<p class="hcp2">&#160;</p>
+</td>
+</tr>
+</table>
+<script type="text/javascript" language="JavaScript1.2">
+//<![CDATA[
+$(document).ready((function() { $("#accordion4" ).accordion({collapsible:true, active: false, icons: { "header": "ui-icon-circle-plus", "headerSelected": "ui-icon-circle-minus" }}); }));
+//]]>
+</script>
+<div id="accordion4">
+<h3><a href="#" id="a9" class="hcp3">Where can I find this command?</a></h3>
+<table class="TableNormal" style="margin-left: 0px; left: 0px; top: 0px; height: 130px; margin-right: 0pt; margin-top: 0pt;" cellspacing="0px" width="100%" bgcolor="#E6E6E6">
+<col style="width: 33.333%;">
+<col style="width: 33.333%;">
+<col style="width: 33.333%;">
+<tr>
+<td class="hcp4">
+<p class="InfoHead-5"><img src="../image/Command_Icons/Render%20preview.png" alt="" border="0" class="hcp1">Toolbars</p>
+<p class="Menu-Descriptions"><a href="javascript:void(0);" style="position: relative;" id="a10" onmouseover="if (parseInt(navigator.appVersion) >= 4 &amp;&amp; typeof(BSPSPopupOnMouseOver) == 'function') BSPSPopupOnMouseOver(event);" class="BSSCPopup" onclick="BSSCPopup('../ToolbarMap/Render_Tools_Toolbar.htm');return false;">Render</a></p>
+</td>
+<td class="hcp5">
+<p class="InfoHead-5"><img src="../image/icons/MenuIcon.png" alt="" border="0" class="hcp1">Menus</p>
+<p class="Menu-Descriptions"><a href="javascript:void(0);" style="position: relative;" id="a7" onmouseover="if (parseInt(navigator.appVersion) >= 4 &amp;&amp; typeof(BSPSPopupOnMouseOver) == 'function') BSPSPopupOnMouseOver(event);" class="BSSCPopup" onclick="BSSCPopup('../MenuMap/Render_menu.htm');return false;">Render</a></p>
+<p class="Menu-Descriptions-2">Render Preview</p>
+</td>
+<td class="hcp5">
+<p class="InfoHead-5"><img src="../ctrlplus.png" alt="" border="0" class="hcp1">Shortcut</p>
+</td>
+</tr>
+</table>
+</div>
+<p class="Dialog-Box-Title">RenderPreview command</p>
+<p>Renders the current viewport in the render window at render resolution, optimizing render time.</p>
+<p><span class="hcp6">Note:</span> Uses the settings in <a href="../DocumentProperties/Mesh.htm" id="a11" class="hcp3">Mesh Document Properties</a>.</p>
+<table class="CommandSubStyle" cellspacing="0" width="100%">
+<col style="width: 95%;">
+<col style="width: 5%;">
+<tr>
+<td><a name="RenderWindow642b3b9347ca42c9b00b820c00c373fa=5"></a><a name="RenderWindow" id="RenderWindow"></a> RenderWindow</td>
+<td>
+<p class="hcp11">&#160;</p>
+</td>
+</tr>
+</table>
+<script type="text/javascript" language="JavaScript1.2">
+//<![CDATA[
+$(document).ready((function() { $("#accordion5" ).accordion({collapsible:true, active: false, icons: { "header": "ui-icon-circle-plus", "headerSelected": "ui-icon-circle-minus" }}); }));
+//]]>
+</script>
+<div id="accordion5">
+<h3><a href="#" id="a18" class="hcp3">Where can I find this command?</a></h3>
+<table class="TableNormal" style="margin-left: 0px; left: 0px; top: 0px; height: 130px; margin-right: 0pt; margin-top: 0pt;" cellspacing="0px" width="100%" bgcolor="#E6E6E6">
+<col style="width: 33.333%;">
+<col style="width: 33.333%;">
+<col style="width: 33.333%;">
+<tr>
+<td class="hcp4">
+<p class="InfoHead-5"><img src="../_a_blank.png" alt="" border="0" class="hcp1">Toolbars</p>
+<div>
+
+<p class="Menu-Descriptions" style="position: relative;"><a href="javascript:void(0);" id="a96" style="position: relative; " onmouseover="if (parseInt(navigator.appVersion) >= 4 &amp;&amp; typeof(BSPSPopupOnMouseOver) == 'function') BSPSPopupOnMouseOver(event);" class="BSSCPopup" onclick="BSSCPopup('../Popup_MoreInformation/ToolbarWhatToDo.htm');return false;">Not&#160;on&#160;toolbars.</a></p>
+
+
+</div></td>
+<td class="hcp5">
+<p class="InfoHead-5"><img src="../image/icons/MenuIcon.png" alt="" border="0" class="hcp1">Menus</p>
+<div>
+
+<p class="Menu-Descriptions" style="position: relative;"><a href="javascript:void(0);" id="a97" style="position: relative; " onmouseover="if (parseInt(navigator.appVersion) >= 4 &amp;&amp; typeof(BSPSPopupOnMouseOver) == 'function') BSPSPopupOnMouseOver(event);" class="BSSCPopup" onclick="BSSCPopup('../Popup_MoreInformation/MenuWhatToDo.htm');return false;">Not&#160;on&#160;menus.</a></p>
+
+
+</div></td>
+<td class="hcp5">
+<p class="InfoHead-5"><img src="../ctrlplus.png" alt="" border="0" class="hcp1">Shortcut</p>
+</td>
+</tr>
+</table>
+</div>
+<p class="Dialog-Box-Title">RenderWindow command</p>
+<p>Renders a selected area of the current viewport in the viewport at viewport resolution.</p>
+<p><span class="hcp6">Note:</span> Uses the settings in <a href="../DocumentProperties/Mesh.htm" id="a14" class="hcp3">Mesh Document Properties</a>.</p>
+<table class="CommandSubStyle" cellspacing="0" width="100%">
+<col style="width: 95%;">
+<col style="width: 5%;">
+<tr>
+<td><a name="RenderPreviewWindow642b3b9347ca42c9b00b820c00c373fa=4"></a><a name="RenderPreviewWindow" id="RenderPreviewWindow"></a> RenderPreviewWindow</td>
+<td>
+<p class="hcp11">&#160;</p>
+</td>
+</tr>
+</table>
+<script type="text/javascript" language="JavaScript1.2">
+//<![CDATA[
+$(document).ready((function() { $("#accordion6" ).accordion({collapsible:true, active: false, icons: { "header": "ui-icon-circle-plus", "headerSelected": "ui-icon-circle-minus" }}); }));
+//]]>
+</script>
+<div id="accordion6">
+<h3><a href="#" id="a17" class="hcp3">Where can I find this command?</a></h3>
+<table class="TableNormal" style="margin-left: 0px; left: 0px; top: 0px; height: 130px; margin-right: 0pt; margin-top: 0pt;" cellspacing="0px" width="100%" bgcolor="#E6E6E6">
+<col style="width: 33.333%;">
+<col style="width: 33.333%;">
+<col style="width: 33.333%;">
+<tr>
+<td class="hcp4">
+<p class="InfoHead-5"><img src="../_nobutton.png" alt="" border="0" class="hcp1">Toolbars</p>
+<div>
+
+<p class="Menu-Descriptions" style="position: relative;"><a href="javascript:void(0);" id="a98" style="position: relative; " onmouseover="if (parseInt(navigator.appVersion) >= 4 &amp;&amp; typeof(BSPSPopupOnMouseOver) == 'function') BSPSPopupOnMouseOver(event);" class="BSSCPopup" onclick="BSSCPopup('../Popup_MoreInformation/ToolbarWhatToDo.htm');return false;">Not&#160;on&#160;toolbars.</a></p>
+
+
+</div></td>
+<td class="hcp5">
+<p class="InfoHead-5"><img src="../image/icons/MenuIcon.png" alt="" border="0" class="hcp1">Menus</p>
+<div>
+
+<p class="Menu-Descriptions" style="position: relative;"><a href="javascript:void(0);" id="a99" style="position: relative; " onmouseover="if (parseInt(navigator.appVersion) >= 4 &amp;&amp; typeof(BSPSPopupOnMouseOver) == 'function') BSPSPopupOnMouseOver(event);" class="BSSCPopup" onclick="BSSCPopup('../Popup_MoreInformation/MenuWhatToDo.htm');return false;">Not&#160;on&#160;menus.</a></p>
+
+
+</div></td>
+<td class="hcp5">
+<p class="InfoHead-5"><img src="../ctrlplus.png" alt="" border="0" class="hcp1">Shortcut</p>
+</td>
+</tr>
+</table>
+</div>
+<p class="Dialog-Box-Title">RenderPreviewWindow command</p>
+<p>Renders a selected area of the current viewport in the viewport at viewport resolution, optimizing render time.</p>
+<p><span class="hcp6">Note:</span> Uses the settings in <a href="../DocumentProperties/Mesh.htm" id="a15" class="hcp3">Mesh Document Properties</a>.</p>
+<table class="CommandSubStyle" cellspacing="0" width="100%">
+<col style="width: 95%;">
+<col style="width: 5%;">
+<tr>
+<td><a name="RenderInWindow642b3b9347ca42c9b00b820c00c373fa=1"></a><a name="RenderInWindow" id="RenderInWindow"></a> RenderInWindow</td>
+<td>
+<p class="hcp11">&#160;</p>
+</td>
+</tr>
+</table>
+<script type="text/javascript" language="JavaScript1.2">
+//<![CDATA[
+$(document).ready((function() { $("#accordion7" ).accordion({collapsible:true, active: false, icons: { "header": "ui-icon-circle-plus", "headerSelected": "ui-icon-circle-minus" }}); }));
+//]]>
+</script>
+<div id="accordion7">
+<h3><a href="#" id="a24" class="hcp3">Where can I find this command?</a></h3>
+<table class="TableNormal" style="margin-left: 0px; left: 0px; top: 0px; height: 130px; margin-right: 0pt; margin-top: 0pt;" cellspacing="0px" width="100%" bgcolor="#E6E6E6">
+<col style="width: 33.333%;">
+<col style="width: 33.333%;">
+<col style="width: 33.333%;">
+<tr>
+<td class="hcp4">
+<p class="InfoHead-5"><img src="../_nobutton.png" alt="" border="0" class="hcp1">Toolbars</p>
+<div>
+
+<p class="Menu-Descriptions" style="position: relative;"><a href="javascript:void(0);" id="a100" style="position: relative; " onmouseover="if (parseInt(navigator.appVersion) >= 4 &amp;&amp; typeof(BSPSPopupOnMouseOver) == 'function') BSPSPopupOnMouseOver(event);" class="BSSCPopup" onclick="BSSCPopup('../Popup_MoreInformation/ToolbarWhatToDo.htm');return false;">Not&#160;on&#160;toolbars.</a></p>
+
+
+</div></td>
+<td class="hcp5">
+<p class="InfoHead-5"><img src="../image/icons/MenuIcon.png" alt="" border="0" class="hcp1">Menus</p>
+<div>
+
+<p class="Menu-Descriptions" style="position: relative;"><a href="javascript:void(0);" id="a101" style="position: relative; " onmouseover="if (parseInt(navigator.appVersion) >= 4 &amp;&amp; typeof(BSPSPopupOnMouseOver) == 'function') BSPSPopupOnMouseOver(event);" class="BSSCPopup" onclick="BSSCPopup('../Popup_MoreInformation/ToolbarWhatToDo.htm');return false;">Not&#160;on&#160;toolbars.</a></p>
+
+
+</div></td>
+<td class="hcp5">
+<p class="InfoHead-5"><img src="../ctrlplus.png" alt="" border="0" class="hcp1">Shortcut</p>
+</td>
+</tr>
+</table>
+</div>
+<p class="Dialog-Box-Title">RenderInWindow command</p>
+<p>Renders a selected area of the current viewport in the render window at viewport resolution.</p>
+<p><span class="hcp6">Note:</span> Uses the settings in <a href="../DocumentProperties/Mesh.htm" id="a12" class="hcp3">Mesh Document Properties</a>.</p>
+<table class="CommandSubStyle" cellspacing="0" width="100%">
+<col style="width: 95%;">
+<col style="width: 5%;">
+<tr>
+<td><a name="RenderPreviewInWindow642b3b9347ca42c9b00b820c00c373fa=3"></a><a name="RenderPreviewInWindow" id="RenderPreviewInWindow"></a> RenderPreviewInWindow</td>
+<td>
+<p class="hcp11">&#160;</p>
+</td>
+</tr>
+</table>
+<script type="text/javascript" language="JavaScript1.2">
+//<![CDATA[
+$(document).ready((function() { $("#accordion8" ).accordion({collapsible:true, active: false, icons: { "header": "ui-icon-circle-plus", "headerSelected": "ui-icon-circle-minus" }}); }));
+//]]>
+</script>
+<div id="accordion8">
+<h3><a href="#" id="a23" class="hcp3">Where can I find this command?</a></h3>
+<table class="TableNormal" style="margin-left: 0px; left: 0px; top: 0px; height: 130px; margin-right: 0pt; margin-top: 0pt;" cellspacing="0px" width="100%" bgcolor="#E6E6E6">
+<col style="width: 33.333%;">
+<col style="width: 33.333%;">
+<col style="width: 33.333%;">
+<tr>
+<td class="hcp4">
+<p class="InfoHead-5"><img src="../_nobutton.png" alt="" border="0" class="hcp1">Toolbars</p>
+<div>
+
+<p class="Menu-Descriptions" style="position: relative;"><a href="javascript:void(0);" id="a102" style="position: relative; " onmouseover="if (parseInt(navigator.appVersion) >= 4 &amp;&amp; typeof(BSPSPopupOnMouseOver) == 'function') BSPSPopupOnMouseOver(event);" class="BSSCPopup" onclick="BSSCPopup('../Popup_MoreInformation/ToolbarWhatToDo.htm');return false;">Not&#160;on&#160;toolbars.</a></p>
+
+
+</div></td>
+<td class="hcp5">
+<p class="InfoHead-5"><img src="../image/icons/MenuIcon.png" alt="" border="0" class="hcp1">Menus</p>
+<div>
+
+<p class="Menu-Descriptions" style="position: relative;"><a href="javascript:void(0);" id="a103" style="position: relative; " onmouseover="if (parseInt(navigator.appVersion) >= 4 &amp;&amp; typeof(BSPSPopupOnMouseOver) == 'function') BSPSPopupOnMouseOver(event);" class="BSSCPopup" onclick="BSSCPopup('../Popup_MoreInformation/ToolbarWhatToDo.htm');return false;">Not&#160;on&#160;toolbars.</a></p>
+
+
+</div></td>
+<td class="hcp5">
+<p class="InfoHead-5"><img src="../ctrlplus.png" alt="" border="0" class="hcp1">Shortcut</p>
+</td>
+</tr>
+</table>
+</div>
+<p class="Dialog-Box-Title">RenderPreviewInWindow command</p>
+<p>Renders a selected area of the current viewport in the render window at render resolution, optimizing render time.</p>
+<p><span class="hcp6">Note:</span> Uses the settings in <a href="../DocumentProperties/Mesh.htm" id="a16" class="hcp3">Mesh Document Properties</a>.</p>
+<table class="CommandSubStyle" style="left: 0px; top: 16px;" cellspacing="0" width="100%">
+<col style="width: 95%;">
+<col style="width: 5%;">
+<tr>
+<td bgcolor="#E6E6E6">
+<p class="CommandTop"><a name="SetCurrentRenderPlugIn642b3b9347ca42c9b00b820c00c373fa=6"></a><a name="SetCurrentRenderPlugIn" id="SetCurrentRenderPlugIn"></a>SetCurrentRenderPlugIn</p>
+</td>
+<td bgcolor="#E6E6E6">
+<p class="hcp2">&#160;</p>
+</td>
+</tr>
+</table>
+<script type="text/javascript" language="JavaScript1.2">
+//<![CDATA[
+$(document).ready((function() { $("#accordion9" ).accordion({collapsible:true, active: false, icons: { "header": "ui-icon-circle-plus", "headerSelected": "ui-icon-circle-minus" }}); }));
+//]]>
+</script>
+<div id="accordion9">
+<h3><a href="#" id="a51" class="hcp3">Where can I find this command?</a></h3>
+<table class="TableNormal" style="margin-left: 0px; left: 0px; top: 0px; height: 130px; margin-right: 0pt; margin-top: 0pt;" cellspacing="0px" width="100%" bgcolor="#E6E6E6">
+<col style="width: 33.333%;">
+<col style="width: 33.333%;">
+<col style="width: 33.333%;">
+<tr>
+<td class="hcp4">
+<p class="InfoHead-5"><img src="../_a_blank.png" alt="" border="0" class="hcp1">Toolbars</p>
+<div>
+
+<p class="Menu-Descriptions" style="position: relative;"><a href="javascript:void(0);" id="a104" style="position: relative; " onmouseover="if (parseInt(navigator.appVersion) >= 4 &amp;&amp; typeof(BSPSPopupOnMouseOver) == 'function') BSPSPopupOnMouseOver(event);" class="BSSCPopup" onclick="BSSCPopup('../Popup_MoreInformation/ToolbarWhatToDo.htm');return false;">Not&#160;on&#160;toolbars.</a></p>
+
+
+</div></td>
+<td class="hcp5">
+<p class="InfoHead-5"><img src="../image/icons/MenuIcon.png" alt="" border="0" class="hcp1">Menus</p>
+<p class="Menu-Descriptions"><a href="javascript:void(0);" style="position: relative;" id="a62" onmouseover="if (parseInt(navigator.appVersion) >= 4 &amp;&amp; typeof(BSPSPopupOnMouseOver) == 'function') BSPSPopupOnMouseOver(event);" class="BSSCPopup" onclick="BSSCPopup('../MenuMap/Render_menu.htm');return false;">Render</a></p>
+<p class="Menu-Descriptions-2">Current Render</p>
+</td>
+<td class="hcp5">
+<p class="InfoHead-5"><img src="../ctrlplus.png" alt="" border="0" class="hcp1">Shortcut</p>
+</td>
+</tr>
+</table>
+</div>
+<p class="Dialog-Box-Title">SetCurrentRenderPlugIn command</p>
+<p>Specifies the current rendering plug-in application.</p>
+<p>The <span class="hcp6">SetCurrentRenderPlugIn</span> command sets the current render plug-in by passing the name that appears in the menu (in quotes if there are spaces in the name) or the plug-in ID.</p>
+<p>You can download plug-ins, from <a href="http://www.rhino3d.com/plug-ins" id="a63" class="hcp3">www.rhino3d.com/plug-ins</a>.</p>
+<h2>See Also</h2>
+<div>
+
+<p><a href="javascript:void(0);" id="a105" onmouseover="if (parseInt(navigator.appVersion) >= 4 &amp;&amp; typeof(BSPSPopupOnMouseOver) == 'function') BSPSPopupOnMouseOver(event);" class="BSSCPopup" onclick="BSSCPopup('../SeeAlso/SAK_Render.htm');return false;">Render
+ your model scene.</a></p>
+
+</div>
+
+<script type="text/javascript" language="JavaScript1.2">//<![CDATA[
+	if( typeof( InitEffects ) != 'function' ) InitEffects = new Function();
+	InitEffects('a16','');
+	InitEffects('a38','');
+	InitEffects('a27','');
+	InitEffects('a49','');
+	InitEffects('a17','');
+	InitEffects('a39','');
+	InitEffects('a28','');
+	InitEffects('a18','');
+	InitEffects('a29','');
+	InitEffects('a90','');
+	InitEffects('a1','');
+	InitEffects('a19','');
+	InitEffects('a100','');
+	InitEffects('a91','');
+	InitEffects('a80','');
+	InitEffects('a2','');
+	InitEffects('a101','');
+	InitEffects('a92','');
+	InitEffects('a81','');
+	InitEffects('a70','');
+	InitEffects('a3','');
+	InitEffects('a102','');
+	InitEffects('a82','');
+	InitEffects('a71','');
+	InitEffects('a60','');
+	InitEffects('a4','');
+	InitEffects('a103','');
+	InitEffects('a93','');
+	InitEffects('a83','');
+	InitEffects('a72','');
+	InitEffects('a61','');
+	InitEffects('a50','');
+	InitEffects('a5','');
+	InitEffects('a104','');
+	InitEffects('a94','');
+	InitEffects('a62','');
+	InitEffects('a51','');
+	InitEffects('a84','');
+	InitEffects('a73','');
+	InitEffects('a40','');
+	InitEffects('a6','');
+	InitEffects('a95','');
+	InitEffects('a63','');
+	InitEffects('a7','');
+	InitEffects('a85','');
+	InitEffects('a74','');
+	InitEffects('a41','');
+	InitEffects('a30','');
+	InitEffects('a52','');
+	InitEffects('a96','');
+	InitEffects('a64','');
+	InitEffects('a86','');
+	InitEffects('a75','');
+	InitEffects('a42','');
+	InitEffects('a31','');
+	InitEffects('a53','');
+	InitEffects('a8','');
+	InitEffects('a20','');
+	InitEffects('a97','');
+	InitEffects('a10','');
+	InitEffects('a9','');
+	InitEffects('a65','');
+	InitEffects('a87','');
+	InitEffects('a76','');
+	InitEffects('a32','');
+	InitEffects('a54','');
+	InitEffects('a43','');
+	InitEffects('a21','');
+	InitEffects('a98','');
+	InitEffects('a11','');
+	InitEffects('a66','');
+	InitEffects('a88','');
+	InitEffects('a77','');
+	InitEffects('a44','');
+	InitEffects('a33','');
+	InitEffects('a55','');
+	InitEffects('a22','');
+	InitEffects('a99','');
+	InitEffects('a23','');
+	InitEffects('a12','');
+	InitEffects('a89','');
+	InitEffects('a78','');
+	InitEffects('a67','');
+	InitEffects('a45','');
+	InitEffects('a34','');
+	InitEffects('a56','');
+	InitEffects('a24','');
+	InitEffects('a46','');
+	InitEffects('a79','');
+	InitEffects('a68','');
+	InitEffects('a35','');
+	InitEffects('a57','');
+	InitEffects('a14','');
+	InitEffects('a47','');
+	InitEffects('a69','');
+	InitEffects('a25','');
+	InitEffects('a36','');
+	InitEffects('a58','');
+	InitEffects('a15','');
+	InitEffects('a37','');
+	InitEffects('a26','');
+	InitEffects('a59','');
+	InitEffects('a48','');
+	InitEffects('A13','');
+//]]></script>
+</body>
+</html>
